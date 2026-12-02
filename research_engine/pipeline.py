@@ -132,6 +132,8 @@ def _stages(cfg, plan, run, root) -> Path:
         storage.update_manifest(run, status="failed_llm", llm_failed_calls=failed)
         raise SystemExit(f"The AI model failed for {len(failed)} sections ({', '.join(failed)}); not publishing a "
                          f"paper with template text. Check the provider keys and rate limits.")
+    storage.update_manifest(run, title=paper["title"], working_title=plan["title"])
+    plan = {**plan, "title": paper["title"]}
     storage.write_json(run / "paper" / "paper.json", {k: v for k, v in paper.items() if k != "references"})
     # 5 rendering ------------------------------------------------------------
     tex = latex.render(paper, run)

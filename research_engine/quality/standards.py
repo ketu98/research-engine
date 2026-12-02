@@ -113,7 +113,7 @@ def check(paper: dict, facts: dict, pdf: Path | None, figures: list[dict], tex: 
         items.append({"check": name, "status": "PASS" if ok else level, "detail": detail})
 
     tw = len(paper["title"].split())
-    add("Title length (≤ 20 words)", tw <= 20, f"{tw} words", "WARN")
+    add("Title is concise (≤ 14 words, no question mark)", tw <= 14 and "?" not in paper["title"], f"{tw} words", "WARN")
     aw = len(paper["abstract"].split())
     lo, hi = R["abstract"]
     add(f"Abstract length ({lo}-{hi} words)", lo <= aw <= hi, f"{aw} words")

@@ -81,7 +81,7 @@ PLANNER_SYSTEM = (
 )
 
 PLANNER_PROMPT = """Design a quantitative research plan for the topic below. Return ONLY JSON with these keys:
-slug (kebab-case), domain (kebab-case field, e.g. public-health), title (<= 18 words, journal style),
+slug (kebab-case), domain (kebab-case field, e.g. public-health), title (7-12 words, journal style, no question mark),
 question, hypotheses (2-3 strings starting "H1:", "H2:"...), focus_country (ISO3, default IND),
 comparators (4-6 ISO3 codes), years ([start, end]),
 indicators (3-7 objects: id, label, unit, source ("worldbank" or "owid"), code, dataset (owid only: "co2" or "energy"),

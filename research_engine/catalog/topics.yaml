@@ -9,7 +9,7 @@
   domain: climate-energy
   urgency: 5
   sdg: [7, 8, 13]
-  title: "Is India Decoupling Economic Growth from CO2 Emissions? A Kaya-LMDI and Forecasting Analysis Against Major Emitters"
+  title: "India's Growth and CO2 Emissions: Relative Decoupling and the Coal Gap"
   question: >
     How far has India's economic growth decoupled from its fossil CO2 emissions since 1990,
     which drivers (population, affluence, energy intensity, carbon intensity of energy) explain the change,
@@ -198,7 +198,7 @@
   domain: public-health
   urgency: 5
   sdg: [1, 3]
-  title: "Out-of-Pocket Health Spending in India and Peer Economies: Drivers, Trajectory and Policy Levers"
+  title: "Out-of-Pocket Health Spending in India: Drivers and Policy Levers"
   question: "Why do households in India still finance a large share of health care out of pocket, how is this share evolving, and which public-financing levers are associated with lowering it?"
   hypotheses:
     - "H1: Higher government health expenditure as a share of GDP is associated with a lower out-of-pocket share."
@@ -220,7 +220,7 @@
   domain: water
   urgency: 5
   sdg: [2, 6]
-  title: "Freshwater Stress and Agricultural Withdrawal: Trends, Drivers and Efficiency Gaps"
+  title: "Agricultural Water Withdrawal and Rising Freshwater Stress in India"
   question: "How is the level of water stress evolving, and how much is explained by agricultural withdrawal and irrigation expansion?"
   hypotheses: ["H1: Water stress rises with the agricultural share of withdrawals.", "H2: Water productivity gains are too slow to offset withdrawal growth."]
   focus_country: IND
@@ -239,7 +239,7 @@
   domain: labour-economics
   urgency: 4
   sdg: [4, 8]
-  title: "Youth Unemployment in Emerging Economies: Growth, Education and Labour-Force Participation"
+  title: "Jobless Growth and Youth Unemployment in India and Emerging Economies"
   question: "Why does youth unemployment remain high despite economic growth, and what role do tertiary enrolment and female participation play?"
   hypotheses: ["H1: GDP growth has a weak association with youth unemployment (jobless growth).", "H2: Rising tertiary enrolment without matching demand raises educated youth unemployment."]
   focus_country: IND
@@ -258,7 +258,7 @@
   domain: food-security
   urgency: 4
   sdg: [2, 3]
-  title: "Child Stunting and Food Security: Income, Undernourishment and Sanitation"
+  title: "Sanitation, Income and Child Stunting in South Asia"
   question: "Which factors best explain differences in child stunting across countries and over time?"
   hypotheses: ["H1: Sanitation access explains stunting beyond income.", "H2: Undernourishment declines faster than stunting."]
   focus_country: IND
@@ -277,7 +277,7 @@
   domain: macroeconomics
   urgency: 4
   sdg: [8, 17]
-  title: "Public Debt Sustainability in Emerging Markets: Growth, Inflation and the Debt Ratio"
+  title: "Growth, Inflation and Public Debt Sustainability in Emerging Markets"
   question: "Is the general government debt ratio on a sustainable path given growth and inflation dynamics?"
   hypotheses: ["H1: Nominal growth above interest costs stabilises debt ratios.", "H2: Post-2020 debt levels remain structurally higher."]
   focus_country: IND

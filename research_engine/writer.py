@@ -447,9 +447,45 @@ def write_paper(plan, res, provenance, refs, figs, cfg, llm: LLM) -> dict:
         "" if llm.is_template else llm.generate(prompt, SYSTEM, key=key)))
     if paper["summary"] is None:
         pending = True
+    if not llm.is_template and llm.name != "manual":
+        paper["title"] = concise_title(plan, paper, llm)
+    else:
+        paper["title"] = shorten_title(plan["title"])
     paper["pending_manual"] = pending
     paper["template_sections"] = template_sections
     return paper
+
+
+TITLE_PROMPT = """Write the title for this research paper. Rules: 7-12 words; specific and informative, naming the
+place, the subject and the main finding or method; journal style (IEEE / Springer); no question marks, no quotation
+marks, no clickbait, and at most one colon. Reply with the title only.
+
+Working title: {title}
+Research question: {question}
+Headline finding: {one_line}
+Abstract: {abstract}"""
+
+
+def shorten_title(t: str, max_words: int = 12) -> str:
+    """Deterministic fallback: drop a long subtitle and trailing question framing."""
+    t = t.strip().rstrip("?").strip()
+    if len(t.split()) > max_words and ":" in t:
+        t = t.split(":")[0].strip()
+    if len(t.split()) > max_words and "?" in t:
+        t = t.split("?")[0].strip()
+    return t
+
+
+def concise_title(plan, paper, llm) -> str:
+    one_line = (paper.get("summary") or {}).get("one_line", "")
+    reply = llm.generate(TITLE_PROMPT.format(title=plan["title"], question=plan["question"], one_line=one_line,
+                                             abstract=paper.get("abstract", "")[:1200]), SYSTEM, key="title")
+    t = (reply or "").strip().splitlines()[0].strip().strip('"\'*#').strip() if reply and reply.strip() else ""
+    t = re.sub(r"^(title\s*:\s*)", "", t, flags=re.I).rstrip(".")
+    n = len(t.split())
+    if 5 <= n <= 14 and "?" not in t and t.count(":") <= 1:
+        return t
+    return shorten_title(plan["title"])
 
 
 SUMMARY_PROMPT = """Write a plain-language project summary of this study for a GitHub README. Return ONLY JSON with keys:
