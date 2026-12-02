@@ -1,0 +1,18 @@
+2026-12-02 09:54:45,311 INFO research_engine.llm: LLM provider 'gemini' not available
+2026-12-02 09:54:45,311 INFO research_engine.llm: LLM provider 'groq' not available
+2026-12-02 09:54:45,516 WARNING research_engine.llm: GitHub Models probe failed: GitHub Models returned non-JSON (text/plain): 'OK\r\n'
+2026-12-02 09:54:45,517 INFO research_engine.llm: LLM provider 'github' not available
+2026-12-02 09:54:45,517 INFO research_engine.llm: LLM provider: ollama (qwen2.5:7b) -> fallbacks template
+2026-12-02 09:54:45,517 INFO research_engine: Study: Out-of-Pocket Health Spending in India and Peer Economies: Drivers, Trajectory and Policy Levers
+2026-12-02 09:54:46,330 INFO research_engine.sources: Fetched oop_share          168 rows from World Bank WDI
+2026-12-02 09:54:46,794 INFO research_engine.sources: Fetched che_gdp            168 rows from World Bank WDI
+2026-12-02 09:54:47,922 INFO research_engine.sources: Fetched gdp_pc             168 rows from World Bank WDI
+2026-12-02 09:54:49,255 INFO research_engine.sources: Fetched urban              168 rows from World Bank WDI
+2026-12-02 09:54:49,893 INFO research_engine.sources: Fetched life_exp           168 rows from World Bank WDI
+2026-12-02 09:54:50,903 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'out-of-pocket health expenditure India catastrophic' (HTTPError)
+2026-12-02 09:54:51,231 WARNING research_engine.sources.literature: arxiv unavailable for 'out-of-pocket health expenditure India catastrophic' (HTTPError)
+2026-12-02 09:54:52,258 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'government health spending out-of-pocket share low middle income countries' (HTTPError)
+2026-12-02 09:54:52,526 WARNING research_engine.sources.literature: arxiv unavailable for 'government health spending out-of-pocket share low middle income countries' (HTTPError)
+2026-12-02 09:54:52,529 INFO research_engine: References: 25 (0 curated)
+2026-12-02 09:54:58,596 INFO research_engine: Figures: 4
+2026-12-02 11:07:45,882 INFO research_engine: Done: research/public-health/out-of-pocket-health-spending/2026-12-02_d2b935

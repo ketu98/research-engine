@@ -1,0 +1,6 @@
+indicator,label,unit,first_year,first_value,last_year,last_value,change_pct,change_pp,cagr_pct,mean,sd,n
+oop_share,Out-of-pocket expenditure,% of current health expenditure,2000,71.702,2023,43.8851,,-27.82,,63.1241,10.1179,24
+che_gdp,Current health expenditure,% of GDP,2000,4.1057,2023,3.3394,,-0.77,,3.569,0.4022,24
+gdp_pc,GDP per capita (constant 2015 US$),US$,2000,756.7041,2023,2229.7149,194.7,,4.81,1377.0602,459.5174,24
+urban,Urban population,% of total population,2000,27.647,2023,35.0677,,7.42,,31.3392,2.339,24
+life_exp,Life expectancy at birth,years,2000,62.749,2023,72.003,14.7,,0.6,67.4535,2.7622,24

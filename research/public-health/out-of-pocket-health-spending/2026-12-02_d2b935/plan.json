@@ -1,0 +1,90 @@
+{
+  "slug": "out-of-pocket-health-spending",
+  "domain": "public-health",
+  "urgency": 5,
+  "sdg": [
+    1,
+    3
+  ],
+  "title": "Out-of-Pocket Health Spending in India and Peer Economies: Drivers, Trajectory and Policy Levers",
+  "question": "Why do households in India still finance a large share of health care out of pocket, how is this share evolving, and which public-financing levers are associated with lowering it?",
+  "hypotheses": [
+    "H1: Higher government health expenditure as a share of GDP is associated with a lower out-of-pocket share.",
+    "H2: Income growth alone reduces the out-of-pocket share only slowly."
+  ],
+  "focus_country": "IND",
+  "comparators": [
+    "BGD",
+    "IDN",
+    "VNM",
+    "THA",
+    "BRA",
+    "CHN"
+  ],
+  "years": [
+    2000,
+    2023
+  ],
+  "indicators": [
+    {
+      "id": "oop_share",
+      "label": "Out-of-pocket expenditure",
+      "unit": "% of current health expenditure",
+      "source": "worldbank",
+      "code": "SH.XPD.OOPC.CH.ZS",
+      "role": "target"
+    },
+    {
+      "id": "che_gdp",
+      "label": "Current health expenditure",
+      "unit": "% of GDP",
+      "source": "worldbank",
+      "code": "SH.XPD.CHEX.GD.ZS",
+      "role": "driver"
+    },
+    {
+      "id": "gdp_pc",
+      "label": "GDP per capita (constant 2015 US$)",
+      "unit": "US$",
+      "source": "worldbank",
+      "code": "NY.GDP.PCAP.KD",
+      "role": "driver"
+    },
+    {
+      "id": "urban",
+      "label": "Urban population",
+      "unit": "% of total population",
+      "source": "worldbank",
+      "code": "SP.URB.TOTL.IN.ZS",
+      "role": "driver"
+    },
+    {
+      "id": "life_exp",
+      "label": "Life expectancy at birth",
+      "unit": "years",
+      "source": "worldbank",
+      "code": "SP.DYN.LE00.IN",
+      "role": "context"
+    }
+  ],
+  "analyses": [
+    "descriptive",
+    "trend",
+    "correlation",
+    "panel_regression",
+    "forecast"
+  ],
+  "keywords": [
+    "out-of-pocket spending",
+    "health financing",
+    "universal health coverage",
+    "India",
+    "panel data"
+  ],
+  "literature_queries": [
+    "out-of-pocket health expenditure India catastrophic",
+    "government health spending out-of-pocket share low middle income countries"
+  ],
+  "seed_references": [],
+  "topic_input": "Out-of-Pocket Health Spending in India and Peer Economies: Drivers, Trajectory and Policy Levers"
+}

@@ -25,7 +25,7 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_1 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_2 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
 
 ### [Is India Decoupling Economic Growth from CO2 Emissions? A Kaya-LMDI and Forecasting Analysis Against Major Emitters](research/climate-energy/india-growth-emissions-decoupling/2026-12-02_e793bd)
 
@@ -36,6 +36,16 @@ _1 completed studies. Auto-updated after every run; full list in [research/INDEX
 - **Answer:** India's growth is only relatively decoupled from CO2: emissions keep rising toward about 4,663 Mt by 2035, and cleaning up coal-heavy energy is the missing lever.
 - **Proposed solutions:** (1) Make power-sector decarbonisation the central lever, because carbon intensity of energy is the only Kaya factor that worked against India: set firm coal-transition milestones alongside storage and grid integration for renewables. (2) Sustain and deepen the 2015-2020 efficiency gains, the period with the largest energy-intensity reduction, through industrial standards, efficient appliances and electrified transport. (3) Pair intensity targets with an absolute indicator such as a peaking year or emissions budget, since meeting the 45% target on this metric still means roughly 2,814 Mt in 2030. (4) Publish intensity progress under several metrics (CO2-only and all GHGs; PPP and national-accounts GDP) with an explicit reconciliation. (5) Adopt open, automated monitoring so the decomposition and target gap update with every data release.
 - **Models:** forecasting = Ensemble (top 3) (best of 9); explanation = First-difference OLS (best of 7); writer = Claude (Anthropic), used in manual mode for this demonstration
+
+### [Out-of-Pocket Health Spending in India and Peer Economies: Drivers, Trajectory and Policy Levers](research/public-health/out-of-pocket-health-spending/2026-12-02_d2b935)
+
+`public-health` · 2026-12-02 · [PDF](research/public-health/out-of-pocket-health-spending/2026-12-02_d2b935/paper/paper.pdf) · [Word](research/public-health/out-of-pocket-health-spending/2026-12-02_d2b935/paper/paper.docx) · [Notebook](research/public-health/out-of-pocket-health-spending/2026-12-02_d2b935/notebook/reproduce.ipynb) · standards 30/31 · similarity 11.52%
+
+- **Problem:** In India, a large share of health care is financed out of pocket, despite global trends showing a decline. This study examines the drivers of out-of-pocket health spending and its trajectory in India and peer economies, to inform policy interventions.
+- **What it does:** We analyzed data on out-of-pocket health spending, current health expenditure as a share of GDP, GDP per capita, urban population, and life expectancy from 2000 to 2023 across India and six peer economies using statistical methods and machine learning models.
+- **Answer:** India's out-of-pocket health spending has significantly declined, but policy measures are needed to further reduce financial burden on households.
+- **Proposed solutions:** (1) Increase current health expenditure as a share of GDP to reduce out-of-pocket spending. (2) Enhance economic growth to boost GDP per capita, which is strongly linked to a lower out-of-pocket share. (3) Promote urbanization, as higher urban populations are associated with lower out-of-pocket health spending. (4) Implement targeted policy interventions to further reduce out-of-pocket spending, especially in rural areas. (5) Monitor and adjust policies based on machine learning forecasts to ensure sustainable health financing.
+- **Models:** forecasting = Ridge autoregression (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
 
 <!-- STUDIES:END -->
 
