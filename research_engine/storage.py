@@ -79,7 +79,7 @@ def done_titles(root: Path) -> list[str]:
 
 
 def done_slugs(root: Path) -> set[str]:
-    return {r.get("slug") for r in all_runs(root) if r.get("status") == "complete"}
+    return {r.get("slug") for r in all_runs(root) if r.get("status") == "complete"}  # set, supports |
 
 
 def rebuild_index(root: Path) -> Path:

@@ -1,5 +1,0 @@
-indicator,label,unit,first_year,first_value,last_year,last_value,change_pct,change_pp,cagr_pct,mean,sd,n
-pm25,PM2.5 mean annual exposure,ug/m3,2000,50.763,2023,54.0522,6.5,,0.27,52.3733,1.9576,24
-gdp_pc,GDP per capita (constant 2015 US$),US$,2000,756.7041,2023,2229.7149,194.7,,4.81,1377.0602,459.5174,24
-clean_cook,Access to clean fuels for cooking,% of population,2000,22.0,2023,78.0,,56.0,,43.625,17.9705,24
-renew_cons,Renewable energy consumption,% of final energy,2000,46.9,2021,34.9,,-12.0,,38.5045,5.2891,22

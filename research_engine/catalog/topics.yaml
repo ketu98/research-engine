@@ -194,27 +194,27 @@
       url: "https://www.rug.nl/ggdc/historicaldevelopment/maddison/releases/maddison-project-database-2023"
       year: "2023"
 
-- slug: air-pollution-health-burden
+- slug: out-of-pocket-health-spending
   domain: public-health
   urgency: 5
-  sdg: [3, 11]
-  title: "Fine Particulate Pollution and Its Mortality Burden: Cross-Country Evidence and Policy Levers"
-  question: "How strongly is PM2.5 exposure associated with air-pollution mortality across countries, and how do income growth and clean-energy access modify it?"
+  sdg: [1, 3]
+  title: "Out-of-Pocket Health Spending in India and Peer Economies: Drivers, Trajectory and Policy Levers"
+  question: "Why do households in India still finance a large share of health care out of pocket, how is this share evolving, and which public-financing levers are associated with lowering it?"
   hypotheses:
-    - "H1: Higher mean PM2.5 exposure is associated with higher attributable mortality after controlling for income."
-    - "H2: Access to clean cooking fuels is associated with lower mortality at a given exposure."
+    - "H1: Higher government health expenditure as a share of GDP is associated with a lower out-of-pocket share."
+    - "H2: Income growth alone reduces the out-of-pocket share only slowly."
   focus_country: IND
-  comparators: [CHN, BGD, PAK, IDN, BRA, USA]
+  comparators: [BGD, IDN, VNM, THA, BRA, CHN]
   years: [2000, 2023]
   indicators:
-    - {id: pm25, label: "PM2.5 mean annual exposure", unit: "ug/m3", source: worldbank, code: EN.ATM.PM25.MC.M3, role: driver}
-    - {id: airp_mort, label: "Mortality attributed to household and ambient air pollution", unit: "per 100,000", source: worldbank, code: SH.STA.AIRP.P5, role: target}
+    - {id: oop_share, label: "Out-of-pocket expenditure", unit: "% of current health expenditure", source: worldbank, code: SH.XPD.OOPC.CH.ZS, role: target}
+    - {id: che_gdp, label: "Current health expenditure", unit: "% of GDP", source: worldbank, code: SH.XPD.CHEX.GD.ZS, role: driver}
     - {id: gdp_pc, label: "GDP per capita (constant 2015 US$)", unit: "US$", source: worldbank, code: NY.GDP.PCAP.KD, role: driver}
-    - {id: clean_cook, label: "Access to clean fuels for cooking", unit: "% of population", source: worldbank, code: EG.CFT.ACCS.ZS, role: driver}
-    - {id: renew_cons, label: "Renewable energy consumption", unit: "% of final energy", source: worldbank, code: EG.FEC.RNEW.ZS, role: context}
+    - {id: urban, label: "Urban population", unit: "% of total population", source: worldbank, code: SP.URB.TOTL.IN.ZS, role: driver}
+    - {id: life_exp, label: "Life expectancy at birth", unit: "years", source: worldbank, code: SP.DYN.LE00.IN, role: context}
   analyses: [descriptive, trend, correlation, panel_regression, forecast]
-  keywords: [PM2.5, air pollution, mortality, clean cooking, public health, panel data]
-  literature_queries: ["PM2.5 exposure mortality burden cross-country", "clean cooking fuels household air pollution mortality"]
+  keywords: [out-of-pocket spending, health financing, universal health coverage, India, panel data]
+  literature_queries: ["out-of-pocket health expenditure India catastrophic", "government health spending out-of-pocket share low middle income countries"]
 
 - slug: water-stress-agriculture
   domain: water
@@ -265,7 +265,7 @@
   comparators: [BGD, PAK, NPL, IDN, NGA, ETH]
   years: [2000, 2023]
   indicators:
-    - {id: stunting, label: "Stunting prevalence (under-5)", unit: "%", source: worldbank, code: SH.STA.STNT.ZS, role: target}
+    - {id: stunting, label: "Stunting prevalence (under-5, modeled estimate)", unit: "%", source: worldbank, code: SH.STA.STNT.ME.ZS, role: target}
     - {id: undernourish, label: "Prevalence of undernourishment", unit: "% of population", source: worldbank, code: SN.ITK.DEFC.ZS, role: driver}
     - {id: sanitation, label: "Basic sanitation services", unit: "% of population", source: worldbank, code: SH.STA.BASS.ZS, role: driver}
     - {id: gdp_pc, label: "GDP per capita (constant 2015 US$)", unit: "US$", source: worldbank, code: NY.GDP.PCAP.KD, role: driver}

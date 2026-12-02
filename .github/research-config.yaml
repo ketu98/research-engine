@@ -6,17 +6,20 @@ author:
   email: ""
 llm:
   # First available provider writes the paper; the others are automatic fallbacks (rate limits, outages).
-  # github = GitHub Models, free with the workflow's built-in token (no secret needed).
-  # gemini / groq are used only if you add GEMINI_API_KEY / GROQ_API_KEY as repository secrets.
-  provider: "github,gemini,groq"
+  # gemini / groq need a free key stored as a repository secret (GEMINI_API_KEY / GROQ_API_KEY).
+  # github = GitHub Models via the built-in token; probed first and skipped if it does not answer properly.
+  # Model names are discovered automatically from each provider's model list ("auto").
+  provider: "gemini,groq,github"
   fallback: template
+  require_real: true          # never publish a paper written by templates
   models:
+    gemini: auto
+    groq: auto
     github: "openai/gpt-4.1-mini"
-    gemini: "gemini-2.0-flash"
-    groq: "llama-3.3-70b-versatile"
   temperature: 0.3
 paper:
   style: ieee
   max_references: 25
   forecast_horizon: 10
+  min_target_years: 15
 output_root: research

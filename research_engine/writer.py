@@ -320,6 +320,39 @@ def _stars(p):
 
 
 # ------------------------------------------------------------------ text generation
+METHODS_PROMPT = """Rewrite each paragraph below in fresh wording so that it does not repeat the phrasing of other
+papers, keeping it formal, precise and of similar length. You MUST keep, character for character: every $...$ math
+segment, every [@key] citation, every {{tab:...}} or {{fig:...}} token, every number and every model name.
+Return ONLY a JSON array of strings with exactly {n} elements, in the same order.
+
+{paras}"""
+
+
+def _signature(t: str):
+    return (sorted(re.findall(r"\$[^$]+\$", t)), sorted(re.findall(r"\[@[^\]]+\]", t)),
+            sorted(re.findall(r"\{(?:fig|tab):[a-z0-9_]+\}", t)), sorted(re.findall(r"\d+(?:\.\d+)?", t)))
+
+
+def rewrite_methods(blocks: list[dict], llm) -> int:
+    """Paraphrase the standard methods text per paper (avoids text recycling across studies).
+    A rewrite is accepted only if every equation, citation, token and number is preserved."""
+    from .llm import extract_json
+    idx = [i for i, b in enumerate(blocks) if b["type"] == "para"]
+    paras = [blocks[i]["text"] for i in idx]
+    reply = llm.generate(METHODS_PROMPT.format(n=len(paras), paras=json.dumps(paras, ensure_ascii=False, indent=1)),
+                         SYSTEM, key="methods_rewrite")
+    new = extract_json(reply) if reply else None
+    if not isinstance(new, list) or len(new) != len(paras):
+        return 0
+    accepted = 0
+    for i, old, txt in zip(idx, paras, new):
+        if isinstance(txt, str) and _signature(txt) == _signature(old):
+            blocks[i]["text"] = txt
+            accepted += 1
+    log.info("Methods paraphrase: %d/%d paragraphs accepted", accepted, len(paras))
+    return accepted
+
+
 def _clean(text: str, valid_keys: set[str], valid_tokens: set[str]) -> str:
     text = re.sub(r"^#+\s.*$", "", text, flags=re.M)          # headings
     text = re.sub(r"\*\*(.+?)\*\*", r"\1", text)               # bold
@@ -350,6 +383,7 @@ def write_paper(plan, res, provenance, refs, figs, cfg, llm: LLM) -> dict:
     refs_txt = _refs_block(refs)
     headline = {k: facts.get(k) for k in ("goal_gap", "kaya_lmdi", "forecast") if facts.get(k)}
     pending = False
+    template_sections: list[str] = []
 
     def ask(key, instruction, fact_keys, figs_allowed=(), tabs_allowed=(), with_refs=True):
         nonlocal pending
@@ -370,6 +404,7 @@ def write_paper(plan, res, provenance, refs, figs, cfg, llm: LLM) -> dict:
                 pending = True
                 return ""
             out = TEMPLATES[key.split("__")[0]](plan, res, facts, figs_allowed, tabs_allowed)
+            template_sections.append(key)
         return _clean(out, valid_keys, tokens)
 
     paper = {"title": plan["title"], "keywords": plan.get("keywords", []), "author": cfg["author"],
@@ -382,6 +417,8 @@ def write_paper(plan, res, provenance, refs, figs, cfg, llm: LLM) -> dict:
     for b in mblocks:
         if b["type"] == "para":
             b["text"] = _clean(b["text"], valid_keys, tokens)
+    if not llm.is_template and llm.name != "manual":
+        rewrite_methods(mblocks, llm)
     paper["sections"].append({"title": "Data and Methods", "blocks": mblocks})
     res_blocks = []
     for sub in results_plan(res):
@@ -411,6 +448,7 @@ def write_paper(plan, res, provenance, refs, figs, cfg, llm: LLM) -> dict:
     if paper["summary"] is None:
         pending = True
     paper["pending_manual"] = pending
+    paper["template_sections"] = template_sections
     return paper
 
 

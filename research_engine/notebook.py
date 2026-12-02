@@ -18,6 +18,11 @@ def _code(s):
     return nbf.v4.new_code_cell(s)
 
 
+def _guard(cond: str, code: str, what: str) -> str:
+    body = "\n".join("    " + l for l in code.splitlines())
+    return f"if {cond}:\n{body}\nelse:\n    print('{what} was skipped for this study (not enough data or not applicable).')"
+
+
 def build(run: Path, plan: dict, summary: dict | None = None) -> Path:
     t = next(i for i in plan["indicators"] if i.get("role") == "target")
     cells = [
@@ -50,29 +55,31 @@ def build(run: Path, plan: dict, summary: dict | None = None) -> Path:
         _code("scratch = RUN / 'notebook' / '_rerun'\nfor sub in ['analysis/tables', 'figures', 'data/processed']:\n"
               "    (scratch / sub).mkdir(parents=True, exist_ok=True)\n"
               "res, panel, names = analysis.run_all(long, plan, scratch, horizon=10)\n"
-              "figs = figures.make_all(panel, res, plan, scratch)\nprint(len(figs), 'figures redrawn')"),
+              "figs = figures.make_all(panel, res, plan, scratch)\nprint(len(figs), 'figures redrawn')\n"
+              "def show(name, width=520):\n    f = scratch / 'figures' / f'{name}.png'\n"
+              "    display(Image(filename=str(f), width=width)) if f.exists() else print(f'({name} not produced for this study)')"),
         _md("## 3. Descriptive statistics and trends"),
-        _code("display(pd.DataFrame(res['descriptive']['focus']))\n"
-              "display(pd.DataFrame(res['trend']).T)\n"
-              "display(Image(filename=str(scratch / 'figures' / 'fig_target_trends.png'), width=520))"),
+        _code(_guard("res.get('descriptive')", "display(pd.DataFrame(res['descriptive']['focus']))\n"
+              "display(pd.DataFrame(res.get('trend') or {}).T)\n"
+              "show('fig_target_trends', 520)", "Descriptive analysis")),
     ]
     if "decoupling" in plan["analyses"]:
         cells += [_md("## 4. Decoupling (Tapio elasticity), computed by hand and by the engine"),
-                  _code("t, g = res['target'], 'gdp'\nd = panel.loc[plan['focus_country'], [t, g]].dropna()\n"
+                  _code(_guard("res.get('decoupling')", "t, g = res['target'], 'gdp'\nd = panel.loc[plan['focus_country'], [t, g]].dropna()\n"
                         "a, b = int(d.index.min()), int(d.index.max())\n"
                         "e = (d.loc[b, t]/d.loc[a, t]-1)/(d.loc[b, g]/d.loc[a, g]-1)\n"
                         "print(f'Hand-computed elasticity {a}-{b}: {e:.3f} ->', analysis.tapio_class(d.loc[b,g]/d.loc[a,g]-1, d.loc[b,t]/d.loc[a,t]-1))\n"
                         "display(pd.DataFrame(res['decoupling']['rows']).query('whole_window'))\n"
-                        "display(Image(filename=str(scratch / 'figures' / 'fig_decoupling.png'), width=520))")]
+                        "show('fig_decoupling', 520)", "Decoupling"))]
     if "kaya_lmdi" in plan["analyses"]:
         cells += [_md("## 5. Kaya-LMDI decomposition\nThe additive LMDI-I effects sum exactly to the total change (residual ≈ 0)."),
-                  _code("k = pd.DataFrame(res['kaya_lmdi']['by_country'])\ndisplay(k)\n"
+                  _code(_guard("res.get('kaya_lmdi')", "k = pd.DataFrame(res['kaya_lmdi']['by_country'])\ndisplay(k)\n"
                         "assert (k['residual'].abs() < 1e-3).all(), 'LMDI must be residual-free'\n"
                         "display(pd.DataFrame(res['kaya_lmdi']['focus_periods']))\n"
-                        "display(Image(filename=str(scratch / 'figures' / 'fig_kaya_lmdi.png'), width=760))")]
+                        "show('fig_kaya_lmdi', 760)", "Decomposition"))]
     cells += [
         _md("## 6. Correlations (Pearson and Spearman on growth rates)"),
-        _code("c = res['correlation']\ndisplay(pd.DataFrame({'pearson': c['pooled_with_target'], "
+        _code("c = res.get('correlation') or {}\ndisplay(pd.DataFrame({'pearson': c['pooled_with_target'], "
               "'spearman': c.get('spearman_pooled_with_target', {})}))"),
         _md("## 7. Explanatory models: every model tried\n"
             "Pooled OLS, country fixed effects, country FE with trends, first-difference OLS, ridge, random forest "
@@ -87,7 +94,7 @@ def build(run: Path, plan: dict, summary: dict | None = None) -> Path:
             "Naive drift, log-linear trend, Holt ETS, damped ETS, auto-ARIMA, Theta, ridge autoregression, "
             "gradient-boosting autoregression and an ensemble of the top three, ranked by rolling-origin "
             "cross-validation. Below, every candidate's forecast is drawn on one chart."),
-        _code("f = res['forecast']\nlb = pd.DataFrame(f['leaderboard']); lb['model'] = lb['model'].map(pretty)\ndisplay(lb)\n"
+        _code(_guard("res.get('forecast')", "f = res['forecast']\nlb = pd.DataFrame(f['leaderboard']); lb['model'] = lb['model'].map(pretty)\ndisplay(lb)\n"
               "print('Selected:', pretty(f['model']), '| CV MAPE', f['best_cv_mape_pct'], '% | intervals:', f['pi_method'])\n"
               f"s = panel.loc[plan['focus_country'], '{t['id']}'].dropna(); s = s[s > 0]\n"
               "y = np.log(s.values); start = int(s.index.min()); H = 10\n"
@@ -97,28 +104,28 @@ def build(run: Path, plan: dict, summary: dict | None = None) -> Path:
               "ls='-' if m.name == f['model'] else '--', label=pretty(m.name))\n    except Exception as e:\n"
               "        print(m.name, 'failed:', e)\n"
               "ax.legend(fontsize=7, ncol=2); ax.set_title('All forecasting candidates'); plt.show()\n"
-              "display(Image(filename=str(scratch / 'figures' / 'fig_model_competition.png'), width=760))\n"
-              "display(Image(filename=str(scratch / 'figures' / 'fig_forecast.png'), width=520))"),
+              "show('fig_model_competition', 760)\n"
+              "show('fig_forecast', 520)", "Forecasting")),
     ]
     if "goal_gap" in plan["analyses"]:
         cells += [_md("## 9. Target-gap analysis"),
                   _code("for g in (res.get('goal_gap') or {}).get('goals', []):\n"
                         "    display(pd.Series({k: v for k, v in g.items() if k != 'projection_leaderboard'}))\n"
-                        "display(Image(filename=str(scratch / 'figures' / 'fig_goal_gap.png'), width=520))")]
+                        "show('fig_goal_gap', 520)")]
     cells += [
         _md("## 10. Reproducibility check\nThe recomputed headline numbers must equal those in the paper's `results.json`."),
         _code("orig = json.loads((RUN / 'analysis' / 'results.json').read_text())\nchecks = []\n"
               "def cmp(name, a, b):\n    ok = a is not None and b is not None and abs(float(a) - float(b)) <= 1e-6 * max(1, abs(float(b)))\n"
               "    checks.append({'quantity': name, 'paper': b, 'notebook': a, 'match': ok})\n"
-              "for x, y in zip(res['descriptive']['focus'], orig['descriptive']['focus']):\n"
+              "for x, y in zip((res.get('descriptive') or {}).get('focus', []), (orig.get('descriptive') or {}).get('focus', [])):\n"
               "    cmp(x['label'] + ' latest', x['last_value'], y['last_value'])\n"
-              "if res.get('forecast'):\n    cmp('forecast end (mean)', res['forecast']['horizon_end']['mean'], orig['forecast']['horizon_end']['mean'])\n"
-              "if res.get('kaya_lmdi'):\n    for x, y in zip(res['kaya_lmdi']['by_country'], orig['kaya_lmdi']['by_country']):\n"
+              "if res.get('forecast') and orig.get('forecast'):\n    cmp('forecast end (mean)', res['forecast']['horizon_end']['mean'], orig['forecast']['horizon_end']['mean'])\n"
+              "if res.get('kaya_lmdi') and orig.get('kaya_lmdi'):\n    for x, y in zip(res['kaya_lmdi']['by_country'], orig['kaya_lmdi']['by_country']):\n"
               "        cmp(x['country'] + ' LMDI total', x['total_change'], y['total_change'])\n"
-              "if res.get('panel_regression'):\n    for x, y in zip(res['panel_regression']['coefficients'], orig['panel_regression']['coefficients']):\n"
+              "if res.get('panel_regression') and orig.get('panel_regression'):\n    for x, y in zip(res['panel_regression']['coefficients'], orig['panel_regression']['coefficients']):\n"
               "        cmp('FE coef ' + x['term'], x['coef'], y['coef'])\n"
               "cdf = pd.DataFrame(checks); display(cdf)\n"
-              "print('REPRODUCED ✓' if cdf['match'].all() else 'MISMATCH ✗ (see rows with match = False)')"),
+              "print('REPRODUCED ✓' if len(cdf) and cdf['match'].all() else 'MISMATCH ✗ (see rows with match = False)')"),
         _md("## Models and algorithms tried (record)\n"
             "| Task | Candidates | Selection |\n|---|---|---|\n"
             "| Forecasting | naive drift, log-linear trend, Holt ETS(A,A,N), damped ETS(A,Ad,N), auto-ARIMA (AIC grid, "

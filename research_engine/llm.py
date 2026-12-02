@@ -7,6 +7,7 @@ from __future__ import annotations
 import json
 import logging
 import os
+import re
 from pathlib import Path
 
 import requests
@@ -64,6 +65,9 @@ class LLM:
         for i in range(tries):
             try:
                 return self._generate(prompt, system, key)
+            except ValueError as e:  # non-JSON or malformed reply (includes requests' JSONDecodeError)
+                last = e
+                break
             except requests.HTTPError as e:
                 last = e
                 code = e.response.status_code if e.response is not None else 0
@@ -144,7 +148,14 @@ class GitHubModelsLLM(OpenAICompatLLM):
     max_prompt_chars = 26000  # free tier: 8000 input tokens per request
 
     def available(self) -> bool:
-        return bool(os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_MODELS_TOKEN"))
+        if not (os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_MODELS_TOKEN")):
+            return False
+        try:  # the endpoint must return a real chat completion, not a placeholder
+            out = self._generate("Reply with the single word READY.", "", "probe")
+            return "ready" in out.lower()
+        except Exception as e:
+            log.warning("GitHub Models probe failed: %s", e)
+            return False
 
     def _generate(self, prompt, system, key):
         tok = os.environ.get("GH_MODELS_TOKEN") or os.environ["GITHUB_TOKEN"]
@@ -152,8 +163,11 @@ class GitHubModelsLLM(OpenAICompatLLM):
                 "messages": ([{"role": "system", "content": system}] if system else [])
                 + [{"role": "user", "content": prompt}]}
         r = requests.post(self.base_url + "/chat/completions", json=body, timeout=300,
-                          headers={"Authorization": f"Bearer {tok}", "Accept": "application/vnd.github+json"})
+                          headers={"Authorization": f"Bearer {tok}", "Accept": "application/vnd.github+json",
+                                   "X-GitHub-Api-Version": "2022-11-28"})
         r.raise_for_status()
+        if "json" not in r.headers.get("content-type", ""):
+            raise ValueError(f"GitHub Models returned non-JSON ({r.headers.get('content-type')}): {r.text[:60]!r}")
         return r.json()["choices"][0]["message"]["content"]
 
 
@@ -161,17 +175,59 @@ class GroqLLM(OpenAICompatLLM):
     name = "groq"
     base_url = "https://api.groq.com/openai/v1"
     env_key = "GROQ_API_KEY"
-    default_model = "llama-3.3-70b-versatile"
+    default_model = "auto"
+    preference = ["gpt-oss-120b", "llama-3.3-70b", "llama-4", "qwen", "gpt-oss-20b", "llama-3.1-8b"]
+
+    def available(self) -> bool:
+        if not os.environ.get(self.env_key):
+            return False
+        try:
+            r = requests.get(self.base_url + "/models", timeout=30,
+                             headers={"Authorization": f"Bearer {os.environ[self.env_key]}"})
+            r.raise_for_status()
+            ids = [m["id"] for m in r.json().get("data", [])]
+        except Exception as e:
+            log.warning("Groq unavailable: %s", e)
+            return False
+        if not self.model or self.model == "auto" or self.model not in ids:
+            pick = next((i for p in self.preference for i in ids if p in i and "guard" not in i), None)
+            self.model = pick or (ids[0] if ids else None)
+        return bool(self.model)
 
 
 class GeminiLLM(LLM):
+    """Google Gemini free tier. Model names change often, so the newest available Flash model is discovered
+    from the API's model list unless a valid one is configured."""
     name = "gemini"
+    default_model = "auto"
 
     def available(self) -> bool:
-        return bool(os.environ.get("GEMINI_API_KEY"))
+        if not os.environ.get("GEMINI_API_KEY"):
+            return False
+        try:
+            r = requests.get("https://generativelanguage.googleapis.com/v1beta/models", timeout=30,
+                             params={"key": os.environ["GEMINI_API_KEY"], "pageSize": 200})
+            r.raise_for_status()
+            models = [m for m in r.json().get("models", [])
+                      if "generateContent" in m.get("supportedGenerationMethods", [])]
+        except Exception as e:
+            log.warning("Gemini unavailable: %s", e)
+            return False
+        names = [m["name"].split("/")[-1] for m in models]
+        if self.model and self.model != "auto" and self.model in names:
+            return True
+
+        def score(n):
+            bad = any(x in n for x in ("tts", "audio", "image", "live", "embedding", "thinking", "exp", "lite"))
+            m = re.findall(r"gemini-(\d+)(?:\.(\d+))?", n)
+            ver = [int(v) for v in m[0] if v] if m else [0]
+            return (not bad, "flash" in n, "preview" not in n, ver, n.endswith("latest"))
+        cands = sorted([n for n in names if n.startswith("gemini") and "flash" in n], key=score, reverse=True)
+        self.model = cands[0] if cands else (names[0] if names else None)
+        return bool(self.model)
 
     def _generate(self, prompt, system, key):
-        model = self.model or "gemini-2.0-flash"
+        model = self.model
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
         body = {"contents": [{"role": "user", "parts": [{"text": prompt}]}],
                 "generationConfig": {"temperature": self.temperature}}

@@ -25,7 +25,7 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_2 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_1 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
 
 ### [Is India Decoupling Economic Growth from CO2 Emissions? A Kaya-LMDI and Forecasting Analysis Against Major Emitters](research/climate-energy/india-growth-emissions-decoupling/2026-12-02_e793bd)
 
@@ -36,16 +36,6 @@ _2 completed studies. Auto-updated after every run; full list in [research/INDEX
 - **Answer:** India's growth is only relatively decoupled from CO2: emissions keep rising toward about 4,663 Mt by 2035, and cleaning up coal-heavy energy is the missing lever.
 - **Proposed solutions:** (1) Make power-sector decarbonisation the central lever, because carbon intensity of energy is the only Kaya factor that worked against India: set firm coal-transition milestones alongside storage and grid integration for renewables. (2) Sustain and deepen the 2015-2020 efficiency gains, the period with the largest energy-intensity reduction, through industrial standards, efficient appliances and electrified transport. (3) Pair intensity targets with an absolute indicator such as a peaking year or emissions budget, since meeting the 45% target on this metric still means roughly 2,814 Mt in 2030. (4) Publish intensity progress under several metrics (CO2-only and all GHGs; PPP and national-accounts GDP) with an explicit reconciliation. (5) Adopt open, automated monitoring so the decomposition and target gap update with every data release.
 - **Models:** forecasting = Ensemble (top 3) (best of 9); explanation = First-difference OLS (best of 7); writer = Claude (Anthropic), used in manual mode for this demonstration
-
-### [Fine Particulate Pollution and Its Mortality Burden: Cross-Country Evidence and Policy Levers](research/public-health/air-pollution-health-burden/2026-12-02_af2ce0)
-
-`public-health` · 2026-12-02 · [PDF](research/public-health/air-pollution-health-burden/2026-12-02_af2ce0/paper/paper.pdf) · [Word](research/public-health/air-pollution-health-burden/2026-12-02_af2ce0/paper/paper.docx) · [Notebook](research/public-health/air-pollution-health-burden/2026-12-02_af2ce0/notebook/reproduce.ipynb) · standards 21/26 · similarity 16.09%
-
-- **Problem:** How strongly is PM2.5 exposure associated with air-pollution mortality across countries, and how do income growth and clean-energy access modify it?
-- **What it does:** Open data were analysed with trend, decomposition, regression and forecasting models selected by cross-validation.
-- **Answer:** Fine Particulate Pollution and Its Mortality Burden: Cross-Country Evidence and Policy Levers
-- **Proposed solutions:** (1) See the Discussion section of the paper.
-- **Models:** forecasting = None (best of 0); explanation = None (best of 0); writer = github (openai/gpt-4.1-mini)
 
 <!-- STUDIES:END -->
 
@@ -65,7 +55,8 @@ their scores are recorded in the paper (model-competition figure and table), in 
 | Decoupling | Tapio elasticity, 5-year periods and full window | — |
 | Association | Pearson and Spearman on growth rates | — |
 | Target gap | same forecasting competition on emissions intensity | lowest CV MAPE |
-| Writing (LLM) | GitHub Models (GPT-4.1-mini) in Actions → Gemini → Groq → template; Ollama or manual web chat locally | first available; fallbacks on failure |
+| Writing (LLM) | Actions: Gemini → Groq → GitHub Models (newest model auto-discovered). Locally: Ollama, Gemini, Groq or manual web chat | first provider that passes a live probe; others are fallbacks |
+| Methods wording | AI paraphrase of the standard methods text per paper, accepted only if every equation, citation and number survives | avoids text recycling across studies |
 
 ## Reproducing a study
 
@@ -86,9 +77,15 @@ new study plus the updated README and index.
 
 - **Topic choice:** the most urgent catalog topic not yet studied. When the catalog is exhausted, the AI proposes a
   new problem using only verified World Bank indicator codes. Without an AI, the oldest study is refreshed with new data.
-- **AI model:** free GitHub Models through the workflow's own token (`permissions: models: read`), with no setup.
-  Optional repository secrets `GEMINI_API_KEY` / `GROQ_API_KEY` add free fallbacks, and `DATA_GOV_IN_API_KEY`
-  enables India's open-data portal.
+- **AI model (one-time setup, 2 minutes):** create a free key at [aistudio.google.com](https://aistudio.google.com)
+  (Gemini) and/or [console.groq.com](https://console.groq.com) (Groq), then add it under *Settings → Secrets and
+  variables → Actions → New repository secret* as `GEMINI_API_KEY` / `GROQ_API_KEY`. The newest available model is
+  discovered automatically. GitHub Models is also tried, but it is probed first and skipped because its free endpoint
+  currently returns placeholder responses. **Without a working key, scheduled runs stop with a clear message
+  and publish nothing.** The engine never commits a paper written by templates.
+- **Data checks:** a topic whose outcome series has fewer than 15 years of data is skipped automatically, and auto
+  mode moves on to the next topic.
+- Optional secrets: `DATA_GOV_IN_API_KEY` (India open-data portal), `S2_API_KEY` (Semantic Scholar rate limits).
 - **Run it now:** go to *Actions → Daily research → Run workflow*. You can type a topic or leave it empty.
 - **Change the schedule:** edit the two `cron` lines (times are UTC).
 
@@ -109,7 +106,6 @@ copy config.example.yaml config.yaml     # edit your name / affiliation
 
 | Option | Cost | Quality | Setup |
 |---|---|---|---|
-| **GitHub Models** (used in Actions) | free | very good | nothing to do in Actions; locally set `GH_MODELS_TOKEN` to a token with *models: read* |
 | **Ollama** (default) | free, offline | good with 7-14B models | install [ollama.com](https://ollama.com), run `ollama pull qwen2.5:7b` (or `qwen2.5:14b` if you have 16 GB+ RAM) |
 | **Gemini** free tier | free | very good | get a key at [aistudio.google.com](https://aistudio.google.com) → `setx GEMINI_API_KEY "..."`, set `provider: gemini`, `model: gemini-2.0-flash` |
 | **Groq** free tier | free | very good | key at [console.groq.com](https://console.groq.com) → `setx GROQ_API_KEY "..."`, set `provider: groq` |

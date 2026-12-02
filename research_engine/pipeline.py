@@ -28,11 +28,35 @@ def _attach_log(run: Path):
     return h
 
 
+class InsufficientData(Exception):
+    pass
+
+
 def run_research(cfg: dict, topic: str | None = None, auto: bool = False, run: Path | None = None) -> Path:
+    if cfg["llm"].get("require_real") and run is None:
+        probe = get_llm(cfg)
+        if probe.is_template or probe.name == "manual":
+            raise SystemExit(
+                "No AI model is reachable, and this configuration requires one (llm.require_real), so no paper is "
+                "published. Add a free GEMINI_API_KEY or GROQ_API_KEY repository secret (Settings -> Secrets and "
+                "variables -> Actions), or run locally with Ollama.")
+    skipped = []
+    for attempt in range(4 if (auto or not topic) and run is None else 1):
+        try:
+            return _run_once(cfg, topic, auto, run, skip=set(skipped))
+        except InsufficientData as e:
+            skipped.append(str(e))
+            log.warning("Skipping topic '%s': not enough data for the outcome series", e)
+            if not (auto or not topic) or run is not None:
+                raise SystemExit(f"Not enough data to study '{e}'. Choose another topic or data source.")
+    raise SystemExit("No catalog topic had enough data in this run.")
+
+
+def _run_once(cfg, topic, auto, run, skip) -> Path:
     root = Path(cfg["output_root"])
     root.mkdir(parents=True, exist_ok=True)
     if run is None:
-        plan = make_plan(topic, get_llm(cfg), auto=auto, done_slugs=storage.done_slugs(root),
+        plan = make_plan(topic, get_llm(cfg), auto=auto, done_slugs=storage.done_slugs(root) | skip,
                          done_titles=storage.done_titles(root), last_run=storage.last_run_dates(root))
         run = storage.new_run_dir(root, plan)
         storage.write_json(run / "plan.json", plan)
@@ -67,6 +91,15 @@ def _stages(cfg, plan, run, root) -> Path:
     else:
         long, provenance = fetch_all(plan, run, cfg)
         storage.write_json(prov_path, provenance)
+    tgt = next(i["id"] for i in plan["indicators"] if i.get("role") == "target")
+    n_obs = int(((long["indicator"] == tgt) & (long["iso3"] == plan["focus_country"])).sum())
+    min_obs = int(cfg.get("paper", {}).get("min_target_years", 15))
+    if n_obs < min_obs:
+        storage.update_manifest(run, status="skipped_insufficient_data", target_years=n_obs)
+        storage.rebuild_index(root)
+        import shutil
+        shutil.rmtree(run, ignore_errors=True)  # do not keep an empty study
+        raise InsufficientData(plan["slug"])
     # 2 literature -----------------------------------------------------------
     lit_path = run / "literature" / "references.json"
     refs = storage.read_json(lit_path)
@@ -94,6 +127,11 @@ def _stages(cfg, plan, run, root) -> Path:
               "Paste each *.prompt.md into a free AI chat (ChatGPT, Claude, Gemini), save the reply into the\n"
               f"matching *.answer.md file, then run:\n    research resume \"{run}\"\n")
         return run
+    failed = paper.get("template_sections", [])
+    if cfg["llm"].get("require_real") and len(failed) >= 2:
+        storage.update_manifest(run, status="failed_llm", llm_failed_calls=failed)
+        raise SystemExit(f"The AI model failed for {len(failed)} sections ({', '.join(failed)}); not publishing a "
+                         f"paper with template text. Check the provider keys and rate limits.")
     storage.write_json(run / "paper" / "paper.json", {k: v for k, v in paper.items() if k != "references"})
     # 5 rendering ------------------------------------------------------------
     tex = latex.render(paper, run)

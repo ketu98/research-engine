@@ -32,7 +32,7 @@ health:
   SH.STA.MMRT: Maternal mortality ratio (per 100,000 live births)
   SH.XPD.CHEX.GD.ZS: Current health expenditure (% of GDP)
   SH.XPD.OOPC.CH.ZS: Out-of-pocket expenditure (% of current health expenditure)
-  SH.STA.STNT.ZS: Prevalence of stunting, height for age (% of children under 5)
+  SH.STA.STNT.ME.ZS: Prevalence of stunting, height for age, modeled estimate (% of children under 5)
   SH.STA.AIRP.P5: Mortality rate attributed to household and ambient air pollution (per 100,000)
   SH.STA.BASS.ZS: People using at least basic sanitation services (% of population)
   SH.H2O.BASW.ZS: People using at least basic drinking water services (% of population)
