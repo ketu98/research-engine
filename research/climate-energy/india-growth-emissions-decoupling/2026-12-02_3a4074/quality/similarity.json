@@ -1,0 +1,10 @@
+{
+  "similarity_index_pct": 0.0,
+  "largest_single_source_pct": 0.0,
+  "words_checked": 3925,
+  "sources_checked": 17,
+  "per_source": [],
+  "paraphrase_flags": [],
+  "verdict": "PASS",
+  "thresholds": "PASS if overall < 15%, no single source >= 5%, and at most 2 near-identical sentences (common editorial screening levels; each journal sets its own)."
+}

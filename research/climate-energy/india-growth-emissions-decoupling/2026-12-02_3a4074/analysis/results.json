@@ -1,0 +1,1539 @@
+{
+  "focus_country": "IND",
+  "focus_name": "India",
+  "countries": {
+    "BRA": "Brazil",
+    "CHN": "China",
+    "DEU": "Germany",
+    "IND": "India",
+    "IDN": "Indonesia",
+    "GBR": "United Kingdom",
+    "USA": "United States"
+  },
+  "target": "co2",
+  "indicators": {
+    "co2": {
+      "label": "CO2 emissions",
+      "unit": "Mt CO2"
+    },
+    "gdp": {
+      "label": "GDP (PPP, constant int-$)",
+      "unit": "int-$"
+    },
+    "population": {
+      "label": "Population",
+      "unit": "persons"
+    },
+    "energy": {
+      "label": "Primary energy consumption",
+      "unit": "TWh"
+    },
+    "coal_co2": {
+      "label": "CO2 from coal",
+      "unit": "Mt CO2"
+    },
+    "co2_per_capita": {
+      "label": "CO2 per capita",
+      "unit": "t CO2/person"
+    },
+    "renew_share": {
+      "label": "Renewables share of primary energy",
+      "unit": "%"
+    },
+    "coal_share": {
+      "label": "Coal share of primary energy",
+      "unit": "%"
+    },
+    "lowcarbon_elec": {
+      "label": "Low-carbon share of electricity",
+      "unit": "%"
+    }
+  },
+  "coverage": {
+    "co2": {
+      "countries": 7,
+      "years": [
+        1990,
+        2025
+      ],
+      "obs": 252
+    },
+    "co2_per_capita": {
+      "countries": 7,
+      "years": [
+        1990,
+        2025
+      ],
+      "obs": 252
+    },
+    "coal_co2": {
+      "countries": 7,
+      "years": [
+        1990,
+        2025
+      ],
+      "obs": 252
+    },
+    "coal_share": {
+      "countries": 7,
+      "years": [
+        1990,
+        2024
+      ],
+      "obs": 245
+    },
+    "energy": {
+      "countries": 7,
+      "years": [
+        1990,
+        2024
+      ],
+      "obs": 245
+    },
+    "gdp": {
+      "countries": 7,
+      "years": [
+        1990,
+        2022
+      ],
+      "obs": 231
+    },
+    "lowcarbon_elec": {
+      "countries": 7,
+      "years": [
+        1990,
+        2025
+      ],
+      "obs": 251
+    },
+    "population": {
+      "countries": 7,
+      "years": [
+        1990,
+        2025
+      ],
+      "obs": 252
+    },
+    "renew_share": {
+      "countries": 7,
+      "years": [
+        1990,
+        2024
+      ],
+      "obs": 245
+    }
+  },
+  "descriptive": {
+    "focus": [
+      {
+        "indicator": "co2",
+        "label": "CO2 emissions",
+        "unit": "Mt CO2",
+        "first_year": 1990,
+        "first_value": 584.082,
+        "last_year": 2025,
+        "last_value": 3203.406,
+        "change_pct": 448.5,
+        "change_pp": null,
+        "cagr_pct": 4.98,
+        "mean": 1628.4386,
+        "sd": 828.5181,
+        "n": 36
+      },
+      {
+        "indicator": "gdp",
+        "label": "GDP (PPP, constant int-$)",
+        "unit": "int-$",
+        "first_year": 1990,
+        "first_value": 1750993000000.0,
+        "last_year": 2022,
+        "last_value": 10476248645535.0,
+        "change_pct": 498.3,
+        "change_pp": null,
+        "cagr_pct": 5.75,
+        "mean": 4891528457878.0,
+        "sd": 2764508926762.934,
+        "n": 33
+      },
+      {
+        "indicator": "population",
+        "label": "Population",
+        "unit": "persons",
+        "first_year": 1990,
+        "first_value": 864972221.0,
+        "last_year": 2025,
+        "last_value": 1463865527.0,
+        "change_pct": 69.2,
+        "change_pp": null,
+        "cagr_pct": 1.51,
+        "mean": 1186971260.2222,
+        "sd": 184665903.7574,
+        "n": 36
+      },
+      {
+        "indicator": "energy",
+        "label": "Primary energy consumption",
+        "unit": "TWh",
+        "first_year": 1990,
+        "first_value": 2300.701,
+        "last_year": 2024,
+        "last_value": 11336.057,
+        "change_pct": 392.7,
+        "change_pp": null,
+        "cagr_pct": 4.8,
+        "mean": 5804.6785,
+        "sd": 2720.787,
+        "n": 35
+      },
+      {
+        "indicator": "coal_co2",
+        "label": "CO2 from coal",
+        "unit": "Mt CO2",
+        "first_year": 1990,
+        "first_value": 366.505,
+        "last_year": 2025,
+        "last_value": 2132.609,
+        "change_pct": 481.9,
+        "change_pp": null,
+        "cagr_pct": 5.16,
+        "mean": 1033.3333,
+        "sd": 558.927,
+        "n": 36
+      },
+      {
+        "indicator": "co2_per_capita",
+        "label": "CO2 per capita",
+        "unit": "t CO2/person",
+        "first_year": 1990,
+        "first_value": 0.675,
+        "last_year": 2025,
+        "last_value": 2.188,
+        "change_pct": 224.1,
+        "change_pp": null,
+        "cagr_pct": 3.42,
+        "mean": 1.3009,
+        "sd": 0.4854,
+        "n": 36
+      },
+      {
+        "indicator": "renew_share",
+        "label": "Renewables share of primary energy",
+        "unit": "%",
+        "first_year": 1990,
+        "first_value": 8.068,
+        "last_year": 2024,
+        "last_value": 9.146,
+        "change_pct": null,
+        "change_pp": 1.08,
+        "cagr_pct": null,
+        "mean": 7.1083,
+        "sd": 1.1033,
+        "n": 35
+      },
+      {
+        "indicator": "coal_share",
+        "label": "Coal share of primary energy",
+        "unit": "%",
+        "first_year": 1990,
+        "first_value": 55.76,
+        "last_year": 2024,
+        "last_value": 56.578,
+        "change_pct": null,
+        "change_pp": 0.82,
+        "cagr_pct": null,
+        "mean": 54.6051,
+        "sd": 1.8432,
+        "n": 35
+      },
+      {
+        "indicator": "lowcarbon_elec",
+        "label": "Low-carbon share of electricity",
+        "unit": "%",
+        "first_year": 1990,
+        "first_value": 25.319,
+        "last_year": 2025,
+        "last_value": 26.653,
+        "change_pct": null,
+        "change_pp": 1.33,
+        "cagr_pct": null,
+        "mean": 19.5755,
+        "sd": 2.7772,
+        "n": 36
+      }
+    ],
+    "latest_by_country": [
+      {
+        "iso3": "CHN",
+        "country": "China",
+        "co2": 12417.493,
+        "co2_year": 2025,
+        "gdp": 26966016991166.0,
+        "gdp_year": 2022,
+        "population": 1416096093.0,
+        "population_year": 2025,
+        "energy": 48987.102,
+        "energy_year": 2024,
+        "coal_co2": 8843.185,
+        "coal_co2_year": 2025,
+        "co2_per_capita": 8.769,
+        "co2_per_capita_year": 2025,
+        "renew_share": 17.472,
+        "renew_share_year": 2024,
+        "coal_share": 52.807,
+        "coal_share_year": 2024,
+        "lowcarbon_elec": 41.651,
+        "lowcarbon_elec_year": 2025
+      },
+      {
+        "iso3": "USA",
+        "country": "United States",
+        "co2": 5035.562,
+        "co2_year": 2025,
+        "gdp": 19493170182843.0,
+        "gdp_year": 2022,
+        "population": 347275809.0,
+        "population_year": 2025,
+        "energy": 26528.611,
+        "energy_year": 2024,
+        "coal_co2": 756.769,
+        "coal_co2_year": 2025,
+        "co2_per_capita": 14.5,
+        "co2_per_capita_year": 2025,
+        "renew_share": 12.05,
+        "renew_share_year": 2024,
+        "coal_share": 8.333,
+        "coal_share_year": 2024,
+        "lowcarbon_elec": 43.002,
+        "lowcarbon_elec_year": 2025
+      },
+      {
+        "iso3": "IND",
+        "country": "India",
+        "co2": 3203.406,
+        "co2_year": 2025,
+        "gdp": 10476248645535.0,
+        "gdp_year": 2022,
+        "population": 1463865527.0,
+        "population_year": 2025,
+        "energy": 11336.057,
+        "energy_year": 2024,
+        "coal_co2": 2132.609,
+        "coal_co2_year": 2025,
+        "co2_per_capita": 2.188,
+        "co2_per_capita_year": 2025,
+        "renew_share": 9.146,
+        "renew_share_year": 2024,
+        "coal_share": 56.578,
+        "coal_share_year": 2024,
+        "lowcarbon_elec": 26.653,
+        "lowcarbon_elec_year": 2025
+      },
+      {
+        "iso3": "IDN",
+        "country": "Indonesia",
+        "co2": 821.803,
+        "co2_year": 2025,
+        "gdp": 3500093638879.0,
+        "gdp_year": 2022,
+        "population": 285721230.0,
+        "population_year": 2025,
+        "energy": 2984.731,
+        "energy_year": 2024,
+        "coal_co2": 462.812,
+        "coal_co2_year": 2025,
+        "co2_per_capita": 2.876,
+        "co2_per_capita_year": 2025,
+        "renew_share": 10.954,
+        "renew_share_year": 2024,
+        "coal_share": 43.848,
+        "coal_share_year": 2024,
+        "lowcarbon_elec": 18.09,
+        "lowcarbon_elec_year": 2024
+      },
+      {
+        "iso3": "DEU",
+        "country": "Germany",
+        "co2": 573.466,
+        "co2_year": 2025,
+        "gdp": 3909612753939.0,
+        "gdp_year": 2022,
+        "population": 84075075.0,
+        "population_year": 2025,
+        "energy": 3195.441,
+        "energy_year": 2024,
+        "coal_co2": 160.174,
+        "coal_co2_year": 2025,
+        "co2_per_capita": 6.821,
+        "co2_per_capita_year": 2025,
+        "renew_share": 23.968,
+        "renew_share_year": 2024,
+        "coal_share": 13.88,
+        "coal_share_year": 2024,
+        "lowcarbon_elec": 59.092,
+        "lowcarbon_elec_year": 2025
+      },
+      {
+        "iso3": "BRA",
+        "country": "Brazil",
+        "co2": 496.686,
+        "co2_year": 2025,
+        "gdp": 3187412907763.0,
+        "gdp_year": 2022,
+        "population": 212812397.0,
+        "population_year": 2025,
+        "energy": 3919.054,
+        "energy_year": 2024,
+        "coal_co2": 55.048,
+        "coal_co2_year": 2025,
+        "co2_per_capita": 2.334,
+        "co2_per_capita_year": 2025,
+        "renew_share": 49.616,
+        "renew_share_year": 2024,
+        "coal_share": 3.863,
+        "coal_share_year": 2024,
+        "lowcarbon_elec": 88.716,
+        "lowcarbon_elec_year": 2025
+      },
+      {
+        "iso3": "GBR",
+        "country": "United Kingdom",
+        "co2": 319.884,
+        "co2_year": 2025,
+        "gdp": 2615230634906.0,
+        "gdp_year": 2022,
+        "population": 69551334.0,
+        "population_year": 2025,
+        "energy": 1936.96,
+        "energy_year": 2024,
+        "coal_co2": 5.279,
+        "coal_co2_year": 2025,
+        "co2_per_capita": 4.599,
+        "co2_per_capita_year": 2025,
+        "renew_share": 21.293,
+        "renew_share_year": 2024,
+        "coal_share": 2.45,
+        "coal_share_year": 2024,
+        "lowcarbon_elec": 64.418,
+        "lowcarbon_elec_year": 2025
+      }
+    ]
+  },
+  "trend": {
+    "BRA": {
+      "country": "Brazil",
+      "slope_per_year": 8.7757,
+      "ci95": [
+        7.0449,
+        10.5066
+      ],
+      "p_value": 0.0,
+      "r2": 0.864,
+      "recent10_slope": 0.6549,
+      "years": [
+        1990,
+        2025
+      ]
+    },
+    "CHN": {
+      "country": "China",
+      "slope_per_year": 323.0427,
+      "ci95": [
+        296.6837,
+        349.4018
+      ],
+      "p_value": 0.0,
+      "r2": 0.962,
+      "recent10_slope": 316.2512,
+      "years": [
+        1990,
+        2025
+      ]
+    },
+    "DEU": {
+      "country": "Germany",
+      "slope_per_year": -10.9571,
+      "ci95": [
+        -12.9129,
+        -9.0013
+      ],
+      "p_value": 0.0,
+      "r2": 0.91,
+      "recent10_slope": -27.0622,
+      "years": [
+        1990,
+        2025
+      ]
+    },
+    "GBR": {
+      "country": "United Kingdom",
+      "slope_per_year": -9.075,
+      "ci95": [
+        -10.7315,
+        -7.4184
+      ],
+      "p_value": 0.0,
+      "r2": 0.877,
+      "recent10_slope": -10.3825,
+      "years": [
+        1990,
+        2025
+      ]
+    },
+    "IDN": {
+      "country": "Indonesia",
+      "slope_per_year": 17.3943,
+      "ci95": [
+        15.4298,
+        19.3588
+      ],
+      "p_value": 0.0,
+      "r2": 0.959,
+      "recent10_slope": 30.3096,
+      "years": [
+        1990,
+        2025
+      ]
+    },
+    "IND": {
+      "country": "India",
+      "slope_per_year": 76.9865,
+      "ci95": [
+        68.0846,
+        85.8884
+      ],
+      "p_value": 0.0,
+      "r2": 0.958,
+      "recent10_slope": 97.6527,
+      "years": [
+        1990,
+        2025
+      ]
+    },
+    "USA": {
+      "country": "United States",
+      "slope_per_year": -15.4167,
+      "ci95": [
+        -34.001,
+        3.1676
+      ],
+      "p_value": 0.10397,
+      "r2": 0.169,
+      "recent10_slope": -37.9052,
+      "years": [
+        1990,
+        2025
+      ]
+    }
+  },
+  "correlation": {
+    "method": "Pearson correlation of annual log-growth rates (first differences for % shares)",
+    "pooled": {
+      "co2": {
+        "co2": 1.0,
+        "gdp": 0.662,
+        "population": 0.34,
+        "energy": 0.859,
+        "renew_share": -0.524,
+        "coal_share": 0.512
+      },
+      "gdp": {
+        "co2": 0.662,
+        "gdp": 1.0,
+        "population": 0.26,
+        "energy": 0.666,
+        "renew_share": -0.319,
+        "coal_share": 0.112
+      },
+      "population": {
+        "co2": 0.34,
+        "gdp": 0.26,
+        "population": 1.0,
+        "energy": 0.34,
+        "renew_share": -0.26,
+        "coal_share": 0.183
+      },
+      "energy": {
+        "co2": 0.859,
+        "gdp": 0.666,
+        "population": 0.34,
+        "energy": 1.0,
+        "renew_share": -0.381,
+        "coal_share": 0.429
+      },
+      "renew_share": {
+        "co2": -0.524,
+        "gdp": -0.319,
+        "population": -0.26,
+        "energy": -0.381,
+        "renew_share": 1.0,
+        "coal_share": -0.242
+      },
+      "coal_share": {
+        "co2": 0.512,
+        "gdp": 0.112,
+        "population": 0.183,
+        "energy": 0.429,
+        "renew_share": -0.242,
+        "coal_share": 1.0
+      }
+    },
+    "focus_with_target": {
+      "gdp": 0.755,
+      "population": 0.09,
+      "energy": 0.821,
+      "renew_share": -0.289,
+      "coal_share": 0.276
+    },
+    "pooled_with_target": {
+      "gdp": 0.662,
+      "population": 0.34,
+      "energy": 0.859,
+      "renew_share": -0.524,
+      "coal_share": 0.512
+    },
+    "n_obs": 245
+  },
+  "panel_regression": {
+    "model": "two-way fixed effects OLS: log co2 on drivers, country and year effects; standard errors clustered by country",
+    "dependent": "log co2",
+    "coefficients": [
+      {
+        "term": "log GDP (PPP, constant int-$)",
+        "id": "gdp",
+        "coef": 0.3474,
+        "se": 0.0732,
+        "p_value": 0.0,
+        "ci95": [
+          0.2039,
+          0.4909
+        ]
+      },
+      {
+        "term": "log Population",
+        "id": "population",
+        "coef": -0.103,
+        "se": 0.1889,
+        "p_value": 0.5854,
+        "ci95": [
+          -0.4732,
+          0.2671
+        ]
+      },
+      {
+        "term": "log Primary energy consumption",
+        "id": "energy",
+        "coef": 0.7558,
+        "se": 0.0516,
+        "p_value": 0.0,
+        "ci95": [
+          0.6546,
+          0.8569
+        ]
+      },
+      {
+        "term": "Renewables share of primary energy (pp)",
+        "id": "renew_share",
+        "coef": -0.0152,
+        "se": 0.0028,
+        "p_value": 0.0,
+        "ci95": [
+          -0.0207,
+          -0.0097
+        ]
+      },
+      {
+        "term": "Coal share of primary energy (pp)",
+        "id": "coal_share",
+        "coef": 0.0056,
+        "se": 0.0009,
+        "p_value": 0.0,
+        "ci95": [
+          0.0038,
+          0.0075
+        ]
+      }
+    ],
+    "n_obs": 231,
+    "n_countries": 7,
+    "years": [
+      1990,
+      2022
+    ],
+    "r2_within": 0.992,
+    "r2_overall": 0.9996,
+    "note": "Few clusters: treat p-values as indicative."
+  },
+  "forecast": {
+    "model": "ETS(A,Ad,N) on log values (damped additive trend), 95% prediction intervals",
+    "backtest_holdout_years": [
+      2021,
+      2025
+    ],
+    "backtest_mape_pct": {
+      "ets_damped": 10.24,
+      "log_linear_trend": 8.67,
+      "naive_drift": 6.31
+    },
+    "best_backtest": "naive_drift",
+    "last_observed": {
+      "year": 2025,
+      "value": 3203.406
+    },
+    "horizon_end": {
+      "year": 2035,
+      "mean": 4304.13,
+      "lo95": 3524.14,
+      "hi95": 5256.74
+    },
+    "path": [
+      {
+        "year": 2026,
+        "mean": 3308.55,
+        "lo95": 3105.9,
+        "hi95": 3524.41
+      },
+      {
+        "year": 2027,
+        "mean": 3414.93,
+        "lo95": 3122.93,
+        "hi95": 3734.23
+      },
+      {
+        "year": 2028,
+        "mean": 3522.49,
+        "lo95": 3157.22,
+        "hi95": 3930.03
+      },
+      {
+        "year": 2029,
+        "mean": 3631.2,
+        "lo95": 3199.98,
+        "hi95": 4120.53
+      },
+      {
+        "year": 2030,
+        "mean": 3740.98,
+        "lo95": 3247.88,
+        "hi95": 4308.95
+      },
+      {
+        "year": 2031,
+        "mean": 3851.79,
+        "lo95": 3299.25,
+        "hi95": 4496.87
+      },
+      {
+        "year": 2032,
+        "mean": 3963.56,
+        "lo95": 3353.1,
+        "hi95": 4685.17
+      },
+      {
+        "year": 2033,
+        "mean": 4076.25,
+        "lo95": 3408.81,
+        "hi95": 4874.37
+      },
+      {
+        "year": 2034,
+        "mean": 4189.79,
+        "lo95": 3465.93,
+        "hi95": 5064.82
+      },
+      {
+        "year": 2035,
+        "mean": 4304.13,
+        "lo95": 3524.14,
+        "hi95": 5256.74
+      }
+    ]
+  },
+  "decoupling": {
+    "method": "Tapio (2005) elasticity e = %Δtarget / %ΔGDP over 5-year periods and the whole window",
+    "rows": [
+      {
+        "iso3": "BRA",
+        "country": "Brazil",
+        "period": "1990-1995",
+        "whole_window": false,
+        "gdp_change_pct": 23.9,
+        "target_change_pct": 22.88,
+        "elasticity": 0.957,
+        "tapio_class": "expansive coupling"
+      },
+      {
+        "iso3": "BRA",
+        "country": "Brazil",
+        "period": "1995-2000",
+        "whole_window": false,
+        "gdp_change_pct": 18.44,
+        "target_change_pct": 26.61,
+        "elasticity": 1.443,
+        "tapio_class": "expansive negative decoupling"
+      },
+      {
+        "iso3": "BRA",
+        "country": "Brazil",
+        "period": "2000-2005",
+        "whole_window": false,
+        "gdp_change_pct": 22.39,
+        "target_change_pct": 7.11,
+        "elasticity": 0.318,
+        "tapio_class": "weak decoupling"
+      },
+      {
+        "iso3": "BRA",
+        "country": "Brazil",
+        "period": "2005-2010",
+        "whole_window": false,
+        "gdp_change_pct": 32.47,
+        "target_change_pct": 20.83,
+        "elasticity": 0.642,
+        "tapio_class": "weak decoupling"
+      },
+      {
+        "iso3": "BRA",
+        "country": "Brazil",
+        "period": "2010-2015",
+        "whole_window": false,
+        "gdp_change_pct": 7.11,
+        "target_change_pct": 19.97,
+        "elasticity": 2.808,
+        "tapio_class": "expansive negative decoupling"
+      },
+      {
+        "iso3": "BRA",
+        "country": "Brazil",
+        "period": "2015-2020",
+        "whole_window": false,
+        "gdp_change_pct": -2.34,
+        "target_change_pct": -15.63,
+        "elasticity": 6.68,
+        "tapio_class": "recessive decoupling"
+      },
+      {
+        "iso3": "BRA",
+        "country": "Brazil",
+        "period": "2020-2022",
+        "whole_window": false,
+        "gdp_change_pct": 8.03,
+        "target_change_pct": 7.85,
+        "elasticity": 0.978,
+        "tapio_class": "expansive coupling"
+      },
+      {
+        "iso3": "BRA",
+        "country": "Brazil",
+        "period": "1990-2022",
+        "whole_window": true,
+        "gdp_change_pct": 168.87,
+        "target_change_pct": 119.82,
+        "elasticity": 0.71,
+        "tapio_class": "weak decoupling"
+      },
+      {
+        "iso3": "CHN",
+        "country": "China",
+        "period": "1990-1995",
+        "whole_window": false,
+        "gdp_change_pct": 42.09,
+        "target_change_pct": 35.04,
+        "elasticity": 0.833,
+        "tapio_class": "expansive coupling"
+      },
+      {
+        "iso3": "CHN",
+        "country": "China",
+        "period": "1995-2000",
+        "whole_window": false,
+        "gdp_change_pct": 23.76,
+        "target_change_pct": 8.89,
+        "elasticity": 0.374,
+        "tapio_class": "weak decoupling"
+      },
+      {
+        "iso3": "CHN",
+        "country": "China",
+        "period": "2000-2005",
+        "whole_window": false,
+        "gdp_change_pct": 44.52,
+        "target_change_pct": 61.63,
+        "elasticity": 1.384,
+        "tapio_class": "expansive negative decoupling"
+      },
+      {
+        "iso3": "CHN",
+        "country": "China",
+        "period": "2005-2010",
+        "whole_window": false,
+        "gdp_change_pct": 49.47,
+        "target_change_pct": 46.89,
+        "elasticity": 0.948,
+        "tapio_class": "expansive coupling"
+      },
+      {
+        "iso3": "CHN",
+        "country": "China",
+        "period": "2010-2015",
+        "whole_window": false,
+        "gdp_change_pct": 42.32,
+        "target_change_pct": 14.44,
+        "elasticity": 0.341,
+        "tapio_class": "weak decoupling"
+      },
+      {
+        "iso3": "CHN",
+        "country": "China",
+        "period": "2015-2020",
+        "whole_window": false,
+        "gdp_change_pct": 31.97,
+        "target_change_pct": 9.37,
+        "elasticity": 0.293,
+        "tapio_class": "weak decoupling"
+      },
+      {
+        "iso3": "CHN",
+        "country": "China",
+        "period": "2020-2022",
+        "whole_window": false,
+        "gdp_change_pct": 11.65,
+        "target_change_pct": 7.56,
+        "elasticity": 0.649,
+        "tapio_class": "weak decoupling"
+      },
+      {
+        "iso3": "CHN",
+        "country": "China",
+        "period": "1990-2022",
+        "whole_window": true,
+        "gdp_change_pct": 696.6,
+        "target_change_pct": 370.0,
+        "elasticity": 0.531,
+        "tapio_class": "weak decoupling"
+      },
+      {
+        "iso3": "DEU",
+        "country": "Germany",
+        "period": "1990-1995",
+        "whole_window": false,
+        "gdp_change_pct": 16.48,
+        "target_change_pct": -10.89,
+        "elasticity": -0.661,
+        "tapio_class": "strong decoupling"
+      },
+      {
+        "iso3": "DEU",
+        "country": "Germany",
+        "period": "1995-2000",
+        "whole_window": false,
+        "gdp_change_pct": 15.79,
+        "target_change_pct": -4.36,
+        "elasticity": -0.276,
+        "tapio_class": "strong decoupling"
+      },
+      {
+        "iso3": "DEU",
+        "country": "Germany",
+        "period": "2000-2005",
+        "whole_window": false,
+        "gdp_change_pct": 8.35,
+        "target_change_pct": -3.57,
+        "elasticity": -0.427,
+        "tapio_class": "strong decoupling"
+      },
+      {
+        "iso3": "DEU",
+        "country": "Germany",
+        "period": "2005-2010",
+        "whole_window": false,
+        "gdp_change_pct": 12.07,
+        "target_change_pct": -4.28,
+        "elasticity": -0.355,
+        "tapio_class": "strong decoupling"
+      },
+      {
+        "iso3": "DEU",
+        "country": "Germany",
+        "period": "2010-2015",
+        "whole_window": false,
+        "gdp_change_pct": 9.9,
+        "target_change_pct": -3.74,
+        "elasticity": -0.377,
+        "tapio_class": "strong decoupling"
+      },
+      {
+        "iso3": "DEU",
+        "country": "Germany",
+        "period": "2015-2020",
+        "whole_window": false,
+        "gdp_change_pct": 3.16,
+        "target_change_pct": -19.04,
+        "elasticity": -6.025,
+        "tapio_class": "strong decoupling"
+      },
+      {
+        "iso3": "DEU",
+        "country": "Germany",
+        "period": "2020-2022",
+        "whole_window": false,
+        "gdp_change_pct": 4.46,
+        "target_change_pct": 3.61,
+        "elasticity": 0.809,
+        "tapio_class": "expansive coupling"
+      },
+      {
+        "iso3": "DEU",
+        "country": "Germany",
+        "period": "1990-2022",
+        "whole_window": true,
+        "gdp_change_pct": 93.97,
+        "target_change_pct": -36.48,
+        "elasticity": -0.388,
+        "tapio_class": "strong decoupling"
+      },
+      {
+        "iso3": "GBR",
+        "country": "United Kingdom",
+        "period": "1990-1995",
+        "whole_window": false,
+        "gdp_change_pct": 7.85,
+        "target_change_pct": -5.95,
+        "elasticity": -0.758,
+        "tapio_class": "strong decoupling"
+      },
+      {
+        "iso3": "GBR",
+        "country": "United Kingdom",
+        "period": "1995-2000",
+        "whole_window": false,
+        "gdp_change_pct": 16.36,
+        "target_change_pct": 0.51,
+        "elasticity": 0.031,
+        "tapio_class": "weak decoupling"
+      },
+      {
+        "iso3": "GBR",
+        "country": "United Kingdom",
+        "period": "2000-2005",
+        "whole_window": false,
+        "gdp_change_pct": 14.4,
+        "target_change_pct": 0.23,
+        "elasticity": 0.016,
+        "tapio_class": "weak decoupling"
+      },
+      {
+        "iso3": "GBR",
+        "country": "United Kingdom",
+        "period": "2005-2010",
+        "whole_window": false,
+        "gdp_change_pct": 1.35,
+        "target_change_pct": -10.25,
+        "elasticity": -7.587,
+        "tapio_class": "strong decoupling"
+      },
+      {
+        "iso3": "GBR",
+        "country": "United Kingdom",
+        "period": "2010-2015",
+        "whole_window": false,
+        "gdp_change_pct": 10.75,
+        "target_change_pct": -17.47,
+        "elasticity": -1.625,
+        "tapio_class": "strong decoupling"
+      },
+      {
+        "iso3": "GBR",
+        "country": "United Kingdom",
+        "period": "2015-2020",
+        "whole_window": false,
+        "gdp_change_pct": -3.78,
+        "target_change_pct": -22.77,
+        "elasticity": 6.03,
+        "tapio_class": "recessive decoupling"
+      },
+      {
+        "iso3": "GBR",
+        "country": "United Kingdom",
+        "period": "2020-2022",
+        "whole_window": false,
+        "gdp_change_pct": 12.01,
+        "target_change_pct": -4.86,
+        "elasticity": -0.405,
+        "tapio_class": "strong decoupling"
+      },
+      {
+        "iso3": "GBR",
+        "country": "United Kingdom",
+        "period": "1990-2022",
+        "whole_window": true,
+        "gdp_change_pct": 73.69,
+        "target_change_pct": -48.43,
+        "elasticity": -0.657,
+        "tapio_class": "strong decoupling"
+      },
+      {
+        "iso3": "IDN",
+        "country": "Indonesia",
+        "period": "1990-1995",
+        "whole_window": false,
+        "gdp_change_pct": 49.22,
+        "target_change_pct": 42.37,
+        "elasticity": 0.861,
+        "tapio_class": "expansive coupling"
+      },
+      {
+        "iso3": "IDN",
+        "country": "Indonesia",
+        "period": "1995-2000",
+        "whole_window": false,
+        "gdp_change_pct": 6.16,
+        "target_change_pct": 26.2,
+        "elasticity": 4.249,
+        "tapio_class": "expansive negative decoupling"
+      },
+      {
+        "iso3": "IDN",
+        "country": "Indonesia",
+        "period": "2000-2005",
+        "whole_window": false,
+        "gdp_change_pct": 29.57,
+        "target_change_pct": 24.73,
+        "elasticity": 0.837,
+        "tapio_class": "expansive coupling"
+      },
+      {
+        "iso3": "IDN",
+        "country": "Indonesia",
+        "period": "2005-2010",
+        "whole_window": false,
+        "gdp_change_pct": 38.27,
+        "target_change_pct": 27.42,
+        "elasticity": 0.716,
+        "tapio_class": "weak decoupling"
+      },
+      {
+        "iso3": "IDN",
+        "country": "Indonesia",
+        "period": "2010-2015",
+        "whole_window": false,
+        "gdp_change_pct": 31.65,
+        "target_change_pct": 22.12,
+        "elasticity": 0.699,
+        "tapio_class": "weak decoupling"
+      },
+      {
+        "iso3": "IDN",
+        "country": "Indonesia",
+        "period": "2015-2020",
+        "whole_window": false,
+        "gdp_change_pct": 19.38,
+        "target_change_pct": 13.52,
+        "elasticity": 0.698,
+        "tapio_class": "weak decoupling"
+      },
+      {
+        "iso3": "IDN",
+        "country": "Indonesia",
+        "period": "2020-2022",
+        "whole_window": false,
+        "gdp_change_pct": 9.21,
+        "target_change_pct": 20.67,
+        "elasticity": 2.245,
+        "tapio_class": "expansive negative decoupling"
+      },
+      {
+        "iso3": "IDN",
+        "country": "Indonesia",
+        "period": "1990-2022",
+        "whole_window": true,
+        "gdp_change_pct": 387.11,
+        "target_change_pct": 377.67,
+        "elasticity": 0.976,
+        "tapio_class": "expansive coupling"
+      },
+      {
+        "iso3": "IND",
+        "country": "India",
+        "period": "1990-1995",
+        "whole_window": false,
+        "gdp_change_pct": 25.05,
+        "target_change_pct": 31.25,
+        "elasticity": 1.248,
+        "tapio_class": "expansive negative decoupling"
+      },
+      {
+        "iso3": "IND",
+        "country": "India",
+        "period": "1995-2000",
+        "whole_window": false,
+        "gdp_change_pct": 28.09,
+        "target_change_pct": 25.2,
+        "elasticity": 0.897,
+        "tapio_class": "expansive coupling"
+      },
+      {
+        "iso3": "IND",
+        "country": "India",
+        "period": "2000-2005",
+        "whole_window": false,
+        "gdp_change_pct": 33.81,
+        "target_change_pct": 23.11,
+        "elasticity": 0.683,
+        "tapio_class": "weak decoupling"
+      },
+      {
+        "iso3": "IND",
+        "country": "India",
+        "period": "2005-2010",
+        "whole_window": false,
+        "gdp_change_pct": 42.87,
+        "target_change_pct": 42.11,
+        "elasticity": 0.982,
+        "tapio_class": "expansive coupling"
+      },
+      {
+        "iso3": "IND",
+        "country": "India",
+        "period": "2010-2015",
+        "whole_window": false,
+        "gdp_change_pct": 37.87,
+        "target_change_pct": 32.8,
+        "elasticity": 0.866,
+        "tapio_class": "expansive coupling"
+      },
+      {
+        "iso3": "IND",
+        "country": "India",
+        "period": "2015-2020",
+        "whole_window": false,
+        "gdp_change_pct": 21.02,
+        "target_change_pct": 8.47,
+        "elasticity": 0.403,
+        "tapio_class": "weak decoupling"
+      },
+      {
+        "iso3": "IND",
+        "country": "India",
+        "period": "2020-2022",
+        "whole_window": false,
+        "gdp_change_pct": 17.11,
+        "target_change_pct": 16.64,
+        "elasticity": 0.972,
+        "tapio_class": "expansive coupling"
+      },
+      {
+        "iso3": "IND",
+        "country": "India",
+        "period": "1990-2022",
+        "whole_window": true,
+        "gdp_change_pct": 498.3,
+        "target_change_pct": 383.05,
+        "elasticity": 0.769,
+        "tapio_class": "weak decoupling"
+      },
+      {
+        "iso3": "USA",
+        "country": "United States",
+        "period": "1990-1995",
+        "whole_window": false,
+        "gdp_change_pct": 13.39,
+        "target_change_pct": 5.87,
+        "elasticity": 0.438,
+        "tapio_class": "weak decoupling"
+      },
+      {
+        "iso3": "USA",
+        "country": "United States",
+        "period": "1995-2000",
+        "whole_window": false,
+        "gdp_change_pct": 23.44,
+        "target_change_pct": 10.83,
+        "elasticity": 0.462,
+        "tapio_class": "weak decoupling"
+      },
+      {
+        "iso3": "USA",
+        "country": "United States",
+        "period": "2000-2005",
+        "whole_window": false,
+        "gdp_change_pct": 13.33,
+        "target_change_pct": 1.76,
+        "elasticity": 0.132,
+        "tapio_class": "weak decoupling"
+      },
+      {
+        "iso3": "USA",
+        "country": "United States",
+        "period": "2005-2010",
+        "whole_window": false,
+        "gdp_change_pct": 3.86,
+        "target_change_pct": -7.52,
+        "elasticity": -1.951,
+        "tapio_class": "strong decoupling"
+      },
+      {
+        "iso3": "USA",
+        "country": "United States",
+        "period": "2010-2015",
+        "whole_window": false,
+        "gdp_change_pct": 11.14,
+        "target_change_pct": -5.26,
+        "elasticity": -0.472,
+        "tapio_class": "strong decoupling"
+      },
+      {
+        "iso3": "USA",
+        "country": "United States",
+        "period": "2015-2020",
+        "whole_window": false,
+        "gdp_change_pct": 6.43,
+        "target_change_pct": -12.53,
+        "elasticity": -1.948,
+        "tapio_class": "strong decoupling"
+      },
+      {
+        "iso3": "USA",
+        "country": "United States",
+        "period": "2020-2022",
+        "whole_window": false,
+        "gdp_change_pct": 8.13,
+        "target_change_pct": 7.93,
+        "elasticity": 0.975,
+        "tapio_class": "expansive coupling"
+      },
+      {
+        "iso3": "USA",
+        "country": "United States",
+        "period": "1990-2022",
+        "whole_window": true,
+        "gdp_change_pct": 110.73,
+        "target_change_pct": -1.25,
+        "elasticity": -0.011,
+        "tapio_class": "strong decoupling"
+      }
+    ]
+  },
+  "kaya_lmdi": {
+    "method": "Additive LMDI-I decomposition of the Kaya identity C = P·(G/P)·(E/G)·(C/E) (Ang, 2005)",
+    "factors": {
+      "population": "Population",
+      "affluence": "Affluence (GDP per capita)",
+      "energy_intensity": "Energy intensity of GDP",
+      "carbon_intensity": "Carbon intensity of energy"
+    },
+    "by_country": [
+      {
+        "iso3": "BRA",
+        "country": "Brazil",
+        "start": 1990,
+        "end": 2022,
+        "target_start": 218.66,
+        "target_end": 480.65,
+        "total_change": 261.99,
+        "population": 114.31,
+        "affluence": 214.68,
+        "energy_intensity": -39.51,
+        "carbon_intensity": -27.49,
+        "residual": -0.0
+      },
+      {
+        "iso3": "CHN",
+        "country": "China",
+        "start": 1990,
+        "end": 2022,
+        "target_start": 2488.3,
+        "target_end": 11695.01,
+        "total_change": 9206.71,
+        "population": 1257.81,
+        "affluence": 11087.84,
+        "energy_intensity": -2088.28,
+        "carbon_intensity": -1050.65,
+        "residual": -0.0
+      },
+      {
+        "iso3": "DEU",
+        "country": "Germany",
+        "start": 1990,
+        "end": 2022,
+        "target_start": 1054.8,
+        "target_end": 670.02,
+        "total_change": -384.78,
+        "population": 45.34,
+        "affluence": 516.44,
+        "energy_intensity": -725.74,
+        "carbon_intensity": -220.81,
+        "residual": 0.0
+      },
+      {
+        "iso3": "GBR",
+        "country": "United Kingdom",
+        "start": 1990,
+        "end": 2022,
+        "target_start": 601.95,
+        "target_end": 310.4,
+        "total_change": -291.55,
+        "population": 76.0,
+        "affluence": 167.03,
+        "energy_intensity": -340.55,
+        "carbon_intensity": -194.03,
+        "residual": 0.0
+      },
+      {
+        "iso3": "IDN",
+        "country": "Indonesia",
+        "start": 1990,
+        "end": 2022,
+        "target_start": 157.38,
+        "target_end": 751.75,
+        "total_change": 594.38,
+        "population": 159.03,
+        "affluence": 442.79,
+        "energy_intensity": -23.36,
+        "carbon_intensity": 15.92,
+        "residual": 0.0
+      },
+      {
+        "iso3": "IND",
+        "country": "India",
+        "start": 1990,
+        "end": 2022,
+        "target_start": 584.08,
+        "target_end": 2821.41,
+        "total_change": 2237.33,
+        "population": 709.61,
+        "affluence": 1831.68,
+        "energy_intensity": -445.53,
+        "carbon_intensity": 141.56,
+        "residual": -0.0
+      },
+      {
+        "iso3": "USA",
+        "country": "United States",
+        "start": 1990,
+        "end": 2022,
+        "target_start": 5129.97,
+        "target_end": 5065.99,
+        "total_change": -63.99,
+        "population": 1522.15,
+        "affluence": 2277.83,
+        "energy_intensity": -2988.09,
+        "carbon_intensity": -875.88,
+        "residual": 0.0
+      }
+    ],
+    "focus_periods": [
+      {
+        "period": "1990-1995",
+        "population": 70.18,
+        "affluence": 79.85,
+        "energy_intensity": 19.82,
+        "carbon_intensity": 12.71,
+        "total_change": 182.54
+      },
+      {
+        "period": "1995-2000",
+        "population": 83.22,
+        "affluence": 129.55,
+        "energy_intensity": -15.98,
+        "carbon_intensity": -3.61,
+        "total_change": 193.19
+      },
+      {
+        "period": "2000-2005",
+        "population": 93.36,
+        "affluence": 217.35,
+        "energy_intensity": -83.78,
+        "carbon_intensity": -5.15,
+        "total_change": 221.78
+      },
+      {
+        "period": "2005-2010",
+        "population": 104.91,
+        "affluence": 400.22,
+        "energy_intensity": -74.2,
+        "carbon_intensity": 66.7,
+        "total_change": 497.63
+      },
+      {
+        "period": "2010-2015",
+        "population": 127.72,
+        "affluence": 495.77,
+        "energy_intensity": -169.79,
+        "carbon_intensity": 97.12,
+        "total_change": 550.82
+      },
+      {
+        "period": "2015-2020",
+        "population": 126.96,
+        "affluence": 316.3,
+        "energy_intensity": -192.46,
+        "carbon_intensity": -61.87,
+        "total_change": 188.94
+      },
+      {
+        "period": "2020-2022",
+        "population": 42.18,
+        "affluence": 370.95,
+        "energy_intensity": -61.02,
+        "carbon_intensity": 50.33,
+        "total_change": 402.43
+      }
+    ],
+    "focus_end_year": 2022
+  },
+  "goal_gap": {
+    "goals": [
+      {
+        "description": "Updated first NDC (2022): reduce the emissions intensity of GDP by 45% by 2030 from the 2005 level",
+        "unit": "kg CO2 per int-$ (PPP)",
+        "base_year": 2005,
+        "base_value": 0.3149,
+        "goal_year": 2030,
+        "goal_value": 0.1732,
+        "last_year": 2022,
+        "last_value": 0.2693,
+        "reduction_achieved_pct": 14.5,
+        "historical_annual_change_pct": -0.92,
+        "required_annual_change_pct": -5.37,
+        "projected_goal_year": {
+          "mean": 0.2648,
+          "lo95": 0.2228,
+          "hi95": 0.3146
+        },
+        "projected_reduction_pct": 15.9,
+        "on_track": false,
+        "gdp_cagr_recent10_pct": 5.64,
+        "target_in_goal_year_if_goal_met": 2814.0,
+        "target_in_goal_year_projected": 4302.0,
+        "target_last_year": 2821.4
+      },
+      {
+        "description": "NDC 2031-2035 (April 2026): reduce the emissions intensity of GDP by 47% by 2035 from the 2005 level",
+        "unit": "kg CO2 per int-$ (PPP)",
+        "base_year": 2005,
+        "base_value": 0.3149,
+        "goal_year": 2035,
+        "goal_value": 0.1669,
+        "last_year": 2022,
+        "last_value": 0.2693,
+        "reduction_achieved_pct": 14.5,
+        "historical_annual_change_pct": -0.92,
+        "required_annual_change_pct": -3.61,
+        "projected_goal_year": {
+          "mean": 0.2641,
+          "lo95": 0.2061,
+          "hi95": 0.3384
+        },
+        "projected_reduction_pct": 16.1,
+        "on_track": false,
+        "gdp_cagr_recent10_pct": 5.64,
+        "target_in_goal_year_if_goal_met": 3567.6,
+        "target_in_goal_year_projected": 5646.2,
+        "target_last_year": 2821.4
+      }
+    ],
+    "official_benchmarks": [
+      "India's BUR-4 (Dec 2024) and NDC 2031-35 report a 36% reduction in GHG emissions intensity of GDP between 2005 and 2020 (official GHG inventory, national-accounts GDP)."
+    ]
+  }
+}

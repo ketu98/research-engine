@@ -1,0 +1,34 @@
+# Copy to config.yaml and edit. Secrets are read from environment variables, never stored here.
+
+author:
+  name: "Aniket Ghosh"
+  affiliation: "Independent Researcher"
+  city: "Bangalore, India"
+  email: ""            # optional, printed under the author name
+
+llm:
+  # Free options first:
+  #   ollama    - free, runs on your PC (https://ollama.com). e.g. `ollama pull qwen2.5:7b`
+  #   gemini    - free tier key from https://aistudio.google.com  (env GEMINI_API_KEY)
+  #   groq      - free tier key from https://console.groq.com     (env GROQ_API_KEY)
+  #   manual    - writes prompts to files; paste them into free ChatGPT/Claude/Gemini web chat,
+  #               save the replies, then run `research resume <run-folder>`
+  #   template  - no AI at all; prose is generated from templates + computed numbers
+  # Paid (optional): openai (env OPENAI_API_KEY), anthropic (env ANTHROPIC_API_KEY)
+  provider: ollama
+  model: "qwen2.5:7b"          # ollama: qwen2.5:7b / llama3.1:8b ; gemini: gemini-2.0-flash ; groq: llama-3.3-70b-versatile
+  ollama_url: "http://localhost:11434"
+  temperature: 0.3
+  fallback: template           # used automatically if the provider is unreachable
+  label: ""                    # optional: model name printed in the AI-use disclosure (e.g. "ChatGPT (GPT-4o), manual mode")
+
+paper:
+  style: ieee                  # ieee | springer
+  max_references: 25
+  forecast_horizon: 10         # years
+
+keys:                          # names of environment variables holding optional keys
+  data_gov_in: DATA_GOV_IN_API_KEY
+  semantic_scholar: S2_API_KEY # optional, raises rate limits
+
+output_root: research          # where all research folders are stored

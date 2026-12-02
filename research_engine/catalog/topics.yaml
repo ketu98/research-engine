@@ -1,0 +1,285 @@
+# Curated catalog of pressing, data-answerable problems.
+# `research topics` lists them; `research run --auto` picks the most urgent one not yet researched.
+# Free-text topics (`research run "your topic"`) are planned by the LLM using the same schema.
+#
+# indicator.source: owid | worldbank | imf | oecd | datagovin | csv_url | kaggle | huggingface
+# indicator.role:   target (the outcome studied) | driver (explanatory) | context
+
+- slug: india-growth-emissions-decoupling
+  domain: climate-energy
+  urgency: 5
+  sdg: [7, 8, 13]
+  title: "Is India Decoupling Economic Growth from CO2 Emissions? A Kaya-LMDI and Forecasting Analysis Against Major Emitters"
+  question: >
+    How far has India's economic growth decoupled from its fossil CO2 emissions since 1990,
+    which drivers (population, affluence, energy intensity, carbon intensity of energy) explain the change,
+    and is the current trajectory consistent with India's 2030 emissions-intensity target?
+  hypotheses:
+    - "H1: India shows relative (weak) but not absolute decoupling of CO2 from GDP."
+    - "H2: Falling energy intensity of GDP is the main offsetting driver, while carbon intensity of energy has barely improved because of coal dependence."
+    - "H3: On current trends India meets its 2030 intensity target, but absolute emissions keep rising, so the target alone does not bend the emissions curve."
+  focus_country: IND
+  comparators: [CHN, USA, GBR, DEU, BRA, IDN]
+  years: [1990, 2025]
+  indicators:
+    - {id: co2, label: "CO2 emissions", unit: "Mt CO2", source: owid, dataset: co2, code: co2, role: target}
+    - {id: gdp, label: "GDP (PPP, constant int-$)", unit: "int-$", source: owid, dataset: co2, code: gdp, role: driver}
+    - {id: population, label: "Population", unit: "persons", source: owid, dataset: co2, code: population, role: driver}
+    - {id: energy, label: "Primary energy consumption", unit: "TWh", source: owid, dataset: co2, code: primary_energy_consumption, role: driver}
+    - {id: coal_co2, label: "CO2 from coal", unit: "Mt CO2", source: owid, dataset: co2, code: coal_co2, role: context}
+    - {id: co2_per_capita, label: "CO2 per capita", unit: "t CO2/person", source: owid, dataset: co2, code: co2_per_capita, role: context}
+    - {id: renew_share, label: "Renewables share of primary energy", unit: "%", source: owid, dataset: energy, code: renewables_share_energy, role: driver}
+    - {id: coal_share, label: "Coal share of primary energy", unit: "%", source: owid, dataset: energy, code: coal_share_energy, role: driver}
+    - {id: lowcarbon_elec, label: "Low-carbon share of electricity", unit: "%", source: owid, dataset: energy, code: low_carbon_share_elec, role: context}
+  analyses: [descriptive, trend, correlation, panel_regression, forecast, decoupling, kaya_lmdi, goal_gap]
+  goals:
+    - description: "Updated first NDC (2022): reduce the emissions intensity of GDP by 45% by 2030 from the 2005 level"
+      metric: intensity           # target / gdp
+      base_year: 2005
+      reduction: 0.45
+      year: 2030
+    - description: "NDC 2031-2035 (April 2026): reduce the emissions intensity of GDP by 47% by 2035 from the 2005 level"
+      metric: intensity
+      base_year: 2005
+      reduction: 0.47
+      year: 2035
+  official_benchmarks:
+    - "India's BUR-4 (Dec 2024) and NDC 2031-35 report a 36% reduction in GHG emissions intensity of GDP between 2005 and 2020 (official GHG inventory, national-accounts GDP)."
+  keywords: [decoupling, CO2 emissions, Kaya identity, LMDI decomposition, India, energy transition, forecasting]
+  literature_queries:
+    - "decoupling economic growth CO2 emissions India"
+    - "Kaya identity LMDI decomposition CO2 emissions emerging economies"
+    - "India nationally determined contribution emissions intensity coal"
+  seed_references:
+    - key: friedlingstein2023gcb
+      type: article
+      author: "Friedlingstein, Pierre and O'Sullivan, Michael and Jones, Matthew W. and others"
+      title: "Global Carbon Budget 2023"
+      journal: "Earth System Science Data"
+      volume: "15"
+      pages: "5301--5369"
+      year: "2023"
+      doi: "10.5194/essd-15-5301-2023"
+    - key: owid2024co2
+      type: misc
+      author: "Ritchie, Hannah and Rosado, Pablo and Roser, Max"
+      title: "CO2 and Greenhouse Gas Emissions"
+      howpublished: "Our World in Data, https://ourworldindata.org/co2-and-greenhouse-gas-emissions"
+      year: "2023"
+    - key: ei2025review
+      type: misc
+      author: "{Energy Institute}"
+      title: "Statistical Review of World Energy"
+      howpublished: "Energy Institute, London"
+      year: "2025"
+    - key: kaya1997
+      type: book
+      author: "Kaya, Yoichi and Yokobori, Keiichi"
+      title: "Environment, Energy, and Economy: Strategies for Sustainability"
+      publisher: "United Nations University Press"
+      address: "Tokyo"
+      year: "1997"
+    - key: ang2005lmdi
+      type: article
+      author: "Ang, B. W."
+      title: "The LMDI approach to decomposition analysis: a practical guide"
+      journal: "Energy Policy"
+      volume: "33"
+      number: "7"
+      pages: "867--871"
+      year: "2005"
+      doi: "10.1016/j.enpol.2003.10.010"
+    - key: tapio2005
+      type: article
+      author: "Tapio, Petri"
+      title: "Towards a theory of decoupling: degrees of decoupling in the EU and the case of road traffic in Finland between 1970 and 2001"
+      journal: "Transport Policy"
+      volume: "12"
+      number: "2"
+      pages: "137--151"
+      year: "2005"
+      doi: "10.1016/j.tranpol.2005.01.001"
+    - key: haberl2020decoupling
+      type: article
+      author: "Haberl, Helmut and Wiedenhofer, Dominik and Vir{\\'a}g, Doris and others"
+      title: "A systematic review of the evidence on decoupling of GDP, resource use and GHG emissions, part II: synthesizing the insights"
+      journal: "Environmental Research Letters"
+      volume: "15"
+      number: "6"
+      pages: "065003"
+      year: "2020"
+      doi: "10.1088/1748-9326/ab842a"
+    - key: hubacek2021decoupling
+      type: article
+      author: "Hubacek, Klaus and Chen, Xiangjie and Feng, Kuishuang and Wiedmann, Thomas and Shan, Yuli"
+      title: "Evidence of decoupling consumption-based CO2 emissions from economic growth"
+      journal: "Advances in Applied Energy"
+      volume: "4"
+      pages: "100074"
+      year: "2021"
+      doi: "10.1016/j.adapen.2021.100074"
+    - key: raupach2007drivers
+      type: article
+      author: "Raupach, Michael R. and Marland, Gregg and Ciais, Philippe and others"
+      title: "Global and regional drivers of accelerating CO2 emissions"
+      journal: "Proceedings of the National Academy of Sciences"
+      volume: "104"
+      number: "24"
+      pages: "10288--10293"
+      year: "2007"
+      doi: "10.1073/pnas.0700609104"
+    - key: lequere2019drivers
+      type: article
+      author: "Le Qu{\\'e}r{\\'e}, Corinne and Korsbakken, Jan Ivar and Wilson, Charlie and others"
+      title: "Drivers of declining CO2 emissions in 18 developed economies"
+      journal: "Nature Climate Change"
+      volume: "9"
+      pages: "213--217"
+      year: "2019"
+      doi: "10.1038/s41558-019-0419-7"
+    - key: peters2017indicators
+      type: article
+      author: "Peters, Glen P. and Andrew, Robbie M. and Canadell, Josep G. and others"
+      title: "Key indicators to track current progress and future ambition of the Paris Agreement"
+      journal: "Nature Climate Change"
+      volume: "7"
+      pages: "118--122"
+      year: "2017"
+      doi: "10.1038/nclimate3202"
+    - key: ipcc2022wg3
+      type: book
+      author: "{IPCC}"
+      title: "Climate Change 2022: Mitigation of Climate Change. Contribution of Working Group III to the Sixth Assessment Report of the Intergovernmental Panel on Climate Change"
+      publisher: "Cambridge University Press"
+      address: "Cambridge, UK"
+      year: "2022"
+      doi: "10.1017/9781009157926"
+    - key: indiandc2022
+      type: misc
+      author: "{Government of India}"
+      title: "India's Updated First Nationally Determined Contribution Under Paris Agreement (2021--2030)"
+      howpublished: "Submission to the UNFCCC"
+      year: "2022"
+    - key: indiandc2026
+      type: misc
+      author: "{Government of India}"
+      title: "India's Nationally Determined Contribution (2031--2035)"
+      howpublished: "Submission to the UNFCCC"
+      year: "2026"
+    - key: indiabur4
+      type: misc
+      author: "{Ministry of Environment, Forest and Climate Change, Government of India}"
+      title: "India: Fourth Biennial Update Report to the United Nations Framework Convention on Climate Change"
+      howpublished: "UNFCCC"
+      year: "2024"
+    - key: hyndman2021fpp3
+      type: book
+      author: "Hyndman, Rob J. and Athanasopoulos, George"
+      title: "Forecasting: Principles and Practice"
+      edition: "3rd"
+      publisher: "OTexts"
+      address: "Melbourne, Australia"
+      year: "2021"
+    - key: maddison2023
+      type: misc
+      author: "{Groningen Growth and Development Centre}"
+      title: "Maddison Project Database 2023"
+      howpublished: "University of Groningen"
+      year: "2023"
+
+- slug: air-pollution-health-burden
+  domain: public-health
+  urgency: 5
+  sdg: [3, 11]
+  title: "Fine Particulate Pollution and Its Mortality Burden: Cross-Country Evidence and Policy Levers"
+  question: "How strongly is PM2.5 exposure associated with air-pollution mortality across countries, and how do income growth and clean-energy access modify it?"
+  hypotheses:
+    - "H1: Higher mean PM2.5 exposure is associated with higher attributable mortality after controlling for income."
+    - "H2: Access to clean cooking fuels is associated with lower mortality at a given exposure."
+  focus_country: IND
+  comparators: [CHN, BGD, PAK, IDN, BRA, USA]
+  years: [2000, 2023]
+  indicators:
+    - {id: pm25, label: "PM2.5 mean annual exposure", unit: "ug/m3", source: worldbank, code: EN.ATM.PM25.MC.M3, role: driver}
+    - {id: airp_mort, label: "Mortality attributed to household and ambient air pollution", unit: "per 100,000", source: worldbank, code: SH.STA.AIRP.P5, role: target}
+    - {id: gdp_pc, label: "GDP per capita (constant 2015 US$)", unit: "US$", source: worldbank, code: NY.GDP.PCAP.KD, role: driver}
+    - {id: clean_cook, label: "Access to clean fuels for cooking", unit: "% of population", source: worldbank, code: EG.CFT.ACCS.ZS, role: driver}
+    - {id: renew_cons, label: "Renewable energy consumption", unit: "% of final energy", source: worldbank, code: EG.FEC.RNEW.ZS, role: context}
+  analyses: [descriptive, trend, correlation, panel_regression, forecast]
+  keywords: [PM2.5, air pollution, mortality, clean cooking, public health, panel data]
+  literature_queries: ["PM2.5 exposure mortality burden cross-country", "clean cooking fuels household air pollution mortality"]
+
+- slug: water-stress-agriculture
+  domain: water
+  urgency: 5
+  sdg: [2, 6]
+  title: "Freshwater Stress and Agricultural Withdrawal: Trends, Drivers and Efficiency Gaps"
+  question: "How is the level of water stress evolving, and how much is explained by agricultural withdrawal and irrigation expansion?"
+  hypotheses: ["H1: Water stress rises with the agricultural share of withdrawals.", "H2: Water productivity gains are too slow to offset withdrawal growth."]
+  focus_country: IND
+  comparators: [PAK, CHN, EGY, MEX, USA, AUS]
+  years: [1995, 2022]
+  indicators:
+    - {id: water_stress, label: "Level of water stress", unit: "% of available freshwater", source: worldbank, code: ER.H2O.FWST.ZS, role: target}
+    - {id: agri_withdrawal, label: "Agricultural freshwater withdrawal", unit: "% of total", source: worldbank, code: ER.H2O.FWAG.ZS, role: driver}
+    - {id: water_productivity, label: "Water productivity", unit: "constant 2015 US$ GDP per m3", source: worldbank, code: ER.GDP.FWTL.M3.KD, role: driver}
+    - {id: pop, label: "Population", unit: "persons", source: worldbank, code: SP.POP.TOTL, role: context}
+  analyses: [descriptive, trend, correlation, panel_regression, forecast]
+  keywords: [water stress, irrigation, agriculture, water productivity, SDG 6]
+  literature_queries: ["agricultural water withdrawal water stress", "water productivity groundwater depletion India"]
+
+- slug: youth-unemployment
+  domain: labour-economics
+  urgency: 4
+  sdg: [4, 8]
+  title: "Youth Unemployment in Emerging Economies: Growth, Education and Labour-Force Participation"
+  question: "Why does youth unemployment remain high despite economic growth, and what role do tertiary enrolment and female participation play?"
+  hypotheses: ["H1: GDP growth has a weak association with youth unemployment (jobless growth).", "H2: Rising tertiary enrolment without matching demand raises educated youth unemployment."]
+  focus_country: IND
+  comparators: [BGD, IDN, VNM, BRA, ZAF, EGY]
+  years: [1995, 2024]
+  indicators:
+    - {id: youth_unemp, label: "Youth unemployment (15-24)", unit: "% of labour force", source: worldbank, code: SL.UEM.1524.ZS, role: target}
+    - {id: gdp_growth, label: "GDP growth", unit: "% annual", source: worldbank, code: NY.GDP.MKTP.KD.ZG, role: driver}
+    - {id: tertiary, label: "Tertiary school enrolment", unit: "% gross", source: worldbank, code: SE.TER.ENRR, role: driver}
+    - {id: female_lfp, label: "Female labour-force participation", unit: "% of female pop 15+", source: worldbank, code: SL.TLF.CACT.FE.ZS, role: driver}
+  analyses: [descriptive, trend, correlation, panel_regression, forecast]
+  keywords: [youth unemployment, jobless growth, education, labour markets]
+  literature_queries: ["youth unemployment jobless growth emerging economies", "educated unemployment India"]
+
+- slug: child-stunting-food-security
+  domain: food-security
+  urgency: 4
+  sdg: [2, 3]
+  title: "Child Stunting and Food Security: Income, Undernourishment and Sanitation"
+  question: "Which factors best explain differences in child stunting across countries and over time?"
+  hypotheses: ["H1: Sanitation access explains stunting beyond income.", "H2: Undernourishment declines faster than stunting."]
+  focus_country: IND
+  comparators: [BGD, PAK, NPL, IDN, NGA, ETH]
+  years: [2000, 2023]
+  indicators:
+    - {id: stunting, label: "Stunting prevalence (under-5)", unit: "%", source: worldbank, code: SH.STA.STNT.ZS, role: target}
+    - {id: undernourish, label: "Prevalence of undernourishment", unit: "% of population", source: worldbank, code: SN.ITK.DEFC.ZS, role: driver}
+    - {id: sanitation, label: "Basic sanitation services", unit: "% of population", source: worldbank, code: SH.STA.BASS.ZS, role: driver}
+    - {id: gdp_pc, label: "GDP per capita (constant 2015 US$)", unit: "US$", source: worldbank, code: NY.GDP.PCAP.KD, role: driver}
+  analyses: [descriptive, trend, correlation, panel_regression, forecast]
+  keywords: [stunting, nutrition, sanitation, food security]
+  literature_queries: ["child stunting sanitation income cross-country", "India stunting determinants"]
+
+- slug: public-debt-sustainability
+  domain: macroeconomics
+  urgency: 4
+  sdg: [8, 17]
+  title: "Public Debt Sustainability in Emerging Markets: Growth, Inflation and the Debt Ratio"
+  question: "Is the general government debt ratio on a sustainable path given growth and inflation dynamics?"
+  hypotheses: ["H1: Nominal growth above interest costs stabilises debt ratios.", "H2: Post-2020 debt levels remain structurally higher."]
+  focus_country: IND
+  comparators: [BRA, ZAF, IDN, MEX, TUR, CHN]
+  years: [2000, 2029]
+  indicators:
+    - {id: debt, label: "General government gross debt", unit: "% of GDP", source: imf, code: GGXWDG_NGDP, role: target}
+    - {id: growth, label: "Real GDP growth", unit: "%", source: imf, code: NGDP_RPCH, role: driver}
+    - {id: inflation, label: "Inflation, average consumer prices", unit: "%", source: imf, code: PCPIPCH, role: driver}
+  analyses: [descriptive, trend, correlation, panel_regression, forecast]
+  keywords: [public debt, fiscal sustainability, emerging markets, IMF]
+  literature_queries: ["public debt sustainability emerging markets growth interest differential"]

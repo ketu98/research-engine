@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "india-growth-emissions-decoupling",
+    "domain": "climate-energy",
+    "title": "Is India Decoupling Economic Growth from CO2 Emissions? A Kaya-LMDI and Forecasting Analysis Against Major Emitters",
+    "created": "2026-12-02T14:25:40",
+    "status": "complete",
+    "topic_input": "india-growth-emissions-decoupling",
+    "style": "ieee",
+    "updated": "2026-12-02T14:28:54",
+    "pdf": true,
+    "llm": "manual",
+    "similarity_index": 0.0,
+    "similarity_verdict": "PASS",
+    "compliance_score": "31/31",
+    "pages": 8,
+    "words": 3708,
+    "headline": {
+      "forecast_end": {
+        "year": 2035,
+        "mean": 4304.13,
+        "lo95": 3524.14,
+        "hi95": 5256.74
+      },
+      "goals": [
+        {
+          "goal_year": 2030,
+          "reduction_achieved_pct": 14.5,
+          "projected_reduction_pct": 15.9,
+          "on_track": false
+        },
+        {
+          "goal_year": 2035,
+          "reduction_achieved_pct": 14.5,
+          "projected_reduction_pct": 16.1,
+          "on_track": false
+        }
+      ]
+    },
+    "_path": "climate-energy/india-growth-emissions-decoupling/2026-12-02_3a4074"
+  }
+]

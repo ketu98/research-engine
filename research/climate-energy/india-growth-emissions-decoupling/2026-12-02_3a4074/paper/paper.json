@@ -1,0 +1,758 @@
+{
+  "title": "Is India Decoupling Economic Growth from CO2 Emissions? A Kaya-LMDI and Forecasting Analysis Against Major Emitters",
+  "keywords": [
+    "decoupling",
+    "CO2 emissions",
+    "Kaya identity",
+    "LMDI decomposition",
+    "India",
+    "energy transition",
+    "forecasting"
+  ],
+  "author": {
+    "name": "Aniket Ghosh",
+    "affiliation": "Independent Researcher",
+    "city": "Bangalore, India",
+    "email": ""
+  },
+  "style": "ieee",
+  "tables": {
+    "tab_data": {
+      "caption": "Data series, units, coverage and sources",
+      "wide": true,
+      "header": [
+        "Series",
+        "Unit",
+        "Years",
+        "Countries",
+        "Source"
+      ],
+      "rows": [
+        [
+          "CO2 emissions",
+          "Mt CO2",
+          "1990–2025",
+          "7",
+          "Our World in Data"
+        ],
+        [
+          "GDP (PPP, constant int-$)",
+          "int-$",
+          "1990–2022",
+          "7",
+          "Our World in Data"
+        ],
+        [
+          "Population",
+          "persons",
+          "1990–2025",
+          "7",
+          "Our World in Data"
+        ],
+        [
+          "Primary energy consumption",
+          "TWh",
+          "1990–2024",
+          "7",
+          "Our World in Data"
+        ],
+        [
+          "CO2 from coal",
+          "Mt CO2",
+          "1990–2025",
+          "7",
+          "Our World in Data"
+        ],
+        [
+          "CO2 per capita",
+          "t CO2/person",
+          "1990–2025",
+          "7",
+          "Our World in Data"
+        ],
+        [
+          "Renewables share of primary energy",
+          "%",
+          "1990–2024",
+          "7",
+          "Our World in Data"
+        ],
+        [
+          "Coal share of primary energy",
+          "%",
+          "1990–2024",
+          "7",
+          "Our World in Data"
+        ],
+        [
+          "Low-carbon share of electricity",
+          "%",
+          "1990–2025",
+          "7",
+          "Our World in Data"
+        ]
+      ],
+      "align": "llccl"
+    },
+    "tab_descriptive": {
+      "caption": "Descriptive statistics for India",
+      "wide": true,
+      "header": [
+        "Indicator",
+        "First value (year)",
+        "Latest value (year)",
+        "Change",
+        "CAGR (%)"
+      ],
+      "rows": [
+        [
+          "CO2 emissions",
+          "584 (1990)",
+          "3,203 (2025)",
+          "+448.5%",
+          "4.98"
+        ],
+        [
+          "GDP (PPP, constant int-$)",
+          "1,751.0 bn (1990)",
+          "10,476.2 bn (2022)",
+          "+498.3%",
+          "5.75"
+        ],
+        [
+          "Population",
+          "865.0 m (1990)",
+          "1.5 bn (2025)",
+          "+69.2%",
+          "1.51"
+        ],
+        [
+          "Primary energy consumption",
+          "2,301 (1990)",
+          "11,336 (2024)",
+          "+392.7%",
+          "4.80"
+        ],
+        [
+          "CO2 from coal",
+          "367 (1990)",
+          "2,133 (2025)",
+          "+481.9%",
+          "5.16"
+        ],
+        [
+          "CO2 per capita",
+          "0.68 (1990)",
+          "2.19 (2025)",
+          "+224.1%",
+          "3.42"
+        ],
+        [
+          "Renewables share of primary energy",
+          "8.07 (1990)",
+          "9.15 (2024)",
+          "+1.08 pp",
+          "–"
+        ],
+        [
+          "Coal share of primary energy",
+          "55.76 (1990)",
+          "56.58 (2024)",
+          "+0.82 pp",
+          "–"
+        ],
+        [
+          "Low-carbon share of electricity",
+          "25.32 (1990)",
+          "26.65 (2025)",
+          "+1.33 pp",
+          "–"
+        ]
+      ],
+      "align": "lrrrr"
+    },
+    "tab_kaya": {
+      "caption": "LMDI decomposition of the change in CO2 emissions (Mt CO2)",
+      "wide": true,
+      "header": [
+        "Country",
+        "Period",
+        "Population",
+        "Affluence",
+        "Energy int.",
+        "Carbon int.",
+        "Net change"
+      ],
+      "rows": [
+        [
+          "China",
+          "1990–2022",
+          "1,258",
+          "11,088",
+          "-2,088",
+          "-1,051",
+          "9,207"
+        ],
+        [
+          "India",
+          "1990–2022",
+          "710",
+          "1,832",
+          "-446",
+          "142",
+          "2,237"
+        ],
+        [
+          "Indonesia",
+          "1990–2022",
+          "159",
+          "443",
+          "-23",
+          "16",
+          "594"
+        ],
+        [
+          "Brazil",
+          "1990–2022",
+          "114",
+          "215",
+          "-40",
+          "-27",
+          "262"
+        ],
+        [
+          "United States",
+          "1990–2022",
+          "1,522",
+          "2,278",
+          "-2,988",
+          "-876",
+          "-64"
+        ],
+        [
+          "United Kingdom",
+          "1990–2022",
+          "76",
+          "167",
+          "-341",
+          "-194",
+          "-292"
+        ],
+        [
+          "Germany",
+          "1990–2022",
+          "45",
+          "516",
+          "-726",
+          "-221",
+          "-385"
+        ]
+      ],
+      "align": "lcrrrrr"
+    },
+    "tab_regression": {
+      "caption": "Two-way fixed-effects estimates; dependent variable: log co2",
+      "wide": false,
+      "header": [
+        "Variable",
+        "Coef.",
+        "(SE)",
+        "95% CI"
+      ],
+      "rows": [
+        [
+          "log GDP (PPP, constant int-$)",
+          "0.347***",
+          "(0.073)",
+          "[0.204, 0.491]"
+        ],
+        [
+          "log Population",
+          "-0.103",
+          "(0.189)",
+          "[-0.473, 0.267]"
+        ],
+        [
+          "log Primary energy consumption",
+          "0.756***",
+          "(0.052)",
+          "[0.655, 0.857]"
+        ],
+        [
+          "Renewables share of primary energy (pp)",
+          "-0.015***",
+          "(0.003)",
+          "[-0.021, -0.010]"
+        ],
+        [
+          "Coal share of primary energy (pp)",
+          "0.006***",
+          "(0.001)",
+          "[0.004, 0.007]"
+        ],
+        [
+          "Observations / countries",
+          "231 / 7",
+          "",
+          ""
+        ],
+        [
+          "Within R²",
+          "0.992",
+          "",
+          ""
+        ]
+      ],
+      "align": "lrrr",
+      "note": "Country-clustered SE. * p<0.10, ** p<0.05, *** p<0.01."
+    },
+    "tab_forecast": {
+      "caption": "Forecast accuracy, projections and target gap",
+      "wide": false,
+      "header": [
+        "Quantity",
+        "Value"
+      ],
+      "rows": [
+        [
+          "Back-test MAPE: ets damped",
+          "10.24%"
+        ],
+        [
+          "Back-test MAPE: log linear trend",
+          "8.67%"
+        ],
+        [
+          "Back-test MAPE: naive drift",
+          "6.31%"
+        ],
+        [
+          "ETS forecast 2035 (95% PI)",
+          "4,304 [3,524, 5,257]"
+        ],
+        [
+          "Intensity reduction achieved 2005–2022",
+          "14.5%"
+        ],
+        [
+          "Target: reduction by 2030",
+          "45%"
+        ],
+        [
+          "Projected reduction by 2030",
+          "15.9%"
+        ],
+        [
+          "Required annual change to 2030",
+          "-5.37%/yr"
+        ],
+        [
+          "Intensity reduction achieved 2005–2022",
+          "14.5%"
+        ],
+        [
+          "Target: reduction by 2035",
+          "47%"
+        ],
+        [
+          "Projected reduction by 2035",
+          "16.1%"
+        ],
+        [
+          "Required annual change to 2035",
+          "-3.61%/yr"
+        ],
+        [
+          "Historical annual change",
+          "-0.92%/yr"
+        ]
+      ],
+      "align": "lr"
+    }
+  },
+  "figures": [
+    {
+      "id": "fig_target_trends",
+      "png": "/home/claude/research-engine/research/climate-energy/india-growth-emissions-decoupling/2026-12-02_3a4074/figures/fig_target_trends.png",
+      "pdf": "/home/claude/research-engine/research/climate-energy/india-growth-emissions-decoupling/2026-12-02_3a4074/figures/fig_target_trends.pdf",
+      "caption": "CO2 emissions by country, 1990--2025. The focus country is highlighted; logarithmic scale.",
+      "wide": false
+    },
+    {
+      "id": "fig_indexed_growth",
+      "png": "/home/claude/research-engine/research/climate-energy/india-growth-emissions-decoupling/2026-12-02_3a4074/figures/fig_indexed_growth.png",
+      "pdf": "/home/claude/research-engine/research/climate-energy/india-growth-emissions-decoupling/2026-12-02_3a4074/figures/fig_indexed_growth.pdf",
+      "caption": "India: CO2 emissions, GDP, population and primary energy indexed to 1990 = 100 (years with complete data). A widening gap between GDP and the target indicates relative decoupling.",
+      "wide": false
+    },
+    {
+      "id": "fig_decoupling",
+      "png": "/home/claude/research-engine/research/climate-energy/india-growth-emissions-decoupling/2026-12-02_3a4074/figures/fig_decoupling.png",
+      "pdf": "/home/claude/research-engine/research/climate-energy/india-growth-emissions-decoupling/2026-12-02_3a4074/figures/fig_decoupling.pdf",
+      "caption": "Tapio decoupling map: GDP growth versus emissions growth over five-year periods. Points below the e = 0.8 line show relative (weak) decoupling; points below zero show absolute (strong) decoupling.",
+      "wide": false
+    },
+    {
+      "id": "fig_kaya_lmdi",
+      "png": "/home/claude/research-engine/research/climate-energy/india-growth-emissions-decoupling/2026-12-02_3a4074/figures/fig_kaya_lmdi.png",
+      "pdf": "/home/claude/research-engine/research/climate-energy/india-growth-emissions-decoupling/2026-12-02_3a4074/figures/fig_kaya_lmdi.pdf",
+      "caption": "Additive LMDI decomposition of the change in CO2 emissions between 1990 and 2022 into population, affluence, energy-intensity and carbon-intensity effects. Diamonds mark the net change.",
+      "wide": true
+    },
+    {
+      "id": "fig_correlation",
+      "png": "/home/claude/research-engine/research/climate-energy/india-growth-emissions-decoupling/2026-12-02_3a4074/figures/fig_correlation.png",
+      "pdf": "/home/claude/research-engine/research/climate-energy/india-growth-emissions-decoupling/2026-12-02_3a4074/figures/fig_correlation.pdf",
+      "caption": "Pearson correlations of annual growth rates (log-differences; first differences for percentage shares), pooled across countries.",
+      "wide": false
+    },
+    {
+      "id": "fig_forecast",
+      "png": "/home/claude/research-engine/research/climate-energy/india-growth-emissions-decoupling/2026-12-02_3a4074/figures/fig_forecast.png",
+      "pdf": "/home/claude/research-engine/research/climate-energy/india-growth-emissions-decoupling/2026-12-02_3a4074/figures/fig_forecast.pdf",
+      "caption": "India: observed CO2 emissions and damped-trend ETS forecast to 2035 with 95% prediction interval.",
+      "wide": false
+    },
+    {
+      "id": "fig_goal_gap",
+      "png": "/home/claude/research-engine/research/climate-energy/india-growth-emissions-decoupling/2026-12-02_3a4074/figures/fig_goal_gap.png",
+      "pdf": "/home/claude/research-engine/research/climate-energy/india-growth-emissions-decoupling/2026-12-02_3a4074/figures/fig_goal_gap.pdf",
+      "caption": "India: fossil CO2 intensity of PPP GDP, trend projection (95% interval) and straight-line paths to the national intensity targets (base year 2005).",
+      "wide": false
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "blocks": [
+        {
+          "type": "para",
+          "text": "Limiting warming in line with the Paris Agreement requires global CO2 emissions to fall steeply within this decade, yet fossil emissions are still rising [@ipcc2022wg3; @friedlingstein2023gcb]. Much of the remaining growth comes from large emerging economies whose development needs are legitimate and urgent. India is the most consequential of these cases. It is the most populous country, one of the fastest-growing major economies and the third-largest national emitter, while its emissions per person remain a fraction of those in industrialised countries [@owid2024co2]. Whether India can keep raising living standards while bending its emissions curve is therefore central to global mitigation outcomes."
+        },
+        {
+          "type": "para",
+          "text": "The concept that frames this question is decoupling: economic output growing faster than emissions (relative decoupling) or while emissions fall (absolute decoupling). Systematic reviews find that relative decoupling is common but absolute decoupling is rare and, where it occurs, too slow to meet climate goals [@haberl2020decoupling]. Recent cross-country evidence shows that absolute decoupling has been achieved mainly by high-income economies and can be temporary [@hubacek2021decoupling]. Tracking progress therefore requires indicators that separate the roles of population, income, energy efficiency and the carbon content of energy [@peters2017indicators; @raupach2007drivers]."
+        },
+        {
+          "type": "para",
+          "text": "India's own commitments are expressed mainly in intensity terms. Its updated first nationally determined contribution (NDC) pledges to reduce the emissions intensity of GDP by 45% from the 2005 level by 2030 [@indiandc2022], and the NDC for 2031-2035 raises this to 47% by 2035 [@indiandc2026]. The government reports that intensity fell by 36% between 2005 and 2020 [@indiabur4]. Intensity targets, however, can be met while absolute emissions keep rising, and reported progress depends on how both emissions and GDP are measured. A transparent, reproducible assessment that tests these points against comparator economies is still missing."
+        },
+        {
+          "type": "para",
+          "text": "This study addresses that gap with one question: how far has India decoupled growth from fossil CO2 since 1990, what drives the change, and is the trajectory consistent with its targets? It tests three hypotheses. H1: India shows relative but not absolute decoupling. H2: falling energy intensity is the main offsetting driver, while the carbon intensity of energy has barely improved. H3: on current trends the intensity target is met, but absolute emissions keep rising."
+        },
+        {
+          "type": "para",
+          "text": "The paper makes four contributions. First, it combines Tapio elasticities, a residual-free Kaya-LMDI decomposition, fixed-effects panel estimates and back-tested forecasts in a single framework. Second, it benchmarks India against six economies at different stages of the energy transition. Third, it quantifies the gap between trend and target and shows how sensitive that gap is to the choice of metric. Fourth, the entire analysis, from data retrieval to typesetting, is released as open code so that every number can be reproduced and updated as new data arrive."
+        }
+      ]
+    },
+    {
+      "title": "Related Work",
+      "blocks": [
+        {
+          "type": "para",
+          "text": "Decomposition of emissions into demographic, economic and technological factors builds on the Kaya identity, which writes emissions as the product of population, income per person, energy use per unit of output and emissions per unit of energy [@kaya1997]. Index-decomposition analysis turns this identity into an attribution of observed changes. Among the available methods, the logarithmic mean Divisia index (LMDI) is widely recommended because it is perfect in decomposition, leaves no unexplained residual and handles both additive and multiplicative forms [@ang2005lmdi]. At the global scale, Raupach et al. used this framework to show that the acceleration of emissions after 2000 came from growth in income per person together with a stalling of the long-run declines in energy and carbon intensity, with developing economies accounting for a rising share [@raupach2007drivers]."
+        },
+        {
+          "type": "para",
+          "text": "A second strand measures decoupling directly. Tapio proposed an elasticity of an environmental pressure with respect to GDP and a taxonomy of eight degrees of decoupling, from strong decoupling to strong negative decoupling, which has become a standard classification tool [@tapio2005]. Synthesising a large body of empirical studies, Haberl et al. concluded that relative decoupling of GDP from resource use and greenhouse-gas emissions is common, absolute decoupling is uncommon, and the observed rates are far below what climate targets require [@haberl2020decoupling]. Hubacek et al. extended the evidence to consumption-based accounts and found that the countries achieving absolute decoupling are predominantly high-income, that production-based gains can partly reflect outsourcing, and that decoupling episodes may reverse [@hubacek2021decoupling]."
+        },
+        {
+          "type": "para",
+          "text": "A third strand links observed drivers to policy. Le Quéré et al. examined developed economies with falling emissions and attributed the declines mainly to a lower fossil share of energy and to reduced energy use, both associated with climate and energy policies [@lequere2019drivers]. Peters et al. proposed a compact set of Kaya-type indicators to track progress under the Paris Agreement and stressed that carbon intensity of energy, not only energy intensity, must fall rapidly [@peters2017indicators]. The IPCC Sixth Assessment Report summarises these findings and places them in mitigation pathways [@ipcc2022wg3]. The underlying statistics come from the Global Carbon Project, the Energy Institute and the Maddison Project, harmonised by Our World in Data [@friedlingstein2023gcb; @ei2025review; @maddison2023; @owid2024co2]."
+        },
+        {
+          "type": "para",
+          "text": "The present study differs from this literature in three respects. It focuses on India with a consistent set of comparators rather than on global aggregates or developed economies; it combines decomposition, panel econometrics and forecasting with explicit back-testing [@hyndman2021fpp3]; and it confronts the results with India's official intensity targets and reported progress [@indiandc2022; @indiandc2026; @indiabur4], showing how conclusions depend on the measurement choices that these sources make."
+        }
+      ]
+    },
+    {
+      "title": "Data and Methods",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Data"
+        },
+        {
+          "type": "para",
+          "text": "The study assembles an annual country panel for India and 6 comparator economies (China, United States, United Kingdom, Germany, Brazil, Indonesia) covering 1990--2025. The outcome variable is co2 emissions (Mt CO2). Explanatory and context indicators were retrieved programmatically from Our World in Data [@owid2024co2]; GDP is expressed in constant international dollars at purchasing-power parity [@maddison2023], and emissions and energy series follow the Global Carbon Project and the Energy Institute [@friedlingstein2023gcb; @ei2025review]. {tab:tab_data} lists every series, its unit, coverage and source. Raw downloads, the processed panel and the provenance log are archived with the paper to make the analysis fully reproducible."
+        },
+        {
+          "type": "table",
+          "id": "tab_data"
+        },
+        {
+          "type": "subheading",
+          "text": "Methods"
+        },
+        {
+          "type": "para",
+          "math": true,
+          "text": "Long-run trends are estimated by ordinary least squares of each country's outcome on calendar year, with heteroskedasticity- and autocorrelation-consistent (HAC) standard errors. Because levels of trending series are spuriously correlated, associations between variables are measured on annual growth rates, $\\Delta \\ln x_{t}$, or on first differences for percentage shares."
+        },
+        {
+          "type": "para",
+          "math": true,
+          "text": "Decoupling is classified with the Tapio elasticity [@tapio2005], computed over five-year periods and over the full window:"
+        },
+        {
+          "type": "equation",
+          "latex": "e = \\frac{\\%\\Delta C}{\\%\\Delta G}",
+          "plain": "e = %ΔC / %ΔG",
+          "label": "eq:tapio"
+        },
+        {
+          "type": "para",
+          "math": true,
+          "text": "where $C$ is the outcome and $G$ is GDP. With positive growth, $e<0$ (falling emissions) is strong (absolute) decoupling, $0 \\le e < 0.8$ weak (relative) decoupling, $0.8 \\le e < 1.2$ expansive coupling and $e \\ge 1.2$ expansive negative decoupling."
+        },
+        {
+          "type": "para",
+          "math": true,
+          "text": "Drivers are separated with the Kaya identity [@kaya1997], which writes emissions as the product of population $P$, affluence $G/P$, energy intensity $E/G$ and carbon intensity of energy $C/E$:"
+        },
+        {
+          "type": "equation",
+          "latex": "C = P \\cdot \\frac{G}{P} \\cdot \\frac{E}{G} \\cdot \\frac{C}{E}",
+          "plain": "C = P · (G/P) · (E/G) · (C/E)",
+          "label": "eq:kaya"
+        },
+        {
+          "type": "para",
+          "math": true,
+          "text": "The change $\\Delta C = C^{T}-C^{0}$ is decomposed additively with the logarithmic mean Divisia index (LMDI-I) [@ang2005lmdi], which leaves no residual:"
+        },
+        {
+          "type": "equation",
+          "latex": "\\Delta C_{x} = \\frac{C^{T}-C^{0}}{\\ln C^{T}-\\ln C^{0}}\\,\\ln\\frac{x^{T}}{x^{0}}",
+          "plain": "ΔCₓ = [(Cᵀ − C⁰) / (ln Cᵀ − ln C⁰)] · ln(xᵀ / x⁰)",
+          "label": "eq:lmdi"
+        },
+        {
+          "type": "para",
+          "math": true,
+          "text": "for each factor $x \\in \\{P, G/P, E/G, C/E\\}$, so that the four effects sum exactly to $\\Delta C$."
+        },
+        {
+          "type": "para",
+          "math": true,
+          "text": "Associations between the outcome and its proximate drivers are estimated with a two-way fixed-effects model on 231 country-year observations (1990--2022):"
+        },
+        {
+          "type": "equation",
+          "latex": "\\ln C_{it} = \\boldsymbol{\\beta}^{\\top}\\mathbf{x}_{it} + \\alpha_{i} + \\tau_{t} + \\varepsilon_{it}",
+          "plain": "ln Cᵢₜ = βᵀxᵢₜ + αᵢ + τₜ + εᵢₜ",
+          "label": "eq:fe"
+        },
+        {
+          "type": "para",
+          "math": true,
+          "text": "where $\\alpha_{i}$ and $\\tau_{t}$ are country and year effects, continuous drivers enter in logarithms (coefficients are elasticities) and percentage shares enter in levels. Standard errors are clustered by country; with few clusters, inference is treated as indicative."
+        },
+        {
+          "type": "para",
+          "math": true,
+          "text": "Forecasts use an exponential-smoothing state-space model with additive errors and a damped additive trend, ETS(A,Ad,N), fitted to log values [@hyndman2021fpp3]; 95\\% prediction intervals come from the state-space likelihood. Accuracy is checked on a hold-out of the last five observations (2021--2025) against a log-linear trend and a naive drift benchmark, using mean absolute percentage error (MAPE)."
+        },
+        {
+          "type": "para",
+          "math": true,
+          "text": "Finally, the emissions intensity of GDP, $I = C/G$, is compared with national targets. For a target reduction $r$ relative to base year $b$ to be reached in year $T$ from the latest year $L$, the required compound annual change is"
+        },
+        {
+          "type": "equation",
+          "latex": "g^{*} = \\left[\\frac{(1-r)\\,I_{b}}{I_{L}}\\right]^{1/(T-L)} - 1",
+          "plain": "g* = [(1 − r)·I(b) / I(L)]^(1/(T − L)) − 1",
+          "label": "eq:req"
+        },
+        {
+          "type": "para",
+          "math": true,
+          "text": "which is compared with the historical rate and with an ETS projection of $\\ln I$."
+        }
+      ]
+    },
+    {
+      "title": "Results",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Trends and Cross-Country Position"
+        },
+        {
+          "type": "para",
+          "text": "India's fossil CO2 emissions rose from 584 Mt in 1990 to 3,203 Mt in 2025, an increase of 448.5% and a compound annual growth rate of 4.98% ({tab:tab_descriptive}). Emissions from coal grew even faster, by 481.9%, to 2,133 Mt. The long-run linear trend is 77.0 Mt per year (95% CI 68.1-85.9; R² = 0.958), and the slope over the most recent ten years is steeper, at 97.7 Mt per year, so growth has accelerated rather than slowed. As {fig:fig_target_trends} shows, India passed Indonesia, Germany and Brazil early in the period and is now the third-largest emitter in the panel after China (12,417 Mt) and the United States (5,036 Mt)."
+        },
+        {
+          "type": "para",
+          "text": "The structural indicators moved little. The coal share of primary energy was 55.76% in 1990 and 56.58% in 2024, the renewables share rose by only 1.08 percentage points to 9.15%, and the low-carbon share of electricity edged up from 25.32% to 26.65%. By contrast, low-carbon sources supply 88.7% of electricity in Brazil, 64.4% in the United Kingdom and 59.1% in Germany."
+        },
+        {
+          "type": "para",
+          "text": "Per-capita emissions tripled from 0.675 to 2.19 t CO2 per person, but they remain the lowest in the panel, below Brazil (2.33 t), Indonesia (2.88 t), China (8.77 t) and the United States (14.5 t). Population grew by 69.2% and primary energy use by 392.7%. The rapid rise in total emissions therefore reflects development from a low base, delivered with an energy mix that has hardly changed."
+        },
+        {
+          "type": "figure",
+          "id": "fig_target_trends"
+        },
+        {
+          "type": "table",
+          "id": "tab_descriptive"
+        },
+        {
+          "type": "subheading",
+          "text": "Degree of Decoupling"
+        },
+        {
+          "type": "para",
+          "text": "Indexed to 1990, India's GDP grew faster than its emissions, energy use and population ({fig:fig_indexed_growth}). Between 1990 and 2022 GDP increased by 498.3% and CO2 by 383.1%, giving a Tapio elasticity of 0.77. This falls in the weak-decoupling band (0 <= e < 0.8): emissions grew more slowly than output but still rose substantially. The gap between the GDP and emissions curves opens mainly after 2000, while primary energy tracks emissions closely throughout."
+        },
+        {
+          "type": "para",
+          "text": "The five-year elasticities in {fig:fig_decoupling} show that this decoupling was neither steady nor cumulative. India moved from expansive negative decoupling in 1990-1995 (e = 1.248) to expansive coupling in 1995-2000 (0.897), weak decoupling in 2000-2005 (0.683), and back to coupling in 2005-2010 (0.982) and 2010-2015 (0.866). The strongest episode was 2015-2020 (e = 0.403), but it was followed by a return to expansive coupling in 2020-2022 (0.972) as emissions rebounded with the post-pandemic recovery."
+        },
+        {
+          "type": "para",
+          "text": "The comparators span the full range of outcomes. Over the whole window Germany (e = -0.388), the United Kingdom (-0.657) and the United States (-0.011) achieved strong (absolute) decoupling, cutting emissions while GDP grew. China (0.531) and Brazil (0.71) show weak decoupling, and Indonesia (0.976) remains coupled. India's elasticity places it between China and Indonesia: progress is real, but the economy has not reached absolute decoupling in any sub-period."
+        },
+        {
+          "type": "figure",
+          "id": "fig_indexed_growth"
+        },
+        {
+          "type": "figure",
+          "id": "fig_decoupling"
+        },
+        {
+          "type": "subheading",
+          "text": "Drivers of Change: Kaya-LMDI Decomposition"
+        },
+        {
+          "type": "para",
+          "text": "The LMDI decomposition separates the 2,237 Mt increase in India's emissions between 1990 and 2022 into four effects ({fig:fig_kaya_lmdi}, {tab:tab_kaya}). Rising affluence (GDP per capita) contributed +1,832 Mt and population growth +710 Mt. Falling energy intensity of GDP was the only substantial offsetting force, at -446 Mt. The carbon intensity of energy worked in the wrong direction and added +142 Mt, because the fossil, and especially coal, share of energy supply did not fall."
+        },
+        {
+          "type": "para",
+          "text": "The sub-period results show how these effects changed over time. The carbon-intensity effect was positive in 2005-2010 (+66.7 Mt) and 2010-2015 (+97.1 Mt) and turned negative only in 2015-2020 (-61.9 Mt), before rising again in 2020-2022 (+50.3 Mt). The largest energy-intensity reduction also occurred in 2015-2020 (-192.5 Mt), which explains why that period shows the strongest decoupling."
+        },
+        {
+          "type": "para",
+          "text": "The comparison with other economies is instructive. In China, affluence added 11,088 Mt, but energy intensity (-2,088 Mt) and carbon intensity (-1,051 Mt) both offset part of it. In the United States, Germany and the United Kingdom, energy-intensity and carbon-intensity effects together outweighed income and population growth, producing net changes of -64 Mt, -385 Mt and -292 Mt. India is the only large economy in the panel where carbon intensity raised emissions over the full period."
+        },
+        {
+          "type": "figure",
+          "id": "fig_kaya_lmdi"
+        },
+        {
+          "type": "table",
+          "id": "tab_kaya"
+        },
+        {
+          "type": "subheading",
+          "text": "Correlates and Panel Estimates"
+        },
+        {
+          "type": "para",
+          "text": "Growth-rate correlations confirm the role of energy demand ({fig:fig_correlation}). Across the 245 country-year observations, annual emissions growth correlates most strongly with growth in primary energy (r = 0.86) and GDP (r = 0.66), positively with changes in the coal share (r = 0.51) and negatively with changes in the renewables share (r = -0.52). For India alone, the corresponding correlations are 0.821 for energy, 0.755 for GDP, 0.28 for the coal share and -0.29 for the renewables share, so year-to-year emissions in India follow energy demand and economic activity much more closely than changes in the energy mix."
+        },
+        {
+          "type": "para",
+          "text": "The two-way fixed-effects estimates in {tab:tab_regression} (231 observations, seven countries, 1990-2022) quantify these associations after removing country-specific levels and common year shocks. Holding the energy mix constant, a 1% increase in primary energy use is associated with a 0.756% rise in emissions (95% CI 0.655-0.857), and a 1% increase in GDP with a 0.347% rise (95% CI 0.204-0.491). Each additional percentage point of renewables in primary energy is associated with emissions about 1.5% lower (coefficient -0.015), and each point of coal share with emissions about 0.56% higher (coefficient 0.006). Population has no significant association once these variables are controlled for (coefficient -0.103, p = 0.585). The drivers explain 99.2% of the within variation (within R² = 0.992). With only seven clusters, the standard errors should be read as indicative, and the estimates describe associations rather than causal effects."
+        },
+        {
+          "type": "figure",
+          "id": "fig_correlation"
+        },
+        {
+          "type": "table",
+          "id": "tab_regression"
+        },
+        {
+          "type": "subheading",
+          "text": "Forecast and Target Gap"
+        },
+        {
+          "type": "para",
+          "text": "A damped-trend ETS model fitted to log emissions projects India's emissions to rise from 3,203 Mt in 2025 to about 4,304 Mt in 2035, with a 95% prediction interval of 3,524-5,257 Mt ({fig:fig_forecast}). The model damps the trend, so the projection already assumes some slowing of growth. Even the lower bound of the interval lies above current emissions. In the 2021-2025 hold-out test, the naive drift benchmark had the lowest error (MAPE 6.31%), followed by the log-linear trend (8.67%) and ETS (10.24%), which partly reflects the pandemic dip and rebound in the training data ({tab:tab_forecast}). Because ETS is the most conservative of the three about continued acceleration, its projection should be read as a lower-growth reference rather than a ceiling."
+        },
+        {
+          "type": "para",
+          "text": "The goal-gap analysis in {fig:fig_goal_gap} and {tab:tab_forecast} measures emissions intensity as fossil CO2 per PPP dollar of GDP. On this metric intensity fell from 0.315 kg per dollar in 2005 to 0.269 in 2022, a reduction of 14.5%, or -0.92% per year. Reaching the 45% target (0.173) by 2030 would require -5.37% per year, and reaching the 47% target (0.167) by 2035 would require -3.61% per year. The trend projection reaches 0.265 in 2030 and 0.264 in 2035, reductions of only 15.9% and 16.1%; the 2035 prediction interval (0.206-0.338) does not include the target. If GDP keeps growing at its recent 5.64% a year, meeting the 2030 target on this metric would hold emissions near 2,814 Mt, about their 2022 level (2,821 Mt), whereas the trend path implies about 4,302 Mt. India's official inventory, which covers all greenhouse gases and uses national-accounts GDP, reports a 36% reduction between 2005 and 2020, so the size of the gap depends heavily on the metric."
+        },
+        {
+          "type": "figure",
+          "id": "fig_forecast"
+        },
+        {
+          "type": "figure",
+          "id": "fig_goal_gap"
+        },
+        {
+          "type": "table",
+          "id": "tab_forecast"
+        }
+      ]
+    },
+    {
+      "title": "Discussion and Policy Solutions",
+      "blocks": [
+        {
+          "type": "para",
+          "text": "The evidence supports H1. India's growth has decoupled from emissions in relative terms, with an elasticity of 0.77 over 1990-2022, but in no sub-period did emissions fall while the economy grew. This matches the broader finding that relative decoupling is common among growing economies while absolute decoupling has so far been confined mostly to high-income countries [@haberl2020decoupling; @hubacek2021decoupling]. Germany, the United Kingdom and the United States reached strong decoupling only after decades of falling energy and carbon intensity, which is consistent with the drivers identified for developed economies with declining emissions [@lequere2019drivers]."
+        },
+        {
+          "type": "para",
+          "text": "H2 is also supported, with one sharpening. Falling energy intensity offset 446 Mt of India's increase, but the carbon intensity of energy did not merely stagnate: it added 142 Mt. Coal's share of primary energy (56.58%) is higher today than in 1990, and the renewables share has risen by about one percentage point. This repeats at national scale the pattern that Raupach et al. identified globally, where stalled improvement in carbon intensity accelerated emissions [@raupach2007drivers], and it is the indicator that Peters et al. single out as decisive for Paris-consistent pathways [@peters2017indicators]. The panel estimates point the same way: a higher renewables share is associated with lower emissions and a higher coal share with higher emissions, independent of income and energy use."
+        },
+        {
+          "type": "para",
+          "text": "H3 is only partly supported, and the reason matters for policy. Absolute emissions keep rising on every trajectory examined, as the hypothesis anticipated. Whether the intensity target is on track, however, depends on the metric. With fossil CO2 and PPP GDP, intensity fell 14.5% between 2005 and 2022 and the trend reaches only about 16% by 2030. India's official reporting, based on its complete greenhouse-gas inventory and national-accounts GDP, shows a 36% reduction by 2020 [@indiabur4; @indiandc2026]. The two figures can both be correct. They differ in gas and sector coverage, in the GDP series (constant national prices versus international PPP dollars) and in how land-use and non-CO2 emissions evolve. Intensity targets are therefore highly sensitive to accounting choices, and they say little about the level of emissions the atmosphere receives."
+        },
+        {
+          "type": "para",
+          "text": "The findings suggest five concrete actions. First, make power-sector decarbonisation the central lever. The carbon-intensity effect is the only driver that worked against India, coal still supplies over half of primary energy, and only 26.7% of electricity is low-carbon, compared with 64.4% in the United Kingdom and 88.7% in Brazil. Firm milestones for retiring or repurposing coal capacity, with storage and grid integration alongside new renewables, target this directly. Second, sustain the efficiency gains of 2015-2020, when the energy-intensity effect offset 192.5 Mt, the largest reduction in any period, through industrial efficiency standards, efficient appliances and electrified transport. Third, pair intensity targets with an absolute indicator, such as a peaking year or an emissions budget. On this study's metric, meeting the 45% target would hold emissions near their 2022 level, whereas the trend implies about 4,302 Mt by 2030."
+        },
+        {
+          "type": "para",
+          "text": "Fourth, publish intensity results under several metrics (CO2-only and all greenhouse gases; national-accounts and PPP GDP) with an explicit reconciliation, so that progress is comparable across countries and robust to revisions [@peters2017indicators; @ipcc2022wg3]. Fifth, embed open, reproducible monitoring of the kind presented here, so that each new data release updates the decomposition and the target gap automatically."
+        },
+        {
+          "type": "para",
+          "text": "These results also help put international comparisons in context. India's per-capita emissions (2.19 t) are the lowest in the panel, and its growth in absolute emissions reflects development needs that the climate regime recognises [@ipcc2022wg3]. The policy challenge is to make the energy supply cleaner faster than income grows, which the comparator economies show is achievable but has not yet happened in India."
+        }
+      ]
+    },
+    {
+      "title": "Limitations and Future Work",
+      "blocks": [
+        {
+          "type": "para",
+          "text": "Several limitations qualify these findings. The analysis covers fossil CO2 only and uses harmonised international series. Excluding methane, nitrous oxide and land-use fluxes, and using PPP GDP from the Maddison Project rather than national accounts, explains much of the difference from India's official intensity figures. GDP data end in 2022, so decomposition and intensity results stop three years before the emissions series. The comparator set is small and purposive. The fixed-effects estimates describe associations among proximate drivers that are themselves jointly determined; they do not identify causal effects, and inference with seven clusters is approximate. The forecasts extrapolate past dynamics and cannot anticipate structural breaks such as rapid coal retirement or a new recession. The ETS model was also not the most accurate model in the back-test, so its projections serve as a reference path rather than a prediction."
+        },
+        {
+          "type": "para",
+          "text": "Future work should extend the framework in four directions: (i) repeat the analysis with India's national greenhouse-gas inventory and constant-price national-accounts GDP to reconcile the two intensity metrics formally; (ii) use sectoral and state-level data to locate where carbon intensity is rising; (iii) add consumption-based emissions to account for trade; and (iv) replace trend extrapolation with scenario models of power-sector expansion. Because the pipeline is open and automated, each extension can be added as a new module and re-run on every data release."
+        }
+      ]
+    },
+    {
+      "title": "Conclusion",
+      "blocks": [
+        {
+          "type": "para",
+          "text": "This study asked whether India is decoupling economic growth from CO2 emissions. The answer is yes in relative terms but not in absolute terms. Between 1990 and 2022, GDP grew by 498.3% and fossil CO2 by 383.1%, an elasticity of 0.77. Emissions reached 3,203 Mt in 2025 and, on trend, will rise to about 4,304 Mt by 2035. Rising income and population drove the increase. Falling energy intensity offset part of it, but a carbon intensity of energy that has not improved, with coal at 56.6% of primary energy, added to it."
+        },
+        {
+          "type": "para",
+          "text": "The second conclusion concerns measurement. With fossil CO2 and PPP GDP, emissions intensity fell 14.5% from 2005 to 2022, and the trend falls well short of the 45% and 47% targets. India's official inventory reports 36% by 2020. Intensity targets can therefore look on track or off track depending on accounting choices, and in either case they allow absolute emissions to grow. The most effective response is to accelerate the decarbonisation of electricity, which is the only Kaya factor that has worked against India. This should be paired with an absolute peaking indicator and with transparent reporting under several metrics, so that India's development and its climate commitments advance together."
+        }
+      ]
+    }
+  ],
+  "abstract": "India is now the third-largest emitter of fossil CO2, yet its per-capita emissions remain low and its economy is among the fastest-growing in the world. This paper asks whether that growth is decoupling from emissions, which proximate drivers explain the change, and whether the present trajectory is consistent with India's emissions-intensity targets. An open, reproducible pipeline assembles an annual panel for India and six comparator economies (1990-2025) from Our World in Data and combines Tapio decoupling elasticities, an additive Kaya-LMDI decomposition, two-way fixed-effects regression and damped-trend exponential-smoothing forecasts. India's emissions rose 448.5% to 3,203 Mt in 2025. Over 1990-2022 the elasticity of emissions with respect to GDP was 0.77, which is weak (relative) but not absolute decoupling. Rising affluence added 1,832 Mt and population 710 Mt, while falling energy intensity offset 446 Mt; the carbon intensity of energy worsened, adding 142 Mt, because coal still supplies 56.6% of primary energy. In a measure based on fossil CO2 and PPP GDP, intensity fell only 14.5% between 2005 and 2022, against 36% in India's official greenhouse-gas inventory, and the trend projection falls well short of the 45% (2030) and 47% (2035) targets. Without faster cleaning of the energy supply, emissions are projected to reach about 4,304 Mt by 2035. Intensity targets should therefore be paired with power-sector decarbonisation milestones and transparent, multi-metric reporting.",
+  "data_availability": "All data are openly available from the sources listed in Table I. The raw downloads, processed panel, analysis code and every intermediate result are archived in the public repository https://github.com/ketu98/research-engine under the folder of this study.",
+  "ai_disclosure": "Data retrieval, statistical analysis, figures and the first draft of the text were produced with the open-source research-engine pipeline, which uses a large language model (Claude (Anthropic), used in manual mode for this demonstration) to draft prose strictly from computed results. All numbers were generated by code and checked automatically against the analysis output. The author reviewed and takes full responsibility for the content.",
+  "pending_manual": false
+}
