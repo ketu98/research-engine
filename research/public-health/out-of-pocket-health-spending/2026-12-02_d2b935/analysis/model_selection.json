@@ -76,9 +76,9 @@
         "model": "auto_arima",
         "family": "ARIMA",
         "folds": 6,
-        "mape": 18.762,
-        "rmse": 10.444,
-        "mase": 4.624,
+        "mape": 18.742,
+        "rmse": 10.435,
+        "mase": 4.619,
         "rank": 8
       },
       {

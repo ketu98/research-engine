@@ -47,9 +47,10 @@ def _refs_block(refs: list[dict], with_abstracts=True) -> str:
 
 
 SECTION_SPECS = {
-    "abstract": ("Write the ABSTRACT: one paragraph of 180-230 words, no citations, no figure references. "
-                 "Cover the problem, data and methods, three to five key quantitative findings, and the main "
-                 "policy implication.", ["*"]),
+    "abstract": ("Write the ABSTRACT: one paragraph of 180-240 words, no citations, no figure references. "
+                 "Cover the problem, data and methods, three to five key quantitative findings including the "
+                 "selected forecasting model's accuracy (%) and, if FACTS has a previous study, how it compares, and "
+                 "the main policy implication.", ["*"]),
     "introduction": ("Write the INTRODUCTION (4-5 paragraphs, 450-600 words). Motivate why the problem is urgent, "
                      "state the research gap, state the research question and hypotheses, and end with a "
                      "paragraph listing the paper's contributions in prose. Cite 6-10 references.",
@@ -60,7 +61,8 @@ SECTION_SPECS = {
                      ["question"]),
     "results": ("Write the narrative for this RESULTS subsection (2-3 paragraphs, 200-320 words). Report the "
                 "numbers precisely, refer to every listed figure and table token at least once, and interpret "
-                "statistical uncertainty honestly. Do not speculate about causes beyond the evidence.", []),
+                "statistical uncertainty honestly. If FACTS include accuracy, report the selected model's accuracy "
+                "percentage, the baseline's, and the previous study's accuracy (as reported and on the same test). Do not speculate about causes beyond the evidence.", []),
     "discussion": ("Write the DISCUSSION AND POLICY SOLUTIONS section (5-6 paragraphs, 550-700 words). Interpret "
                    "the findings against each hypothesis (supported / partly supported / not supported), "
                    "compare with the literature using citations, explain measurement differences with official "
@@ -82,7 +84,7 @@ def build_facts(plan, res, provenance) -> dict:
              "data_sources": sorted({p.get("source", "") for p in provenance if p.get("status") == "ok"}),
              "coverage": res.get("coverage"), "official_benchmarks": plan.get("official_benchmarks", [])}
     for k in ("descriptive", "trend", "correlation", "panel_regression", "forecast", "decoupling", "kaya_lmdi",
-              "goal_gap", "regression_models"):
+              "goal_gap", "regression_models", "accuracy"):
         if res.get(k):
             facts[k] = res[k]
     if facts.get("forecast"):
@@ -118,9 +120,9 @@ def results_plan(res) -> list[dict]:
                      "figs": ["fig_correlation"], "tabs": ["tab_regression"] if res.get("panel_regression") else [],
                      "facts": ["correlation", "panel_regression"]})
     if res.get("forecast") or res.get("regression_models"):
-        subs.append({"key": "res_models", "title": "Model Competition",
-                     "figs": ["fig_model_competition"], "tabs": ["tab_models"],
-                     "facts": ["forecast", "regression_models"]})
+        subs.append({"key": "res_models", "title": "Model Competition and Accuracy",
+                     "figs": ["fig_model_competition"], "tabs": ["tab_models", "tab_accuracy"],
+                     "facts": ["forecast", "regression_models", "accuracy"]})
     if res.get("forecast") or res.get("goal_gap"):
         subs.append({"key": "res_forecast", "title": "Forecast and Target Gap",
                      "figs": ["fig_forecast", "fig_goal_gap"], "tabs": ["tab_forecast"],
@@ -282,6 +284,29 @@ def build_tables(plan, res, provenance) -> dict:
                            "wide": False, "header": ["Task", "Model", "MAPE (%)", "MASE / RMSE", "Rank"],
                            "rows": rows, "align": "llrrc",
                            "note": "Forecast: rolling-origin CV, MASE. Explanatory: blocked time CV, RMSE of log outcome."}
+    acc = res.get("accuracy")
+    if acc:
+        rows = []
+        if acc.get("forecast"):
+            rows.append(["Forecasting (selected)", acc["forecast"]["model"], f"{acc['forecast']['accuracy_pct']:.2f}%"])
+        if acc.get("forecast_benchmark"):
+            rows.append(["Forecasting baseline", acc["forecast_benchmark"]["model"], f"{acc['forecast_benchmark']['accuracy_pct']:.2f}%"])
+        if acc.get("explanatory"):
+            rows.append(["Explanatory (selected)", acc["explanatory"]["model"], f"{acc['explanatory']['accuracy_pct']:.2f}%"])
+        if acc.get("explanatory_benchmark"):
+            rows.append(["Explanatory baseline", acc["explanatory_benchmark"]["model"], f"{acc['explanatory_benchmark']['accuracy_pct']:.2f}%"])
+        pv = acc.get("previous_study")
+        if pv:
+            if pv.get("reported_accuracy_pct") is not None:
+                rows.append([f"Previous study ({pv.get('date')}), as reported", pv["model"], f"{pv['reported_accuracy_pct']:.2f}%"])
+            if pv.get("same_test_accuracy_pct") is not None:
+                rows.append(["Previous study's model, same test", pv["model"], f"{pv['same_test_accuracy_pct']:.2f}%"])
+        else:
+            rows.append(["Previous study", "none (first study of this topic)", "–"])
+        T["tab_accuracy"] = {"caption": "Out-of-sample accuracy of the selected models, baselines and the previous study",
+                             "wide": False, "header": ["Comparison", "Model", "Accuracy"], "rows": rows, "align": "llr",
+                             "note": "Accuracy = 100% − MAPE on held-out years (cross-validation)."
+                                     + (f" Previous study: {pv.get('reported_method')}." if pv and pv.get("reported_method") else "")}
     if res.get("forecast") or res.get("goal_gap"):
         rows = []
         f = res.get("forecast")
@@ -417,13 +442,15 @@ def write_paper(plan, res, provenance, refs, figs, cfg, llm: LLM) -> dict:
     for b in mblocks:
         if b["type"] == "para":
             b["text"] = _clean(b["text"], valid_keys, tokens)
-    if not llm.is_template and llm.name != "manual":
+    if not llm.is_template and (llm.name != "manual" or _cached(llm, "methods_rewrite")):
         rewrite_methods(mblocks, llm)
     paper["sections"].append({"title": "Data and Methods", "blocks": mblocks})
     res_blocks = []
     for sub in results_plan(res):
         text = ask(f"results__{sub['key']}", SECTION_SPECS["results"][0] + f" Subsection: {sub['title']}.",
                    sub["facts"], sub["figs"], sub["tabs"])
+        if sub["key"] == "res_models" and res.get("accuracy") and "{tab:tab_accuracy}" not in text and text:
+            text += "\n\n" + accuracy_sentence(res["accuracy"])
         res_blocks.append({"type": "subheading", "text": sub["title"]})
         res_blocks += _paras(text)
         res_blocks += [{"type": "figure", "id": x} for x in sub["figs"] if x in fig_ids]
@@ -447,7 +474,7 @@ def write_paper(plan, res, provenance, refs, figs, cfg, llm: LLM) -> dict:
         "" if llm.is_template else llm.generate(prompt, SYSTEM, key=key)))
     if paper["summary"] is None:
         pending = True
-    if not llm.is_template and llm.name != "manual":
+    if not llm.is_template and (llm.name != "manual" or _cached(llm, "title")):
         paper["title"] = concise_title(plan, paper, llm)
     else:
         paper["title"] = shorten_title(plan["title"])
@@ -464,6 +491,35 @@ Working title: {title}
 Research question: {question}
 Headline finding: {one_line}
 Abstract: {abstract}"""
+
+
+def accuracy_sentence(acc: dict) -> str:
+    """Deterministic accuracy statement built only from computed numbers."""
+    parts = []
+    f = acc.get("forecast")
+    if f:
+        parts.append(f"Measured as 100% minus the cross-validated MAPE, the selected forecasting model "
+                     f"({f['model']}) is {f['accuracy_pct']:.2f}% accurate on held-out years")
+        b = acc.get("forecast_benchmark")
+        if b:
+            parts[-1] += f", against {b['accuracy_pct']:.2f}% for the {b['model'].lower()} baseline"
+    e = acc.get("explanatory")
+    if e:
+        parts.append(f"the selected explanatory model ({e['model']}) reaches {e['accuracy_pct']:.2f}%")
+    pv = acc.get("previous_study")
+    if pv and pv.get("reported_accuracy_pct") is not None:
+        t = (f"The previous study of this topic ({pv.get('date')}, {pv['model']}) reported {pv['reported_accuracy_pct']:.2f}%")
+        if pv.get("same_test_accuracy_pct") is not None:
+            t += f"; re-scored on the same test, its model reaches {pv['same_test_accuracy_pct']:.2f}%"
+        parts.append(t)
+    elif f:
+        parts.append("this is the first study of this topic, so the baselines serve as the comparison")
+    return "; ".join(parts) + " ({tab:tab_accuracy})."
+
+
+def _cached(llm, key: str) -> bool:
+    p = llm.run_dir / "llm" / "cache" / f"{key}.md" if llm.run_dir else None
+    return bool(p and p.exists() and p.read_text(encoding="utf-8").strip())
 
 
 def shorten_title(t: str, max_words: int = 12) -> str:

@@ -1,8 +1,8 @@
 # Similarity (plagiarism) report
 
-**Verdict: REVIEW** — similarity index **11.52%**, largest single source 11.0%, 11 close-paraphrase flag(s).
+**Verdict: REVIEW** — similarity index **11.34%**, largest single source 10.83%, 11 close-paraphrase flag(s).
 
-Words checked: 3228 · Sources compared: 27
+Words checked: 3279 · Sources compared: 27
 
 Thresholds: PASS if overall < 15%, no single source >= 5%, and at most 2 near-identical sentences (common editorial screening levels; each journal sets its own).
 
@@ -12,9 +12,9 @@ Thresholds: PASS if overall < 15%, no single source >= 5%, and at most 2 near-id
 
 | Source | Matched words | % of paper |
 |---|---|---|
-| own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-02_e793bd | 355 | 11.0 |
-| ref:behera2024public — Public Versus Private Health Financing Transition in Low- and Middle-Income Coun | 9 | 0.28 |
-| ref:prinja2019pocket — Out-of-pocket expenditure and catastrophic health expenditure for hospitalizatio | 8 | 0.25 |
+| own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-02_e793bd | 355 | 10.83 |
+| ref:behera2024public — Public Versus Private Health Financing Transition in Low- and Middle-Income Coun | 9 | 0.27 |
+| ref:prinja2019pocket — Out-of-pocket expenditure and catastrophic health expenditure for hospitalizatio | 8 | 0.24 |
 
 ## Close-paraphrase sentences (TF-IDF cosine ≥ 0.80)
 

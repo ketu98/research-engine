@@ -1,5 +1,5 @@
 {
-  "title": "Out-of-Pocket Health Spending in India and Peer Economies: Drivers, Trajectory and Policy Levers",
+  "title": "Out-of-Pocket Health Spending in India and Peer Economies",
   "keywords": [
     "out-of-pocket spending",
     "health financing",
@@ -220,7 +220,7 @@
         [
           "Forecast",
           "Auto-ARIMA",
-          "18.76",
+          "18.74",
           "4.62",
           "8"
         ],
@@ -284,6 +284,44 @@
       "align": "llrrc",
       "note": "Forecast: rolling-origin CV, MASE. Explanatory: blocked time CV, RMSE of log outcome."
     },
+    "tab_accuracy": {
+      "caption": "Out-of-sample accuracy of the selected models, baselines and the previous study",
+      "wide": false,
+      "header": [
+        "Comparison",
+        "Model",
+        "Accuracy"
+      ],
+      "rows": [
+        [
+          "Forecasting (selected)",
+          "Ridge autoregression",
+          "87.44%"
+        ],
+        [
+          "Forecasting baseline",
+          "Naive drift",
+          "86.05%"
+        ],
+        [
+          "Explanatory (selected)",
+          "First-difference OLS",
+          "91.59%"
+        ],
+        [
+          "Explanatory baseline",
+          "Pooled OLS",
+          "57.35%"
+        ],
+        [
+          "Previous study",
+          "none (first study of this topic)",
+          "–"
+        ]
+      ],
+      "align": "llr",
+      "note": "Accuracy = 100% − MAPE on held-out years (cross-validation)."
+    },
     "tab_forecast": {
       "caption": "Forecast accuracy, projections and target gap",
       "wide": false,
@@ -311,29 +349,29 @@
   "figures": [
     {
       "id": "fig_target_trends",
-      "png": "research/public-health/out-of-pocket-health-spending/2026-12-02_d2b935/figures/fig_target_trends.png",
-      "pdf": "research/public-health/out-of-pocket-health-spending/2026-12-02_d2b935/figures/fig_target_trends.pdf",
+      "png": "/home/claude/research-engine/research/public-health/out-of-pocket-health-spending/2026-12-02_d2b935/figures/fig_target_trends.png",
+      "pdf": "/home/claude/research-engine/research/public-health/out-of-pocket-health-spending/2026-12-02_d2b935/figures/fig_target_trends.pdf",
       "caption": "Out-of-pocket expenditure by country, 2000--2023. The focus country is highlighted.",
       "wide": false
     },
     {
       "id": "fig_correlation",
-      "png": "research/public-health/out-of-pocket-health-spending/2026-12-02_d2b935/figures/fig_correlation.png",
-      "pdf": "research/public-health/out-of-pocket-health-spending/2026-12-02_d2b935/figures/fig_correlation.pdf",
+      "png": "/home/claude/research-engine/research/public-health/out-of-pocket-health-spending/2026-12-02_d2b935/figures/fig_correlation.png",
+      "pdf": "/home/claude/research-engine/research/public-health/out-of-pocket-health-spending/2026-12-02_d2b935/figures/fig_correlation.pdf",
       "caption": "Pearson correlations of annual growth rates (log-differences; first differences for percentage shares), pooled across countries.",
       "wide": false
     },
     {
       "id": "fig_model_competition",
-      "png": "research/public-health/out-of-pocket-health-spending/2026-12-02_d2b935/figures/fig_model_competition.png",
-      "pdf": "research/public-health/out-of-pocket-health-spending/2026-12-02_d2b935/figures/fig_model_competition.pdf",
+      "png": "/home/claude/research-engine/research/public-health/out-of-pocket-health-spending/2026-12-02_d2b935/figures/fig_model_competition.png",
+      "pdf": "/home/claude/research-engine/research/public-health/out-of-pocket-health-spending/2026-12-02_d2b935/figures/fig_model_competition.pdf",
       "caption": "Model competition. Left: out-of-sample error of each forecasting method under rolling-origin cross-validation. Right: error of each explanatory model under blocked time-series cross-validation. The selected (best) model is highlighted; lower is better.",
       "wide": true
     },
     {
       "id": "fig_forecast",
-      "png": "research/public-health/out-of-pocket-health-spending/2026-12-02_d2b935/figures/fig_forecast.png",
-      "pdf": "research/public-health/out-of-pocket-health-spending/2026-12-02_d2b935/figures/fig_forecast.pdf",
+      "png": "/home/claude/research-engine/research/public-health/out-of-pocket-health-spending/2026-12-02_d2b935/figures/fig_forecast.png",
+      "pdf": "/home/claude/research-engine/research/public-health/out-of-pocket-health-spending/2026-12-02_d2b935/figures/fig_forecast.pdf",
       "caption": "India: observed Out-of-pocket expenditure and forecast to 2033 from the best model in the forecasting competition (Ridge autoregression), with 95% prediction interval.",
       "wide": false
     }
@@ -470,11 +508,15 @@
         },
         {
           "type": "subheading",
-          "text": "Model Competition"
+          "text": "Model Competition and Accuracy"
         },
         {
           "type": "para",
           "text": "The model competition for out-of-pocket health spending in India and peer economies revealed a clear winner in the machine learning category. Using a ridge autoregression model, the team achieved the lowest mean absolute percentage error (MAPE) of 12.563% across six rolling-origin folds, making it the top performer in the model leaderboard presented in {tab:tab_models}. The ensemble model, combining ridge autoregression, naive drift, and theta methods, was the second-best performer with a MAPE of 13.862%. Among the traditional models, the naive drift method performed the best with a MAPE of 13.948%. The regression models, evaluated using a blocked time-series cross-validation scheme, also identified the first-difference ordinary least squares (OLS) model as the best performer with a MAPE of 8.41% over three folds, as illustrated in {fig:fig_model_competition}. These results highlight the effectiveness of machine learning techniques in forecasting out-of-pocket health spending, providing a robust foundation for policy planning and resource allocation."
+        },
+        {
+          "type": "para",
+          "text": "Measured as 100% minus the cross-validated MAPE, the selected forecasting model (Ridge autoregression) is 87.44% accurate on held-out years, against 86.05% for the naive drift baseline; the selected explanatory model (First-difference OLS) reaches 91.59%; this is the first study of this topic, so the baselines serve as the comparison ({tab:tab_accuracy})."
         },
         {
           "type": "figure",
@@ -483,6 +525,10 @@
         {
           "type": "table",
           "id": "tab_models"
+        },
+        {
+          "type": "table",
+          "id": "tab_accuracy"
         },
         {
           "type": "subheading",
@@ -572,7 +618,7 @@
   ],
   "abstract": "This study examines out-of-pocket (OOP) health spending in India and peer economies, focusing on the period from 2000 to 2023. Using data from the World Bank World Development Indicators, the research finds that India's OOP share of current health expenditure has significantly reduced from 71.702% in 2000 to 43.885% in 2023, a decrease of 27.82 percentage points. Current health expenditure as a share of GDP is positively associated with OOP expenditure, while GDP per capita and urban population are negatively associated. Specifically, a 1% increase in GDP per capita is linked to a 0.7642% decrease in OOP share, and a 1% increase in urban population is associated with a 0.0576% increase in OOP share. The study employs machine learning and econometric models to forecast future trends, predicting a gradual decline in OOP share. These findings suggest that increasing public health financing and improving urban health infrastructure could further reduce financial barriers to healthcare access in India.",
   "data_availability": "All data are openly available from the sources listed in Table I. The raw downloads, processed panel, analysis code and every intermediate result are archived in the public repository https://github.com/ketu98/research-engine under the folder of this study.",
-  "ai_disclosure": "Data retrieval, statistical analysis, figures and the first draft of the text were produced with the open-source research-engine pipeline, which uses a large language model (ollama qwen2.5:7b) to draft prose strictly from computed results. All numbers were generated by code and checked automatically against the analysis output. The author reviewed and takes full responsibility for the content.",
+  "ai_disclosure": "Data retrieval, statistical analysis, figures and the first draft of the text were produced with the open-source research-engine pipeline, which uses a large language model (ollama (qwen2.5:7b)) to draft prose strictly from computed results. All numbers were generated by code and checked automatically against the analysis output. The author reviewed and takes full responsibility for the content.",
   "summary": {
     "problem_statement": "In India, a large share of health care is financed out of pocket, despite global trends showing a decline. This study examines the drivers of out-of-pocket health spending and its trajectory in India and peer economies, to inform policy interventions.",
     "what_we_did": "We analyzed data on out-of-pocket health spending, current health expenditure as a share of GDP, GDP per capita, urban population, and life expectancy from 2000 to 2023 across India and six peer economies using statistical methods and machine learning models.",
@@ -592,7 +638,7 @@
     ],
     "one_line": "India's out-of-pocket health spending has significantly declined, but policy measures are needed to further reduce financial burden on households.",
     "models": {
-      "writer_llm": "ollama",
+      "writer_llm": "manual",
       "forecasting_selected": "Ridge autoregression",
       "forecasting_candidates": [
         "Ridge autoregression",

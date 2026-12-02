@@ -2,14 +2,14 @@
   "style": "ieee",
   "items": [
     {
-      "check": "Title length (≤ 20 words)",
+      "check": "Title is concise (≤ 14 words, no question mark)",
       "status": "PASS",
-      "detail": "16 words"
+      "detail": "11 words"
     },
     {
       "check": "Abstract length (150-250 words)",
       "status": "PASS",
-      "detail": "230 words"
+      "detail": "233 words"
     },
     {
       "check": "Abstract has no citations / figure references",
@@ -117,6 +117,11 @@
       "detail": "checked"
     },
     {
+      "check": "Table tab_accuracy cited in text",
+      "status": "PASS",
+      "detail": "checked"
+    },
+    {
       "check": "Table tab_forecast cited in text",
       "status": "PASS",
       "detail": "checked"
@@ -182,9 +187,9 @@
       "detail": "all numbers verified"
     }
   ],
-  "score": "34/36",
+  "score": "35/37",
   "pages": 9,
-  "words": 4133,
+  "words": 4226,
   "links": [
     {
       "key": "friedlingstein2023gcb",

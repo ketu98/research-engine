@@ -1,23 +1,23 @@
 {
-  "similarity_index_pct": 11.52,
-  "largest_single_source_pct": 11.0,
-  "words_checked": 3228,
+  "similarity_index_pct": 11.34,
+  "largest_single_source_pct": 10.83,
+  "words_checked": 3279,
   "sources_checked": 27,
   "per_source": [
     {
       "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-02_e793bd",
       "matched_words": 355,
-      "pct": 11.0
+      "pct": 10.83
     },
     {
       "source": "ref:behera2024public — Public Versus Private Health Financing Transition in Low- and Middle-Income Coun",
       "matched_words": 9,
-      "pct": 0.28
+      "pct": 0.27
     },
     {
       "source": "ref:prinja2019pocket — Out-of-pocket expenditure and catastrophic health expenditure for hospitalizatio",
       "matched_words": 8,
-      "pct": 0.25
+      "pct": 0.24
     }
   ],
   "paraphrase_flags": [

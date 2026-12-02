@@ -339,6 +339,47 @@ def _goal_gap_one(panel, plan, g, tables, gdp_id):
             "target_last_year": r(d[t].iloc[-1], 1)}
 
 
+def accuracy_summary(res) -> dict | None:
+    """Accuracy = 100% - MAPE in out-of-sample cross-validation, for the selected models and their baselines."""
+    from .model_selection import pretty
+    out = {"definition": "Accuracy = 100% minus the mean absolute percentage error (MAPE) on held-out years "
+                         "in cross-validation"}
+    f = res.get("forecast")
+    if f:
+        lb = {r["model"]: r for r in f["leaderboard"]}
+        out["forecast"] = {"model": pretty(f["model"]), "model_id": f["model"], "mape_pct": f["best_cv_mape_pct"],
+                           "accuracy_pct": r(100 - f["best_cv_mape_pct"], 2)}
+        if "naive_drift" in lb:
+            out["forecast_benchmark"] = {"model": "Naive drift", "accuracy_pct": r(100 - lb["naive_drift"]["mape"], 2)}
+            out["forecast_gain_over_benchmark_pp"] = r(lb["naive_drift"]["mape"] - f["best_cv_mape_pct"], 2)
+    g = res.get("regression_models")
+    if g:
+        lb = {x["model"]: x for x in g["leaderboard"]}
+        b = lb[g["best"]]
+        out["explanatory"] = {"model": pretty(g["best"]), "model_id": g["best"], "mape_pct": b["mape"],
+                              "accuracy_pct": r(100 - b["mape"], 2)}
+        if "pooled_ols" in lb:
+            out["explanatory_benchmark"] = {"model": "Pooled OLS", "accuracy_pct": r(100 - lb["pooled_ols"]["mape"], 2)}
+    return out if len(out) > 1 else None
+
+
+def attach_previous(res: dict, prev: dict | None) -> None:
+    """Compare with the previous study of the same topic: as reported, and re-scored under today's identical CV."""
+    if not prev or not res.get("accuracy") or not res.get("forecast"):
+        return
+    from .model_selection import pretty
+    lb = {x["model"]: x for x in res["forecast"]["leaderboard"]}
+    rec = {"date": prev.get("date"), "model": pretty(prev.get("model", "")), "model_id": prev.get("model"),
+           "reported_accuracy_pct": prev.get("accuracy_reported_pct"), "reported_method": prev.get("reported_method"),
+           "note": prev.get("note")}
+    if prev.get("model") in lb:
+        rec["same_test_accuracy_pct"] = r(100 - lb[prev["model"]]["mape"], 2)
+        rec["improvement_same_test_pp"] = r(res["accuracy"]["forecast"]["accuracy_pct"] - rec["same_test_accuracy_pct"], 2)
+    if rec.get("reported_accuracy_pct") is not None:
+        rec["improvement_vs_reported_pp"] = r(res["accuracy"]["forecast"]["accuracy_pct"] - rec["reported_accuracy_pct"], 2)
+    res["accuracy"]["previous_study"] = rec
+
+
 def target_id(plan) -> str:
     return next(i["id"] for i in plan["indicators"] if i.get("role") == "target")
 
@@ -375,6 +416,7 @@ def run_all(long: pd.DataFrame, plan: dict, run: Path, horizon: int = 10) -> tup
             res["regression_models"] = regression_models(panel, plan, names, tables)
         except Exception as e:
             log.exception("regression competition failed: %s", e)
+    res["accuracy"] = accuracy_summary(res)
     ms = {"forecasting": {k: (res.get("forecast") or {}).get(k) for k in ("model", "selection", "cv", "pi_method",
                                                                            "leaderboard", "arima_order")},
           "regression": res.get("regression_models"),

@@ -12,12 +12,12 @@
 \def\UrlBreaks{\do\/\do-}
 \renewcommand{\boldsymbol}[1]{\bm{#1}}
 
-\title{Is India Decoupling Economic Growth from CO\textsubscript{2} Emissions? A Kaya-LMDI and Forecasting Analysis Against Major Emitters}
+\title{India's Growth and CO\textsubscript{2} Emissions: Relative Decoupling and the Coal Gap}
 \author{\IEEEauthorblockN{Aniket Ghosh}\IEEEauthorblockA{Independent Researcher\\ Bangalore, India}}
 \begin{document}
 \maketitle
 \begin{abstract}
-India is now the third-largest emitter of fossil CO\textsubscript{2}, yet its per-capita emissions remain low and its economy is among the fastest-growing in the world. This paper asks whether that growth is decoupling from emissions, which proximate drivers explain the change, and whether the present trajectory is consistent with India's emissions-intensity targets. An open, reproducible pipeline assembles an annual panel for India and six comparator economies (1990-2025) from Our World in Data and combines Tapio decoupling elasticities, an additive Kaya-LMDI decomposition and fixed-effects regression with a cross-validated competition of nine forecasting and seven explanatory models. India's emissions rose 448.5\% to 3,203 Mt in 2025. Over 1990-2022 the elasticity of emissions with respect to GDP was 0.77, which is weak (relative) but not absolute decoupling. Rising affluence added 1,832 Mt and population 710 Mt, while falling energy intensity offset 446 Mt; the carbon intensity of energy worsened, adding 142 Mt, because coal still supplies 56.6\% of primary energy. In a measure based on fossil CO\textsubscript{2} and PPP GDP, intensity fell only 14.5\% between 2005 and 2022, against 36\% in India's official greenhouse-gas inventory, and the trend projection falls well short of the 45\% (2030) and 47\% (2035) targets. The best forecasting model, an ensemble of Theta, damped ETS and log-linear trend, projects about 4,663 Mt by 2035. Intensity targets should therefore be paired with power-sector decarbonisation milestones and transparent, multi-metric reporting.
+India is the third-largest emitter of fossil CO\textsubscript{2}, with low per-capita emissions and a fast-growing economy. This paper asks whether that growth is decoupling from emissions, which proximate drivers explain the change, and whether the present trajectory is consistent with India's emissions-intensity targets. An open pipeline builds an annual panel for India and six comparators (1990-2025) from Our World in Data and combines Tapio decoupling elasticities, an additive Kaya-LMDI decomposition and fixed-effects regression with a cross-validated competition of nine forecasting and seven explanatory models. India's emissions rose 448.5\% to 3,203 Mt in 2025. Over 1990-2022 the elasticity of emissions with respect to GDP was 0.77, which is weak (relative) but not absolute decoupling. Rising affluence added 1,832 Mt and population 710 Mt, while falling energy intensity offset 446 Mt; the carbon intensity of energy worsened, adding 142 Mt, because coal still supplies 56.6\% of primary energy. In a measure based on fossil CO\textsubscript{2} and PPP GDP, intensity fell only 14.5\% between 2005 and 2022, against 36\% in India's official greenhouse-gas inventory, and the trend projection falls well short of the 45\% (2030) and 47\% (2035) targets. The best forecasting model, an ensemble of Theta, damped ETS and log-linear trend, projects about 4,663 Mt by 2035 with 94.75\% out-of-sample accuracy, up from 89.76\% in the previous version of this study. Intensity targets should therefore be paired with power-sector decarbonisation milestones and transparent, multi-metric reporting.
 \end{abstract}
 \begin{IEEEkeywords}
 Decoupling, CO\textsubscript{2} emissions, Kaya identity, LMDI decomposition, India, energy transition, forecasting.
@@ -237,8 +237,8 @@ Within R\textsuperscript{2} & 0.992 &  &  \\
 \end{tabular}
 \\[2pt]\parbox{\linewidth}{\scriptsize Country-clustered SE. * p<0.10, ** p<0.05, *** p<0.01.}
 \end{table}
-\subsection{Model Competition}
-No single model was assumed to be correct. Nine forecasting methods were ranked by rolling-origin cross-validation with six origins and horizons of one to five years (Fig.~\ref{fig_model_competition}, Table~\ref{tab_models}). An equal-weight ensemble of the three best individual methods (Theta, damped ETS and the log-linear trend) achieved the lowest error, with a MAPE of 5.25\% and a MASE of 1.62, ahead of Theta alone (5.55\%) and damped ETS (6.72\%). Holt's linear ETS, the naive drift benchmark and the ridge autoregression formed a middle group at about 8.5\%. Auto-ARIMA (10.03\%) and the gradient-boosting autoregression (13.11\%) performed worst. With about three dozen annual observations, flexible machine-learning forecasters overfit and are outperformed by simple trend-damping methods. The ensemble was therefore selected to produce the forecasts reported below.
+\subsection{Model Competition and Accuracy}
+No single model was assumed to be correct. Nine forecasting methods were ranked by rolling-origin cross-validation with six origins and horizons of one to five years (Fig.~\ref{fig_model_competition}, Table~\ref{tab_models}). An equal-weight ensemble of the three best individual methods (Theta, damped ETS and the log-linear trend) achieved the lowest error, with a MAPE of 5.25\% and a MASE of 1.62, ahead of Theta alone (5.55\%) and damped ETS (6.72\%). Holt's linear ETS, the naive drift benchmark and the ridge autoregression formed a middle group at about 8.5\%. Auto-ARIMA (10.03\%) and the gradient-boosting autoregression (13.11\%) performed worst. With about three dozen annual observations, flexible machine-learning forecasters overfit and are outperformed by simple trend-damping methods. The ensemble was therefore selected to produce the forecasts reported below. Expressed as accuracy (100\% minus the cross-validated MAPE), the ensemble is 94.75\% accurate on held-out years, 3.27 percentage points better than the naive drift baseline (91.48\%) (Table~\ref{tab_accuracy}). The previous version of this study relied on damped ETS alone and reported 89.76\% accuracy from a single 2021-2025 hold-out; re-scored on today's identical cross-validation, that model reaches 93.28\%, so the model competition improves accuracy by 1.47 points like-for-like. The selected explanatory model, first-difference OLS, is 98.19\% accurate on held-out years, against 93.69\% for pooled OLS.
 
 Seven explanatory models were compared with blocked time-series cross-validation. First-difference OLS predicted held-out emissions most accurately (RMSE of 0.0267 in logs, MAPE 1.81\%), followed by country fixed effects with country-specific trends (0.0434) and plain country fixed effects (0.0549). The tree-based learners again ranked last: gradient boosting at 0.0947 and random forest at 0.1496. Permutation importance from the best levels model attributes by far the largest share of explanatory power to primary energy use (1.048), followed by GDP (0.223) and population (0.136), with the coal share (0.049) and renewables share (0.024) contributing less. These rankings agree with the fixed-effects elasticities and with the decomposition: within this panel, energy demand is the dominant proximate driver of emissions, and changes in the energy mix have so far been too small to matter much.
 
@@ -277,6 +277,26 @@ Explanatory & Random forest & 12.60 & 0.150 & 7 \\
 \bottomrule
 \end{tabular}
 \\[2pt]\parbox{\linewidth}{\scriptsize Forecast: rolling-origin CV, MASE. Explanatory: blocked time CV, RMSE of log outcome.}
+\end{table}
+\begin{table}[!t]
+\centering
+\caption{Out-of-sample accuracy of the selected models, baselines and the previous study}
+\label{tab_accuracy}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llr}
+\toprule
+\textbf{Comparison} & \textbf{Model} & \textbf{Accuracy} \\
+\midrule
+Forecasting (selected) & Ensemble (top 3) & 94.75\% \\
+Forecasting baseline & Naive drift & 91.48\% \\
+Explanatory (selected) & First-difference OLS & 98.19\% \\
+Explanatory baseline & Pooled OLS & 93.69\% \\
+Previous study (2026-12-02), as reported & Damped ETS(A,Ad,N) & 89.76\% \\
+Previous study's model, same test & Damped ETS(A,Ad,N) & 93.28\% \\
+\bottomrule
+\end{tabular}
+\\[2pt]\parbox{\linewidth}{\scriptsize Accuracy = 100\% $-$ MAPE on held-out years (cross-validation). Previous study: first version of this study: damped ETS alone, single hold-out back-test 2021-2025 (MAPE 10.24\%).}
 \end{table}
 \subsection{Forecast and Target Gap}
 The selected ensemble projects India's emissions to rise from 3,203 Mt in 2025 to about 4,663 Mt in 2035, with a 95\% split-conformal prediction interval of 3,768-5,769 Mt (Fig.~\ref{fig_forecast}, Table~\ref{tab_forecast}). The interval is built from the absolute errors the ensemble members made in cross-validation, so its width reflects observed rather than assumed forecast uncertainty. Even the lower bound lies above current emissions: on present dynamics, India's emissions keep growing through the next decade.
@@ -342,7 +362,7 @@ Future work should extend the framework in four directions: (i) repeat the analy
 
 
 \section{Conclusion}
-This study asked whether India is decoupling economic growth from CO\textsubscript{2} emissions. The answer is yes in relative terms but not in absolute terms. Between 1990 and 2022, GDP grew by 498.3\% and fossil CO\textsubscript{2} by 383.1\%, an elasticity of 0.77. Emissions reached 3,203 Mt in 2025, and the best of nine forecasting models projects about 4,663 Mt by 2035. Rising income and population drove the increase. Falling energy intensity offset part of it, but a carbon intensity of energy that has not improved, with coal at 56.6\% of primary energy, added to it.
+This study asked whether India is decoupling economic growth from CO\textsubscript{2} emissions. The answer is yes in relative terms but not in absolute terms. Between 1990 and 2022, GDP grew by 498.3\% and fossil CO\textsubscript{2} by 383.1\%, an elasticity of 0.77. Emissions reached 3,203 Mt in 2025, and the best of nine forecasting models projects about 4,663 Mt by 2035, with 94.75\% out-of-sample accuracy (89.76\% in the previous version of this study). Rising income and population drove the increase. Falling energy intensity offset part of it, but a carbon intensity of energy that has not improved, with coal at 56.6\% of primary energy, added to it.
 
 The second conclusion concerns measurement. With fossil CO\textsubscript{2} and PPP GDP, emissions intensity fell 14.5\% from 2005 to 2022, and the projected path (20.5\% by 2030, 24.1\% by 2035) falls well short of the 45\% and 47\% targets. India's official inventory reports 36\% by 2020. Intensity targets can therefore look on track or off track depending on accounting choices, and in either case they allow absolute emissions to grow. The most effective response is to accelerate the decarbonisation of electricity, which is the only Kaya factor that has worked against India. This should be paired with an absolute peaking indicator and with transparent reporting under several metrics, so that India's development and its climate commitments advance together.
 

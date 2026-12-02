@@ -532,9 +532,9 @@
         "model": "auto_arima",
         "family": "ARIMA",
         "folds": 6,
-        "mape": 18.762,
-        "rmse": 10.444,
-        "mase": 4.624,
+        "mape": 18.742,
+        "rmse": 10.435,
+        "mase": 4.619,
         "rank": 8
       },
       {
@@ -708,6 +708,30 @@
         "importance": 0.00204
       }
     ]
+  },
+  "accuracy": {
+    "definition": "Accuracy = 100% minus the mean absolute percentage error (MAPE) on held-out years in cross-validation",
+    "forecast": {
+      "model": "Ridge autoregression",
+      "model_id": "ridge_autoregression",
+      "mape_pct": 12.563,
+      "accuracy_pct": 87.44
+    },
+    "forecast_benchmark": {
+      "model": "Naive drift",
+      "accuracy_pct": 86.05
+    },
+    "forecast_gain_over_benchmark_pp": 1.38,
+    "explanatory": {
+      "model": "First-difference OLS",
+      "model_id": "first_difference_ols",
+      "mape_pct": 8.41,
+      "accuracy_pct": 91.59
+    },
+    "explanatory_benchmark": {
+      "model": "Pooled OLS",
+      "accuracy_pct": 57.35
+    }
   },
   "model_selection_file": "analysis/model_selection.json"
 }

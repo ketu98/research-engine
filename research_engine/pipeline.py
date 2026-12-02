@@ -114,6 +114,7 @@ def _stages(cfg, plan, run, root) -> Path:
     log.info("References: %d (%d curated)", len(refs), sum(1 for r in refs if r.get("seed")))
     # 3 analysis + figures ---------------------------------------------------
     res, panel, names = analysis.run_all(long, plan, run, cfg["paper"]["forecast_horizon"])
+    analysis.attach_previous(res, previous_study(root, plan, run))
     storage.write_json(run / "analysis" / "results.json", res)
     figs = figures.make_all(panel, res, plan, run)
     log.info("Figures: %d", len(figs))
@@ -155,7 +156,7 @@ def _stages(cfg, plan, run, root) -> Path:
                                 llm_failed_calls=fb,
                                 similarity_index=sim["similarity_index_pct"], similarity_verdict=sim["verdict"],
                                 compliance_score=comp["score"], pages=comp["pages"], words=comp["words"],
-                                headline=_headline(res))
+                                headline=_headline(res), accuracy=res.get("accuracy"))
     from . import notebook
     nb = notebook.build(run, plan)
     executed = notebook.execute(nb)
@@ -169,6 +170,24 @@ def _stages(cfg, plan, run, root) -> Path:
     storage.rebuild_index(root)
     log.info("Done: %s", run)
     return run
+
+
+def previous_study(root: Path, plan: dict, run: Path) -> dict | None:
+    """Latest earlier completed study of the same topic (or a previous.json record kept in the run folder)."""
+    rec = storage.read_json(run / "previous.json")
+    if rec:
+        return rec
+    runs = [r for r in storage.all_runs(root) if r.get("slug") == plan["slug"] and r.get("status") == "complete"
+            and (Path(root) / r["_path"]).resolve() != run.resolve()]
+    if not runs:
+        return None
+    last = sorted(runs, key=lambda r: r.get("created", ""))[-1]
+    pres = storage.read_json(Path(root) / last["_path"] / "analysis" / "results.json", {}) or {}
+    acc = (pres.get("accuracy") or {}).get("forecast") or {}
+    f = pres.get("forecast") or {}
+    return {"date": last.get("created", "")[:10], "model": acc.get("model_id") or f.get("model"),
+            "accuracy_reported_pct": acc.get("accuracy_pct"), "path": last["_path"],
+            "reported_method": "rolling-origin cross-validation"}
 
 
 def update_root_readme(root: Path):
@@ -199,7 +218,17 @@ def update_root_readme(root: Path):
                   "- **Proposed solutions:** " + " ".join(f"({i}) {x}" for i, x in enumerate(s_.get('proposed_solutions', []), 1)),
                   f"- **Models:** forecasting = {mods.get('forecasting_selected')} (best of {len(mods.get('forecasting_candidates') or [])}); "
                   f"explanation = {mods.get('explanatory_selected')} (best of {len(mods.get('explanatory_candidates') or [])}); "
-                  f"writer = {r.get('llm_label') or r.get('llm')}", ""]
+                  f"writer = {r.get('llm_label') or r.get('llm')}"]
+            ac = r.get("accuracy") or {}
+            if ac.get("forecast"):
+                pv = ac.get("previous_study") or {}
+                prev_txt = (f"; previous study {pv['reported_accuracy_pct']:.2f}% as reported"
+                            + (f", {pv['same_test_accuracy_pct']:.2f}% on the same test" if pv.get("same_test_accuracy_pct") is not None else "")
+                            ) if pv.get("reported_accuracy_pct") is not None else "; first study of this topic"
+                L.append(f"- **Accuracy:** forecasting {ac['forecast']['accuracy_pct']:.2f}%"
+                         + (f", explanatory {ac['explanatory']['accuracy_pct']:.2f}%" if ac.get("explanatory") else "")
+                         + prev_txt)
+            L.append("")
     L.append(b)
     readme.write_text(txt.split(a)[0] + "\n".join(L) + txt.split(b)[1], encoding="utf-8")
 
@@ -263,6 +292,28 @@ def _readme(plan, m, sim, comp, figs, summary=None, res=None) -> str:
               "| Rank | Model | RMSE (log) | MAPE % |", "|---|---|---|---|"]
         L += [f"| {r['rank']} | {pretty(r['model'])} | {r['rmse_log']} | {r['mape']} |" for r in res["regression_models"]["leaderboard"]]
         L += ["", "</details>"]
+    acc = (res or {}).get("accuracy") or {}
+    if acc:
+        L += ["", "## Accuracy", "", f"_{acc['definition']}._", "", "| Model | Accuracy | Notes |", "|---|---|---|"]
+        if acc.get("forecast"):
+            L.append(f"| Forecasting: **{acc['forecast']['model']}** (selected) | **{acc['forecast']['accuracy_pct']:.2f}%** | CV MAPE {acc['forecast']['mape_pct']:.2f}% |")
+        if acc.get("forecast_benchmark"):
+            L.append(f"| Forecasting baseline: {acc['forecast_benchmark']['model']} | {acc['forecast_benchmark']['accuracy_pct']:.2f}% | "
+                     f"selected model is {acc.get('forecast_gain_over_benchmark_pp', 0):+.2f} pp better |")
+        if acc.get("explanatory"):
+            L.append(f"| Explanatory: **{acc['explanatory']['model']}** (selected) | **{acc['explanatory']['accuracy_pct']:.2f}%** | held-out years |")
+        if acc.get("explanatory_benchmark"):
+            L.append(f"| Explanatory baseline: {acc['explanatory_benchmark']['model']} | {acc['explanatory_benchmark']['accuracy_pct']:.2f}% | |")
+        pv = acc.get("previous_study")
+        if pv:
+            if pv.get("reported_accuracy_pct") is not None:
+                L.append(f"| Previous study ({pv.get('date')}): {pv['model']}, as reported | {pv['reported_accuracy_pct']:.2f}% | "
+                         f"{pv.get('reported_method') or ''}; change {pv.get('improvement_vs_reported_pp', 0):+.2f} pp |")
+            if pv.get("same_test_accuracy_pct") is not None:
+                L.append(f"| Previous study's model, re-scored on today's identical test | {pv['same_test_accuracy_pct']:.2f}% | "
+                         f"like-for-like change {pv.get('improvement_same_test_pp', 0):+.2f} pp |")
+        else:
+            L.append("| Previous study | — | first study of this topic; compared with baselines instead |")
     L += ["", "All scores: [`analysis/model_selection.json`](analysis/model_selection.json).", ""]
     return "\n".join(L) + "\n" + _readme_files(plan, m, sim, comp, figs)
 

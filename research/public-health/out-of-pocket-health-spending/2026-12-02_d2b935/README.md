@@ -1,4 +1,4 @@
-# Out-of-Pocket Health Spending in India and Peer Economies: Drivers, Trajectory and Policy Levers
+# Out-of-Pocket Health Spending in India and Peer Economies
 
 *Domain:* public-health · *Created:* 2026-12-02 · *Status:* complete · *Writer model:* ollama (qwen2.5:7b)
 
@@ -62,7 +62,7 @@ We analyzed data on out-of-pocket health spending, current health expenditure as
 | 5 | Log-linear trend | 15.723 | 8.518 | 3.774 |
 | 6 | Holt ETS(A,A,N) | 15.723 | 8.518 | 3.774 |
 | 7 | Damped ETS(A,Ad,N) | 16.92 | 9.185 | 4.054 |
-| 8 | Auto-ARIMA | 18.762 | 10.444 | 4.624 |
+| 8 | Auto-ARIMA | 18.742 | 10.435 | 4.619 |
 | 9 | Gradient-boosting AR | 19.23 | 11.31 | 4.829 |
 
 </details>
@@ -81,6 +81,18 @@ We analyzed data on out-of-pocket health spending, current health expenditure as
 
 </details>
 
+## Accuracy
+
+_Accuracy = 100% minus the mean absolute percentage error (MAPE) on held-out years in cross-validation._
+
+| Model | Accuracy | Notes |
+|---|---|---|
+| Forecasting: **Ridge autoregression** (selected) | **87.44%** | CV MAPE 12.56% |
+| Forecasting baseline: Naive drift | 86.05% | selected model is +1.38 pp better |
+| Explanatory: **First-difference OLS** (selected) | **91.59%** | held-out years |
+| Explanatory baseline: Pooled OLS | 57.35% | |
+| Previous study | — | first study of this topic; compared with baselines instead |
+
 All scores: [`analysis/model_selection.json`](analysis/model_selection.json).
 
 ## Outputs
@@ -97,8 +109,8 @@ All scores: [`analysis/model_selection.json`](analysis/model_selection.json).
 
 ## Quality
 
-- Similarity index: **11.52%** (REVIEW)
-- Standards checklist: **30/31** passed, 6 pages
+- Similarity index: **11.34%** (REVIEW)
+- Standards checklist: **30/32** passed, 6 pages
 
 ## Figures
 

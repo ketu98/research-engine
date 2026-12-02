@@ -1,11 +1,11 @@
 # Standards compliance report (IEEE)
 
-**Score: 34/36 checks passed** · 0 fail · 2 warning · 9 pages · 4133 words
+**Score: 35/37 checks passed** · 0 fail · 2 warning · 9 pages · 4226 words
 
 | Check | Status | Detail |
 |---|---|---|
-| Title length (≤ 20 words) | ✅ PASS | 16 words |
-| Abstract length (150-250 words) | ✅ PASS | 230 words |
+| Title is concise (≤ 14 words, no question mark) | ✅ PASS | 11 words |
+| Abstract length (150-250 words) | ✅ PASS | 233 words |
 | Abstract has no citations / figure references | ✅ PASS | checked |
 | Abstract is a single paragraph | ✅ PASS | checked |
 | Keywords / Index Terms (3-10) | ✅ PASS | 7 keywords |
@@ -27,6 +27,7 @@
 | Table tab_kaya cited in text | ✅ PASS | checked |
 | Table tab_regression cited in text | ✅ PASS | checked |
 | Table tab_models cited in text | ✅ PASS | checked |
+| Table tab_accuracy cited in text | ✅ PASS | checked |
 | Table tab_forecast cited in text | ✅ PASS | checked |
 | Every citation resolves to a reference | ✅ PASS | 17 cited |
 | Number of references (≥ 15) | ✅ PASS | 17 cited |

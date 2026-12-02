@@ -1,22 +1,22 @@
 {
   "slug": "out-of-pocket-health-spending",
   "domain": "public-health",
-  "title": "Out-of-Pocket Health Spending in India and Peer Economies: Drivers, Trajectory and Policy Levers",
+  "title": "Out-of-Pocket Health Spending in India and Peer Economies",
   "created": "2026-12-02T09:54:45",
   "status": "complete",
   "topic_input": null,
   "style": "ieee",
   "llm_provider": "gemini,groq,ollama,github",
-  "updated": "2026-12-02T11:07:45",
+  "updated": "2026-12-02T16:47:39",
   "pdf": true,
-  "llm": "ollama",
+  "llm": "manual",
   "llm_model": "qwen2.5:7b",
   "llm_failed_calls": [],
-  "similarity_index": 11.52,
+  "similarity_index": 11.34,
   "similarity_verdict": "REVIEW",
-  "compliance_score": "30/31",
+  "compliance_score": "30/32",
   "pages": 6,
-  "words": 3032,
+  "words": 3077,
   "headline": {
     "forecast_end": {
       "year": 2033,
@@ -46,7 +46,7 @@
     ],
     "one_line": "India's out-of-pocket health spending has significantly declined, but policy measures are needed to further reduce financial burden on households.",
     "models": {
-      "writer_llm": "ollama",
+      "writer_llm": "manual",
       "forecasting_selected": "Ridge autoregression",
       "forecasting_candidates": [
         "Ridge autoregression",
@@ -74,5 +74,30 @@
       "decoupling": null
     }
   },
-  "llm_label": "ollama (qwen2.5:7b)"
+  "llm_label": "ollama (qwen2.5:7b)",
+  "working_title": "Out-of-Pocket Health Spending in India and Peer Economies: Drivers, Trajectory and Policy Levers",
+  "accuracy": {
+    "definition": "Accuracy = 100% minus the mean absolute percentage error (MAPE) on held-out years in cross-validation",
+    "forecast": {
+      "model": "Ridge autoregression",
+      "model_id": "ridge_autoregression",
+      "mape_pct": 12.563,
+      "accuracy_pct": 87.44
+    },
+    "forecast_benchmark": {
+      "model": "Naive drift",
+      "accuracy_pct": 86.05
+    },
+    "forecast_gain_over_benchmark_pp": 1.38,
+    "explanatory": {
+      "model": "First-difference OLS",
+      "model_id": "first_difference_ols",
+      "mape_pct": 8.41,
+      "accuracy_pct": 91.59
+    },
+    "explanatory_benchmark": {
+      "model": "Pooled OLS",
+      "accuracy_pct": 57.35
+    }
+  }
 }

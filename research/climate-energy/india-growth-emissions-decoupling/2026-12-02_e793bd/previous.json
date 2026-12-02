@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-02",
+  "model": "damped_ets_AAdN",
+  "accuracy_reported_pct": 89.76,
+  "reported_method": "first version of this study: damped ETS alone, single hold-out back-test 2021-2025 (MAPE 10.24%)",
+  "note": "Superseded version without the model competition"
+}

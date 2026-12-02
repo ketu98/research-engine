@@ -16,3 +16,9 @@
 2026-12-02 09:54:52,529 INFO research_engine: References: 25 (0 curated)
 2026-12-02 09:54:58,596 INFO research_engine: Figures: 4
 2026-12-02 11:07:45,882 INFO research_engine: Done: research/public-health/out-of-pocket-health-spending/2026-12-02_d2b935
+2026-12-02 16:47:19,488 INFO research_engine.llm: LLM provider: manual (qwen2.5:7b) -> fallbacks template
+2026-12-02 16:47:19,489 INFO research_engine: Study: Out-of-Pocket Health Spending in India and Peer Economies: Drivers, Trajectory and Policy Levers
+2026-12-02 16:47:19,495 INFO research_engine: Resumed with 5 cached raw files
+2026-12-02 16:47:19,497 INFO research_engine: References: 25 (0 curated)
+2026-12-02 16:47:26,001 INFO research_engine: Figures: 4
+2026-12-02 16:47:39,362 INFO research_engine: Done: /home/claude/research-engine/research/public-health/out-of-pocket-health-spending/2026-12-02_d2b935

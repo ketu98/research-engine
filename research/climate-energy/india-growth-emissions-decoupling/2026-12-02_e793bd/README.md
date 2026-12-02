@@ -1,4 +1,4 @@
-# Is India Decoupling Economic Growth from CO2 Emissions? A Kaya-LMDI and Forecasting Analysis Against Major Emitters
+# India's Growth and CO2 Emissions: Relative Decoupling and the Coal Gap
 
 *Domain:* climate-energy · *Created:* 2026-12-02 · *Status:* complete · *Writer model:* Claude (Anthropic), used in manual mode for this demonstration
 
@@ -85,6 +85,19 @@ We built an annual panel of India and six comparator economies (1990-2025) from 
 
 </details>
 
+## Accuracy
+
+_Accuracy = 100% minus the mean absolute percentage error (MAPE) on held-out years in cross-validation._
+
+| Model | Accuracy | Notes |
+|---|---|---|
+| Forecasting: **Ensemble (top 3)** (selected) | **94.75%** | CV MAPE 5.25% |
+| Forecasting baseline: Naive drift | 91.48% | selected model is +3.27 pp better |
+| Explanatory: **First-difference OLS** (selected) | **98.19%** | held-out years |
+| Explanatory baseline: Pooled OLS | 93.69% | |
+| Previous study (2026-12-02): Damped ETS(A,Ad,N), as reported | 89.76% | first version of this study: damped ETS alone, single hold-out back-test 2021-2025 (MAPE 10.24%); change +4.99 pp |
+| Previous study's model, re-scored on today's identical test | 93.28% | like-for-like change +1.47 pp |
+
 All scores: [`analysis/model_selection.json`](analysis/model_selection.json).
 
 ## Outputs
@@ -101,8 +114,8 @@ All scores: [`analysis/model_selection.json`](analysis/model_selection.json).
 
 ## Quality
 
-- Similarity index: **0.0%** (PASS)
-- Standards checklist: **34/36** passed, 9 pages
+- Similarity index: **8.03%** (REVIEW)
+- Standards checklist: **35/37** passed, 9 pages
 
 ## Figures
 

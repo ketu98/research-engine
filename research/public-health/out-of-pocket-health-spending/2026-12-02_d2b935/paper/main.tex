@@ -12,7 +12,7 @@
 \def\UrlBreaks{\do\/\do-}
 \renewcommand{\boldsymbol}[1]{\bm{#1}}
 
-\title{Out-of-Pocket Health Spending in India and Peer Economies: Drivers, Trajectory and Policy Levers}
+\title{Out-of-Pocket Health Spending in India and Peer Economies}
 \author{\IEEEauthorblockN{Aniket Ghosh}\IEEEauthorblockA{Independent Researcher\\ Bangalore, India}}
 \begin{document}
 \maketitle
@@ -137,8 +137,10 @@ Within R\textsuperscript{2} & 0.508 &  &  \\
 \end{tabular}
 \\[2pt]\parbox{\linewidth}{\scriptsize Country-clustered SE. * p<0.10, ** p<0.05, *** p<0.01.}
 \end{table}
-\subsection{Model Competition}
+\subsection{Model Competition and Accuracy}
 The model competition for out-of-pocket health spending in India and peer economies revealed a clear winner in the machine learning category. Using a ridge autoregression model, the team achieved the lowest mean absolute percentage error (MAPE) of 12.563\% across six rolling-origin folds, making it the top performer in the model leaderboard presented in Table~\ref{tab_models}. The ensemble model, combining ridge autoregression, naive drift, and theta methods, was the second-best performer with a MAPE of 13.862\%. Among the traditional models, the naive drift method performed the best with a MAPE of 13.948\%. The regression models, evaluated using a blocked time-series cross-validation scheme, also identified the first-difference ordinary least squares (OLS) model as the best performer with a MAPE of 8.41\% over three folds, as illustrated in Fig.~\ref{fig_model_competition}. These results highlight the effectiveness of machine learning techniques in forecasting out-of-pocket health spending, providing a robust foundation for policy planning and resource allocation.
+
+Measured as 100\% minus the cross-validated MAPE, the selected forecasting model (Ridge autoregression) is 87.44\% accurate on held-out years, against 86.05\% for the naive drift baseline; the selected explanatory model (First-difference OLS) reaches 91.59\%; this is the first study of this topic, so the baselines serve as the comparison (Table~\ref{tab_accuracy}).
 
 \begin{figure*}[!t]
 \centering
@@ -163,7 +165,7 @@ Forecast & Theta & 15.10 & 3.71 & 4 \\
 Forecast & Log-linear trend & 15.72 & 3.77 & 5 \\
 Forecast & Holt ETS(A,A,N) & 15.72 & 3.77 & 6 \\
 Forecast & Damped ETS(A,Ad,N) & 16.92 & 4.05 & 7 \\
-Forecast & Auto-ARIMA & 18.76 & 4.62 & 8 \\
+Forecast & Auto-ARIMA & 18.74 & 4.62 & 8 \\
 Forecast & Gradient-boosting AR & 19.23 & 4.83 & 9 \\
 Explanatory & First-difference OLS & 8.41 & 0.111 & 1 \\
 Explanatory & Gradient boosting & 11.22 & 0.133 & 2 \\
@@ -175,6 +177,25 @@ Explanatory & Pooled OLS & 42.65 & 0.447 & 7 \\
 \bottomrule
 \end{tabular}
 \\[2pt]\parbox{\linewidth}{\scriptsize Forecast: rolling-origin CV, MASE. Explanatory: blocked time CV, RMSE of log outcome.}
+\end{table}
+\begin{table}[!t]
+\centering
+\caption{Out-of-sample accuracy of the selected models, baselines and the previous study}
+\label{tab_accuracy}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llr}
+\toprule
+\textbf{Comparison} & \textbf{Model} & \textbf{Accuracy} \\
+\midrule
+Forecasting (selected) & Ridge autoregression & 87.44\% \\
+Forecasting baseline & Naive drift & 86.05\% \\
+Explanatory (selected) & First-difference OLS & 91.59\% \\
+Explanatory baseline & Pooled OLS & 57.35\% \\
+Previous study & none (first study of this topic) & – \\
+\bottomrule
+\end{tabular}
+\\[2pt]\parbox{\linewidth}{\scriptsize Accuracy = 100\% $-$ MAPE on held-out years (cross-validation).}
 \end{table}
 \subsection{Forecast and Target Gap}
 The forecast for out-of-pocket health spending in India, generated using a machine learning model with ridge autoregression, projects a mean value of 33.91\% of total health spending by 2033, with a 95\% confidence interval ranging from 23.22\% to 49.51\% (see Fig.~\ref{fig_forecast} for details). This model, selected based on its lowest mean MAPE of 12.563\% over rolling-origin folds, outperforms other models such as the ensemble top3, naive drift, and theta methods, as shown in Table~\ref{tab_forecast}. The forecast indicates a gradual decline from the last observed value of 43.885\% in 2023, suggesting a potential stabilization or reduction in out-of-pocket spending as health systems and financing mechanisms evolve. However, the wide confidence interval highlights the uncertainty in the forecast, underscoring the need for continued monitoring and policy adjustments to ensure financial protection for households.
@@ -238,7 +259,7 @@ The out-of-pocket (OOP) expenditure in India, at 43.89\% of current health expen
 All data are openly available from the sources listed in Table I. The raw downloads, processed panel, analysis code and every intermediate result are archived in the public repository https://github.com/ketu98/research-engine under the folder of this study.
 
 \section*{Acknowledgment}
-Data retrieval, statistical analysis, figures and the first draft of the text were produced with the open-source research-engine pipeline, which uses a large language model (ollama qwen2.5:7b) to draft prose strictly from computed results. All numbers were generated by code and checked automatically against the analysis output. The author reviewed and takes full responsibility for the content.
+Data retrieval, statistical analysis, figures and the first draft of the text were produced with the open-source research-engine pipeline, which uses a large language model (ollama (qwen2.5:7b)) to draft prose strictly from computed results. All numbers were generated by code and checked automatically against the analysis output. The author reviewed and takes full responsibility for the content.
 
 \IfFileExists{IEEEtran.bst}{\bibliographystyle{IEEEtran}}{\bibliographystyle{ieeetr}}
 \bibliography{references}

@@ -2,9 +2,9 @@
   "style": "ieee",
   "items": [
     {
-      "check": "Title length (≤ 20 words)",
+      "check": "Title is concise (≤ 14 words, no question mark)",
       "status": "PASS",
-      "detail": "13 words"
+      "detail": "8 words"
     },
     {
       "check": "Abstract length (150-250 words)",
@@ -92,6 +92,11 @@
       "detail": "checked"
     },
     {
+      "check": "Table tab_accuracy cited in text",
+      "status": "PASS",
+      "detail": "checked"
+    },
+    {
       "check": "Table tab_forecast cited in text",
       "status": "PASS",
       "detail": "checked"
@@ -133,8 +138,8 @@
     },
     {
       "check": "Reference links resolve",
-      "status": "PASS",
-      "detail": "all links resolve"
+      "status": "WARN",
+      "detail": "not checked: no internet access"
     },
     {
       "check": "Data availability statement",
@@ -157,117 +162,99 @@
       "detail": "all numbers verified"
     }
   ],
-  "score": "30/31",
+  "score": "30/32",
   "pages": 6,
-  "words": 3032,
+  "words": 3077,
   "links": [
     {
       "key": "rathod2017mental",
       "link": "https://doi.org/10.1177/1178632917694350",
-      "status": "ok",
-      "http": 403
+      "status": "not checked (offline)"
     },
     {
       "key": "dieleman2017evolution",
       "link": "https://doi.org/10.1016/s0140-6736(17)30874-7",
-      "status": "ok",
-      "http": 200
+      "status": "not checked (offline)"
     },
     {
       "key": "kastor2018disease",
       "link": "https://doi.org/10.1371/journal.pone.0196106",
-      "status": "ok",
-      "http": 200
+      "status": "not checked (offline)"
     },
     {
       "key": "kruk2009borrowing",
       "link": "https://doi.org/10.1377/hlthaff.28.4.1056",
-      "status": "ok",
-      "http": 403
+      "status": "not checked (offline)"
     },
     {
       "key": "dieleman2018trends",
       "link": "https://doi.org/10.1016/s0140-6736(18)30697-4",
-      "status": "ok",
-      "http": 200
+      "status": "not checked (offline)"
     },
     {
       "key": "dieleman2017future",
       "link": "https://doi.org/10.1016/s0140-6736(17)30873-5",
-      "status": "ok",
-      "http": 200
+      "status": "not checked (offline)"
     },
     {
       "key": "langlois2020measures",
       "link": "https://doi.org/10.2471/blt.20.252742",
-      "status": "ok",
-      "http": 200
+      "status": "not checked (offline)"
     },
     {
       "key": "brinda2015health",
       "link": "https://doi.org/10.1136/jech-2014-204960",
-      "status": "ok",
-      "http": 403
+      "status": "not checked (offline)"
     },
     {
       "key": "odendaal2009contracting",
       "link": "https://doi.org/10.1002/14651858.cd008133.pub2",
-      "status": "ok",
-      "http": 403
+      "status": "not checked (offline)"
     },
     {
       "key": "mohanty2017pocket",
       "link": "https://doi.org/10.1186/s13561-017-0167-1",
-      "status": "ok",
-      "http": 200
+      "status": "not checked (offline)"
     },
     {
       "key": "prinja2019pocket",
       "link": "https://doi.org/10.1371/journal.pone.0224721",
-      "status": "ok",
-      "http": 200
+      "status": "not checked (offline)"
     },
     {
       "key": "dhankhar2021pocket",
       "link": "https://doi.org/10.31557/apjcp.2021.22.3.671",
-      "status": "ok",
-      "http": 200
+      "status": "not checked (offline)"
     },
     {
       "key": "nb2020prevalence",
       "link": "https://doi.org/10.15167/2421-4248/jpmh2020.61.1.1191",
-      "status": "ok",
-      "http": 200
+      "status": "not checked (offline)"
     },
     {
       "key": "behera2024public",
       "link": "https://doi.org/10.1057/s41287-023-00618-5",
-      "status": "ok",
-      "http": 200
+      "status": "not checked (offline)"
     },
     {
       "key": "pradhan2020does",
       "link": "https://doi.org/10.1017/s0021932020000310",
-      "status": "ok",
-      "http": 200
+      "status": "not checked (offline)"
     },
     {
       "key": "sriram2019health",
       "link": "https://openalex.org/W3005473823",
-      "status": "ok",
-      "http": 200
+      "status": "not checked (offline)"
     },
     {
       "key": "sinha2015pocket",
       "link": "https://openalex.org/W4417090049",
-      "status": "ok",
-      "http": 200
+      "status": "not checked (offline)"
     },
     {
       "key": "verma2026estimation",
       "link": "https://doi.org/10.4103/jfmpc.jfmpc_469_25",
-      "status": "ok",
-      "http": 200
+      "status": "not checked (offline)"
     }
   ],
   "unverified_numbers": [],
@@ -277,6 +264,11 @@
       "check": "Recent literature (≥ 30% from last 5 years)",
       "status": "WARN",
       "detail": "3/18 from 2021 or later"
+    },
+    {
+      "check": "Reference links resolve",
+      "status": "WARN",
+      "detail": "not checked: no internet access"
     }
   ]
 }
