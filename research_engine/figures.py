@@ -175,7 +175,7 @@ def fig_forecast(res, out, tables: Path):
     fig, ax = plt.subplots(figsize=(COL_W, 2.45))
     ax.plot(hist.year, hist.value, color=FOCUS, lw=1.6, label="Observed")
     ax.fill_between(fc.year, fc.lo95, fc.hi95, color=FOCUS, alpha=0.15, lw=0, label="95% prediction interval")
-    ax.plot(fc.year, fc["mean"], color=FOCUS, lw=1.6, ls=(0, (4, 2)), label="ETS forecast")
+    ax.plot(fc.year, fc["mean"], color=FOCUS, lw=1.6, ls=(0, (4, 2)), label="Forecast (best model)")
     e = f["horizon_end"]
     ax.annotate(f"{e['mean']:,.0f}", (e["year"], e["mean"]), xytext=(4, 0), textcoords="offset points",
                 fontsize=6.5, va="center", color=TEXT)
@@ -183,9 +183,45 @@ def fig_forecast(res, out, tables: Path):
     ax.set_ylabel(f"{res['indicators'][t]['label']} ({res['indicators'][t]['unit']})")
     ax.set_xlabel("Year")
     ax.legend(loc="upper left")
+    from .model_selection import pretty
     return {**_save(fig, out, "fig_forecast"),
-            "caption": f"{res['focus_name']}: observed {res['indicators'][t]['label']} and damped-trend ETS "
-                       f"forecast to {e['year']} with 95% prediction interval.", "wide": False}
+            "caption": f"{res['focus_name']}: observed {res['indicators'][t]['label']} and forecast to {e['year']} "
+                       f"from the best model in the forecasting competition ({pretty(f['model'])}), with 95% "
+                       f"prediction interval.", "wide": False}
+
+
+def fig_models(res, out):
+    f, g = res.get("forecast"), res.get("regression_models")
+    if not f:
+        return None
+    from .model_selection import pretty
+    panels = [("Forecasting models", f["leaderboard"], "mape", "Cross-validated MAPE (%)", f["model"])]
+    if g:
+        panels.append(("Explanatory models", g["leaderboard"], "rmse_log", "Cross-validated RMSE (log outcome)",
+                       g["best"]))
+    fig, axes = plt.subplots(1, len(panels), figsize=(PAGE_W, 2.5))
+    axes = np.atleast_1d(axes)
+    for ax, (title, lb, key, xl, best) in zip(axes, panels):
+        lb = sorted(lb, key=lambda r: -r[key])
+        yy = np.arange(len(lb))
+        vals = [r[key] for r in lb]
+        cols = [FOCUS if r["model"] == best else MUTED for r in lb]
+        ax.hlines(yy, 0, vals, color=GRID, lw=1.2)
+        ax.scatter(vals, yy, color=cols, s=28, zorder=3, edgecolor="white", linewidth=0.8)
+        for yi, v, rr in zip(yy, vals, lb):
+            ax.annotate(f"{v:.2f}" if key == "mape" else f"{v:.3f}", (v, yi), xytext=(4, 0),
+                        textcoords="offset points", va="center", fontsize=6.5, color=TEXT,
+                        fontweight="bold" if rr["model"] == best else "normal")
+        ax.set_yticks(yy, [pretty(r["model"]) for r in lb])
+        ax.grid(axis="y", visible=False)
+        ax.set_xlim(0, max(vals) * 1.22)
+        ax.set_xlabel(xl)
+        ax.set_title(title, loc="left", fontsize=8, color=TEXT)
+    fig.tight_layout(w_pad=3)
+    return {**_save(fig, out, "fig_model_competition"),
+            "caption": "Model competition. Left: out-of-sample error of each forecasting method under rolling-origin "
+                       "cross-validation. Right: error of each explanatory model under blocked time-series "
+                       "cross-validation. The selected (best) model is highlighted; lower is better.", "wide": True}
 
 
 def fig_goal_gap(res, out, tables: Path):
@@ -276,7 +312,7 @@ def make_all(panel, res, plan, run: Path) -> list[dict]:
     figs = []
     for fn, args in [(fig_target_trends, (panel, res, plan, out)), (fig_indexed, (panel, res, plan, out)),
                      (fig_decoupling, (res, plan, out)), (fig_kaya, (res, out)),
-                     (fig_correlation, (res, out)), (fig_forecast, (res, out, tables)),
+                     (fig_correlation, (res, out)), (fig_models, (res, out)), (fig_forecast, (res, out, tables)),
                      (fig_goal_gap, (res, out, tables))]:
         try:
             f = fn(*args)

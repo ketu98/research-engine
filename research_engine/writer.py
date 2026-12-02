@@ -27,6 +27,9 @@ SYSTEM = (
 
 def _compact(obj, nd=3):
     if isinstance(obj, float):
+        if obj != 0 and abs(obj) < 1:
+            from math import floor, log10
+            return round(obj, max(nd, 3 - int(floor(log10(abs(obj))))))  # 4 significant digits for small values
         return round(obj, nd)
     if isinstance(obj, dict):
         return {k: _compact(v, nd) for k, v in obj.items() if v is not None and not k.startswith("_")}
@@ -38,7 +41,7 @@ def _compact(obj, nd=3):
 def _refs_block(refs: list[dict], with_abstracts=True) -> str:
     lines = []
     for r in refs:
-        ab = (r.get("abstract") or "")[:600]
+        ab = (r.get("abstract") or "")[:320]
         lines.append(f"- {r['key']}: {r['title']} ({r.get('year', '')})" + (f". Abstract: {ab}" if ab and with_abstracts else ""))
     return "\n".join(lines)
 
@@ -79,7 +82,7 @@ def build_facts(plan, res, provenance) -> dict:
              "data_sources": sorted({p.get("source", "") for p in provenance if p.get("status") == "ok"}),
              "coverage": res.get("coverage"), "official_benchmarks": plan.get("official_benchmarks", [])}
     for k in ("descriptive", "trend", "correlation", "panel_regression", "forecast", "decoupling", "kaya_lmdi",
-              "goal_gap"):
+              "goal_gap", "regression_models"):
         if res.get(k):
             facts[k] = res[k]
     if facts.get("forecast"):
@@ -114,6 +117,10 @@ def results_plan(res) -> list[dict]:
         subs.append({"key": "res_econometrics", "title": "Correlates and Panel Estimates",
                      "figs": ["fig_correlation"], "tabs": ["tab_regression"] if res.get("panel_regression") else [],
                      "facts": ["correlation", "panel_regression"]})
+    if res.get("forecast") or res.get("regression_models"):
+        subs.append({"key": "res_models", "title": "Model Competition",
+                     "figs": ["fig_model_competition"], "tabs": ["tab_models"],
+                     "facts": ["forecast", "regression_models"]})
     if res.get("forecast") or res.get("goal_gap"):
         subs.append({"key": "res_forecast", "title": "Forecast and Target Gap",
                      "figs": ["fig_forecast", "fig_goal_gap"], "tabs": ["tab_forecast"],
@@ -187,14 +194,28 @@ def methods_blocks(plan, res, provenance) -> list[dict]:
                   "where $\\alpha_{i}$ and $\\tau_{t}$ are country and year effects, continuous drivers enter in "
                   "logarithms (coefficients are elasticities) and percentage shares enter in levels. Standard errors "
                   "are clustered by country; with few clusters, inference is treated as indicative."})
+    if res.get("regression_models"):
+        g = res["regression_models"]
+        B.append({"type": "para", "math": True, "text":
+                  f"Because no single specification is correct a priori, {len(g['leaderboard'])} explanatory models "
+                  f"were compared: pooled OLS, country fixed effects, country fixed effects with country-specific "
+                  f"trends, first-difference OLS, ridge regression, random forest and gradient boosting. Each was "
+                  f"evaluated with blocked time-series cross-validation ({g['cv']['folds']} folds of "
+                  f"{g['cv']['block_years']} years: training on earlier years, testing on the following block) by the "
+                  f"root-mean-square error of the log outcome, and driver importance was measured by permutation "
+                  f"importance. The two-way fixed-effects model is retained for inference on elasticities."})
     if res.get("forecast"):
         f = res["forecast"]
         B.append({"type": "para", "math": True, "text":
-                  f"Forecasts use an exponential-smoothing state-space model with additive errors and a damped "
-                  f"additive trend, ETS(A,Ad,N), fitted to log values [@hyndman2021fpp3]; 95\\% prediction intervals "
-                  f"come from the state-space likelihood. Accuracy is checked on a hold-out of the last five "
-                  f"observations ({f['backtest_holdout_years'][0]}--{f['backtest_holdout_years'][1]}) against a "
-                  f"log-linear trend and a naive drift benchmark, using mean absolute percentage error (MAPE)."})
+                  f"Forecasts are chosen by competition [@hyndman2021fpp3]. Eight methods were fitted to log values: "
+                  f"a naive drift benchmark, a log-linear trend, Holt's linear exponential smoothing ETS(A,A,N), damped "
+                  f"ETS(A,Ad,N), an automatically ordered ARIMA with drift (selected by AIC), the Theta method, and "
+                  f"two machine-learning autoregressions on annual growth rates (ridge and gradient boosting), plus "
+                  f"an equal-weight ensemble of the three best. Each was scored by rolling-origin cross-validation "
+                  f"(expanding window, {f['cv']['folds']} origins, horizons 1--{f['cv']['horizon']} years) using mean "
+                  f"absolute percentage error (MAPE), RMSE and the mean absolute scaled error (MASE). The model with "
+                  f"the lowest MAPE produces the forecast; its 95\\% prediction intervals are "
+                  f"{f['pi_method']}. The same competition selects the projection model for emissions intensity."})
     if res.get("goal_gap"):
         B.append({"type": "para", "math": True, "text":
                   "Finally, the emissions intensity of GDP, $I = C/G$, is compared with national targets. For a "
@@ -250,18 +271,29 @@ def build_tables(plan, res, provenance) -> dict:
         T["tab_regression"] = {"caption": f"Two-way fixed-effects estimates; dependent variable: {pr['dependent']}",
                                "wide": False, "header": ["Variable", "Coef.", "(SE)", "95% CI"], "rows": rows,
                                "align": "lrrr", "note": "Country-clustered SE. * p<0.10, ** p<0.05, *** p<0.01."}
+    from .model_selection import pretty
+    if res.get("forecast") or res.get("regression_models"):
+        rows = []
+        for r_ in (res.get("forecast") or {}).get("leaderboard", []):
+            rows.append(["Forecast", pretty(r_["model"]), f"{r_['mape']:.2f}", f"{r_['mase']:.2f}", str(r_["rank"])])
+        for r_ in (res.get("regression_models") or {}).get("leaderboard", []):
+            rows.append(["Explanatory", pretty(r_["model"]), f"{r_['mape']:.2f}", f"{r_['rmse_log']:.3f}", str(r_["rank"])])
+        T["tab_models"] = {"caption": "Cross-validated performance of every model tried (lower is better)",
+                           "wide": False, "header": ["Task", "Model", "MAPE (%)", "MASE / RMSE", "Rank"],
+                           "rows": rows, "align": "llrrc",
+                           "note": "Forecast: rolling-origin CV, MASE. Explanatory: blocked time CV, RMSE of log outcome."}
     if res.get("forecast") or res.get("goal_gap"):
         rows = []
         f = res.get("forecast")
         if f:
-            for m, v in f["backtest_mape_pct"].items():
-                rows.append([f"Back-test MAPE: {m.replace('_', ' ')}", f"{v:.2f}%"])
+            rows.append(["Selected forecasting model", pretty(f["model"])])
+            rows.append(["CV MAPE of selected model", f"{f['best_cv_mape_pct']:.2f}%"])
             e = f["horizon_end"]
-            rows.append([f"ETS forecast {e['year']} (95% PI)", f"{_num(e['mean'], 0)} [{_num(e['lo95'], 0)}, {_num(e['hi95'], 0)}]"])
+            rows.append([f"Forecast {e['year']} (95% PI)", f"{_num(e['mean'], 0)} [{_num(e['lo95'], 0)}, {_num(e['hi95'], 0)}]"])
         for g in (res.get("goal_gap") or {}).get("goals", []):
             rows.append([f"Intensity reduction achieved {g['base_year']}–{g['last_year']}", f"{g['reduction_achieved_pct']:.1f}%"])
             rows.append([f"Target: reduction by {g['goal_year']}", f"{100 * (1 - g['goal_value'] / g['base_value']):.0f}%"])
-            rows.append([f"Projected reduction by {g['goal_year']}", f"{g['projected_reduction_pct']:.1f}%"])
+            rows.append([f"Projected reduction by {g['goal_year']} ({pretty(g['projection_model'])})", f"{g['projected_reduction_pct']:.1f}%"])
             rows.append([f"Required annual change to {g['goal_year']}", f"{g['required_annual_change_pct']:.2f}%/yr"])
         if (res.get("goal_gap") or {}).get("goals"):
             rows.append(["Historical annual change", f"{res['goal_gap']['goals'][0]['historical_annual_change_pct']:.2f}%/yr"])
@@ -330,7 +362,7 @@ def write_paper(plan, res, provenance, refs, figs, cfg, llm: LLM) -> dict:
         allowed = [f"{{fig:{x}}}" for x in figs_allowed if x in fig_ids] + [f"{{tab:{x}}}" for x in tabs_allowed if x in tables]
         prompt = (f"PAPER TITLE: {plan['title']}\n\nTASK: {instruction}\n\n"
                   + (f"FIGURE/TABLE TOKENS YOU MUST USE: {', '.join(allowed)}\n\n" if allowed else "")
-                  + f"FACTS (the only numbers you may use):\n{json.dumps(f, indent=1, ensure_ascii=False)}\n\n"
+                  + f"FACTS (the only numbers you may use):\n{json.dumps(f, ensure_ascii=False, separators=(',', ':'))}\n\n"
                   + (f"REFERENCES (cite as [@key]):\n{refs_txt}\n" if with_refs else ""))
         out = "" if llm.is_template else llm.generate(prompt, SYSTEM, key=key)
         if not out.strip():
@@ -374,8 +406,66 @@ def write_paper(plan, res, provenance, refs, figs, cfg, llm: LLM) -> dict:
         f"open-source research-engine pipeline, which uses a large language model ({cfg['llm'].get('label') or (llm.name + (' ' + llm.model if llm.model and llm.name not in ('manual', 'template') else ''))}) to draft prose "
         f"strictly from computed results. All numbers were generated by code and checked automatically against the "
         f"analysis output. The author reviewed and takes full responsibility for the content.")
+    paper["summary"] = summarise(plan, res, facts, llm, ask_raw=lambda prompt, key: (
+        "" if llm.is_template else llm.generate(prompt, SYSTEM, key=key)))
+    if paper["summary"] is None:
+        pending = True
     paper["pending_manual"] = pending
     return paper
+
+
+SUMMARY_PROMPT = """Write a plain-language project summary of this study for a GitHub README. Return ONLY JSON with keys:
+"problem_statement" (2-3 sentences: what problem, why it matters now),
+"what_we_did" (2-3 sentences: data and methods in plain words),
+"key_findings" (list of 3-5 one-sentence findings with numbers from FACTS),
+"proposed_solutions" (list of 3-5 one-sentence concrete solutions, each tied to a finding),
+"one_line" (one sentence, <= 30 words, the headline answer).
+Use only numbers that appear in FACTS.
+
+PAPER TITLE: {title}
+FACTS:
+{facts}
+"""
+
+
+def summarise(plan, res, facts, llm, ask_raw) -> dict | None:
+    from .llm import extract_json
+    from .model_selection import pretty
+    reply = ask_raw(SUMMARY_PROMPT.format(title=plan["title"], facts=json.dumps(facts, ensure_ascii=False)), "summary")
+    js = extract_json(reply) if reply else None
+    if not isinstance(js, dict):
+        if llm.name == "manual" and not llm.is_template:
+            return None
+        js = _template_summary(plan, res)
+    js["models"] = {
+        "writer_llm": llm.name,
+        "forecasting_selected": pretty((res.get("forecast") or {}).get("model", "")) if res.get("forecast") else None,
+        "forecasting_candidates": [pretty(r["model"]) for r in (res.get("forecast") or {}).get("leaderboard", [])],
+        "explanatory_selected": pretty(res["regression_models"]["best"]) if res.get("regression_models") else None,
+        "explanatory_candidates": [pretty(r["model"]) for r in (res.get("regression_models") or {}).get("leaderboard", [])],
+        "inference": "Two-way fixed effects (country-clustered SE)" if res.get("panel_regression") else None,
+        "decomposition": "Kaya identity, additive LMDI-I" if res.get("kaya_lmdi") else None,
+        "decoupling": "Tapio elasticity" if res.get("decoupling") else None,
+    }
+    return js
+
+
+def _template_summary(plan, res) -> dict:
+    d = next((x for x in (res.get("descriptive") or {}).get("focus", []) if x["indicator"] == res["target"]), None)
+    findings = []
+    if d:
+        findings.append(f"{d['label']} in {res['focus_name']} changed by {d['change_pct']:+.1f}% between "
+                        f"{d['first_year']} and {d['last_year']}.")
+    if res.get("forecast"):
+        e = res["forecast"]["horizon_end"]
+        findings.append(f"The best forecasting model projects about {e['mean']:,.0f} by {e['year']}.")
+    for g in (res.get("goal_gap") or {}).get("goals", []):
+        findings.append(f"Projected reduction by {g['goal_year']} is {g['projected_reduction_pct']}% "
+                        f"({'on' if g['on_track'] else 'off'} track).")
+    return {"problem_statement": plan["question"], "what_we_did": "Open data were analysed with trend, "
+            "decomposition, regression and forecasting models selected by cross-validation.",
+            "key_findings": findings, "proposed_solutions": ["See the Discussion section of the paper."],
+            "one_line": findings[0] if findings else plan["title"]}
 
 
 # ------------------------------------------------------------------ template fallbacks (no AI available)

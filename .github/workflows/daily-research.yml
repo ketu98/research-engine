@@ -1,0 +1,96 @@
+name: Daily research
+
+# Runs twice a day: 06:47 IST (01:17 UTC) and 18:47 IST (13:17 UTC).
+# Each run researches the most urgent topic not yet studied (or a topic you give when running it manually),
+# then commits the new study folder (paper PDF + Word, notebook, data, figures, reports) to this repository.
+on:
+  schedule:
+    - cron: "17 1 * * *"
+    - cron: "17 13 * * *"
+  workflow_dispatch:
+    inputs:
+      topic:
+        description: "Catalog slug or free-text topic (leave empty for automatic selection)"
+        required: false
+        default: ""
+      style:
+        description: "Paper layout"
+        type: choice
+        options: [ieee, springer]
+        default: ieee
+
+permissions:
+  contents: write   # commit the new study
+  models: read      # free GitHub Models access with the built-in GITHUB_TOKEN
+
+concurrency:
+  group: daily-research
+  cancel-in-progress: false
+
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install LaTeX (IEEEtran, llncs) and fonts
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q --no-install-recommends \
+            texlive-latex-base texlive-latex-recommended texlive-latex-extra \
+            texlive-fonts-recommended texlive-publishers lmodern fonts-liberation
+
+      - name: Install research-engine
+        run: |
+          pip install -e ".[dev,notebook]"
+          python -m ipykernel install --user
+
+      - name: Self-test (offline)
+        run: pytest -q
+
+      - name: Research
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          DATA_GOV_IN_API_KEY: ${{ secrets.DATA_GOV_IN_API_KEY }}
+          S2_API_KEY: ${{ secrets.S2_API_KEY }}
+          TOPIC: ${{ github.event.inputs.topic }}
+          STYLE: ${{ github.event.inputs.style || 'ieee' }}
+        run: |
+          if [ -n "$TOPIC" ]; then
+            research --config .github/research-config.yaml run "$TOPIC" --style "$STYLE"
+          else
+            research --config .github/research-config.yaml run --auto --style "$STYLE"
+          fi
+
+      - name: Commit the new study
+        run: |
+          git config user.name "research-engine bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research README.md
+          if git diff --cached --quiet; then echo "Nothing new to commit"; exit 0; fi
+          TITLE=$(python -c "import json,glob,os; f=max(glob.glob('research/*/*/*/manifest.json'), key=os.path.getmtime); print(json.load(open(f)).get('title','study')[:90])")
+          git commit -m "research: ${TITLE}"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 10; done
+
+      - name: Upload the study as a workflow artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: study-${{ github.run_id }}
+          path: |
+            research/**/manifest.json
+            research/**/paper/paper.pdf
+            research/**/paper/paper.docx
+            research/**/logs/run.log
+          if-no-files-found: ignore
+          retention-days: 14

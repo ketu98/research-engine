@@ -66,6 +66,18 @@ def all_runs(root: Path) -> list[dict]:
     return runs
 
 
+def last_run_dates(root: Path) -> dict:
+    out = {}
+    for r in all_runs(root):
+        if r.get("status") == "complete":
+            out[r.get("slug")] = max(out.get(r.get("slug"), ""), r.get("created", ""))
+    return out
+
+
+def done_titles(root: Path) -> list[str]:
+    return sorted({r.get("title") for r in all_runs(root) if r.get("status") == "complete" and r.get("title")})
+
+
 def done_slugs(root: Path) -> set[str]:
     return {r.get("slug") for r in all_runs(root) if r.get("status") == "complete"}
 

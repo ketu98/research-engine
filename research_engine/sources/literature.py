@@ -101,13 +101,27 @@ def _esc(s: str) -> str:
     return (str(s).replace("&", r"\&").replace("%", r"\%").replace("_", r"\_").replace("#", r"\#"))
 
 
+def ref_link(r: dict) -> str | None:
+    """Best resolvable link for a reference: DOI first, then URL."""
+    b = r.get("bib") if r.get("seed") else r
+    doi = (b.get("doi") or "").strip()
+    if doi:
+        return "https://doi.org/" + doi
+    url = (b.get("url") or "").strip()
+    return url or None
+
+
 def to_bibtex(refs: list[dict]) -> str:
     entries = []
     for r in refs:
+        link = ref_link(r)
         if r.get("seed"):
             b = dict(r["bib"])
             typ, key = b.pop("type"), b.pop("key")
             b.pop("abstract", None)
+            b.pop("url", None)
+            if link:
+                b["note"] = f"\\url{{{link}}}"
         else:
             typ, key = r.get("type", "article"), r["key"]
             b = {"author": " and ".join(r["authors"]), "title": r["title"], "year": str(r.get("year") or "")}
@@ -117,8 +131,8 @@ def to_bibtex(refs: list[dict]) -> str:
                 b["howpublished"] = r.get("venue") or ""
             if r.get("doi"):
                 b["doi"] = r["doi"]
-            elif r.get("url"):
-                b["note"] = f"\\url{{{r['url']}}}"
+            if link:
+                b["note"] = f"\\url{{{link}}}"
         def val(k, v):
             if k == "note" or k == "author":
                 return v
@@ -159,6 +173,4 @@ def format_reference(r: dict) -> str:
     if b.get("pages"):
         parts.append(f"pp. {b['pages'].replace('--', '–')},")
     parts.append(f"{b.get('year', '')}.")
-    if b.get("doi"):
-        parts.append(f"doi: {b['doi']}.")
     return " ".join(p for p in parts if p).replace(",.", ".")

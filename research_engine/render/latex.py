@@ -46,10 +46,9 @@ def inline(text: str, math: bool = False) -> str:
         # methods text is authored by us: keep deliberate LaTeX escapes such as \% and en-dash
         text = text.replace(r"\%", "\x01")
     out = esc(text).replace("\x01", r"\%")
-    out = out.replace(" ~", "~")
     for k, v in holders.items():
-        out = out.replace(esc(k) if esc(k) in out else k, v)
-    return out
+        out = out.replace(k, v)
+    return out.replace(" ~", "~")
 
 
 def _cap(s: str) -> str:
@@ -93,7 +92,7 @@ def build_tex(paper: dict) -> str:
         kw = [r"\keywords{" + r" \and ".join(esc(k) for k in paper["keywords"]) + "}"]
         bst = r"\IfFileExists{splncs04.bst}{\bibliographystyle{splncs04}}{\bibliographystyle{unsrt}}"
     else:
-        head = [r"\IfFileExists{IEEEtran.cls}{\documentclass[conference]{IEEEtran}}"
+        head = [r"\IfFileExists{IEEEtran.cls}{\documentclass[journal]{IEEEtran}}"
                 r"{\documentclass[10pt,twocolumn,letterpaper]{article}\usepackage{ieeelike}}"]
         author = [r"\author{\IEEEauthorblockN{" + esc(a["name"]) + r"}\IEEEauthorblockA{" + esc(a["affiliation"]) +
                   r"\\ " + esc(a["city"]) + (r"\\ " + esc(a["email"]) if a.get("email") else "") + "}}"]
@@ -102,7 +101,8 @@ def build_tex(paper: dict) -> str:
         bst = r"\IfFileExists{IEEEtran.bst}{\bibliographystyle{IEEEtran}}{\bibliographystyle{ieeetr}}"
     L = head + [r"\usepackage{amsmath,amssymb,bm}", r"\usepackage{graphicx}", r"\usepackage{booktabs}",
                 r"\usepackage{cite}", r"\usepackage{textcomp}", r"\usepackage{stfloats}",
-                r"\usepackage[hidelinks]{hyperref}", r"\usepackage{url}", r"\def\UrlBreaks{\do\/\do-}",
+                r"\usepackage{xcolor}", r"\definecolor{linkblue}{HTML}{1F5FBF}",
+                r"\usepackage[colorlinks=true,citecolor=linkblue,linkcolor=linkblue,urlcolor=linkblue]{hyperref}", r"\usepackage{url}", r"\def\UrlBreaks{\do\/\do-}",
                 r"\renewcommand{\boldsymbol}[1]{\bm{#1}}",
                 "", rf"\title{{{esc(paper['title'])}}}"] + author + \
         [r"\begin{document}", r"\maketitle", r"\begin{abstract}", inline(paper["abstract"]), r"\end{abstract}"] + kw

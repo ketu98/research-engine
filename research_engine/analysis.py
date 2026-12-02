@@ -99,6 +99,7 @@ def correlation(panel, plan, names, tables):
         g[c] = g[c].groupby(level=0).diff() if c in shares else np.log(g[c].where(g[c] > 0)).groupby(level=0).diff()
     g = g.dropna(how="all")
     pooled = g.corr(min_periods=15)
+    spear = g.corr(method="spearman", min_periods=15)
     pooled.to_csv(tables / "correlation_growth_pooled.csv")
     focus = g.loc[plan["focus_country"]] if plan["focus_country"] in g.index.get_level_values(0) else pd.DataFrame()
     fc = focus.corr(min_periods=10) if len(focus) else pd.DataFrame()
@@ -107,6 +108,7 @@ def correlation(panel, plan, names, tables):
             "pooled": {k: {kk: r(vv) for kk, vv in v.items()} for k, v in pooled.to_dict().items()},
             "focus_with_target": {c: r(fc.loc[c, t]) for c in fc.columns if c != t} if t in fc else {},
             "pooled_with_target": {c: r(pooled.loc[c, t]) for c in pooled.columns if c != t} if t in pooled else {},
+            "spearman_pooled_with_target": {c: r(spear.loc[c, t]) for c in spear.columns if c != t} if t in spear else {},
             "n_obs": int(len(g))}
 
 
@@ -161,35 +163,36 @@ def _ets_forecast(s: pd.Series, h: int):
 
 
 def forecast(panel, plan, names, tables, horizon: int = 10):
+    from .model_selection import forecast_competition
     focus, t = plan["focus_country"], target_id(plan)
     s = _series(panel, focus, t)
     s = s[s > 0]
-    if len(s) < 12:
+    if len(s) < 15:
         return None
     s.index = s.index.astype(int)
-    hold = 5
-    train, test = s.iloc[:-hold], s.iloc[-hold:]
-    bt = {}
-    try:
-        bt["ets_damped"] = _ets_forecast(train, hold)["mean"].values
-    except Exception as e:  # pragma: no cover
-        log.warning("ETS backtest failed: %s", e)
-    lin = sm.OLS(np.log(train.values), sm.add_constant(train.index.values.astype(float))).fit()
-    bt["log_linear_trend"] = np.exp(lin.predict(sm.add_constant(test.index.values.astype(float), has_constant="add")))
-    drift = (np.log(train.iloc[-1]) - np.log(train.iloc[0])) / (len(train) - 1)
-    bt["naive_drift"] = train.iloc[-1] * np.exp(drift * np.arange(1, hold + 1))
-    mape = {k: r(100 * np.mean(np.abs(v - test.values) / test.values), 2) for k, v in bt.items()}
-    fc = _ets_forecast(s, horizon)
+    comp = forecast_competition(s, horizon)
+    fc = comp.pop("path")
     fc.to_csv(tables / "forecast.csv", index=False)
-    hist = pd.DataFrame({"year": s.index, "value": s.values})
-    hist.to_csv(tables / "forecast_history.csv", index=False)
+    pd.DataFrame({"year": s.index, "value": s.values}).to_csv(tables / "forecast_history.csv", index=False)
+    pd.DataFrame(comp["leaderboard"]).to_csv(tables / "forecast_leaderboard.csv", index=False)
     end = fc.iloc[-1]
-    return {"model": "ETS(A,Ad,N) on log values (damped additive trend), 95% prediction intervals",
-            "backtest_holdout_years": [int(test.index.min()), int(test.index.max())],
-            "backtest_mape_pct": mape, "best_backtest": min(mape, key=lambda k: mape[k] if mape[k] is not None else 1e9),
+    lb = {r["model"]: r for r in comp["leaderboard"]}
+    return {"model": comp["best"], "model_family": lb[comp["best"]]["family"],
+            "selection": comp["selection_metric"], "cv": comp["cv"], "pi_method": comp["pi_method"],
+            "leaderboard": comp["leaderboard"], "best_cv_mape_pct": lb[comp["best"]]["mape"],
+            "candidates_tried": len(comp["leaderboard"]), "arima_order": comp["arima_order"],
             "last_observed": {"year": int(s.index.max()), "value": r(s.iloc[-1], 3)},
             "horizon_end": {"year": int(end.year), "mean": r(end["mean"], 2), "lo95": r(end.lo95, 2), "hi95": r(end.hi95, 2)},
             "path": [{k: (int(v) if k == "year" else r(v, 2)) for k, v in row.items()} for row in fc.to_dict("records")]}
+
+
+def regression_models(panel, plan, names, tables):
+    from .model_selection import regression_competition
+    drivers = [i for i in plan["indicators"] if i.get("role") == "driver" and i["id"] in panel.columns]
+    out = regression_competition(panel, target_id(plan), drivers)
+    if out:
+        pd.DataFrame(out["leaderboard"]).to_csv(tables / "regression_leaderboard.csv", index=False)
+    return out
 
 
 TAPIO = [  # (gdp_sign, co2_sign, lo, hi, label)
@@ -306,8 +309,10 @@ def _goal_gap_one(panel, plan, g, tables, gdp_id):
     goal_val = base * (1 - g["reduction"])
     last_y = int(inten.index.max())
     achieved = 1 - inten.loc[last_y] / base
-    # projection: ETS on log intensity
-    fc = _ets_forecast(inten, g["year"] - last_y)
+    # projection: best model from the forecasting competition, applied to log intensity
+    from .model_selection import forecast_competition
+    comp = forecast_competition(inten, g["year"] - last_y)
+    fc = comp["path"]
     proj = fc[fc.year == g["year"]].iloc[0]
     # required annual decline from last year to meet goal
     req = (goal_val / inten.loc[last_y]) ** (1 / (g["year"] - last_y)) - 1
@@ -326,6 +331,8 @@ def _goal_gap_one(panel, plan, g, tables, gdp_id):
             "historical_annual_change_pct": r(100 * hist_rate, 2), "required_annual_change_pct": r(100 * req, 2),
             "projected_goal_year": {"mean": r(proj["mean"], 4), "lo95": r(proj.lo95, 4), "hi95": r(proj.hi95, 4)},
             "projected_reduction_pct": r(100 * (1 - proj["mean"] / base), 1),
+            "projection_model": comp["best"],
+            "projection_leaderboard": [{k: x[k] for k in ("model", "mape", "rank")} for x in comp["leaderboard"]],
             "on_track": bool(proj["mean"] <= goal_val),
             "gdp_cagr_recent10_pct": r(100 * gdp_cagr, 2),
             "target_in_goal_year_if_goal_met": r(co2_if_met, 1), "target_in_goal_year_projected": r(co2_proj, 1),
@@ -351,7 +358,7 @@ def run_all(long: pd.DataFrame, plan: dict, run: Path, horizon: int = 10) -> tup
                             "obs": int(panel[c].notna().sum())} for c in panel.columns}}
     steps = {"descriptive": descriptive, "trend": trend, "correlation": correlation,
              "panel_regression": panel_regression, "decoupling": decoupling, "kaya_lmdi": kaya_lmdi,
-             "goal_gap": goal_gap}
+             "goal_gap": goal_gap, "regression_models": regression_models}
     for name in plan["analyses"]:
         try:
             if name == "forecast":
@@ -363,4 +370,18 @@ def run_all(long: pd.DataFrame, plan: dict, run: Path, horizon: int = 10) -> tup
         except Exception as e:
             log.exception("Analysis %s failed: %s", name, e)
             res[name] = None
+    if "regression_models" not in plan["analyses"] and "panel_regression" in plan["analyses"]:
+        try:
+            res["regression_models"] = regression_models(panel, plan, names, tables)
+        except Exception as e:
+            log.exception("regression competition failed: %s", e)
+    ms = {"forecasting": {k: (res.get("forecast") or {}).get(k) for k in ("model", "selection", "cv", "pi_method",
+                                                                           "leaderboard", "arima_order")},
+          "regression": res.get("regression_models"),
+          "inference_model": (res.get("panel_regression") or {}).get("model"),
+          "goal_projection": [{k: g.get(k) for k in ("goal_year", "projection_model", "projection_leaderboard")}
+                              for g in (res.get("goal_gap") or {}).get("goals", [])]}
+    import json as _json
+    (run / "analysis" / "model_selection.json").write_text(_json.dumps(ms, indent=2, default=float), encoding="utf-8")
+    res["model_selection_file"] = "analysis/model_selection.json"
     return res, panel, names

@@ -32,7 +32,8 @@ def run_research(cfg: dict, topic: str | None = None, auto: bool = False, run: P
     root = Path(cfg["output_root"])
     root.mkdir(parents=True, exist_ok=True)
     if run is None:
-        plan = make_plan(topic, get_llm(cfg), auto=auto, done_slugs=storage.done_slugs(root))
+        plan = make_plan(topic, get_llm(cfg), auto=auto, done_slugs=storage.done_slugs(root),
+                         done_titles=storage.done_titles(root), last_run=storage.last_run_dates(root))
         run = storage.new_run_dir(root, plan)
         storage.write_json(run / "plan.json", plan)
         storage.update_manifest(run, slug=plan["slug"], domain=plan["domain"], title=plan["title"],
@@ -105,18 +106,68 @@ def _stages(cfg, plan, run, root) -> Path:
     (run / "quality" / "similarity_report.md").write_text(similarity.report_md(sim), encoding="utf-8")
     storage.write_json(run / "quality" / "similarity.json", sim)
     facts = writer.build_facts(plan, res, provenance)
-    comp = standards.check(paper, facts, pdf, figs)
+    comp = standards.check(paper, facts, pdf, figs, tex=tex["tex"], docx=docx)
     (run / "quality" / "compliance_report.md").write_text(standards.report_md(comp), encoding="utf-8")
     storage.write_json(run / "quality" / "compliance.json", comp)
     # 7 bookkeeping ----------------------------------------------------------
-    m = storage.update_manifest(run, status="complete", pdf=bool(pdf), llm=llm.name,
+    fb = sorted({k for x in [llm] for k in getattr(x, "failed_calls", [])})
+    m = storage.update_manifest(run, status="complete", pdf=bool(pdf), llm=llm.name, llm_model=llm.model,
+                                llm_failed_calls=fb,
                                 similarity_index=sim["similarity_index_pct"], similarity_verdict=sim["verdict"],
                                 compliance_score=comp["score"], pages=comp["pages"], words=comp["words"],
                                 headline=_headline(res))
-    (run / "README.md").write_text(_readme(plan, m, sim, comp, figs), encoding="utf-8")
+    from . import notebook
+    nb = notebook.build(run, plan)
+    executed = notebook.execute(nb)
+    _cleanup_scratch(run)
+    m = storage.update_manifest(run, notebook="notebook/reproduce.ipynb", notebook_executed=executed)
+    m = storage.update_manifest(run, summary=paper.get("summary"),
+                                llm_label=cfg["llm"].get("label") or f"{llm.name} ({llm.model})" if llm.name not in ("template", "manual")
+                                else cfg["llm"].get("label") or llm.name)
+    (run / "README.md").write_text(_readme(plan, m, sim, comp, figs, paper.get("summary"), res), encoding="utf-8")
+    update_root_readme(root)
     storage.rebuild_index(root)
     log.info("Done: %s", run)
     return run
+
+
+def update_root_readme(root: Path):
+    """Refresh the auto-generated studies block in the repository README."""
+    readme = Path(root).resolve().parent / "README.md"
+    if not readme.exists():
+        return
+    txt = readme.read_text(encoding="utf-8")
+    a, b = "<!-- STUDIES:START -->", "<!-- STUDIES:END -->"
+    if a not in txt or b not in txt:
+        return
+    rel = Path(root).resolve().relative_to(readme.parent).as_posix()
+    runs = [r for r in storage.all_runs(root) if r.get("status") == "complete"]
+    runs.sort(key=lambda r: r.get("created", ""), reverse=True)
+    L = [a, "", f"_{len(runs)} completed studies. Auto-updated after every run; full list in [research/INDEX.md]({rel}/INDEX.md)._", ""]
+    for r in runs[:20]:
+        s_ = r.get("summary") or {}
+        p = f"{rel}/{r['_path']}"
+        L += [f"### [{r.get('title')}]({p})", "",
+              f"`{r.get('domain')}` · {r.get('created', '')[:10]} · [PDF]({p}/paper/paper.pdf) · [Word]({p}/paper/paper.docx) · "
+              f"[Notebook]({p}/notebook/reproduce.ipynb) · standards {r.get('compliance_score', '-')} · "
+              f"similarity {r.get('similarity_index', '-')}%", ""]
+        if s_:
+            mods = s_.get("models", {})
+            L += [f"- **Problem:** {s_.get('problem_statement', '')}",
+                  f"- **What it does:** {s_.get('what_we_did', '')}",
+                  f"- **Answer:** {s_.get('one_line', '')}",
+                  "- **Proposed solutions:** " + " ".join(f"({i}) {x}" for i, x in enumerate(s_.get('proposed_solutions', []), 1)),
+                  f"- **Models:** forecasting = {mods.get('forecasting_selected')} (best of {len(mods.get('forecasting_candidates') or [])}); "
+                  f"explanation = {mods.get('explanatory_selected')} (best of {len(mods.get('explanatory_candidates') or [])}); "
+                  f"writer = {r.get('llm_label') or r.get('llm')}", ""]
+    L.append(b)
+    readme.write_text(txt.split(a)[0] + "\n".join(L) + txt.split(b)[1], encoding="utf-8")
+
+
+def _cleanup_scratch(run: Path):
+    import shutil
+    shutil.rmtree(run / "notebook" / "_rerun", ignore_errors=True)
+    shutil.rmtree(run / "notebook" / "_live", ignore_errors=True)
 
 
 def _headline(res) -> dict:
@@ -129,15 +180,61 @@ def _headline(res) -> dict:
     return out
 
 
-def _readme(plan, m, sim, comp, figs) -> str:
-    L = [f"# {plan['title']}", "", f"*Domain:* {plan['domain']} · *Created:* {m.get('created', '')[:10]} · "
-         f"*Writer:* {m.get('llm')} · *Status:* {m['status']}", "", "## Research question", "", plan["question"], "",
-         "## Files", "", "- `paper/paper.pdf`: the paper (PDF)", "- `paper/paper.docx`: editable Word version",
+def _readme(plan, m, sim, comp, figs, summary=None, res=None) -> str:
+    summary = summary or {}
+    mods = summary.get("models", {})
+    L = [f"# {plan['title']}", "",
+         f"*Domain:* {plan['domain']} · *Created:* {m.get('created', '')[:10]} · *Status:* {m['status']} · "
+         f"*Writer model:* {m.get('llm_label') or m.get('llm')}", "",
+         f"> **In one line:** {summary.get('one_line', '')}", "",
+         "## Problem statement", "", summary.get("problem_statement", plan["question"]), "",
+         "**Research question.** " + plan["question"], ""]
+    if plan.get("hypotheses"):
+        L += ["**Hypotheses.**", ""] + [f"- {h}" for h in plan["hypotheses"]] + [""]
+    L += ["## What this research does", "", summary.get("what_we_did", ""), "",
+          "1. Downloads the data automatically (see `data/sources.json` for URLs and licences).",
+          "2. Builds a country-year panel and computes descriptive statistics and trends.",
+          "3. Measures decoupling and decomposes drivers (when applicable).",
+          "4. Runs model competitions for explanation and forecasting, selects the best by cross-validation.",
+          "5. Compares projections with official targets (when applicable).",
+          "6. Writes the paper, then checks similarity, standards compliance, numbers and links.", "",
+          "## Key findings", ""] + [f"- {x}" for x in summary.get("key_findings", [])] + [
+          "", "## Proposed solutions", ""] + [f"{i}. {x}" for i, x in enumerate(summary.get("proposed_solutions", []), 1)] + [
+          "", "## Models and algorithms", "", "| Task | Selected | Also tried |", "|---|---|---|"]
+    if mods.get("forecasting_selected"):
+        L.append(f"| Forecasting | **{mods['forecasting_selected']}** | "
+                 + ", ".join(x for x in mods["forecasting_candidates"] if x != mods["forecasting_selected"]) + " |")
+    if mods.get("explanatory_selected"):
+        L.append(f"| Explanatory model | **{mods['explanatory_selected']}** | "
+                 + ", ".join(x for x in mods["explanatory_candidates"] if x != mods["explanatory_selected"]) + " |")
+    for k, lab in (("inference", "Inference"), ("decomposition", "Decomposition"), ("decoupling", "Decoupling")):
+        if mods.get(k):
+            L.append(f"| {lab} | {mods[k]} | — |")
+    L.append(f"| Paper writing (LLM) | {m.get('llm_label') or m.get('llm')} | — |")
+    if res and res.get("forecast"):
+        from .model_selection import pretty
+        L += ["", "<details><summary>Forecasting leaderboard (rolling-origin CV)</summary>", "",
+              "| Rank | Model | MAPE % | RMSE | MASE |", "|---|---|---|---|---|"]
+        L += [f"| {r['rank']} | {pretty(r['model'])} | {r['mape']} | {r['rmse']} | {r['mase']} |" for r in res["forecast"]["leaderboard"]]
+        L += ["", "</details>"]
+    if res and res.get("regression_models"):
+        from .model_selection import pretty
+        L += ["", "<details><summary>Explanatory-model leaderboard (blocked time-series CV)</summary>", "",
+              "| Rank | Model | RMSE (log) | MAPE % |", "|---|---|---|---|"]
+        L += [f"| {r['rank']} | {pretty(r['model'])} | {r['rmse_log']} | {r['mape']} |" for r in res["regression_models"]["leaderboard"]]
+        L += ["", "</details>"]
+    L += ["", "All scores: [`analysis/model_selection.json`](analysis/model_selection.json).", ""]
+    return "\n".join(L) + "\n" + _readme_files(plan, m, sim, comp, figs)
+
+
+def _readme_files(plan, m, sim, comp, figs) -> str:
+    L = ["## Outputs", "", "- `paper/paper.pdf`: the paper (PDF)", "- `paper/paper.docx`: editable Word version",
          "- `paper/main.tex` + `paper/overleaf_upload.zip`: LaTeX source (upload the zip to Overleaf)",
          "- `figures/`: all figures (PNG 300 dpi + vector PDF)", "- `analysis/results.json`, `analysis/tables/`: every number",
          "- `data/raw/`, `data/processed/panel.csv`, `data/sources.json`: data and provenance",
          "- `literature/`: references (BibTeX) and abstracts corpus",
-         "- `quality/similarity_report.md`, `quality/compliance_report.md`: checks", "",
+         "- `quality/similarity_report.md`, `quality/compliance_report.md`: checks",
+         "- `notebook/reproduce.ipynb`: Jupyter notebook that reproduces every number and figure", "",
          "## Quality", "", f"- Similarity index: **{sim['similarity_index_pct']}%** ({sim['verdict']})",
          f"- Standards checklist: **{comp['score']}** passed, {comp['pages']} pages", "", "## Figures", ""]
     L += [f"![{f['id']}](figures/{Path(f['png']).name})" for f in figs]

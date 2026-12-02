@@ -1,0 +1,146 @@
+[
+  {
+    "indicator": "co2",
+    "label": "CO2 emissions",
+    "unit": "Mt CO2",
+    "status": "ok",
+    "rows": 252,
+    "years": [
+      1990,
+      2025
+    ],
+    "source": "Our World in Data",
+    "url": "https://raw.githubusercontent.com/owid/co2-data/master/owid-co2-data.csv",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-02T14:52:04",
+    "column": "co2"
+  },
+  {
+    "indicator": "gdp",
+    "label": "GDP (PPP, constant int-$)",
+    "unit": "int-$",
+    "status": "ok",
+    "rows": 231,
+    "years": [
+      1990,
+      2022
+    ],
+    "source": "Our World in Data",
+    "url": "https://raw.githubusercontent.com/owid/co2-data/master/owid-co2-data.csv",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-02T14:52:05",
+    "column": "gdp"
+  },
+  {
+    "indicator": "population",
+    "label": "Population",
+    "unit": "persons",
+    "status": "ok",
+    "rows": 252,
+    "years": [
+      1990,
+      2025
+    ],
+    "source": "Our World in Data",
+    "url": "https://raw.githubusercontent.com/owid/co2-data/master/owid-co2-data.csv",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-02T14:52:05",
+    "column": "population"
+  },
+  {
+    "indicator": "energy",
+    "label": "Primary energy consumption",
+    "unit": "TWh",
+    "status": "ok",
+    "rows": 245,
+    "years": [
+      1990,
+      2024
+    ],
+    "source": "Our World in Data",
+    "url": "https://raw.githubusercontent.com/owid/co2-data/master/owid-co2-data.csv",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-02T14:52:05",
+    "column": "primary_energy_consumption"
+  },
+  {
+    "indicator": "coal_co2",
+    "label": "CO2 from coal",
+    "unit": "Mt CO2",
+    "status": "ok",
+    "rows": 252,
+    "years": [
+      1990,
+      2025
+    ],
+    "source": "Our World in Data",
+    "url": "https://raw.githubusercontent.com/owid/co2-data/master/owid-co2-data.csv",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-02T14:52:05",
+    "column": "coal_co2"
+  },
+  {
+    "indicator": "co2_per_capita",
+    "label": "CO2 per capita",
+    "unit": "t CO2/person",
+    "status": "ok",
+    "rows": 252,
+    "years": [
+      1990,
+      2025
+    ],
+    "source": "Our World in Data",
+    "url": "https://raw.githubusercontent.com/owid/co2-data/master/owid-co2-data.csv",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-02T14:52:05",
+    "column": "co2_per_capita"
+  },
+  {
+    "indicator": "renew_share",
+    "label": "Renewables share of primary energy",
+    "unit": "%",
+    "status": "ok",
+    "rows": 245,
+    "years": [
+      1990,
+      2024
+    ],
+    "source": "Our World in Data",
+    "url": "https://raw.githubusercontent.com/owid/energy-data/master/owid-energy-data.csv",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-02T14:52:05",
+    "column": "renewables_share_energy"
+  },
+  {
+    "indicator": "coal_share",
+    "label": "Coal share of primary energy",
+    "unit": "%",
+    "status": "ok",
+    "rows": 245,
+    "years": [
+      1990,
+      2024
+    ],
+    "source": "Our World in Data",
+    "url": "https://raw.githubusercontent.com/owid/energy-data/master/owid-energy-data.csv",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-02T14:52:05",
+    "column": "coal_share_energy"
+  },
+  {
+    "indicator": "lowcarbon_elec",
+    "label": "Low-carbon share of electricity",
+    "unit": "%",
+    "status": "ok",
+    "rows": 251,
+    "years": [
+      1990,
+      2025
+    ],
+    "source": "Our World in Data",
+    "url": "https://raw.githubusercontent.com/owid/energy-data/master/owid-energy-data.csv",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-02T14:52:06",
+    "column": "low_carbon_share_elec"
+  }
+]

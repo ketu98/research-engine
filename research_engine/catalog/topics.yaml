@@ -64,13 +64,15 @@
       type: misc
       author: "Ritchie, Hannah and Rosado, Pablo and Roser, Max"
       title: "CO2 and Greenhouse Gas Emissions"
-      howpublished: "Our World in Data, https://ourworldindata.org/co2-and-greenhouse-gas-emissions"
+      howpublished: "Our World in Data"
+      url: "https://ourworldindata.org/co2-and-greenhouse-gas-emissions"
       year: "2023"
     - key: ei2025review
       type: misc
       author: "{Energy Institute}"
       title: "Statistical Review of World Energy"
       howpublished: "Energy Institute, London"
+      url: "https://www.energyinst.org/statistical-review"
       year: "2025"
     - key: kaya1997
       type: book
@@ -160,18 +162,21 @@
       title: "India's Updated First Nationally Determined Contribution Under Paris Agreement (2021--2030)"
       howpublished: "Submission to the UNFCCC"
       year: "2022"
+      url: "https://unfccc.int/documents/611410"
     - key: indiandc2026
       type: misc
       author: "{Government of India}"
       title: "India's Nationally Determined Contribution (2031--2035)"
       howpublished: "Submission to the UNFCCC"
       year: "2026"
+      url: "https://unfccc.int/sites/default/files/2026-04/INDIA%20NDC%202031-35.pdf"
     - key: indiabur4
       type: misc
       author: "{Ministry of Environment, Forest and Climate Change, Government of India}"
       title: "India: Fourth Biennial Update Report to the United Nations Framework Convention on Climate Change"
       howpublished: "UNFCCC"
       year: "2024"
+      url: "https://unfccc.int/documents/645149"
     - key: hyndman2021fpp3
       type: book
       author: "Hyndman, Rob J. and Athanasopoulos, George"
@@ -179,12 +184,14 @@
       edition: "3rd"
       publisher: "OTexts"
       address: "Melbourne, Australia"
+      url: "https://otexts.com/fpp3/"
       year: "2021"
     - key: maddison2023
       type: misc
       author: "{Groningen Growth and Development Centre}"
       title: "Maddison Project Database 2023"
       howpublished: "University of Groningen"
+      url: "https://www.rug.nl/ggdc/historicaldevelopment/maddison/releases/maddison-project-database-2023"
       year: "2023"
 
 - slug: air-pollution-health-burden

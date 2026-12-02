@@ -1,0 +1,65 @@
+# World Bank WDI indicator codes the planner may use when it designs a new study itself.
+# Restricting the model to this list prevents invented series codes.
+economy:
+  NY.GDP.MKTP.KD.ZG: GDP growth (annual %)
+  NY.GDP.PCAP.KD: GDP per capita (constant 2015 US$)
+  NY.GDP.PCAP.PP.KD: GDP per capita, PPP (constant 2021 international $)
+  FP.CPI.TOTL.ZG: Inflation, consumer prices (annual %)
+  NE.EXP.GNFS.ZS: Exports of goods and services (% of GDP)
+  NE.GDI.TOTL.ZS: Gross capital formation (% of GDP)
+  NV.IND.MANF.ZS: Manufacturing, value added (% of GDP)
+  NV.AGR.TOTL.ZS: Agriculture, forestry, and fishing, value added (% of GDP)
+  BX.KLT.DINV.WD.GD.ZS: Foreign direct investment, net inflows (% of GDP)
+  GC.DOD.TOTL.GD.ZS: Central government debt, total (% of GDP)
+  SI.POV.GINI: Gini index
+  SI.POV.DDAY: Poverty headcount ratio at $2.15 a day (2017 PPP) (% of population)
+labour:
+  SL.UEM.TOTL.ZS: Unemployment, total (% of total labor force) (modeled ILO estimate)
+  SL.UEM.1524.ZS: Unemployment, youth total (% of total labor force ages 15-24)
+  SL.TLF.CACT.FE.ZS: Labor force participation rate, female (% of female population ages 15+)
+  SL.AGR.EMPL.ZS: Employment in agriculture (% of total employment)
+  SL.EMP.VULN.ZS: Vulnerable employment, total (% of total employment)
+education:
+  SE.PRM.ENRR: School enrollment, primary (% gross)
+  SE.SEC.ENRR: School enrollment, secondary (% gross)
+  SE.TER.ENRR: School enrollment, tertiary (% gross)
+  SE.XPD.TOTL.GD.ZS: Government expenditure on education, total (% of GDP)
+  SE.ADT.LITR.ZS: Literacy rate, adult total (% of people ages 15 and above)
+health:
+  SP.DYN.LE00.IN: Life expectancy at birth, total (years)
+  SP.DYN.IMRT.IN: Mortality rate, infant (per 1,000 live births)
+  SH.DYN.MORT: Mortality rate, under-5 (per 1,000 live births)
+  SH.STA.MMRT: Maternal mortality ratio (per 100,000 live births)
+  SH.XPD.CHEX.GD.ZS: Current health expenditure (% of GDP)
+  SH.XPD.OOPC.CH.ZS: Out-of-pocket expenditure (% of current health expenditure)
+  SH.STA.STNT.ZS: Prevalence of stunting, height for age (% of children under 5)
+  SH.STA.AIRP.P5: Mortality rate attributed to household and ambient air pollution (per 100,000)
+  SH.STA.BASS.ZS: People using at least basic sanitation services (% of population)
+  SH.H2O.BASW.ZS: People using at least basic drinking water services (% of population)
+  SN.ITK.DEFC.ZS: Prevalence of undernourishment (% of population)
+  SH.TBS.INCD: Incidence of tuberculosis (per 100,000 people)
+population:
+  SP.POP.TOTL: Population, total
+  SP.URB.TOTL.IN.ZS: Urban population (% of total population)
+  SP.DYN.TFRT.IN: Fertility rate, total (births per woman)
+  SP.POP.65UP.TO.ZS: Population ages 65 and above (% of total population)
+environment_energy:
+  EN.ATM.PM25.MC.M3: PM2.5 air pollution, mean annual exposure (micrograms per cubic meter)
+  EG.FEC.RNEW.ZS: Renewable energy consumption (% of total final energy consumption)
+  EG.ELC.ACCS.ZS: Access to electricity (% of population)
+  EG.CFT.ACCS.ZS: Access to clean fuels and technologies for cooking (% of population)
+  EG.USE.PCAP.KG.OE: Energy use (kg of oil equivalent per capita)
+  ER.H2O.FWST.ZS: Level of water stress (% of available freshwater resources)
+  ER.H2O.FWAG.ZS: Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)
+  ER.GDP.FWTL.M3.KD: Water productivity, total (constant 2015 US$ GDP per cubic meter)
+  AG.LND.FRST.ZS: Forest area (% of land area)
+  AG.LND.IRIG.AG.ZS: Agricultural irrigated land (% of total agricultural land)
+  AG.YLD.CREL.KG: Cereal yield (kg per hectare)
+  AG.PRD.FOOD.XD: Food production index (2014-2016 = 100)
+digital_infrastructure:
+  IT.NET.USER.ZS: Individuals using the Internet (% of population)
+  IT.CEL.SETS.P2: Mobile cellular subscriptions (per 100 people)
+  FX.OWN.TOTL.ZS: Account ownership at a financial institution or mobile-money provider (% of population ages 15+)
+governance_gender:
+  SG.GEN.PARL.ZS: Proportion of seats held by women in national parliaments (%)
+  VC.IHR.PSRC.P5: Intentional homicides (per 100,000 people)

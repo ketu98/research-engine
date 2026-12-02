@@ -1,0 +1,295 @@
+{
+  "forecasting": {
+    "model": "ensemble_top3",
+    "selection": "mean MAPE over rolling-origin folds",
+    "cv": {
+      "horizon": 5,
+      "folds": 6,
+      "scheme": "expanding window, rolling origin"
+    },
+    "pi_method": "split-conformal (95th percentile of absolute rolling-origin CV errors of the ensemble members)",
+    "leaderboard": [
+      {
+        "model": "ensemble_top3",
+        "family": "ensemble (theta, damped_ets_AAdN, log_linear_trend)",
+        "folds": 6,
+        "mape": 5.254,
+        "rmse": 173.263,
+        "mase": 1.624,
+        "rank": 1
+      },
+      {
+        "model": "theta",
+        "family": "Theta method",
+        "folds": 6,
+        "mape": 5.546,
+        "rmse": 174.478,
+        "mase": 1.784,
+        "rank": 2
+      },
+      {
+        "model": "damped_ets_AAdN",
+        "family": "exponential smoothing",
+        "folds": 6,
+        "mape": 6.722,
+        "rmse": 217.354,
+        "mase": 2.132,
+        "rank": 3
+      },
+      {
+        "model": "log_linear_trend",
+        "family": "regression",
+        "folds": 6,
+        "mape": 8.491,
+        "rmse": 259.773,
+        "mase": 2.675,
+        "rank": 4
+      },
+      {
+        "model": "holt_ets_AAN",
+        "family": "exponential smoothing",
+        "folds": 6,
+        "mape": 8.508,
+        "rmse": 265.626,
+        "mase": 2.651,
+        "rank": 5
+      },
+      {
+        "model": "naive_drift",
+        "family": "benchmark",
+        "folds": 6,
+        "mape": 8.523,
+        "rmse": 265.992,
+        "mase": 2.655,
+        "rank": 6
+      },
+      {
+        "model": "ridge_autoregression",
+        "family": "machine learning",
+        "folds": 6,
+        "mape": 8.595,
+        "rmse": 268.126,
+        "mase": 2.68,
+        "rank": 7
+      },
+      {
+        "model": "auto_arima",
+        "family": "ARIMA",
+        "folds": 6,
+        "mape": 10.027,
+        "rmse": 312.729,
+        "mase": 3.195,
+        "rank": 8
+      },
+      {
+        "model": "gradient_boosting_autoregression",
+        "family": "machine learning",
+        "folds": 6,
+        "mape": 13.111,
+        "rmse": 417.87,
+        "mase": 4.251,
+        "rank": 9
+      }
+    ],
+    "arima_order": [
+      1,
+      1,
+      0
+    ]
+  },
+  "regression": {
+    "leaderboard": [
+      {
+        "model": "first_difference_ols",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.0267,
+        "mape": 1.812,
+        "rank": 1
+      },
+      {
+        "model": "country_fe_with_trends",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.0434,
+        "mape": 3.496,
+        "rank": 2
+      },
+      {
+        "model": "country_fixed_effects",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.0549,
+        "mape": 4.214,
+        "rank": 3
+      },
+      {
+        "model": "ridge_fe",
+        "family": "regularised linear",
+        "folds": 3,
+        "rmse_log": 0.0566,
+        "mape": 4.628,
+        "rank": 4
+      },
+      {
+        "model": "pooled_ols",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.0818,
+        "mape": 6.307,
+        "rank": 5
+      },
+      {
+        "model": "gradient_boosting",
+        "family": "machine learning",
+        "folds": 3,
+        "rmse_log": 0.0947,
+        "mape": 7.471,
+        "rank": 6
+      },
+      {
+        "model": "random_forest",
+        "family": "machine learning",
+        "folds": 3,
+        "rmse_log": 0.1496,
+        "mape": 12.603,
+        "rank": 7
+      }
+    ],
+    "best": "first_difference_ols",
+    "selection_metric": "RMSE of log outcome, blocked time-series CV",
+    "cv": {
+      "folds": 3,
+      "block_years": 4,
+      "scheme": "train on earlier years, test on next block"
+    },
+    "importance_model": "country_fe_with_trends",
+    "permutation_importance": [
+      {
+        "driver": "energy",
+        "importance": 1.04836
+      },
+      {
+        "driver": "gdp",
+        "importance": 0.22255
+      },
+      {
+        "driver": "population",
+        "importance": 0.13567
+      },
+      {
+        "driver": "coal_share",
+        "importance": 0.04912
+      },
+      {
+        "driver": "renew_share",
+        "importance": 0.02379
+      }
+    ]
+  },
+  "inference_model": "two-way fixed effects OLS: log co2 on drivers, country and year effects; standard errors clustered by country",
+  "goal_projection": [
+    {
+      "goal_year": 2030,
+      "projection_model": "ridge_autoregression",
+      "projection_leaderboard": [
+        {
+          "model": "ridge_autoregression",
+          "mape": 4.355,
+          "rank": 1
+        },
+        {
+          "model": "ensemble_top3",
+          "mape": 4.973,
+          "rank": 2
+        },
+        {
+          "model": "naive_drift",
+          "mape": 5.256,
+          "rank": 3
+        },
+        {
+          "model": "auto_arima",
+          "mape": 5.311,
+          "rank": 4
+        },
+        {
+          "model": "holt_ets_AAN",
+          "mape": 5.385,
+          "rank": 5
+        },
+        {
+          "model": "log_linear_trend",
+          "mape": 5.386,
+          "rank": 6
+        },
+        {
+          "model": "theta",
+          "mape": 5.441,
+          "rank": 7
+        },
+        {
+          "model": "gradient_boosting_autoregression",
+          "mape": 5.984,
+          "rank": 8
+        },
+        {
+          "model": "damped_ets_AAdN",
+          "mape": 6.478,
+          "rank": 9
+        }
+      ]
+    },
+    {
+      "goal_year": 2035,
+      "projection_model": "ridge_autoregression",
+      "projection_leaderboard": [
+        {
+          "model": "ridge_autoregression",
+          "mape": 4.355,
+          "rank": 1
+        },
+        {
+          "model": "ensemble_top3",
+          "mape": 4.973,
+          "rank": 2
+        },
+        {
+          "model": "naive_drift",
+          "mape": 5.256,
+          "rank": 3
+        },
+        {
+          "model": "auto_arima",
+          "mape": 5.311,
+          "rank": 4
+        },
+        {
+          "model": "holt_ets_AAN",
+          "mape": 5.385,
+          "rank": 5
+        },
+        {
+          "model": "log_linear_trend",
+          "mape": 5.386,
+          "rank": 6
+        },
+        {
+          "model": "theta",
+          "mape": 5.441,
+          "rank": 7
+        },
+        {
+          "model": "gradient_boosting_autoregression",
+          "mape": 5.984,
+          "rank": 8
+        },
+        {
+          "model": "damped_ets_AAdN",
+          "mape": 6.478,
+          "rank": 9
+        }
+      ]
+    }
+  ]
+}

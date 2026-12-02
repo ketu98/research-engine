@@ -10,3 +10,6 @@ pyyaml>=6.0
 # kaggle>=1.6            # Kaggle datasets (needs ~/.kaggle/kaggle.json)
 # huggingface_hub>=0.20  # Hugging Face datasets
 # docx2pdf>=0.1.8        # Word -> PDF on Windows when LaTeX is not installed
+nbformat>=5.9
+nbconvert>=7.0
+ipykernel>=6.0

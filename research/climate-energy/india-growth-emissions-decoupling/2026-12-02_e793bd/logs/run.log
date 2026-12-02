@@ -1,0 +1,39 @@
+2026-12-02 14:52:04,812 INFO research_engine.llm: LLM provider: manual (qwen2.5:7b) -> fallbacks template
+2026-12-02 14:52:04,812 INFO research_engine: Study: Is India Decoupling Economic Growth from CO2 Emissions? A Kaya-LMDI and Forecasting Analysis Against Major Emitters
+2026-12-02 14:52:05,000 INFO research_engine.sources: Fetched co2                252 rows from Our World in Data
+2026-12-02 14:52:05,146 INFO research_engine.sources: Fetched gdp                231 rows from Our World in Data
+2026-12-02 14:52:05,284 INFO research_engine.sources: Fetched population         252 rows from Our World in Data
+2026-12-02 14:52:05,448 INFO research_engine.sources: Fetched energy             245 rows from Our World in Data
+2026-12-02 14:52:05,629 INFO research_engine.sources: Fetched coal_co2           252 rows from Our World in Data
+2026-12-02 14:52:05,771 INFO research_engine.sources: Fetched co2_per_capita     252 rows from Our World in Data
+2026-12-02 14:52:05,869 INFO research_engine.sources: Fetched renew_share        245 rows from Our World in Data
+2026-12-02 14:52:05,963 INFO research_engine.sources: Fetched coal_share         245 rows from Our World in Data
+2026-12-02 14:52:06,057 INFO research_engine.sources: Fetched lowcarbon_elec     251 rows from Our World in Data
+2026-12-02 14:52:06,283 WARNING research_engine.sources.literature: openalex unavailable for 'decoupling economic growth CO2 emissions India' (ProxyError)
+2026-12-02 14:52:06,311 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'decoupling economic growth CO2 emissions India' (ProxyError)
+2026-12-02 14:52:06,340 WARNING research_engine.sources.literature: arxiv unavailable for 'decoupling economic growth CO2 emissions India' (ProxyError)
+2026-12-02 14:52:06,620 WARNING research_engine.sources.literature: openalex unavailable for 'Kaya identity LMDI decomposition CO2 emissions emerging economies' (ProxyError)
+2026-12-02 14:52:06,898 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'Kaya identity LMDI decomposition CO2 emissions emerging economies' (ProxyError)
+2026-12-02 14:52:07,193 WARNING research_engine.sources.literature: arxiv unavailable for 'Kaya identity LMDI decomposition CO2 emissions emerging economies' (ProxyError)
+2026-12-02 14:52:07,472 WARNING research_engine.sources.literature: openalex unavailable for 'India nationally determined contribution emissions intensity coal' (ProxyError)
+2026-12-02 14:52:07,750 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'India nationally determined contribution emissions intensity coal' (ProxyError)
+2026-12-02 14:52:08,035 WARNING research_engine.sources.literature: arxiv unavailable for 'India nationally determined contribution emissions intensity coal' (ProxyError)
+2026-12-02 14:52:08,036 INFO research_engine: References: 17 (17 curated)
+2026-12-02 14:52:23,699 INFO research_engine: Figures: 8
+2026-12-02 14:52:45,741 INFO research_engine.llm: LLM provider: manual (qwen2.5:7b) -> fallbacks template
+2026-12-02 14:52:45,742 INFO research_engine: Study: Is India Decoupling Economic Growth from CO2 Emissions? A Kaya-LMDI and Forecasting Analysis Against Major Emitters
+2026-12-02 14:52:45,754 INFO research_engine: Resumed with 9 cached raw files
+2026-12-02 14:52:45,754 INFO research_engine: References: 17 (17 curated)
+2026-12-02 14:53:01,455 INFO research_engine: Figures: 8
+2026-12-02 14:53:43,954 INFO research_engine.llm: LLM provider: manual (qwen2.5:7b) -> fallbacks template
+2026-12-02 14:53:43,954 INFO research_engine: Study: Is India Decoupling Economic Growth from CO2 Emissions? A Kaya-LMDI and Forecasting Analysis Against Major Emitters
+2026-12-02 14:53:43,961 INFO research_engine: Resumed with 9 cached raw files
+2026-12-02 14:53:43,962 INFO research_engine: References: 17 (17 curated)
+2026-12-02 14:53:59,006 INFO research_engine: Figures: 8
+2026-12-02 14:54:20,739 INFO research_engine: Done: /home/claude/research-engine/research/climate-energy/india-growth-emissions-decoupling/2026-12-02_e793bd
+2026-12-02 14:54:43,425 INFO research_engine.llm: LLM provider: manual (qwen2.5:7b) -> fallbacks template
+2026-12-02 14:54:43,425 INFO research_engine: Study: Is India Decoupling Economic Growth from CO2 Emissions? A Kaya-LMDI and Forecasting Analysis Against Major Emitters
+2026-12-02 14:54:43,433 INFO research_engine: Resumed with 9 cached raw files
+2026-12-02 14:54:43,433 INFO research_engine: References: 17 (17 curated)
+2026-12-02 14:54:58,743 INFO research_engine: Figures: 8
+2026-12-02 14:55:20,097 INFO research_engine: Done: /home/claude/research-engine/research/climate-energy/india-growth-emissions-decoupling/2026-12-02_e793bd

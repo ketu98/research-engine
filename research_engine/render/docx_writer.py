@@ -15,7 +15,7 @@ from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 from docx.shared import Inches, Pt, RGBColor
 
-from ..sources.literature import format_reference
+from ..sources.literature import format_reference, ref_link
 from .common import CITE_RE, TOKEN_RE, citation_order, numbering, roman
 
 log = logging.getLogger(__name__)
@@ -68,6 +68,53 @@ def _run(p, text, size=None, bold=False, italic=False, smallcaps=False, sub=Fals
     return r
 
 
+LINK_BLUE = RGBColor(0x1F, 0x5F, 0xBF)
+
+
+def _hyperlink(p, text, size, url=None, anchor=None):
+    """Clickable run: external URL or internal bookmark anchor."""
+    h = OxmlElement("w:hyperlink")
+    if url:
+        h.set(qn("r:id"), p.part.relate_to(url, "http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink",
+                                          is_external=True))
+    else:
+        h.set(qn("w:anchor"), anchor)
+    r = OxmlElement("w:r")
+    rpr = OxmlElement("w:rPr")
+    fonts = OxmlElement("w:rFonts")
+    fonts.set(qn("w:ascii"), FONT)
+    fonts.set(qn("w:hAnsi"), FONT)
+    rpr.append(fonts)
+    col = OxmlElement("w:color")
+    col.set(qn("w:val"), "1F5FBF")
+    rpr.append(col)
+    if url:
+        u = OxmlElement("w:u")
+        u.set(qn("w:val"), "single")
+        rpr.append(u)
+    if size:
+        sz = OxmlElement("w:sz")
+        sz.set(qn("w:val"), str(int(size * 2)))
+        rpr.append(sz)
+    r.append(rpr)
+    t = OxmlElement("w:t")
+    t.text = text
+    t.set(qn("xml:space"), "preserve")
+    r.append(t)
+    h.append(r)
+    p._p.append(h)
+
+
+def _bookmark(p, name, bid):
+    start = OxmlElement("w:bookmarkStart")
+    start.set(qn("w:id"), str(bid))
+    start.set(qn("w:name"), name)
+    end = OxmlElement("w:bookmarkEnd")
+    end.set(qn("w:id"), str(bid))
+    p._p.insert(0, start)
+    p._p.append(end)
+
+
 def _rich(p, text: str, cite_num: dict, nums: dict, size=10, math=False, italic=False, bold=False):
     """Write text with citations -> [n], tokens -> Fig. n / Table N, CO2 subscript, $math$ -> unicode."""
     def cite(m):
@@ -81,7 +128,7 @@ def _rich(p, text: str, cite_num: dict, nums: dict, size=10, math=False, italic=
             j = i
             while j + 1 < len(ns) and ns[j + 1] == ns[j] + 1:
                 j += 1
-            out.append(f"[{ns[i]}]–[{ns[j]}]" if j - i >= 2 else ", ".join(f"[{n}]" for n in ns[i:j + 1]))
+            out.append(f"\x04{ns[i]}\x05–\x04{ns[j]}\x05" if j - i >= 2 else ", ".join(f"\x04{n}\x05" for n in ns[i:j + 1]))
             i = j + 1
         return " " + ", ".join(out)
     text = CITE_RE.sub(cite, text).replace("  ", " ").replace(" .", ".").replace(" ,", ",")
@@ -93,10 +140,13 @@ def _rich(p, text: str, cite_num: dict, nums: dict, size=10, math=False, italic=
     if math:
         text = re.sub(r"\$([^$]+)\$", lambda m: "\x02" + math_to_text(m.group(1)) + "\x03", text)
         text = text.replace(r"\%", "%")
-    for part in re.split(r"(\x02[^\x03]*\x03|\bCO2\b)", text):
+    for part in re.split(r"(\x02[^\x03]*\x03|\bCO2\b|\x04\d+\x05)", text):
         if not part:
             continue
-        if part == "CO2":
+        if part.startswith("\x04"):
+            n = part[1:-1]
+            _hyperlink(p, f"[{n}]", size, anchor=f"ref_{n}")
+        elif part == "CO2":
             _run(p, "CO", size, bold, italic)
             _run(p, "2", size, bold, italic, sub=True)
         elif part.startswith("\x02"):
@@ -280,7 +330,11 @@ def render(paper: dict, run: Path) -> Path:
         p = _para(doc, WD_ALIGN_PARAGRAPH.LEFT, False, 0, 1)
         p.paragraph_format.left_indent = Inches(0.3)
         p.paragraph_format.first_line_indent = Inches(-0.3)
-        _run(p, f"[{cite_num[k]}]\t{format_reference(by_key[k])}", 8)
+        _run(p, f"[{cite_num[k]}]\t{format_reference(by_key[k])} ", 8)
+        link = ref_link(by_key[k])
+        if link:
+            _hyperlink(p, link, 8, url=link)
+        _bookmark(p, f"ref_{cite_num[k]}", 1000 + cite_num[k])
     out = run / "paper" / "paper.docx"
     doc.core_properties.title = paper["title"]
     doc.core_properties.author = a["name"]

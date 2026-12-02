@@ -44,7 +44,7 @@ class LLM:
         cp = self._cache_path(key)
         if cp and cp.exists() and cp.read_text(encoding="utf-8").strip():
             return cp.read_text(encoding="utf-8")
-        text = self._generate(prompt, system, key).strip()
+        text = self._call_with_retry(prompt, system, key).strip()
         if self.run_dir:
             (self.run_dir / "llm" / "prompts").mkdir(parents=True, exist_ok=True)
             (self.run_dir / "llm" / "prompts" / f"{key}.md").write_text(
@@ -52,6 +52,35 @@ class LLM:
         if cp:
             cp.write_text(text, encoding="utf-8")
         return text
+
+    fallback: "LLM | None" = None
+    max_prompt_chars: int | None = None
+
+    def _call_with_retry(self, prompt, system, key, tries: int = 4) -> str:
+        import time
+        if self.max_prompt_chars and len(prompt) + len(system) > self.max_prompt_chars:
+            prompt = prompt[: self.max_prompt_chars - len(system) - 200] + "\n[...truncated to fit the model's input limit]"
+        last = None
+        for i in range(tries):
+            try:
+                return self._generate(prompt, system, key)
+            except requests.HTTPError as e:
+                last = e
+                code = e.response.status_code if e.response is not None else 0
+                if code in (429, 500, 502, 503, 504) and i < tries - 1:
+                    wait = int(e.response.headers.get("retry-after", 0) or 0) if e.response is not None else 0
+                    time.sleep(min(max(wait, 15 * (i + 1)), 90))
+                    continue
+                break
+            except requests.RequestException as e:
+                last = e
+                time.sleep(5 * (i + 1))
+        log.warning("%s failed for '%s' (%s)%s", self.name, key, last,
+                    f"; falling back to {self.fallback.name}" if self.fallback else "")
+        self.failed_calls = getattr(self, "failed_calls", []) + [key]
+        if self.fallback:
+            return self.fallback._call_with_retry(prompt, system, key)
+        return ""
 
     def _generate(self, prompt: str, system: str, key: str) -> str:  # pragma: no cover
         raise NotImplementedError
@@ -102,6 +131,28 @@ class OpenAICompatLLM(LLM):
                 + [{"role": "user", "content": prompt}]}
         r = requests.post(self.llm_cfg.get("base_url", self.base_url) + "/chat/completions",
                           json=body, headers=headers, timeout=300)
+        r.raise_for_status()
+        return r.json()["choices"][0]["message"]["content"]
+
+
+class GitHubModelsLLM(OpenAICompatLLM):
+    """GitHub Models: free, rate-limited; in GitHub Actions the built-in GITHUB_TOKEN works (permissions: models: read)."""
+    name = "github"
+    base_url = "https://models.github.ai/inference"
+    env_key = "GITHUB_TOKEN"
+    default_model = "openai/gpt-4.1-mini"
+    max_prompt_chars = 26000  # free tier: 8000 input tokens per request
+
+    def available(self) -> bool:
+        return bool(os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_MODELS_TOKEN"))
+
+    def _generate(self, prompt, system, key):
+        tok = os.environ.get("GH_MODELS_TOKEN") or os.environ["GITHUB_TOKEN"]
+        body = {"model": self.model or self.default_model, "temperature": self.temperature, "max_tokens": 3500,
+                "messages": ([{"role": "system", "content": system}] if system else [])
+                + [{"role": "user", "content": prompt}]}
+        r = requests.post(self.base_url + "/chat/completions", json=body, timeout=300,
+                          headers={"Authorization": f"Bearer {tok}", "Accept": "application/vnd.github+json"})
         r.raise_for_status()
         return r.json()["choices"][0]["message"]["content"]
 
@@ -186,19 +237,35 @@ class TemplateLLM(LLM):
         return ""
 
 
-PROVIDERS = {"ollama": OllamaLLM, "openai": OpenAICompatLLM, "groq": GroqLLM, "gemini": GeminiLLM,
+PROVIDERS = {"github": GitHubModelsLLM, "ollama": OllamaLLM, "openai": OpenAICompatLLM, "groq": GroqLLM, "gemini": GeminiLLM,
              "anthropic": AnthropicLLM, "manual": ManualLLM, "template": TemplateLLM}
 
 
 def get_llm(cfg: dict, run_dir: Path | None = None) -> LLM:
-    name = cfg.get("llm", {}).get("provider", "ollama")
-    llm = PROVIDERS[name](cfg, run_dir)
-    if llm.available():
-        log.info("LLM provider: %s (%s)", name, llm.model)
-        return llm
-    fb = cfg.get("llm", {}).get("fallback", "template")
-    log.warning("LLM provider '%s' unavailable; falling back to '%s'", name, fb)
-    return PROVIDERS[fb](cfg, run_dir)
+    """provider may be one name or a chain such as "github,gemini,groq,template": the first available provider
+    is used and the rest become its runtime fallbacks (used if a call fails, e.g. rate limits)."""
+    lc = cfg.get("llm", {})
+    chain = [p.strip() for p in str(lc.get("provider", "ollama")).split(",") if p.strip()]
+    fb = lc.get("fallback", "template")
+    if fb and fb not in chain:
+        chain.append(fb)
+    models = lc.get("models") or {}
+    built = []
+    for name in chain:
+        llm = PROVIDERS[name](cfg, run_dir)
+        llm.model = models.get(name) or (lc.get("model") if len(chain) <= 2 and name == chain[0] else None) or getattr(
+            llm, "default_model", None) or lc.get("model")
+        if llm.available():
+            built.append(llm)
+        else:
+            log.info("LLM provider '%s' not available", name)
+    if not built:
+        built = [TemplateLLM(cfg, run_dir)]
+    for a, b in zip(built, built[1:]):
+        a.fallback = b
+    log.info("LLM provider: %s (%s)%s", built[0].name, built[0].model,
+             " -> fallbacks " + ", ".join(x.name for x in built[1:]) if len(built) > 1 else "")
+    return built[0]
 
 
 def extract_json(text: str):

@@ -10,8 +10,8 @@ from pathlib import Path
 from ..render.common import CITE_RE, TOKEN_RE, cite_keys, citation_order, iter_text, plain_text
 
 RULES = {
-    "ieee": {"abstract": (150, 250), "keywords": (3, 10), "min_refs": 15, "max_pages": 8,
-             "pages_note": "IEEE conference: 6 pages standard, up to 8 with over-length charges; Transactions ~10-14"},
+    "ieee": {"abstract": (150, 250), "keywords": (3, 10), "min_refs": 15, "max_pages": 14,
+             "pages_note": "IEEE journal layout (Transactions / Access articles typically 10-14 pages)"},
     "springer": {"abstract": (150, 250), "keywords": (4, 6), "min_refs": 15, "max_pages": 16,
                  "pages_note": "Springer LNCS: typically 12-16 pages; journals vary"},
 }
@@ -47,7 +47,7 @@ def fact_check(paper: dict, facts: dict) -> list[dict]:
         clean = TOKEN_RE.sub("", CITE_RE.sub("", t))
         clean = re.sub(r"\$[^$]*\$", "", clean)
         clean = re.sub(r"\b(H|eq|Eq)\d+\b|\bCO2\b|\bLMDI-I\b|\bSDG\s?\d+\b|\bPM2\.5\b", "", clean)
-        for m in re.finditer(r"(?<![A-Za-z])-?\d[\d,]*\.?\d*", clean):
+        for m in re.finditer(r"(?<![A-Za-z0-9.])-?\d[\d,]*\.?\d*", clean):
             s = m.group(0).rstrip(".,")
             try:
                 x = float(s.replace(",", ""))
@@ -63,6 +63,34 @@ def fact_check(paper: dict, facts: dict) -> list[dict]:
     return issues
 
 
+def check_links(refs: list[dict], timeout: int = 10) -> dict:
+    """Resolve every reference DOI/URL. Publisher sites often refuse bots (401/403/429): counted as reachable."""
+    import requests
+    from ..sources.literature import ref_link
+    out, online = [], True
+    for r in refs:
+        link = ref_link(r)
+        if not link:
+            out.append({"key": r["key"], "link": None, "status": "no link"})
+            continue
+        if not online:
+            out.append({"key": r["key"], "link": link, "status": "not checked (offline)"})
+            continue
+        try:
+            resp = requests.get(link, timeout=timeout, allow_redirects=True, stream=True,
+                                headers={"User-Agent": "Mozilla/5.0 research-engine link check"})
+            code = resp.status_code
+            resp.close()
+            ok = code < 400 or code in (401, 403, 405, 429)
+            out.append({"key": r["key"], "link": link, "status": "ok" if ok else f"broken ({code})", "http": code})
+        except requests.exceptions.ProxyError:
+            online = False
+            out.append({"key": r["key"], "link": link, "status": "not checked (offline)"})
+        except Exception as e:
+            out.append({"key": r["key"], "link": link, "status": f"error ({type(e).__name__})"})
+    return {"results": out, "checked": online}
+
+
 def _pdf_pages(pdf: Path | None) -> int | None:
     if not pdf or not Path(pdf).exists():
         return None
@@ -75,7 +103,8 @@ def _pdf_pages(pdf: Path | None) -> int | None:
         return n or None
 
 
-def check(paper: dict, facts: dict, pdf: Path | None, figures: list[dict]) -> dict:
+def check(paper: dict, facts: dict, pdf: Path | None, figures: list[dict], tex: Path | None = None,
+          docx: Path | None = None, verify_links: bool = True) -> dict:
     style = paper.get("style", "ieee")
     R = RULES.get(style, RULES["ieee"])
     items = []
@@ -119,6 +148,25 @@ def check(paper: dict, facts: dict, pdf: Path | None, figures: list[dict]) -> di
     pages = _pdf_pages(pdf)
     add(f"Page count (≤ {R['max_pages']})", pages is not None and pages <= R["max_pages"],
         f"{pages} pages — {R['pages_note']}", "WARN")
+    cited_refs = [r for r in paper["references"] if r["key"] in order]
+    from ..sources.literature import ref_link
+    linked = [r for r in cited_refs if ref_link(r)]
+    add("Every reference has a DOI or URL hyperlink", len(linked) == len(cited_refs),
+        f"{len(linked)}/{len(cited_refs)} linked", "WARN")
+    pdf_links = bool(tex and Path(tex).exists() and "colorlinks=true" in Path(tex).read_text(encoding="utf-8"))
+    n_docx_links = 0
+    if docx and Path(docx).exists():
+        import zipfile
+        with zipfile.ZipFile(docx) as z:
+            n_docx_links = z.read("word/document.xml").decode("utf-8").count("<w:hyperlink")
+    n_cites = sum(len(CITE_RE.findall(t)) for t in iter_text(paper))
+    add("In-text citations are clickable (PDF and Word)", pdf_links and n_docx_links >= n_cites,
+        f"PDF hyperref links: {'on' if pdf_links else 'off'}; Word hyperlinks: {n_docx_links}")
+    links = check_links(cited_refs) if verify_links else {"results": [], "checked": False}
+    broken = [x for x in links["results"] if x["status"].startswith(("broken", "error"))]
+    add("Reference links resolve", links["checked"] and not broken,
+        (f"{len(broken)} broken: " + ", ".join(b["key"] for b in broken)) if broken else
+        ("all links resolve" if links["checked"] else "not checked: no internet access"), "WARN")
     add("Data availability statement", bool(paper.get("data_availability")), "present")
     add("Disclosure of AI-generated content (IEEE policy)", "language model" in paper.get("ai_disclosure", ""),
         "in Acknowledgment")
@@ -131,6 +179,7 @@ def check(paper: dict, facts: dict, pdf: Path | None, figures: list[dict]) -> di
     words = len(plain_text(paper).split())
     passed = sum(i["status"] == "PASS" for i in items)
     return {"style": style, "items": items, "score": f"{passed}/{len(items)}", "pages": pages, "words": words,
+            "links": links["results"],
             "unverified_numbers": fc,
             "fails": [i for i in items if i["status"] == "FAIL"], "warnings": [i for i in items if i["status"] == "WARN"]}
 
@@ -145,6 +194,9 @@ def report_md(c: dict) -> str:
     if c["unverified_numbers"]:
         L += ["", "## Numbers that could not be traced to the analysis output", ""]
         L += [f"- `{u['number']}` — …{u['context']}…" for u in c["unverified_numbers"]]
+    if c.get("links"):
+        L += ["", "## Reference links", "", "| Reference | Link | Status |", "|---|---|---|"]
+        L += [f"| {x['key']} | {x['link'] or '-'} | {x['status']} |" for x in c["links"]]
     L += ["", "> Automated checks cover structure, formatting and internal consistency. Acceptance also depends on "
           "novelty, peer review and the target venue's scope; have a domain expert review before submission."]
     return "\n".join(L) + "\n"

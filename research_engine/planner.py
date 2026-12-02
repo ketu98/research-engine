@@ -43,9 +43,35 @@ def match_catalog(topic: str, catalog: list[dict]) -> tuple[dict | None, float]:
     return best, best_score
 
 
-def pick_auto(catalog: list[dict], done_slugs: set[str]) -> dict:
-    remaining = [e for e in catalog if e["slug"] not in done_slugs] or catalog
-    return sorted(remaining, key=lambda e: (-e.get("urgency", 0), e["slug"]))[0]
+def pick_auto(catalog: list[dict], done_slugs) -> dict | None:
+    """Most urgent catalog topic not yet researched; None when the catalog is exhausted."""
+    remaining = [e for e in catalog if e["slug"] not in set(done_slugs)]
+    return sorted(remaining, key=lambda e: (-e.get("urgency", 0), e["slug"]))[0] if remaining else None
+
+
+def load_wdi() -> dict:
+    text = resources.files("research_engine").joinpath("catalog/wdi_indicators.yaml").read_text(encoding="utf-8")
+    return yaml.safe_load(text)
+
+
+PROPOSE_PROMPT = """Propose ONE new, urgent, real-world problem that can be studied quantitatively with the World Bank
+indicators listed below, preferably one affecting India and comparable countries, where evidence could point to
+concrete solutions. It must differ from these completed studies:
+{done}
+
+Available indicators (code: name):
+{wdi}
+
+Reply with one line only: a concise research topic (max 20 words)."""
+
+
+def propose_topic(llm: LLM, done_titles: list[str]) -> str | None:
+    wdi = load_wdi()
+    lines = "\n".join(f"{c}: {n}" for grp in wdi.values() for c, n in grp.items())
+    reply = llm.generate(PROPOSE_PROMPT.format(done="\n".join(f"- {t}" for t in done_titles) or "- none", wdi=lines),
+                         PLANNER_SYSTEM, key="propose_topic")
+    reply = (reply or "").strip().strip('"').splitlines()[0] if reply and reply.strip() else ""
+    return reply or None
 
 
 PLANNER_SYSTEM = (
@@ -71,11 +97,19 @@ Example of the expected shape:
 
 def plan_with_llm(topic: str, llm: LLM, catalog: list[dict]) -> dict | None:
     example = {k: catalog[1][k] for k in PLAN_FIELDS if k in catalog[1]}
-    prompt = PLANNER_PROMPT.format(topic=topic, example=json.dumps(example, indent=1),
-                                   analyses=", ".join(DEFAULT_ANALYSES + ["decoupling", "kaya_lmdi", "goal_gap"]))
+    wdi = load_wdi()
+    codes = "\n".join(f"{c}: {n}" for grp in wdi.values() for c, n in grp.items())
+    prompt = PLANNER_PROMPT.format(topic=topic, example=json.dumps(example, separators=(",", ":")),
+                                   analyses=", ".join(DEFAULT_ANALYSES)) + \
+        "\nUse source \"worldbank\" and ONLY these indicator codes:\n" + codes
     reply = llm.generate(prompt, PLANNER_SYSTEM, key="plan")
     plan = extract_json(reply) if reply else None
     if not isinstance(plan, dict):
+        return None
+    valid = {c for grp in wdi.values() for c in grp}
+    plan["indicators"] = [i for i in plan.get("indicators", [])
+                          if i.get("source") != "worldbank" or i.get("code") in valid]
+    if len(plan["indicators"]) < 2:
         return None
     missing = [k for k in ("title", "question", "indicators") if k not in plan]
     if missing:
@@ -104,11 +138,26 @@ def normalise(plan: dict, topic: str | None = None) -> dict:
     return plan
 
 
-def make_plan(topic: str | None, llm: LLM, auto: bool = False, done_slugs: set[str] | None = None) -> dict:
+def make_plan(topic: str | None, llm: LLM, auto: bool = False, done_slugs=None, done_titles=None,
+              last_run=None) -> dict:
+    """done_slugs: completed slugs; last_run: {slug: ISO date of latest completed run}."""
     catalog = load_catalog()
     if auto or not topic:
         entry = pick_auto(catalog, done_slugs or set())
-        log.info("Auto-selected urgent topic: %s", entry["slug"])
+        if entry:
+            log.info("Auto-selected urgent topic from catalog: %s", entry["slug"])
+            return normalise(entry, entry["title"])
+        if not llm.is_template:
+            new = propose_topic(llm, list(done_titles or []))
+            if new:
+                log.info("Catalog exhausted; model proposed a new topic: %s", new)
+                plan = plan_with_llm(new, llm, catalog)
+                if plan and plan.get("slug") not in set(done_slugs or []):
+                    return normalise(plan, new)
+        # refresh the catalog study whose latest run is oldest (new data, new run folder)
+        last_run = last_run or {}
+        entry = sorted(catalog, key=lambda e: (last_run.get(e["slug"], ""), -e.get("urgency", 0)))[0]
+        log.info("Refreshing the oldest study with new data: %s", entry["slug"])
         return normalise(entry, entry["title"])
     for e in catalog:
         if topic.strip().lower() == e["slug"]:
