@@ -1,0 +1,91 @@
+{
+  "slug": "air-pollution-health-burden",
+  "domain": "public-health",
+  "urgency": 5,
+  "sdg": [
+    3,
+    11
+  ],
+  "title": "Fine Particulate Pollution and Its Mortality Burden: Cross-Country Evidence and Policy Levers",
+  "question": "How strongly is PM2.5 exposure associated with air-pollution mortality across countries, and how do income growth and clean-energy access modify it?",
+  "hypotheses": [
+    "H1: Higher mean PM2.5 exposure is associated with higher attributable mortality after controlling for income.",
+    "H2: Access to clean cooking fuels is associated with lower mortality at a given exposure."
+  ],
+  "focus_country": "IND",
+  "comparators": [
+    "CHN",
+    "BGD",
+    "PAK",
+    "IDN",
+    "BRA",
+    "USA"
+  ],
+  "years": [
+    2000,
+    2023
+  ],
+  "indicators": [
+    {
+      "id": "pm25",
+      "label": "PM2.5 mean annual exposure",
+      "unit": "ug/m3",
+      "source": "worldbank",
+      "code": "EN.ATM.PM25.MC.M3",
+      "role": "driver"
+    },
+    {
+      "id": "airp_mort",
+      "label": "Mortality attributed to household and ambient air pollution",
+      "unit": "per 100,000",
+      "source": "worldbank",
+      "code": "SH.STA.AIRP.P5",
+      "role": "target"
+    },
+    {
+      "id": "gdp_pc",
+      "label": "GDP per capita (constant 2015 US$)",
+      "unit": "US$",
+      "source": "worldbank",
+      "code": "NY.GDP.PCAP.KD",
+      "role": "driver"
+    },
+    {
+      "id": "clean_cook",
+      "label": "Access to clean fuels for cooking",
+      "unit": "% of population",
+      "source": "worldbank",
+      "code": "EG.CFT.ACCS.ZS",
+      "role": "driver"
+    },
+    {
+      "id": "renew_cons",
+      "label": "Renewable energy consumption",
+      "unit": "% of final energy",
+      "source": "worldbank",
+      "code": "EG.FEC.RNEW.ZS",
+      "role": "context"
+    }
+  ],
+  "analyses": [
+    "descriptive",
+    "trend",
+    "correlation",
+    "panel_regression",
+    "forecast"
+  ],
+  "keywords": [
+    "PM2.5",
+    "air pollution",
+    "mortality",
+    "clean cooking",
+    "public health",
+    "panel data"
+  ],
+  "literature_queries": [
+    "PM2.5 exposure mortality burden cross-country",
+    "clean cooking fuels household air pollution mortality"
+  ],
+  "seed_references": [],
+  "topic_input": "Fine Particulate Pollution and Its Mortality Burden: Cross-Country Evidence and Policy Levers"
+}

@@ -1,0 +1,34 @@
+2026-12-02 09:29:16,317 INFO research_engine.llm: LLM provider 'gemini' not available
+2026-12-02 09:29:16,317 INFO research_engine.llm: LLM provider 'groq' not available
+2026-12-02 09:29:16,317 INFO research_engine.llm: LLM provider: github (openai/gpt-4.1-mini) -> fallbacks template
+2026-12-02 09:29:16,317 INFO research_engine: Study: Fine Particulate Pollution and Its Mortality Burden: Cross-Country Evidence and Policy Levers
+2026-12-02 09:29:16,758 INFO research_engine.sources: Fetched pm25               168 rows from World Bank WDI
+2026-12-02 09:29:17,143 INFO research_engine.sources: Fetched airp_mort            7 rows from World Bank WDI
+2026-12-02 09:29:17,817 INFO research_engine.sources: Fetched gdp_pc             168 rows from World Bank WDI
+2026-12-02 09:29:18,202 INFO research_engine.sources: Fetched clean_cook         168 rows from World Bank WDI
+2026-12-02 09:29:18,538 INFO research_engine.sources: Fetched renew_cons         154 rows from World Bank WDI
+2026-12-02 09:29:19,759 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'PM2.5 exposure mortality burden cross-country' (HTTPError)
+2026-12-02 09:29:20,066 WARNING research_engine.sources.literature: arxiv unavailable for 'PM2.5 exposure mortality burden cross-country' (HTTPError)
+2026-12-02 09:29:21,048 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'clean cooking fuels household air pollution mortality' (HTTPError)
+2026-12-02 09:29:21,298 WARNING research_engine.sources.literature: arxiv unavailable for 'clean cooking fuels household air pollution mortality' (HTTPError)
+2026-12-02 09:29:21,300 INFO research_engine: References: 25 (0 curated)
+2026-12-02 09:29:21,325 INFO research_engine.analysis: Analysis panel_regression skipped (insufficient data)
+2026-12-02 09:29:21,385 INFO research_engine.analysis: Analysis forecast skipped (insufficient data)
+2026-12-02 09:29:21,941 INFO research_engine: Figures: 2
+2026-12-02 09:30:12,771 WARNING research_engine.llm: github failed for 'abstract' (Expecting value: line 1 column 1 (char 0)); falling back to template
+2026-12-02 09:31:03,811 WARNING research_engine.llm: github failed for 'introduction' (Expecting value: line 1 column 1 (char 0)); falling back to template
+2026-12-02 09:31:54,852 WARNING research_engine.llm: github failed for 'related_work' (Expecting value: line 1 column 1 (char 0)); falling back to template
+2026-12-02 09:32:45,929 WARNING research_engine.llm: github failed for 'results__res_trends' (Expecting value: line 1 column 1 (char 0)); falling back to template
+2026-12-02 09:33:36,955 WARNING research_engine.llm: github failed for 'results__res_econometrics' (Expecting value: line 1 column 1 (char 0)); falling back to template
+2026-12-02 09:34:27,998 WARNING research_engine.llm: github failed for 'discussion' (Expecting value: line 1 column 1 (char 0)); falling back to template
+2026-12-02 09:35:18,825 WARNING research_engine.llm: github failed for 'limitations' (Expecting value: line 1 column 1 (char 0)); falling back to template
+2026-12-02 09:36:09,653 WARNING research_engine.llm: github failed for 'conclusion' (Expecting value: line 1 column 1 (char 0)); falling back to template
+2026-12-02 09:37:00,467 WARNING research_engine.llm: github failed for 'summary' (Expecting value: line 1 column 1 (char 0)); falling back to template
+2026-12-02 09:37:05,812 WARNING research_engine.notebook: Notebook execution failed (saved unexecuted): An error occurred while executing the following cell:
+------------------
+f = res['forecast']
+lb = pd.DataFrame(f['leaderboard']); lb['model'] = lb['model'].map(pretty)
+display(lb)
+print('Selected:', pretty(f['model']), '| CV MAPE', f['best_cv_mape_pct'], '% | intervals:', f['pi_method'])
+s = panel.l
+2026-12-02 09:37:05,815 INFO research_engine: Done: research/public-health/air-pollution-health-burden/2026-12-02_af2ce0

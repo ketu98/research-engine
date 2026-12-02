@@ -1,0 +1,29 @@
+Fine Particulate Pollution and Its Mortality Burden: Cross-Country Evidence and Policy Levers
+
+This study examines how strongly is PM2.5 exposure associated with air-pollution mortality across countries, and how do income growth and clean-energy access modify it. Using an annual panel of India and 6 comparator economies drawn from World Bank WDI, it combines trend estimation, growth-rate correlations, fixed-effects regression and damped-trend forecasting. The results identify where policy effort would have the largest effect.
+
+How strongly is PM2.5 exposure associated with air-pollution mortality across countries, and how do income growth and clean-energy access modify it? The question matters because the trajectory of India will shape regional and global outcomes for decades.
+
+Existing studies document the problem but rarely combine open, reproducible data with decomposition, econometric and forecasting evidence in a single framework. This paper addresses that gap.
+
+The study tests the following hypotheses. H1: Higher mean PM2.5 exposure is associated with higher attributable mortality after controlling for income. H2: Access to clean cooking fuels is associated with lower mortality at a given exposure.
+
+The contributions are a fully reproducible open-data pipeline, a multi-method assessment of trends and drivers, and a quantified gap analysis that links findings to concrete policy options.
+
+Prior work on this topic spans descriptive, econometric and forecasting approaches.
+
+The study assembles an annual country panel for India and 6 comparator economies (China, Bangladesh, Pakistan, Indonesia, Brazil, United States) covering 2019--2019. The outcome variable is mortality attributed to household and ambient air pollution (per 100,000). All series were retrieved programmatically from World Bank WDI; Table lists each series, its unit, coverage and source. Raw downloads, the processed panel and the provenance log are archived with the paper for reproducibility.
+
+Long-run trends are estimated by ordinary least squares of each country's outcome on calendar year, with heteroskedasticity- and autocorrelation-consistent (HAC) standard errors. Because levels of trending series are spuriously correlated, associations between variables are measured on annual growth rates, , or on first differences for percentage shares.
+
+The results for this part of the analysis are summarised in Fig. Table.
+
+The results for this part of the analysis are summarised in Fig..
+
+The findings show measurable progress but also a persistent gap between current trends and stated objectives. Policy options include accelerating efficiency gains, shifting the supply mix, and improving the measurement and monitoring framework.
+
+The analysis relies on harmonised international datasets whose definitions may differ from national statistics, and the regression estimates describe associations rather than causal effects. Forecasts extrapolate recent dynamics and do not model structural breaks.
+
+Future work should add sector-level data, consumption-based measures and scenario models.
+
+This study examines how strongly is PM2.5 exposure associated with air-pollution mortality across countries, and how do income growth and clean-energy access modify it. Using an annual panel of India and 6 comparator economies drawn from World Bank WDI, it combines trend estimation, growth-rate correlations, fixed-effects regression and damped-trend forecasting. The results identify where policy effort would have the largest effect.

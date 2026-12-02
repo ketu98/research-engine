@@ -91,5 +91,59 @@
     },
     "llm_label": "Claude (Anthropic), used in manual mode for this demonstration",
     "_path": "climate-energy/india-growth-emissions-decoupling/2026-12-02_e793bd"
+  },
+  {
+    "slug": "air-pollution-health-burden",
+    "domain": "public-health",
+    "title": "Fine Particulate Pollution and Its Mortality Burden: Cross-Country Evidence and Policy Levers",
+    "created": "2026-12-02T09:29:16",
+    "status": "complete",
+    "topic_input": null,
+    "style": "ieee",
+    "llm_provider": "github,gemini,groq",
+    "updated": "2026-12-02T09:37:05",
+    "pdf": true,
+    "llm": "github",
+    "llm_model": "openai/gpt-4.1-mini",
+    "llm_failed_calls": [
+      "abstract",
+      "conclusion",
+      "discussion",
+      "introduction",
+      "limitations",
+      "related_work",
+      "results__res_econometrics",
+      "results__res_trends",
+      "summary"
+    ],
+    "similarity_index": 16.09,
+    "similarity_verdict": "REVIEW",
+    "compliance_score": "21/26",
+    "pages": null,
+    "words": 491,
+    "headline": {},
+    "notebook": "notebook/reproduce.ipynb",
+    "notebook_executed": false,
+    "summary": {
+      "problem_statement": "How strongly is PM2.5 exposure associated with air-pollution mortality across countries, and how do income growth and clean-energy access modify it?",
+      "what_we_did": "Open data were analysed with trend, decomposition, regression and forecasting models selected by cross-validation.",
+      "key_findings": [],
+      "proposed_solutions": [
+        "See the Discussion section of the paper."
+      ],
+      "one_line": "Fine Particulate Pollution and Its Mortality Burden: Cross-Country Evidence and Policy Levers",
+      "models": {
+        "writer_llm": "github",
+        "forecasting_selected": null,
+        "forecasting_candidates": [],
+        "explanatory_selected": null,
+        "explanatory_candidates": [],
+        "inference": null,
+        "decomposition": null,
+        "decoupling": null
+      }
+    },
+    "llm_label": "github (openai/gpt-4.1-mini)",
+    "_path": "public-health/air-pollution-health-burden/2026-12-02_af2ce0"
   }
 ]

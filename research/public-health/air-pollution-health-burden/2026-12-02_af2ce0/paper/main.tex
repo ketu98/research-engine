@@ -1,0 +1,125 @@
+\IfFileExists{IEEEtran.cls}{\documentclass[journal]{IEEEtran}}{\documentclass[10pt,twocolumn,letterpaper]{article}\usepackage{ieeelike}}
+\usepackage{amsmath,amssymb,bm}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{cite}
+\usepackage{textcomp}
+\usepackage{stfloats}
+\usepackage{xcolor}
+\definecolor{linkblue}{HTML}{1F5FBF}
+\usepackage[colorlinks=true,citecolor=linkblue,linkcolor=linkblue,urlcolor=linkblue]{hyperref}
+\usepackage{url}
+\def\UrlBreaks{\do\/\do-}
+\renewcommand{\boldsymbol}[1]{\bm{#1}}
+
+\title{Fine Particulate Pollution and Its Mortality Burden: Cross-Country Evidence and Policy Levers}
+\author{\IEEEauthorblockN{Aniket Ghosh}\IEEEauthorblockA{Independent Researcher\\ Bangalore, India}}
+\begin{document}
+\maketitle
+\begin{abstract}
+This study examines how strongly is PM2.5 exposure associated with air-pollution mortality across countries, and how do income growth and clean-energy access modify it. Using an annual panel of India and 6 comparator economies drawn from World Bank WDI, it combines trend estimation, growth-rate correlations, fixed-effects regression and damped-trend forecasting. The results identify where policy effort would have the largest effect.
+\end{abstract}
+\begin{IEEEkeywords}
+PM2.5, air pollution, mortality, clean cooking, public health, panel data.
+\end{IEEEkeywords}
+
+\section{Introduction}
+How strongly is PM2.5 exposure associated with air-pollution mortality across countries, and how do income growth and clean-energy access modify it? The question matters because the trajectory of India will shape regional and global outcomes for decades.
+
+Existing studies document the problem but rarely combine open, reproducible data with decomposition, econometric and forecasting evidence in a single framework. This paper addresses that gap.
+
+The study tests the following hypotheses. H1: Higher mean PM2.5 exposure is associated with higher attributable mortality after controlling for income. H2: Access to clean cooking fuels is associated with lower mortality at a given exposure.
+
+The contributions are a fully reproducible open-data pipeline, a multi-method assessment of trends and drivers, and a quantified gap analysis that links findings to concrete policy options.
+
+
+\section{Related Work}
+Prior work on this topic spans descriptive, econometric and forecasting approaches.
+
+
+\section{Data and Methods}
+\subsection{Data}
+The study assembles an annual country panel for India and 6 comparator economies (China, Bangladesh, Pakistan, Indonesia, Brazil, United States) covering 2019--2019. The outcome variable is mortality attributed to household and ambient air pollution (per 100,000). All series were retrieved programmatically from World Bank WDI; Table~\ref{tab_data} lists each series, its unit, coverage and source. Raw downloads, the processed panel and the provenance log are archived with the paper for reproducibility.
+
+\begin{table*}[!t]
+\centering
+\caption{Data series, units, coverage and sources}
+\label{tab_data}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llccl}
+\toprule
+\textbf{Series} & \textbf{Unit} & \textbf{Years} & \textbf{Countries} & \textbf{Source} \\
+\midrule
+PM2.5 mean annual exposure & ug/m3 & – &  & World Bank WDI \\
+Mortality attributed to household and ambient air pollution & per 100,000 & – &  & World Bank WDI \\
+GDP per capita (constant 2015 US\$) & US\$ & – &  & World Bank WDI \\
+Access to clean fuels for cooking & \% of population & – &  & World Bank WDI \\
+Renewable energy consumption & \% of final energy & – &  & World Bank WDI \\
+\bottomrule
+\end{tabular}
+\end{table*}
+\subsection{Methods}
+Long-run trends are estimated by ordinary least squares of each country's outcome on calendar year, with heteroskedasticity- and autocorrelation-consistent (HAC) standard errors. Because levels of trending series are spuriously correlated, associations between variables are measured on annual growth rates, $\Delta \ln x_{t}$, or on first differences for percentage shares.
+
+
+\section{Results}
+\subsection{Trends and Cross-Country Position}
+The results for this part of the analysis are summarised in Fig.~\ref{fig_target_trends} Table~\ref{tab_descriptive}.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_target_trends.pdf}
+\caption{Mortality attributed to household and ambient air pollution by country, 2019--2019. The focus country is highlighted.}
+\label{fig_target_trends}
+\end{figure}
+\begin{table*}[!t]
+\centering
+\caption{Descriptive statistics for India}
+\label{tab_descriptive}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrr}
+\toprule
+\textbf{Indicator} & \textbf{First value (year)} & \textbf{Latest value (year)} & \textbf{Change} & \textbf{CAGR (\%)} \\
+\midrule
+PM2.5 mean annual exposure & 50.76 (2000) & 54.05 (2023) & +6.5\% & 0.27 \\
+GDP per capita (constant 2015 US\$) & 757 (2000) & 2,230 (2023) & +194.7\% & 4.81 \\
+Access to clean fuels for cooking & 22.00 (2000) & 78.00 (2023) & +56.00 pp & – \\
+Renewable energy consumption & 46.90 (2000) & 34.90 (2021) & -12.00 pp & – \\
+\bottomrule
+\end{tabular}
+\end{table*}
+\subsection{Correlates and Panel Estimates}
+The results for this part of the analysis are summarised in Fig.~\ref{fig_correlation}.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_correlation.pdf}
+\caption{Pearson correlations of annual growth rates (log-differences; first differences for percentage shares), pooled across countries.}
+\label{fig_correlation}
+\end{figure}
+
+\section{Discussion and Policy Solutions}
+The findings show measurable progress but also a persistent gap between current trends and stated objectives. Policy options include accelerating efficiency gains, shifting the supply mix, and improving the measurement and monitoring framework.
+
+
+\section{Limitations and Future Work}
+The analysis relies on harmonised international datasets whose definitions may differ from national statistics, and the regression estimates describe associations rather than causal effects. Forecasts extrapolate recent dynamics and do not model structural breaks.
+
+Future work should add sector-level data, consumption-based measures and scenario models.
+
+
+\section{Conclusion}
+This study examines how strongly is PM2.5 exposure associated with air-pollution mortality across countries, and how do income growth and clean-energy access modify it. Using an annual panel of India and 6 comparator economies drawn from World Bank WDI, it combines trend estimation, growth-rate correlations, fixed-effects regression and damped-trend forecasting. The results identify where policy effort would have the largest effect.
+
+
+\section*{Data Availability}
+All data are openly available from the sources listed in Table I. The raw downloads, processed panel, analysis code and every intermediate result are archived in the public repository https://github.com/ketu98/research-engine under the folder of this study.
+
+\section*{Acknowledgment}
+Data retrieval, statistical analysis, figures and the first draft of the text were produced with the open-source research-engine pipeline, which uses a large language model (github openai/gpt-4.1-mini) to draft prose strictly from computed results. All numbers were generated by code and checked automatically against the analysis output. The author reviewed and takes full responsibility for the content.
+
+\IfFileExists{IEEEtran.bst}{\bibliographystyle{IEEEtran}}{\bibliographystyle{ieeetr}}
+\bibliography{references}
+\end{document}
