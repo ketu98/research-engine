@@ -98,22 +98,31 @@ class LLM:
 
 
 class OllamaLLM(LLM):
+    """Free local open-source models (also used inside GitHub Actions, where the runner hosts Ollama itself)."""
     name = "ollama"
+    max_prompt_chars = 30000
 
     def available(self) -> bool:
         try:
-            r = requests.get(self.llm_cfg.get("ollama_url", "http://localhost:11434") + "/api/tags", timeout=3)
-            return r.ok
-        except requests.RequestException:
+            r = requests.get(self.llm_cfg.get("ollama_url", "http://localhost:11434") + "/api/tags", timeout=5)
+            if not r.ok:
+                return False
+            names = [m.get("name", "") for m in r.json().get("models", [])]
+            want = self.model or "qwen2.5:7b"
+            if not any(n == want or n.startswith(want + ":") or n.split(":")[0] == want for n in names):
+                log.warning("Ollama is running but model '%s' is not pulled (have: %s)", want, names)
+                return False
+            return True
+        except (requests.RequestException, ValueError):
             return False
 
     def _generate(self, prompt, system, key):
         url = self.llm_cfg.get("ollama_url", "http://localhost:11434") + "/api/chat"
         body = {"model": self.model or "qwen2.5:7b", "stream": False,
-                "options": {"temperature": self.temperature, "num_ctx": 8192},
+                "options": {"temperature": self.temperature, "num_ctx": 12288, "num_predict": 2048},
                 "messages": ([{"role": "system", "content": system}] if system else [])
                 + [{"role": "user", "content": prompt}]}
-        r = requests.post(url, json=body, timeout=900)
+        r = requests.post(url, json=body, timeout=1800)
         r.raise_for_status()
         return r.json()["message"]["content"]
 

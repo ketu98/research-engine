@@ -15,7 +15,7 @@ An autonomous research assistant that turns a topic into a journal-style paper. 
 8. **Checks it**: a plagiarism/similarity scan, a 36-point IEEE/Springer compliance checklist and a link check.
 9. **Files everything** in a topic-wise folder and updates a browsable [research index](research/INDEX.md).
 
-It also **runs by itself twice a day** on GitHub Actions (06:47 and 18:47 IST). Each run picks the most urgent
+It also **runs by itself twice a day** on GitHub Actions (06:47 and 18:47 IST), completely free. Each run picks the most urgent
 unsolved problem, publishes a new study into `research/`, and updates the list below.
 
 ## Research studies
@@ -55,7 +55,7 @@ their scores are recorded in the paper (model-competition figure and table), in 
 | Decoupling | Tapio elasticity, 5-year periods and full window | — |
 | Association | Pearson and Spearman on growth rates | — |
 | Target gap | same forecasting competition on emissions intensity | lowest CV MAPE |
-| Writing (LLM) | Actions: Gemini → Groq → GitHub Models (newest model auto-discovered). Locally: Ollama, Gemini, Groq or manual web chat | first provider that passes a live probe; others are fallbacks |
+| Writing (LLM) | Actions: Gemini → Groq (if a free key is set) → Qwen 2.5 7B on the runner via Ollama (free, no key) → GitHub Models. Locally: Ollama, Gemini, Groq or manual web chat | first provider that passes a live probe; others are fallbacks |
 | Methods wording | AI paraphrase of the standard methods text per paper, accepted only if every equation, citation and number survives | avoids text recycling across studies |
 
 ## Reproducing a study
@@ -77,12 +77,13 @@ new study plus the updated README and index.
 
 - **Topic choice:** the most urgent catalog topic not yet studied. When the catalog is exhausted, the AI proposes a
   new problem using only verified World Bank indicator codes. Without an AI, the oldest study is refreshed with new data.
-- **AI model (one-time setup, 2 minutes):** create a free key at [aistudio.google.com](https://aistudio.google.com)
-  (Gemini) and/or [console.groq.com](https://console.groq.com) (Groq), then add it under *Settings → Secrets and
-  variables → Actions → New repository secret* as `GEMINI_API_KEY` / `GROQ_API_KEY`. The newest available model is
-  discovered automatically. GitHub Models is also tried, but it is probed first and skipped because its free endpoint
-  currently returns placeholder responses. **Without a working key, scheduled runs stop with a clear message
-  and publish nothing.** The engine never commits a paper written by templates.
+- **AI model: free, no key needed.** The workflow installs [Ollama](https://ollama.com) on the GitHub runner and
+  runs the open-source **Qwen 2.5 (7B)** model there. Actions minutes are free for public repositories, so nothing
+  costs money and no account or key is required. Running on CPU, a paper takes roughly 1-1.5 hours.
+  *Optional upgrade (also free):* add a free `GEMINI_API_KEY` ([aistudio.google.com](https://aistudio.google.com)) or
+  `GROQ_API_KEY` ([console.groq.com](https://console.groq.com)) repository secret. They are used first when present
+  (faster, stronger writing), and the newest model is discovered automatically.
+  The engine never commits a paper written by templates: if no model works, the run stops and publishes nothing.
 - **Data checks:** a topic whose outcome series has fewer than 15 years of data is skipped automatically, and auto
   mode moves on to the next topic.
 - Optional secrets: `DATA_GOV_IN_API_KEY` (India open-data portal), `S2_API_KEY` (Semantic Scholar rate limits).

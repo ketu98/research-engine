@@ -30,7 +30,7 @@ concurrency:
 jobs:
   research:
     runs-on: ubuntu-latest
-    timeout-minutes: 75
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
         with:
@@ -55,6 +55,23 @@ jobs:
 
       - name: Self-test (offline)
         run: pytest -q
+
+      # Free, key-less AI: run an open-source model on the runner with Ollama (public repos: free Actions minutes).
+      - name: Cache the open-source model
+        uses: actions/cache@v4
+        with:
+          path: ~/.ollama/models
+          key: ollama-qwen2.5-7b-v1
+
+      - name: Start Ollama with a free open-source model
+        run: |
+          curl -fsSL https://ollama.com/install.sh | sh
+          sudo systemctl stop ollama 2>/dev/null || true
+          export OLLAMA_MODELS="$HOME/.ollama/models"
+          nohup ollama serve > /tmp/ollama.log 2>&1 &
+          for i in $(seq 1 30); do curl -s http://localhost:11434/api/tags >/dev/null && break; sleep 2; done
+          OLLAMA_MODELS="$HOME/.ollama/models" ollama pull qwen2.5:7b
+          ollama list
 
       - name: Research
         env:
@@ -88,6 +105,7 @@ jobs:
         with:
           name: study-${{ github.run_id }}
           path: |
+            /tmp/ollama.log
             research/**/manifest.json
             research/**/paper/paper.pdf
             research/**/paper/paper.docx
