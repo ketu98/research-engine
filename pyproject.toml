@@ -30,7 +30,7 @@ hf = ["huggingface_hub>=0.20"]
 windows-pdf = ["docx2pdf>=0.1.8"]
 dev = ["pytest>=7"]
 notebook = ["nbformat>=5.9", "nbconvert>=7.0", "ipykernel>=6.0", "jupyterlab>=4.0"]
-video = ["piper-tts>=1.3", "Pillow>=10"]  # explainer videos (also needs ffmpeg on the PATH)
+video = ["kokoro-onnx>=0.4", "piper-tts>=1.3", "skia-python>=87", "Pillow>=10"]  # explainer videos (also needs ffmpeg on the PATH)
 
 [project.scripts]
 research = "research_engine.cli:main"

@@ -4,7 +4,7 @@ import json
 from research_engine import analysis, figures, storage, writer
 from research_engine.config import DEFAULTS
 from research_engine.explainer import script as S
-from research_engine.explainer.visuals import frame, make_charts
+from research_engine.explainer import motion
 from research_engine.explainer.voice import speakable
 from research_engine.llm import TemplateLLM
 from research_engine.planner import load_catalog, normalise
@@ -44,12 +44,18 @@ def test_script_is_built_from_results(tmp_path):
         assert s["say"] and all(isinstance(x, str) and x for x in s["say"])
         if s.get("reveal") is not None:
             assert len(s["reveal"]) == len(s["say"]) and s["reveal"][-1] == len(s["points"])
-    charts = make_charts(sc, tmp_path)
-    assert charts
-    sid = next(iter(charts))
-    scene = next(s for s in sc["scenes"] if s["id"] == sid)
-    im = frame(sc, scene, 3, len(sc["scenes"]), 0, scene["say"][0], charts[sid])
-    assert im.size == (1920, 1080)
+    # every scene renders in both formats (timeline faked: no voice needed)
+    t0, scenes = 0.0, []
+    for x in sc["scenes"]:
+        scenes.append({"start": t0, "dur": 2.0 * len(x["say"]) + 1, "beats": [(0.5 + 2 * j, 2.3 + 2 * j) for j in range(len(x["say"]))]})
+        t0 += scenes[-1]["dur"]
+    tl = {"scenes": scenes, "cues": [(s["start"] + .5, s["start"] + 2.3, "A caption") for s in scenes], "duration": t0}
+    for fmt, size in (("landscape", (1920, 1080)), ("portrait", (1080, 1920))):
+        for s_ in scenes:
+            out = tmp_path / f"{fmt}.png"
+            motion.still(sc, tl, s_["start"] + s_["dur"] - .6, out, fmt)
+            from PIL import Image
+            assert Image.open(out).size == size
 
 
 def test_ai_framing_with_invented_numbers_is_dropped(tmp_path):

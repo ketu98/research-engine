@@ -84,12 +84,12 @@
     {
      "name": "Agricultural freshwater withdrawal",
      "clear": false,
-     "say": "For agricultural freshwater withdrawal, we found no clear link once each country's own differences were taken into account."
+     "say": "For agricultural freshwater withdrawal, the study found no clear link once each country's own differences were taken into account."
     },
     {
      "name": "Water productivity",
      "clear": false,
-     "say": "For water productivity, we found no clear link once each country's own differences were taken into account."
+     "say": "For water productivity, the study found no clear link once each country's own differences were taken into account."
     }
    ],
    "n_countries": 7
@@ -173,7 +173,45 @@
   "accuracy": {
    "model": "a machine-learning model (gradient boosting)",
    "mape": 0.046,
-   "bench": 97.58
+   "bench": 97.58,
+   "board": [
+    [
+     "Gradient boosting",
+     0.046
+    ],
+    [
+     "Damped smoothing",
+     0.173
+    ],
+    [
+     "Top-3 average",
+     0.422
+    ],
+    [
+     "Theta",
+     1.054
+    ],
+    [
+     "Ridge regression",
+     1.78
+    ],
+    [
+     "ARIMA",
+     2.418
+    ],
+    [
+     "Simple trend",
+     2.42
+    ],
+    [
+     "Holt smoothing",
+     2.973
+    ],
+    [
+     "Growth line",
+     5.082
+    ]
+   ]
   }
  },
  "scenes": [
@@ -188,12 +226,30 @@
    "id": "s01"
   },
   {
-   "kind": "statement",
-   "kicker": "The question",
-   "heading": "How fast is India's water stress rising, and do farming and water efficiency explain it?",
+   "kind": "stats",
+   "kicker": "The problem",
+   "heading": "The problem",
+   "stats": [
+    {
+     "value": 66.4921,
+     "unit": "% of available freshwater",
+     "label": "Water stress in India, 2022",
+     "icon": null,
+     "say": "In 2022, water stress in India stood at 66.5%."
+    },
+    {
+     "value": 90.4074,
+     "unit": "%",
+     "label": "Agricultural freshwater withdrawal (of total), 2022",
+     "icon": null,
+     "say": "And agricultural freshwater withdrawal is 90.4% of total."
+    }
+   ],
    "say": [
-    "Every year, India's farms, cities and factories draw water from its rivers, lakes and underground stores.",
-    "This study asks: how close is India to using up the fresh water nature gives it, and what is pushing that number?"
+    "India takes more and more fresh water from its rivers, lakes and underground stores, faster than nature can easily refill them.",
+    "Most of that water goes to farms, so how India grows its food decides how much water is left for everyone else.",
+    "In 2022, water stress in India stood at 66.5%.",
+    "And agricultural freshwater withdrawal is 90.4% of total."
    ],
    "id": "s02"
   },
@@ -219,16 +275,67 @@
    "id": "s03"
   },
   {
+   "kind": "statement",
+   "kicker": "The research question",
+   "heading": "How fast is India's water stress rising, and do farming and water efficiency explain it?",
+   "say": [
+    "Every year, India's farms, cities and factories draw water from its rivers, lakes and underground stores.",
+    "This study asks: how close is India to using up the fresh water nature gives it, and what is pushing that number?"
+   ],
+   "id": "s04"
+  },
+  {
+   "kind": "flow",
+   "kicker": "How the study worked",
+   "heading": "What the study did",
+   "steps": [
+    {
+     "icon": "database",
+     "label": "28 years of official data",
+     "say": "It collected 28 years of official data from the World Bank."
+    },
+    {
+     "icon": "globe",
+     "label": "India + 6 countries",
+     "say": "It put India side by side with 6 other countries."
+    },
+    {
+     "icon": "chart-line",
+     "label": "Measured the trend",
+     "say": "It measured how fast things changed, and whether the change is real or just noise."
+    },
+    {
+     "icon": "search",
+     "label": "Tested what moves it",
+     "say": "It tested which factors move water stress up or down."
+    },
+    {
+     "icon": "trophy",
+     "label": "9 models competed to forecast",
+     "say": "And it made 9 forecasting models compete, then used the most accurate one to look ahead."
+    }
+   ],
+   "say": [
+    "Here is what the study actually did, step by step.",
+    "It collected 28 years of official data from the World Bank.",
+    "It put India side by side with 6 other countries.",
+    "It measured how fast things changed, and whether the change is real or just noise.",
+    "It tested which factors move water stress up or down.",
+    "And it made 9 forecasting models compete, then used the most accurate one to look ahead."
+   ],
+   "id": "s05"
+  },
+  {
    "kind": "points",
-   "kicker": "What we measured",
-   "heading": "The data behind the study",
+   "kicker": "Key terms",
+   "heading": "What the numbers mean",
    "points": [
     "Level of water stress",
     "Agricultural freshwater withdrawal",
     "Water productivity"
    ],
    "say": [
-    "We used open data from the World Bank, for India and 6 other countries, from 1995 to 2022.",
+    "First, a quick guide to what was measured.",
     "Water stress compares the fresh water taken out with what is available, a bit like how much of your salary you spend each month.",
     "Agricultural withdrawal is the share of all water taken out that goes to farming, mostly for irrigation.",
     "Water productivity is the economic value produced from each cubic metre of water. More value per drop is better."
@@ -239,113 +346,173 @@
     2,
     3
    ],
-   "note": "Countries: India, Pakistan, China, Egypt, Mexico, the United States, Australia",
-   "id": "s04"
+   "id": "s06"
   },
   {
    "kind": "chart",
    "chart": "trend",
-   "kicker": "What happened",
+   "kicker": "Finding 1: the trend",
    "heading": "Water stress in India",
    "say": [
-    "Here is how water stress changed in India.",
-    "In 1995 it was 57%. By 2022 it was 66.5%.",
+    "The first finding is the trend.",
+    "In 1995, water stress was 57%. By 2022 it was 66.5%.",
     "So over 27 years, it rose by 9.5 percentage points."
-   ],
-   "id": "s05"
-  },
-  {
-   "kind": "chart",
-   "chart": "compare",
-   "kicker": "Compared with others",
-   "heading": "Where India stands (2022)",
-   "say": [
-    "How does India compare with other countries?",
-    "In 2022, India was the third-highest of the 7 countries.",
-    "Egypt was highest at 141%, and Australia was lowest at 4.7%."
-   ],
-   "id": "s06"
-  },
-  {
-   "kind": "points",
-   "kicker": "What moves it",
-   "heading": "What is linked to water stress?",
-   "points": [
-    "Agricultural freshwater withdrawal: no clear link",
-    "Water productivity: no clear link"
-   ],
-   "say": [
-    "Next, we asked what moves water stress up or down.",
-    "We looked at how things changed inside each country over time, so fixed differences between countries do not distort the picture.",
-    "For agricultural freshwater withdrawal, we found no clear link once each country's own differences were taken into account.",
-    "For water productivity, we found no clear link once each country's own differences were taken into account.",
-    "Remember, these are links in the data, not proof that one thing causes another."
-   ],
-   "reveal": [
-    0,
-    0,
-    1,
-    2,
-    2
    ],
    "id": "s07"
   },
   {
    "kind": "chart",
-   "chart": "forecast",
-   "kicker": "Looking ahead",
-   "heading": "What comes next for water stress",
+   "chart": "compare",
+   "kicker": "Finding 2: compared with others",
+   "heading": "Where India stands (2022)",
    "say": [
-    "Finally, where is this heading?",
-    "Our best model expects about 66.5% by 2032, about the same as the 66.5% of 2022.",
-    "The likely range is between 66.4% and 66.7%.",
-    "Forecasts assume the past pattern continues, so they can change if policies change."
+    "Next, the study compared India with other countries.",
+    "In 2022, India was the third-highest of the 7 countries.",
+    "Egypt was highest at 141%, and Australia was lowest at 4.7%."
    ],
    "id": "s08"
   },
   {
-   "kind": "number",
-   "kicker": "How sure are we?",
-   "heading": "Testing the forecast",
-   "value": "9",
-   "label": "forecasting methods tested",
-   "points": [
-    "Winner off by ~0.05% on unseen years",
-    "Simple trend off by ~2.4%"
+   "kind": "drivers",
+   "kicker": "Finding 3: what is linked to it",
+   "heading": "What moves water stress?",
+   "items": [
+    {
+     "name": "Agricultural freshwater withdrawal",
+     "clear": false,
+     "say": "For agricultural freshwater withdrawal, the study found no clear link once each country's own differences were taken into account."
+    },
+    {
+     "name": "Water productivity",
+     "clear": false,
+     "say": "For water productivity, the study found no clear link once each country's own differences were taken into account."
+    }
    ],
    "say": [
-    "How do we know the forecast is any good? We made 9 different forecasting methods compete.",
-    "Each one had to predict years it had not seen, like a practice exam.",
-    "The winner was a machine-learning model (gradient boosting). It was off by about 0.05% on average.",
-    "Simply extending the past trend was off by about 2.4%."
+    "The study then tested what goes with water stress rising or falling.",
+    "It compared changes inside each country over time, so fixed differences between countries do not distort the picture.",
+    "For agricultural freshwater withdrawal, the study found no clear link once each country's own differences were taken into account.",
+    "For water productivity, the study found no clear link once each country's own differences were taken into account."
    ],
    "id": "s09"
   },
   {
-   "kind": "points",
-   "kicker": "What could help",
-   "heading": "Ideas from the study",
-   "points": [
-    "Spread water-saving irrigation",
-    "Get more value from every drop",
-    "Make and enforce water rules",
-    "Store and share water better"
-   ],
+   "kind": "chart",
+   "chart": "forecast",
+   "kicker": "Finding 4: the outlook",
+   "heading": "What comes next for water stress",
    "say": [
-    "So what could help?",
-    "Drip and sprinkler irrigation can give farms the same harvest with far less water.",
-    "Keep raising water productivity, so the economy grows without taking more water.",
-    "Clear rules on how much can be pumped stop rivers and wells being overdrawn.",
-    "Invest in storage and distribution, so less water is lost before it reaches people and fields."
-   ],
-   "reveal": [
-    0,
-    1,
-    2,
-    3,
-    4
+    "Finally, the study looked ahead.",
+    "Its best model expects about 66.5% by 2032, about the same as the 66.5% of 2022.",
+    "The likely range is between 66.4% and 66.7%."
    ],
    "id": "s10"
+  },
+  {
+   "kind": "race",
+   "kicker": "How sure are we?",
+   "heading": "The forecasting contest",
+   "board": [
+    [
+     "Gradient boosting",
+     0.046
+    ],
+    [
+     "Damped smoothing",
+     0.173
+    ],
+    [
+     "Top-3 average",
+     0.422
+    ],
+    [
+     "Theta",
+     1.054
+    ],
+    [
+     "Ridge regression",
+     1.78
+    ],
+    [
+     "ARIMA",
+     2.418
+    ],
+    [
+     "Simple trend",
+     2.42
+    ],
+    [
+     "Holt smoothing",
+     2.973
+    ],
+    [
+     "Growth line",
+     5.082
+    ]
+   ],
+   "say": [
+    "How reliable is that forecast? The study made 9 forecasting methods compete.",
+    "Each had to predict years it had not seen, like a practice exam.",
+    "The winner, a machine-learning model (gradient boosting), was off by about 0.05% on average.",
+    "Simply extending the past trend was off by about 2.4%."
+   ],
+   "id": "s11"
+  },
+  {
+   "kind": "points",
+   "kicker": "What it means",
+   "heading": "So what does this tell us?",
+   "points": [
+    "Pressure is high and stuck",
+    "Efficiency alone is not enough",
+    "No single easy lever"
+   ],
+   "say": [
+    "India's water pressure is high and has not come down, even though each drop now produces far more value.",
+    "So using water more efficiently has not, by itself, brought the pressure down.",
+    "And no single factor explained the changes on its own, so there is no one easy lever."
+   ],
+   "reveal": [
+    1,
+    2,
+    3
+   ],
+   "id": "s12"
+  },
+  {
+   "kind": "solutions",
+   "kicker": "The solutions",
+   "heading": "How the study suggests fixing it",
+   "items": [
+    {
+     "short": "Spread water-saving irrigation",
+     "because": "Farms use about 90% of India's water",
+     "say": "Drip and sprinkler irrigation can grow the same crops with far less water."
+    },
+    {
+     "short": "Get more value from every drop",
+     "because": "Efficiency rose but the pressure did not fall",
+     "say": "Keep raising water productivity, and pair it with limits on total use."
+    },
+    {
+     "short": "Set and enforce water rules",
+     "because": "No single factor explains the rise",
+     "say": "Clear rules on how much can be pumped protect rivers and wells from being overdrawn."
+    },
+    {
+     "short": "Store and share water better",
+     "because": "India already uses two-thirds of its available water",
+     "say": "Investing in storage and distribution means less water is lost before it reaches people and fields."
+    }
+   ],
+   "say": [
+    "Based on these findings, the study proposes solutions.",
+    "Farms use about 90% of India's water. Drip and sprinkler irrigation can grow the same crops with far less water.",
+    "Efficiency rose but the pressure did not fall. Keep raising water productivity, and pair it with limits on total use.",
+    "No single factor explains the rise. Clear rules on how much can be pumped protect rivers and wells from being overdrawn.",
+    "India already uses two-thirds of its available water. Investing in storage and distribution means less water is lost before it reaches people and fields."
+   ],
+   "id": "s13"
   },
   {
    "kind": "points",
@@ -354,13 +521,13 @@
    "points": [
     "Links, not proof of cause",
     "Only 7 countries compared",
-    "Official data can be revised"
+    "Forecasts assume the past continues"
    ],
    "say": [
-    "A few things to keep in mind.",
+    "A few honest limits.",
     "The study finds patterns in the data; it does not prove what causes what.",
     "It compares only 7 countries, so some results are uncertain.",
-    "And official statistics are sometimes revised, which can change the numbers."
+    "And forecasts assume the past pattern continues, so new policies can change the outcome."
    ],
    "reveal": [
     0,
@@ -368,7 +535,7 @@
     2,
     3
    ],
-   "id": "s11"
+   "id": "s14"
   },
   {
    "kind": "end",
@@ -379,7 +546,7 @@
     "The full paper, with all the data and methods, is in this folder.",
     "Research by Aniket Ghosh. Thanks for watching."
    ],
-   "id": "s12"
+   "id": "s15"
   }
  ],
  "series": {

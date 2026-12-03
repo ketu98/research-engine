@@ -1,215 +1,263 @@
 1
-00:00:00,450 --> 00:00:02,706
+00:00:00,650 --> 00:00:03,018
 Can India Grow Without More CO2?
 
 2
-00:00:03,026 --> 00:00:05,810
+00:00:03,368 --> 00:00:06,483
 Here is the research, explained in plain language.
 
 3
-00:00:07,017 --> 00:00:12,201
-India's economy has grown fast for three decades, lifting millions of people out of poverty.
+00:00:07,850 --> 00:00:15,146
+India's economy is booming, and so is the carbon dioxide it releases by burning coal, oil and gas.
 
 4
-00:00:12,521 --> 00:00:19,849
-But most of its energy still comes from coal. So this study asks: can India keep growing while its CO2 emissions slow down?
+00:00:15,496 --> 00:00:21,405
+Most of India's energy still comes from coal, which makes it hard to grow without polluting more.
 
 5
-00:00:21,050 --> 00:00:25,210
-Carbon dioxide from burning coal, oil and gas is warming the planet.
+00:00:21,755 --> 00:00:29,009
+In 2025, CO2 emissions in India stood at 3,203 million tonnes.
 
 6
-00:00:25,530 --> 00:00:32,730
-India is one of the world's biggest emitters, so its path matters for everyone, including for heatwaves and floods at home.
+00:00:29,359 --> 00:00:33,561
+And renewables share of primary energy is 9.1%.
 
 7
-00:00:33,050 --> 00:00:36,362
-Cleaner energy can also mean cleaner air in Indian cities.
+00:00:34,917 --> 00:00:39,375
+Carbon dioxide from burning coal, oil and gas is warming the planet.
 
 8
-00:00:37,583 --> 00:00:44,271
-We used open data from Our World in Data, for India and 6 other countries, from 1990 to 2025.
+00:00:39,725 --> 00:00:47,448
+India is one of the world's biggest emitters, so its path matters for everyone, including for heatwaves and floods at home.
 
 9
-00:00:44,591 --> 00:00:51,343
-CO2 emissions are the carbon dioxide released when coal, oil and gas are burned, counted in millions of tonnes.
+00:00:47,798 --> 00:00:51,702
+Cleaner energy can also mean cleaner air in Indian cities.
 
 10
-00:00:51,663 --> 00:00:56,191
-GDP is the total value of everything the economy produces in a year.
+00:00:53,083 --> 00:00:59,227
+India's economy has grown fast for three decades, lifting millions of people out of poverty.
 
 11
-00:00:56,511 --> 00:00:59,599
-Population is simply the number of people living in the country.
+00:00:59,577 --> 00:01:07,620
+But most of its energy still comes from coal. So this study asks: can India keep growing while its CO2 emissions slow down?
 
 12
-00:00:59,919 --> 00:01:06,111
-Primary energy is all the energy a country uses, from coal, oil and gas to sun, wind and water.
+00:01:08,983 --> 00:01:12,162
+Here is what the study actually did, step by step.
 
 13
-00:01:07,317 --> 00:01:10,101
-Here is how CO2 emissions changed in India.
+00:01:12,512 --> 00:01:16,629
+It collected 36 years of official data from Our World in Data.
 
 14
-00:01:10,421 --> 00:01:18,005
-In 1990 it was 584 million tonnes. By 2025 it was 3,203 million tonnes.
+00:01:16,979 --> 00:01:20,073
+It put India side by side with 6 other countries.
 
 15
-00:01:18,325 --> 00:01:22,789
-So over 35 years, it grew to about 5.5 times its starting level.
+00:01:20,423 --> 00:01:25,415
+It measured how fast things changed, and whether the change is real or just noise.
 
 16
-00:01:24,017 --> 00:01:26,369
-How does India compare with other countries?
+00:01:25,765 --> 00:01:30,437
+It split the change into its causes, like separating a bill into its items.
 
 17
-00:01:26,689 --> 00:01:30,625
-In 2025, India was the third-highest of the 7 countries.
+00:01:30,787 --> 00:01:34,541
+It tested which factors move CO2 emissions up or down.
 
 18
-00:01:30,945 --> 00:01:38,209
-China was highest at 12,417 million tonnes, and the United Kingdom was lowest at 320 million tonnes.
+00:01:34,891 --> 00:01:37,537
+It checked progress against the official target.
 
 19
-00:01:39,417 --> 00:01:49,449
-Between 1990 and 2022, CO2 emissions in India changed by 2,237 million tonnes. We split that change into four causes.
+00:01:38,917 --> 00:01:41,263
+First, a quick guide to what was measured.
 
 20
-00:01:49,769 --> 00:01:52,889
-More people: added 710 million tonnes.
+00:01:41,613 --> 00:01:49,549
+CO2 emissions are the carbon dioxide released when coal, oil and gas are burned, counted in millions of tonnes.
 
 21
-00:01:53,209 --> 00:01:57,049
-Higher incomes: added 1,832 million tonnes.
+00:01:49,899 --> 00:01:54,891
+GDP is the total value of everything the economy produces in a year.
 
 22
-00:01:57,369 --> 00:02:02,137
-Energy used per unit of output: removed 446 million tonnes.
+00:01:55,241 --> 00:01:58,911
+Population is simply the number of people living in the country.
 
 23
-00:02:02,457 --> 00:02:06,425
-Carbon in the energy mix: added 142 million tonnes.
+00:01:59,261 --> 00:02:06,301
+Primary energy is all the energy a country uses, from coal, oil and gas to sun, wind and water.
 
 24
-00:02:07,650 --> 00:02:11,522
-Next, we asked what moves CO2 emissions up or down.
+00:02:07,683 --> 00:02:09,539
+The first finding is the trend.
 
 25
-00:02:11,842 --> 00:02:18,642
-We looked at how things changed inside each country over time, so fixed differences between countries do not distort the picture.
+00:02:09,889 --> 00:02:21,025
+In 1990, CO2 emissions was 584 million tonnes. By 2025 it was 3,203 million tonnes.
 
 26
-00:02:18,962 --> 00:02:23,090
-When GDP rose within a country, CO2 emissions tended to go up.
+00:02:21,375 --> 00:02:26,751
+So over 35 years, it grew to about 5.5 times its starting level.
 
 27
-00:02:23,410 --> 00:02:28,562
-For population, we found no clear link once each country's own differences were taken into account.
+00:02:28,117 --> 00:02:31,125
+Next, the study compared India with other countries.
 
 28
-00:02:28,882 --> 00:02:33,746
-When primary energy consumption rose within a country, CO2 emissions tended to go up.
+00:02:31,475 --> 00:02:36,403
+In 2025, India was the third-highest of the 7 countries.
 
 29
-00:02:34,066 --> 00:02:39,954
-When renewables share of primary energy rose within a country, CO2 emissions tended to go down.
+00:02:36,753 --> 00:02:45,841
+China was highest at 12,417 million tonnes, and the United Kingdom was lowest at 320 million tonnes.
 
 30
-00:02:40,274 --> 00:02:44,514
-Remember, these are links in the data, not proof that one thing causes another.
+00:02:47,217 --> 00:03:02,513
+Then it asked what drove the change. Between 1990 and 2022, CO2 emissions in India changed by 2,237 million tonnes, and the study split that into four causes.
 
 31
-00:02:45,717 --> 00:02:57,285
-There is an official target: updated first NDC (2022): reduce the emissions intensity of GDP by 45% by 2030 from the 2005 level.
+00:03:02,863 --> 00:03:06,084
+More people: added 710 million tonnes.
 
 32
-00:02:57,605 --> 00:03:01,781
-By 2022, the cut achieved was 14.5%.
+00:03:06,434 --> 00:03:10,999
+Higher incomes: added 1,832 million tonnes.
 
 33
-00:03:02,101 --> 00:03:06,709
-At the current pace, it reaches about 20.5% by 2030.
+00:03:11,349 --> 00:03:16,555
+Energy used per unit of output: removed 446 million tonnes.
 
 34
-00:03:07,029 --> 00:03:09,461
-So on this measure, the target is not on track.
+00:03:16,905 --> 00:03:21,086
+Carbon in the energy mix: added 142 million tonnes.
 
 35
-00:03:10,683 --> 00:03:12,379
-Finally, where is this heading?
+00:03:22,450 --> 00:03:27,335
+The study then tested what goes with CO2 emissions rising or falling.
 
 36
-00:03:12,699 --> 00:03:22,907
-Our best model expects about 4,663 million tonnes by 2035, higher than the 3,203 million tonnes of 2025.
+00:03:27,685 --> 00:03:35,259
+It compared changes inside each country over time, so fixed differences between countries do not distort the picture.
 
 37
-00:03:23,227 --> 00:03:30,027
-The likely range is between 3,768 million tonnes and 5,769 million tonnes.
+00:03:35,609 --> 00:03:40,515
+When GDP rose within a country, CO2 emissions tended to go up.
 
 38
-00:03:30,347 --> 00:03:34,731
-Forecasts assume the past pattern continues, so they can change if policies change.
+00:03:40,865 --> 00:03:47,329
+For population, the study found no clear link once each country's own differences were taken into account.
 
 39
-00:03:35,950 --> 00:03:40,830
-How do we know the forecast is any good? We made 9 different forecasting methods compete.
+00:03:47,679 --> 00:03:53,631
+When primary energy consumption rose within a country, CO2 emissions tended to go up.
 
 40
-00:03:41,150 --> 00:03:45,134
-Each one had to predict years it had not seen, like a practice exam.
+00:03:53,981 --> 00:04:00,381
+When renewables share of primary energy rose within a country, CO2 emissions tended to go down.
 
 41
-00:03:45,454 --> 00:03:51,278
-The winner was an average of the three best methods. It was off by about 5.3% on average.
+00:04:01,750 --> 00:04:12,737
+The study also checked the official target: reduce the emissions intensity of GDP by 45% by 2030 from the 2005 level.
 
 42
-00:03:51,598 --> 00:03:55,518
-Simply extending the past trend was off by about 8.5%.
+00:04:13,087 --> 00:04:17,801
+By 2022, the cut achieved was 14.5%.
 
 43
-00:03:56,750 --> 00:03:57,726
-So what could help?
+00:04:18,151 --> 00:04:23,463
+At the current pace, it reaches about 20.5% by 2030.
 
 44
-00:03:58,046 --> 00:04:04,862
-The fuel mix was the one force that got dirtier, so replacing coal power with solar, wind and storage is the biggest lever.
+00:04:23,813 --> 00:04:26,651
+So on this measure, the target is not on track.
 
 45
-00:04:05,182 --> 00:04:11,070
-Efficiency already cut emissions; better factories, appliances and electric transport can cut more.
+00:04:28,017 --> 00:04:30,065
+Finally, the study looked ahead.
 
 46
-00:04:11,390 --> 00:04:18,158
-A target based on emissions per unit of GDP can be met while total emissions still rise, so pair it with a peak year.
+00:04:30,415 --> 00:04:43,108
+Its best model expects about 4,663 million tonnes by 2035, higher than the 3,203 million tonnes of 2025.
 
 47
-00:04:18,478 --> 00:04:23,310
-Publish progress on several measures and update it automatically whenever new data arrive.
+00:04:43,458 --> 00:04:52,162
+The likely range is between 3,768 million tonnes and 5,769 million tonnes.
 
 48
-00:04:24,517 --> 00:04:26,229
-A few things to keep in mind.
+00:04:53,517 --> 00:04:58,722
+How reliable is that forecast? The study made 9 forecasting methods compete.
 
 49
-00:04:26,549 --> 00:04:30,613
-The study finds patterns in the data; it does not prove what causes what.
+00:04:59,072 --> 00:05:03,083
+Each had to predict years it had not seen, like a practice exam.
 
 50
-00:04:30,933 --> 00:04:34,773
-It compares only 7 countries, so some results are uncertain.
+00:05:03,433 --> 00:05:09,577
+The winner, an average of the three best methods, was off by about 5.3% on average.
 
 51
-00:04:35,093 --> 00:04:39,509
-And official statistics are sometimes revised, which can change the numbers.
+00:05:09,927 --> 00:05:14,343
+Simply extending the past trend was off by about 8.5%.
 
 52
-00:04:40,717 --> 00:04:47,677
-India's emissions are rising more slowly than its economy, but they are still rising; cleaning up coal-heavy power is the missing piece.
+00:05:15,717 --> 00:05:20,367
+India's economy grew faster than its emissions, which is real progress.
 
 53
-00:04:47,997 --> 00:04:51,357
-The full paper, with all the data and methods, is in this folder.
+00:05:20,717 --> 00:05:26,264
+But emissions still rose in every period, and the fuel mix actually got slightly dirtier.
 
 54
-00:04:51,677 --> 00:04:54,461
+00:05:26,614 --> 00:05:32,246
+So using energy more efficiently is not enough; the energy itself has to get cleaner.
+
+55
+00:05:33,617 --> 00:05:37,051
+Based on these findings, the study proposes solutions.
+
+56
+00:05:37,401 --> 00:05:45,743
+The fuel mix was the one force that got dirtier. Replacing coal power with solar, wind and storage is the biggest lever.
+
+57
+00:05:46,093 --> 00:05:55,671
+Efficiency already removed 446 million tonnes. Better factories, appliances and electric transport can cut even more.
+
+58
+00:05:56,021 --> 00:06:03,659
+The intensity target can be met while emissions rise. Pair the target with a year by which total emissions stop growing.
+
+59
+00:06:04,009 --> 00:06:12,051
+Progress looks different on different measures. Publish progress on several measures and update it automatically when new data arrive.
+
+60
+00:06:13,417 --> 00:06:14,867
+A few honest limits.
+
+61
+00:06:15,217 --> 00:06:19,825
+The study finds patterns in the data; it does not prove what causes what.
+
+62
+00:06:20,175 --> 00:06:24,165
+It compares only 7 countries, so some results are uncertain.
+
+63
+00:06:24,515 --> 00:06:30,040
+And forecasts assume the past pattern continues, so new policies can change the outcome.
+
+64
+00:06:31,417 --> 00:06:40,270
+India's emissions are rising more slowly than its economy, but they are still rising; cleaning up coal-heavy power is the missing piece.
+
+65
+00:06:40,620 --> 00:06:44,396
+The full paper, with all the data and methods, is in this folder.
+
+66
+00:06:44,746 --> 00:06:47,861
 Research by Aniket Ghosh. Thanks for watching.

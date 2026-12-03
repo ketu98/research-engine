@@ -27,20 +27,41 @@
  "solutions": [
   {
    "short": "Clean up electricity first",
-   "say": "The fuel mix was the one force that got dirtier, so replacing coal power with solar, wind and storage is the biggest lever."
+   "because": "The fuel mix was the one force that got dirtier",
+   "say": "Replacing coal power with solar, wind and storage is the biggest lever."
   },
   {
    "short": "Keep using energy more efficiently",
-   "say": "Efficiency already cut emissions; better factories, appliances and electric transport can cut more."
+   "because": "Efficiency already removed 446 million tonnes",
+   "say": "Better factories, appliances and electric transport can cut even more."
   },
   {
    "short": "Add a peak year, not just a ratio",
-   "say": "A target based on emissions per unit of GDP can be met while total emissions still rise, so pair it with a peak year."
+   "because": "The intensity target can be met while emissions rise",
+   "say": "Pair the target with a year by which total emissions stop growing."
   },
   {
    "short": "Track progress in the open",
-   "say": "Publish progress on several measures and update it automatically whenever new data arrive."
+   "because": "Progress looks different on different measures",
+   "say": "Publish progress on several measures and update it automatically when new data arrive."
   }
  ],
- "takeaway": "India's emissions are rising more slowly than its economy, but they are still rising; cleaning up coal-heavy power is the missing piece."
+ "takeaway": "India's emissions are rising more slowly than its economy, but they are still rising; cleaning up coal-heavy power is the missing piece.",
+ "problem_title": "India's emissions keep climbing",
+ "problem": [
+  "India's economy is booming, and so is the carbon dioxide it releases by burning coal, oil and gas.",
+  "Most of India's energy still comes from coal, which makes it hard to grow without polluting more."
+ ],
+ "meaning": {
+  "say": [
+   "India's economy grew faster than its emissions, which is real progress.",
+   "But emissions still rose in every period, and the fuel mix actually got slightly dirtier.",
+   "So using energy more efficiently is not enough; the energy itself has to get cleaner."
+  ],
+  "points": [
+   "Growth outpaced emissions",
+   "Emissions still rising",
+   "The fuel mix must change"
+  ]
+ }
 }

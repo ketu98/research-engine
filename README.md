@@ -14,8 +14,8 @@ An autonomous research assistant that turns a topic into a journal-style paper. 
    **Jupyter notebook** that reproduces every number.
 8. **Checks it**: a plagiarism/similarity scan, a 36-point IEEE/Springer compliance checklist and a link check.
 9. **Files everything** in a topic-wise folder and updates a browsable [research index](research/INDEX.md).
-10. **Explains it to everyone**: a narrated, captioned explainer video (about 3-5 minutes) for readers with no
-    technical background, saved with a copy of the paper in [explainers/](explainers/README.md).
+10. **Explains it to everyone**: an animated, narrated explainer video in landscape and vertical formats for readers
+    with no technical background, saved with a copy of the paper in [explainers/](explainers/README.md).
 
 It also **runs by itself twice a day** on GitHub Actions (06:47 and 18:47 IST), completely free. Each run picks the most urgent
 unsolved problem, publishes a new study into `research/`, and updates the list below.
@@ -96,16 +96,23 @@ jupyter lab research/<domain>/<topic>/<run>/notebook/reproduce.ipynb
 
 ## Explainer videos
 
-Every study also gets a plain-language video in `explainers/<domain>/<topic>/<run>/`, browsable from
-[explainers/README.md](explainers/README.md). Each folder has `explainer.mp4` (1920x1080, narrated, captions burnt in),
-`captions.srt` (subtitles for YouTube), `script.md` (the narration as text), `thumbnail.png` and a copy of `paper.pdf`.
+Every study also gets an animated, narrated explainer for people with no technical background, in
+`explainers/<domain>/<topic>/<run>/` (browse them in [explainers/README.md](explainers/README.md)):
 
-- **Every number, ranking and direction in the video comes straight from `analysis/results.json`**, so the video cannot
-  contradict the data. The AI model only writes the framing (hook, why it matters, plain definitions, solutions,
-  takeaway); any sentence it writes with a number not found in the results is dropped.
-- Narration uses [Piper](https://github.com/rhasspy/piper), a free open-source voice that runs offline (the voice,
-  about 60 MB, downloads once). Videos also need `ffmpeg`. Without a voice the video is still made, with captions only.
-- Make or re-make videos for existing studies:
+- `explainer.mp4`: landscape 1920x1080 for YouTube; `explainer_vertical.mp4`: portrait 1080x1920 for phones, Shorts and Reels
+- `captions.srt` (subtitles), `script.md` (the narration as text), thumbnails and a copy of `paper.pdf`
+
+The video tells the research as a story: **the problem** (with its headline numbers), why it matters, **the research
+question**, **what the study did** step by step, plain definitions, **the findings** (charts that draw themselves in step
+with the narration: the trend, the country comparison, the causes, the official target, the forecast and the contest
+between forecasting models), **what it means**, **the solutions, each tied to the finding it answers**, the limits and the
+takeaway. Captions light up word by word; soft music and sound effects are synthesised in code (no copyright issues).
+
+- **Every number, ranking and direction comes straight from `analysis/results.json`**, so the video cannot contradict the
+  data. The AI model only writes the framing; any sentence it writes with a number not found in the results is dropped.
+- Narration: [Kokoro](https://github.com/hexgrad/kokoro) (open-source, Apache-2.0), voice **TARA** (`af_heart`) at a calm
+  pace by default; set `explainer.voice: reginald` for REGINALD (`bm_george`). The model downloads once (~350 MB).
+  Drawing uses Skia; `ffmpeg` is needed on the PATH.
 
 ```bash
 pip install -e ".[video]"                          # plus ffmpeg on the PATH
@@ -209,7 +216,7 @@ research/
 explainers/
   README.md                        ← every explainer video, newest first
   <domain>/<topic>/<run>/          ← same layout as research/
-    explainer.mp4, captions.srt, script.md, thumbnail.png, paper.pdf
+    explainer.mp4, explainer_vertical.mp4, captions.srt, script.md, thumbnails, paper.pdf
 ```
 
 ## How the quality checks work, and their limits

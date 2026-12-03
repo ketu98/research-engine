@@ -26,20 +26,41 @@
  "solutions": [
   {
    "short": "Spread water-saving irrigation",
-   "say": "Drip and sprinkler irrigation can give farms the same harvest with far less water."
+   "because": "Farms use about 90% of India's water",
+   "say": "Drip and sprinkler irrigation can grow the same crops with far less water."
   },
   {
    "short": "Get more value from every drop",
-   "say": "Keep raising water productivity, so the economy grows without taking more water."
+   "because": "Efficiency rose but the pressure did not fall",
+   "say": "Keep raising water productivity, and pair it with limits on total use."
   },
   {
-   "short": "Make and enforce water rules",
-   "say": "Clear rules on how much can be pumped stop rivers and wells being overdrawn."
+   "short": "Set and enforce water rules",
+   "because": "No single factor explains the rise",
+   "say": "Clear rules on how much can be pumped protect rivers and wells from being overdrawn."
   },
   {
    "short": "Store and share water better",
-   "say": "Invest in storage and distribution, so less water is lost before it reaches people and fields."
+   "because": "India already uses two-thirds of its available water",
+   "say": "Investing in storage and distribution means less water is lost before it reaches people and fields."
   }
  ],
- "takeaway": "India already uses about two-thirds of its available fresh water, and the data shows no sign of this easing on its own: saving water has to be a deliberate choice."
+ "takeaway": "India already uses about two-thirds of its available fresh water, and the data shows no sign of this easing on its own: saving water has to be a deliberate choice.",
+ "problem_title": "India's water is under pressure",
+ "problem": [
+  "India takes more and more fresh water from its rivers, lakes and underground stores, faster than nature can easily refill them.",
+  "Most of that water goes to farms, so how India grows its food decides how much water is left for everyone else."
+ ],
+ "meaning": {
+  "say": [
+   "India's water pressure is high and has not come down, even though each drop now produces far more value.",
+   "So using water more efficiently has not, by itself, brought the pressure down.",
+   "And no single factor explained the changes on its own, so there is no one easy lever."
+  ],
+  "points": [
+   "Pressure is high and stuck",
+   "Efficiency alone is not enough",
+   "No single easy lever"
+  ]
+ }
 }

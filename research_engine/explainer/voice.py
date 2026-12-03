@@ -1,8 +1,10 @@
-"""Free, offline narration with Piper (open-source neural text-to-speech).
+"""Free, offline narration.
 
-The voice model (~60 MB) is downloaded once from the Piper GitHub release and cached in
-~/.cache/research-engine/voices. Fallbacks: espeak-ng if installed, otherwise silence (the video still has
-burnt-in captions).
+Default engine: Kokoro (open-source, Apache-2.0), the same voices as the India in Numbers cast:
+"kokoro:af_heart" (TARA) or "kokoro:bm_george" (REGINALD). Its model files (~350 MB) download once from the
+kokoro-onnx GitHub release. Piper voices ("en-us-lessac-medium", ...) are also supported. Fallbacks: espeak-ng if
+installed, otherwise silence (the video still has burnt-in captions). Everything is cached in
+~/.cache/research-engine/voices.
 """
 from __future__ import annotations
 
@@ -18,8 +20,11 @@ import numpy as np
 
 log = logging.getLogger(__name__)
 
-RATE = 22050
+RATE = 24000
 VOICE_URL = "https://github.com/rhasspy/piper/releases/download/v0.0.2/voice-{name}.tar.gz"
+KOKORO_URL = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/{file}"
+KOKORO_FILES = ("kokoro-v1.0.onnx", "voices-v1.0.bin")
+CAST = {"tara": "kokoro:af_heart", "reginald": "kokoro:bm_george"}
 CACHE = Path.home() / ".cache" / "research-engine" / "voices"
 
 _DECADES = {"19": "nineteen", "20": "twenty"}
@@ -44,10 +49,17 @@ def speakable(text: str) -> str:
 
 
 class Voice:
-    def __init__(self, name: str = "en-us-lessac-medium", length_scale: float = 1.0):
-        self.name, self.length_scale = name, length_scale
+    def __init__(self, name: str = "kokoro:af_heart", length_scale: float = 1.0, speaker: int | None = None):
+        name = CAST.get(str(name).lower(), name)
+        self.name, self.length_scale, self.speaker = name, length_scale, speaker
         self.kind = "silent"
         self._piper = None
+        self._kokoro = None
+        if name.startswith("kokoro:"):
+            self._load_kokoro()
+            if self.kind == "silent" and shutil.which("espeak-ng"):
+                self.kind = "espeak"
+            return
         model = self._model()
         if model:
             try:
@@ -61,6 +73,31 @@ class Voice:
         if self.kind == "silent":
             log.warning("No text-to-speech available: the explainer will have captions but no narration. "
                         "Install it with: pip install piper-tts")
+
+    def _load_kokoro(self):
+        try:
+            from kokoro_onnx import Kokoro
+            import requests
+        except ImportError:
+            log.warning("kokoro-onnx is not installed: pip install kokoro-onnx")
+            return
+        d = CACHE / "kokoro"
+        try:
+            d.mkdir(parents=True, exist_ok=True)
+            for f in KOKORO_FILES:
+                if not (d / f).exists():
+                    log.info("Downloading the narration voice model %s (one time)", f)
+                    tmp = d / (f + ".part")
+                    with requests.get(KOKORO_URL.format(file=f), stream=True, timeout=300) as r:
+                        r.raise_for_status()
+                        with open(tmp, "wb") as fh:
+                            for chunk in r.iter_content(1 << 20):
+                                fh.write(chunk)
+                    tmp.rename(d / f)
+            self._kokoro = Kokoro(str(d / KOKORO_FILES[0]), str(d / KOKORO_FILES[1]))
+            self.kind = "kokoro"
+        except Exception as e:  # noqa: BLE001
+            log.warning("Kokoro voice could not be loaded (%s)", e)
 
     def _model(self) -> Path | None:
         onnx = CACHE / self.name / f"{self.name}.onnx"
@@ -94,15 +131,23 @@ class Voice:
 
     @property
     def license_note(self) -> str:
-        return {"piper": f"Narration: Piper text-to-speech, voice {self.name}",
+        return {"kokoro": f"Narration: Kokoro text-to-speech (Apache-2.0), voice {self.name.split(':')[1]}",
+                "piper": f"Narration: Piper text-to-speech, voice {self.name}"
+                         + (f" (speaker {self.speaker}; LibriTTS, CC BY 4.0)" if "libritts" in self.name else ""),
                 "espeak": "Narration: eSpeak NG", "silent": "No narration (captions only)"}[self.kind]
 
     def say(self, text: str, est_wps: float = 2.6) -> np.ndarray:
         """Mono float32 samples at RATE."""
         t = speakable(text)
+        if self.kind == "kokoro":
+            vid = self.name.split(":", 1)[1]
+            lang = "en-gb" if vid[:1] == "b" else "en-us"
+            a, sr = self._kokoro.create(t, voice=vid, speed=1 / self.length_scale, lang=lang)
+            return _resample(np.asarray(a, np.float32), sr, RATE)
         if self.kind == "piper":
             from piper import SynthesisConfig
-            got = list(self._piper.synthesize(t, syn_config=SynthesisConfig(length_scale=self.length_scale)))
+            got = list(self._piper.synthesize(t, syn_config=SynthesisConfig(
+                speaker_id=self.speaker, length_scale=self.length_scale, noise_w_scale=0.6)))
             chunks = [c.audio_float_array for c in got]
             sr = got[0].sample_rate if got else RATE
             a = np.concatenate(chunks).astype(np.float32) if chunks else np.zeros(1, np.float32)

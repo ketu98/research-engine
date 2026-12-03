@@ -73,6 +73,12 @@ jobs:
           OLLAMA_MODELS="$HOME/.ollama/models" ollama pull qwen2.5:7b
           ollama list
 
+      - name: Cache the narration voice (Kokoro, ~350 MB)
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/research-engine/voices
+          key: voices-kokoro-v1.0
+
       - name: Cache downloaded data (7 days)
         uses: actions/cache@v4
         with:
@@ -126,5 +132,6 @@ jobs:
             research/**/paper/paper.docx
             research/**/logs/run.log
             explainers/**/explainer.mp4
+            explainers/**/explainer_vertical.mp4
           if-no-files-found: ignore
           retention-days: 14

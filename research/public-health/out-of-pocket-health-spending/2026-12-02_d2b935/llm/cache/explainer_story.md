@@ -1,6 +1,6 @@
 {
  "plain_title": "Who Pays India's Medical Bills?",
- "measure_name": "out-of-pocket share",
+ "measure_name": "the out-of-pocket share",
  "question": "Why do Indian families still pay so much of their health costs themselves, and is that changing?",
  "hook": [
   "When someone in an Indian family falls ill, the bill is often paid straight from the family's savings.",
@@ -27,16 +27,36 @@
  "solutions": [
   {
    "short": "Put more public money into health",
-   "say": "More total spending did not lower the out-of-pocket share in our data, so extra money needs to flow through public funds and insurance."
+   "because": "More total spending did not lower the share",
+   "say": "Extra money should flow through public services and insurance, not only through families."
   },
   {
    "short": "Focus help on rural families",
+   "because": "More urban living went with lower shares",
    "say": "Target support where families are most exposed to medical bills, especially in rural areas."
   },
   {
    "short": "Track the share every year",
+   "because": "The forecast range is wide",
    "say": "Watch this number every year and adjust policy as new data come in."
   }
  ],
- "takeaway": "Indian families now pay a smaller share of their health costs than in 2000, but still more than most peer countries, and more spending alone will not fix that."
+ "takeaway": "Indian families now pay a smaller share of their health costs than in 2000, but still more than most peer countries, and more spending alone will not fix that.",
+ "problem_title": "Families pay a big share of health bills",
+ "problem": [
+  "In India, a large part of every health bill is paid by families themselves, at the moment they need care.",
+  "That share has been falling, but it is still higher than in most similar countries."
+ ],
+ "meaning": {
+  "say": [
+   "Indian families are better protected than in 2000, but they still pay much of the cost themselves.",
+   "Within countries, more total health spending and higher incomes did not lower this share.",
+   "That suggests who pays matters, not only how much is spent."
+  ],
+  "points": [
+   "Better, but still high",
+   "More spending alone did not help",
+   "Who pays matters"
+  ]
+ }
 }

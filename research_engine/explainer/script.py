@@ -151,8 +151,8 @@ def findings(plan, res, name: str | None = None) -> dict:
                                    f"{out['label_l']} tended to go {way}."})
         else:
             drivers.append({"name": name, "clear": False,
-                            "say": f"For {low}, we found no clear link once each "
-                                   f"country's own differences were taken into account."})
+                            "say": f"For {low}, the study found no clear link once "
+                                   f"each country's own differences were taken into account."})
     if drivers:
         out["drivers"] = {"items": drivers, "n_countries": pr.get("n_countries")}
     k = res.get("kaya_lmdi")
@@ -178,8 +178,10 @@ def findings(plan, res, name: str | None = None) -> dict:
     acc = res.get("accuracy") or {}
     if acc.get("forecast"):
         a = acc["forecast"]
+        board = [(MODEL_SHORT.get(r["model"], r["model"]), r["mape"])
+                 for r in sorted((f or {}).get("leaderboard", []), key=lambda r: r["mape"])][:9]
         out["accuracy"] = {"model": MODEL_PLAIN.get(a.get("model_id"), a.get("model")), "mape": a["mape_pct"],
-                           "bench": (acc.get("forecast_benchmark") or {}).get("accuracy_pct")}
+                           "bench": (acc.get("forecast_benchmark") or {}).get("accuracy_pct"), "board": board}
     return out
 
 
@@ -206,6 +208,61 @@ def findings_text(F: dict) -> list[str]:
     return L
 
 
+MODEL_SHORT = {"gradient_boosting_autoregression": "Gradient boosting", "ensemble_top3": "Top-3 average",
+               "ridge_autoregression": "Ridge regression", "damped_ets_AAdN": "Damped smoothing",
+               "holt_ets_AAN": "Holt smoothing", "theta": "Theta", "auto_arima": "ARIMA", "naive_drift": "Simple trend",
+               "log_linear_trend": "Growth line"}
+
+
+def problem_stats(plan, res, F) -> list[dict]:
+    """The one or two headline numbers that state the problem."""
+    out = []
+    t = F.get("trend")
+    if t:
+        out.append({"value": t["last_value"], "unit": F["unit"], "label": f"{_cap(F['label_l'])} in {F['country']}, "
+                    f"{t['last_year']}", "icon": None,
+                    "say": f"In {t['last_year']}, {F['label_l']} in {F['country']} stood at {t['last']}."})
+    for d in (res.get("descriptive") or {}).get("focus", []):
+        ind = next((i for i in plan["indicators"] if i["id"] == d["indicator"]), {})
+        if ind.get("role") == "driver" and str(d.get("unit") or ind.get("unit", "")).startswith("%"):
+            lab = re.sub(r"\s*\([^)]*\)", "", d["label"])
+            rest = str(d.get("unit") or ind.get("unit", "")).lstrip("%").strip()
+            out.append({"value": d["last_value"], "unit": "%",
+                        "label": f"{lab}{' (' + rest + ')' if rest else ''}, {d['last_year']}", "icon": None,
+                        "say": f"And {lab[:1].lower() + lab[1:]} is {fmt(d['last_value'], '%')}"
+                               f"{' ' + rest if rest else ''}."})
+            break
+    return out[:2]
+
+
+def method_steps(plan, res, F, src_txt, years, comps) -> list[dict]:
+    """What the study actually did, in plain steps (only the analyses it really ran)."""
+    n_years = (years[1] - years[0] + 1) if years and years[0] and years[1] else None
+    st = [{"icon": "database", "label": f"{n_years} years of official data" if n_years else "Official open data",
+           "say": f"It collected {n_years} years of official data from {src_txt}." if n_years else
+                  f"It collected official data from {src_txt}."},
+          {"icon": "globe", "label": f"{F['country']} + {len(comps)} countries",
+           "say": f"It put {F['country']} side by side with {len(comps)} other countries."}]
+    if res.get("trend"):
+        st.append({"icon": "chart-line", "label": "Measured the trend",
+                   "say": "It measured how fast things changed, and whether the change is real or just noise."})
+    if res.get("kaya_lmdi"):
+        st.append({"icon": "chart-pie", "label": "Split the change into causes",
+                   "say": "It split the change into its causes, like separating a bill into its items."})
+    if res.get("panel_regression"):
+        st.append({"icon": "search", "label": "Tested what moves it",
+                   "say": f"It tested which factors move {F['label_l']} up or down."})
+    if res.get("goal_gap"):
+        st.append({"icon": "target", "label": "Checked the official target",
+                   "say": "It checked progress against the official target."})
+    if res.get("forecast"):
+        n = (res["forecast"] or {}).get("candidates_tried")
+        st.append({"icon": "trophy", "label": f"{n} models competed to forecast" if n else "Forecast the future",
+                   "say": f"And it made {n} forecasting models compete, then used the most accurate one to look ahead."
+                   if n else "And it forecast the next ten years."})
+    return st[:6]
+
+
 # ------------------------------------------------------------------ AI-written framing
 def _story_prompt(plan, paper, F) -> str:
     ids = [i["id"] for i in plan["indicators"] if i.get("role") in ("target", "driver")]
@@ -223,8 +280,10 @@ def _story_prompt(plan, paper, F) -> str:
         ' "question": "the research question in plain words, max 20 words",\n'
         ' "hook": ["2 short sentences that make a viewer care, ending with the question the study asks"],\n'
         ' "why": {"say": ["2-3 sentences on why this matters to ordinary people"], "points": ["2-3 on-screen phrases, max 6 words each"]},\n'
+        ' "problem": ["2 sentences stating the problem in everyday terms"],\n'
+        ' "meaning": {"say": ["2-3 sentences on what the findings mean together"], "points": ["2-3 phrases, max 6 words"]},\n'
         ' "glossary": {"<measure id>": "one plain sentence saying what the measure means, with an everyday comparison"},\n'
-        ' "solutions": [{"short": "max 7 words", "say": "one sentence"}  (3 or 4 items, based on the policy ideas)],\n'
+        ' "solutions": [{"short": "max 7 words", "because": "the finding it answers, max 12 words", "say": "one sentence on what to do"}  (3 or 4 items, based on the policy ideas and findings)],\n'
         ' "takeaway": "one sentence: the single thing to remember"}\n'
         "Rules: do not invent numbers or facts; only use numbers from the verified findings; never claim a cause "
         "that the findings do not state; keep every sentence under 25 words.")
@@ -254,10 +313,19 @@ def _clean_story(raw, derived) -> dict:
         pts = [s for s in why.get("points") or [] if ok(s) and len(s.split()) <= 9]
         if say:
             out["why"] = {"say": say[:3], "points": pts[:3]}
+    prob = [s for s in (raw.get("problem") or []) if ok(s)]
+    if prob:
+        out["problem"] = prob[:3]
+    mean = raw.get("meaning") or {}
+    if isinstance(mean, dict):
+        say = [s for s in mean.get("say") or [] if ok(s)]
+        if say:
+            out["meaning"] = {"say": say[:3], "points": [s for s in mean.get("points") or [] if ok(s)][:3]}
     gl = raw.get("glossary") or {}
     if isinstance(gl, dict):
         out["glossary"] = {k: v for k, v in gl.items() if ok(v)}
-    sols = [s for s in raw.get("solutions") or [] if isinstance(s, dict) and ok(s.get("short")) and ok(s.get("say"))]
+    sols = [{**s, "because": s.get("because") if ok(s.get("because")) else ""} for s in raw.get("solutions") or []
+            if isinstance(s, dict) and ok(s.get("short")) and ok(s.get("say"))]
     if sols:
         out["solutions"] = sols[:4]
     if ok(raw.get("takeaway")):
@@ -281,6 +349,7 @@ def story(plan, paper, F, facts, llm=None) -> dict:
         "why": {"say": [s for s in re.split(r"(?<=\.)\s+", summ.get("problem_statement", "")) if s][:2]
                 or [plan["question"]], "points": []},
         "glossary": {},
+        "problem": [s for s in re.split(r"(?<=\.)\s+", summ.get("problem_statement", "")) if s][:2] or [plan["question"]],
         "solutions": [{"short": " ".join(s.split()[:7]).rstrip(",.;:"), "say": s}
                       for s in summ.get("proposed_solutions", [])[:4]],
         "takeaway": summ.get("one_line") or (findings_text(F) or [paper["title"]])[0],
@@ -313,105 +382,114 @@ def build(run: Path, llm=None, author: str = "Aniket Ghosh") -> dict:
     comps = [country(res["countries"].get(c, c)) for c in plan.get("comparators", [])]
 
     sc = []
-    sc.append({"kind": "title", "heading": S["plain_title"], "sub": question,
-               "say": [S["plain_title"] + ("" if S["plain_title"][-1:] in "?!." else "."), "Here is the research, explained in plain language."]})
-    sc.append({"kind": "statement", "kicker": "The question", "heading": question, "say": S["hook"]})
+    tt = S["plain_title"]
+    # 1. the problem ------------------------------------------------------------
+    sc.append({"kind": "title", "heading": tt, "sub": question,
+               "say": [tt + ("" if tt[-1:] in "?!." else "."), "Here is the research, explained in plain language."]})
+    stats = problem_stats(plan, res, F)
+    sc.append({"kind": "stats", "kicker": "The problem", "heading": S.get("problem_title") or "The problem",
+               "stats": stats, "say": S["problem"] + [x["say"] for x in stats]})
     why = S["why"]
     sc.append({"kind": "points", "kicker": "Why it matters", "heading": "Why should you care?",
                "points": why.get("points", []), "say": why["say"],
                "reveal": _reveal(len(why["say"]), len(why.get("points", [])), lead=0)})
-    # what we measured
-    ind = [i for i in plan["indicators"] if i.get("role") in ("target", "driver")]
+    sc.append({"kind": "statement", "kicker": "The research question", "heading": question, "say": S["hook"]})
+    # 2. what the study did -----------------------------------------------------------
+    steps = method_steps(plan, res, F, src_txt, years, comps)
+    sc.append({"kind": "flow", "kicker": "How the study worked", "heading": "What the study did",
+               "steps": steps, "say": ["Here is what the study actually did, step by step."] + [x["say"] for x in steps]})
+    ind = [i for i in plan["indicators"] if i.get("role") in ("target", "driver")][:4]
     gl = S.get("glossary", {})
-    pts = [re.sub(r"\s*\([^)]*\)", "", i["label"]) for i in ind][:4]
-    say = [f"We used open data from {src_txt}, for {F['country']} and {len(comps)} other countries, "
-           f"from {years[0]} to {years[1]}."]
-    for i in ind[:4]:
-        say.append(gl.get(i["id"]) or f"{_cap(i['label'])} is measured in {i.get('unit', 'its own units')}.")
-    sc.append({"kind": "points", "kicker": "What we measured", "heading": "The data behind the study",
-               "points": pts, "say": say, "reveal": _reveal(len(say), len(pts), lead=1),
-               "note": f"Countries: {F['country']}, " + ", ".join(comps)})
+    if gl:
+        pts = [re.sub(r"\s*\([^)]*\)", "", i["label"]) for i in ind]
+        say = ["First, a quick guide to what was measured."] + \
+              [gl.get(i["id"]) or f"{_cap(i['label'])} is measured in {i.get('unit', 'its own units')}." for i in ind]
+        sc.append({"kind": "points", "kicker": "Key terms", "heading": "What the numbers mean",
+                   "points": pts, "say": say, "reveal": _reveal(len(say), len(pts), lead=1)})
+    # 3. what it found ------------------------------------------------------------------
     if F.get("trend"):
         t = F["trend"]
-        sc.append({"kind": "chart", "chart": "trend", "kicker": "What happened",
+        sc.append({"kind": "chart", "chart": "trend", "kicker": "Finding 1: the trend",
                    "heading": f"{_cap(F['label_l'])} in {F['country']}",
-                   "say": [f"Here is how {F['label_l']} changed in {F['country']}.",
-                           f"In {t['first_year']} it was {t['first']}. By {t['last_year']} it was {t['last']}.",
+                   "say": [f"The first finding is the trend.",
+                           f"In {t['first_year']}, {F['label_l']} was {t['first']}. By {t['last_year']} it was {t['last']}.",
                            f"So over {t['last_year'] - t['first_year']} years, it {t['change']}."]})
     if F.get("compare"):
         c = F["compare"]
-        sc.append({"kind": "chart", "chart": "compare", "kicker": "Compared with others",
+        sc.append({"kind": "chart", "chart": "compare", "kicker": "Finding 2: compared with others",
                    "heading": f"Where {F['country']} stands ({c['year']})",
-                   "say": [f"How does {F['country']} compare with other countries?",
+                   "say": [f"Next, the study compared {F['country']} with other countries.",
                            f"In {c['year']}, {F['country']} was the {ordinal(c['rank'])} of the {c['n']} countries.",
                            f"{_cap(c['top'][0])} was highest at {c['top'][1]}, and {c['bottom'][0]} was lowest at "
                            f"{c['bottom'][1]}."]})
+    n_find = 3
     if F.get("kaya"):
         k = F["kaya"]
         parts = [(KAYA_PLAIN[f], k[f]) for f in ("population", "affluence", "energy_intensity", "carbon_intensity")]
-        say = [f"Between {k['start']} and {k['end']}, {F['label_l']} in {F['country']} changed by "
-               f"{fmt(k['total_change'], F['unit'])}. We split that change into four causes."]
+        say = [f"Then it asked what drove the change. Between {k['start']} and {k['end']}, {F['label_l']} in "
+               f"{F['country']} changed by {fmt(k['total_change'], F['unit'])}, and the study split that into four causes."]
         for name, v in parts:
             say.append(f"{name}: {'added' if v > 0 else 'removed'} {fmt(abs(v), F['unit'])}.")
-        sc.append({"kind": "chart", "chart": "kaya", "kicker": "What drove the change",
+        sc.append({"kind": "chart", "chart": "kaya", "kicker": f"Finding {n_find}: what drove it",
                    "heading": "Four forces behind the change", "say": say, "parts": parts})
+        n_find += 1
     if F.get("drivers"):
         dr = F["drivers"]
-        say = [f"Next, we asked what moves {F['label_l']} up or down.",
-               "We looked at how things changed inside each country over time, so fixed differences between "
-               "countries do not distort the picture."] + [d["say"] for d in dr["items"][:4]] + \
-              ["Remember, these are links in the data, not proof that one thing causes another."]
-        pts = [f"{d['name']} ↑  →  {F['label_l']} {'↑' if d['up'] else '↓'}" if d["clear"] else
-               f"{d['name']}: no clear link" for d in dr["items"][:4]]
-        sc.append({"kind": "points", "kicker": "What moves it", "heading": f"What is linked to {F['label_l']}?",
-                   "points": pts, "say": say, "reveal": _reveal(len(say), len(pts), lead=2)})
+        say = [f"The study then tested what goes with {F['label_l']} rising or falling.",
+               "It compared changes inside each country over time, so fixed differences between countries do not "
+               "distort the picture."] + [d["say"] for d in dr["items"][:4]]
+        sc.append({"kind": "drivers", "kicker": f"Finding {n_find}: what is linked to it",
+                   "heading": f"What moves {F['label_l']}?", "items": dr["items"][:4], "say": say})
+        n_find += 1
     if F.get("goal"):
         g = F["goal"]
-        say = [f"There is an official target: {g['description'][0].lower() + g['description'][1:]}.",
+        say = [f"The study also checked the official target: {g['description'].split(':')[-1].strip()}.",
                f"By {g['last_year']}, the cut achieved was {_sig(g['reduction_achieved_pct'])}%.",
                f"At the current pace, it reaches about {_sig(g['projected_reduction_pct'])}% by {g['goal_year']}.",
                "So on this measure, the target is " + ("within reach." if g["on_track"] else "not on track.")]
-        sc.append({"kind": "goal", "kicker": "The official target", "heading": "Are we on track?", "goal": g,
-                   "say": say})
+        sc.append({"kind": "goal", "kicker": f"Finding {n_find}: the official target", "heading": "Are we on track?",
+                   "goal": g, "say": say})
+        n_find += 1
     if F.get("forecast"):
         f = F["forecast"]
-        sc.append({"kind": "chart", "chart": "forecast", "kicker": "Looking ahead",
-                   "heading": f"What comes next for {F['label_l']}",
-                   "say": ["Finally, where is this heading?",
-                           f"Our best model expects about {f['mean']} by {f['year']}"
-                           + (f", {f['vs_now']} the {f['now']} of {f['now_year']}." if f.get("vs_now") else "."),
-                           f"The likely range is between {f['lo']} and {f['hi']}.",
-                           "Forecasts assume the past pattern continues, so they can change if policies change."]})
-    if F.get("accuracy") and F.get("forecast"):
-        a = F["accuracy"]
-        n = F["forecast"].get("n_models") or 0
-        say = [f"How do we know the forecast is any good? We made {n} different forecasting methods compete."
-               if n else "How do we know the forecast is any good?",
-               "Each one had to predict years it had not seen, like a practice exam.",
-               f"The winner was {a['model']}. It was off by about {_sig(a['mape'])}% on average."]
-        if a.get("bench") is not None:
-            say.append(f"Simply extending the past trend was off by about {_sig(100 - a['bench'])}%.")
-        sc.append({"kind": "number", "kicker": "How sure are we?", "heading": "Testing the forecast", "value": f"{n}" if n else "✓",
-                   "label": "forecasting methods tested" if n else "methods tested on unseen years",
-                   "points": [f"Winner off by ~{_sig(a['mape'])}% on unseen years"] +
-                             ([f"Simple trend off by ~{_sig(100 - a['bench'])}%"] if a.get("bench") is not None else []),
-                   "say": say})
+        a = F.get("accuracy") or {}
+        say = ["Finally, the study looked ahead.",
+               f"Its best model expects about {f['mean']} by {f['year']}"
+               + (f", {f['vs_now']} the {f['now']} of {f['now_year']}." if f.get("vs_now") else "."),
+               f"The likely range is between {f['lo']} and {f['hi']}."]
+        sc.append({"kind": "chart", "chart": "forecast", "kicker": f"Finding {n_find}: the outlook",
+                   "heading": f"What comes next for {F['label_l']}", "say": say})
+        if a.get("board"):
+            n = len(a["board"])
+            say = [f"How reliable is that forecast? The study made {n} forecasting methods compete.",
+                   "Each had to predict years it had not seen, like a practice exam.",
+                   f"The winner, {a['model']}, was off by about {_sig(a['mape'])}% on average."]
+            if a.get("bench") is not None:
+                say.append(f"Simply extending the past trend was off by about {_sig(100 - a['bench'])}%.")
+            sc.append({"kind": "race", "kicker": "How sure are we?", "heading": "The forecasting contest",
+                       "board": a["board"], "say": say})
+    # 4. what it means and how it helps --------------------------------------------------
+    mean = S.get("meaning") or {}
+    if mean.get("say"):
+        sc.append({"kind": "points", "kicker": "What it means", "heading": "So what does this tell us?",
+                   "points": mean.get("points", []), "say": mean["say"],
+                   "reveal": _reveal(len(mean["say"]), len(mean.get("points", [])), lead=0)})
     sols = S.get("solutions") or []
     if sols:
-        say = ["So what could help?"] + [s["say"] for s in sols]
-        pts = [s["short"] for s in sols]
-        sc.append({"kind": "points", "kicker": "What could help", "heading": "Ideas from the study",
-                   "points": pts, "say": say, "reveal": _reveal(len(say), len(pts), lead=1)})
+        say = ["Based on these findings, the study proposes solutions."]
+        for x in sols:
+            b = x.get("because", "").rstrip(".")
+            say.append(f"{b}. {x['say']}" if b else x["say"])
+        sc.append({"kind": "solutions", "kicker": "The solutions", "heading": "How the study suggests fixing it",
+                   "items": sols, "say": say})
     nc = (F.get("drivers") or {}).get("n_countries")
     lim = ["Links, not proof of cause"] + ([f"Only {nc} countries compared"] if nc else []) + \
-          ["Official data can be revised"]
+          ["Forecasts assume the past continues"]
+    say = ["A few honest limits.", "The study finds patterns in the data; it does not prove what causes what."] + \
+          ([f"It compares only {nc} countries, so some results are uncertain."] if nc else []) + \
+          ["And forecasts assume the past pattern continues, so new policies can change the outcome."]
     sc.append({"kind": "points", "kicker": "Keep in mind", "heading": "The limits of this study", "points": lim,
-               "say": ["A few things to keep in mind."] +
-                      ["The study finds patterns in the data; it does not prove what causes what."] +
-                      ([f"It compares only {nc} countries, so some results are uncertain."] if nc else []) +
-                      ["And official statistics are sometimes revised, which can change the numbers."],
-               "reveal": None})
-    sc[-1]["reveal"] = _reveal(len(sc[-1]["say"]), len(lim), lead=1)
+               "say": say, "reveal": _reveal(len(say), len(lim), lead=1)})
     sc.append({"kind": "end", "kicker": "The takeaway", "heading": S["takeaway"],
                "say": [S["takeaway"], "The full paper, with all the data and methods, is in this folder.",
                        f"Research by {author}. Thanks for watching."]})

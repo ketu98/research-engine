@@ -90,7 +90,7 @@
     {
      "name": "Population",
      "clear": false,
-     "say": "For population, we found no clear link once each country's own differences were taken into account."
+     "say": "For population, the study found no clear link once each country's own differences were taken into account."
     },
     {
      "name": "Primary energy consumption",
@@ -278,7 +278,45 @@
   "accuracy": {
    "model": "an average of the three best methods",
    "mape": 5.254,
-   "bench": 91.48
+   "bench": 91.48,
+   "board": [
+    [
+     "Top-3 average",
+     5.254
+    ],
+    [
+     "Theta",
+     5.546
+    ],
+    [
+     "Damped smoothing",
+     6.722
+    ],
+    [
+     "Growth line",
+     8.491
+    ],
+    [
+     "Holt smoothing",
+     8.508
+    ],
+    [
+     "Simple trend",
+     8.523
+    ],
+    [
+     "Ridge regression",
+     8.595
+    ],
+    [
+     "ARIMA",
+     10.027
+    ],
+    [
+     "Gradient boosting",
+     13.111
+    ]
+   ]
   }
  },
  "scenes": [
@@ -293,12 +331,30 @@
    "id": "s01"
   },
   {
-   "kind": "statement",
-   "kicker": "The question",
-   "heading": "Is India's economy growing faster than its carbon pollution, and is it on track for its climate target?",
+   "kind": "stats",
+   "kicker": "The problem",
+   "heading": "The problem",
+   "stats": [
+    {
+     "value": 3203.406,
+     "unit": "Mt CO2",
+     "label": "CO2 emissions in India, 2025",
+     "icon": null,
+     "say": "In 2025, CO2 emissions in India stood at 3,203 million tonnes."
+    },
+    {
+     "value": 9.146,
+     "unit": "%",
+     "label": "Renewables share of primary energy, 2024",
+     "icon": null,
+     "say": "And renewables share of primary energy is 9.1%."
+    }
+   ],
    "say": [
-    "India's economy has grown fast for three decades, lifting millions of people out of poverty.",
-    "But most of its energy still comes from coal. So this study asks: can India keep growing while its CO2 emissions slow down?"
+    "India's economy is booming, and so is the carbon dioxide it releases by burning coal, oil and gas.",
+    "Most of India's energy still comes from coal, which makes it hard to grow without polluting more.",
+    "In 2025, CO2 emissions in India stood at 3,203 million tonnes.",
+    "And renewables share of primary energy is 9.1%."
    ],
    "id": "s02"
   },
@@ -324,9 +380,66 @@
    "id": "s03"
   },
   {
+   "kind": "statement",
+   "kicker": "The research question",
+   "heading": "Is India's economy growing faster than its carbon pollution, and is it on track for its climate target?",
+   "say": [
+    "India's economy has grown fast for three decades, lifting millions of people out of poverty.",
+    "But most of its energy still comes from coal. So this study asks: can India keep growing while its CO2 emissions slow down?"
+   ],
+   "id": "s04"
+  },
+  {
+   "kind": "flow",
+   "kicker": "How the study worked",
+   "heading": "What the study did",
+   "steps": [
+    {
+     "icon": "database",
+     "label": "36 years of official data",
+     "say": "It collected 36 years of official data from Our World in Data."
+    },
+    {
+     "icon": "globe",
+     "label": "India + 6 countries",
+     "say": "It put India side by side with 6 other countries."
+    },
+    {
+     "icon": "chart-line",
+     "label": "Measured the trend",
+     "say": "It measured how fast things changed, and whether the change is real or just noise."
+    },
+    {
+     "icon": "chart-pie",
+     "label": "Split the change into causes",
+     "say": "It split the change into its causes, like separating a bill into its items."
+    },
+    {
+     "icon": "search",
+     "label": "Tested what moves it",
+     "say": "It tested which factors move CO2 emissions up or down."
+    },
+    {
+     "icon": "target",
+     "label": "Checked the official target",
+     "say": "It checked progress against the official target."
+    }
+   ],
+   "say": [
+    "Here is what the study actually did, step by step.",
+    "It collected 36 years of official data from Our World in Data.",
+    "It put India side by side with 6 other countries.",
+    "It measured how fast things changed, and whether the change is real or just noise.",
+    "It split the change into its causes, like separating a bill into its items.",
+    "It tested which factors move CO2 emissions up or down.",
+    "It checked progress against the official target."
+   ],
+   "id": "s05"
+  },
+  {
    "kind": "points",
-   "kicker": "What we measured",
-   "heading": "The data behind the study",
+   "kicker": "Key terms",
+   "heading": "What the numbers mean",
    "points": [
     "CO2 emissions",
     "GDP",
@@ -334,7 +447,7 @@
     "Primary energy consumption"
    ],
    "say": [
-    "We used open data from Our World in Data, for India and 6 other countries, from 1990 to 2025.",
+    "First, a quick guide to what was measured.",
     "CO2 emissions are the carbon dioxide released when coal, oil and gas are burned, counted in millions of tonnes.",
     "GDP is the total value of everything the economy produces in a year.",
     "Population is simply the number of people living in the country.",
@@ -347,40 +460,39 @@
     3,
     4
    ],
-   "note": "Countries: India, China, the United States, the United Kingdom, Germany, Brazil, Indonesia",
-   "id": "s04"
-  },
-  {
-   "kind": "chart",
-   "chart": "trend",
-   "kicker": "What happened",
-   "heading": "CO2 emissions in India",
-   "say": [
-    "Here is how CO2 emissions changed in India.",
-    "In 1990 it was 584 million tonnes. By 2025 it was 3,203 million tonnes.",
-    "So over 35 years, it grew to about 5.5 times its starting level."
-   ],
-   "id": "s05"
-  },
-  {
-   "kind": "chart",
-   "chart": "compare",
-   "kicker": "Compared with others",
-   "heading": "Where India stands (2025)",
-   "say": [
-    "How does India compare with other countries?",
-    "In 2025, India was the third-highest of the 7 countries.",
-    "China was highest at 12,417 million tonnes, and the United Kingdom was lowest at 320 million tonnes."
-   ],
    "id": "s06"
   },
   {
    "kind": "chart",
+   "chart": "trend",
+   "kicker": "Finding 1: the trend",
+   "heading": "CO2 emissions in India",
+   "say": [
+    "The first finding is the trend.",
+    "In 1990, CO2 emissions was 584 million tonnes. By 2025 it was 3,203 million tonnes.",
+    "So over 35 years, it grew to about 5.5 times its starting level."
+   ],
+   "id": "s07"
+  },
+  {
+   "kind": "chart",
+   "chart": "compare",
+   "kicker": "Finding 2: compared with others",
+   "heading": "Where India stands (2025)",
+   "say": [
+    "Next, the study compared India with other countries.",
+    "In 2025, India was the third-highest of the 7 countries.",
+    "China was highest at 12,417 million tonnes, and the United Kingdom was lowest at 320 million tonnes."
+   ],
+   "id": "s08"
+  },
+  {
+   "kind": "chart",
    "chart": "kaya",
-   "kicker": "What drove the change",
+   "kicker": "Finding 3: what drove it",
    "heading": "Four forces behind the change",
    "say": [
-    "Between 1990 and 2022, CO2 emissions in India changed by 2,237 million tonnes. We split that change into four causes.",
+    "Then it asked what drove the change. Between 1990 and 2022, CO2 emissions in India changed by 2,237 million tonnes, and the study split that into four causes.",
     "More people: added 710 million tonnes.",
     "Higher incomes: added 1,832 million tonnes.",
     "Energy used per unit of output: removed 446 million tonnes.",
@@ -404,41 +516,50 @@
      141.56
     ]
    ],
-   "id": "s07"
+   "id": "s09"
   },
   {
-   "kind": "points",
-   "kicker": "What moves it",
-   "heading": "What is linked to CO2 emissions?",
-   "points": [
-    "GDP ↑  →  CO2 emissions ↑",
-    "Population: no clear link",
-    "Primary energy consumption ↑  →  CO2 emissions ↑",
-    "Renewables share of primary energy ↑  →  CO2 emissions ↓"
+   "kind": "drivers",
+   "kicker": "Finding 4: what is linked to it",
+   "heading": "What moves CO2 emissions?",
+   "items": [
+    {
+     "name": "GDP",
+     "clear": true,
+     "up": true,
+     "say": "When GDP rose within a country, CO2 emissions tended to go up."
+    },
+    {
+     "name": "Population",
+     "clear": false,
+     "say": "For population, the study found no clear link once each country's own differences were taken into account."
+    },
+    {
+     "name": "Primary energy consumption",
+     "clear": true,
+     "up": true,
+     "say": "When primary energy consumption rose within a country, CO2 emissions tended to go up."
+    },
+    {
+     "name": "Renewables share of primary energy",
+     "clear": true,
+     "up": false,
+     "say": "When renewables share of primary energy rose within a country, CO2 emissions tended to go down."
+    }
    ],
    "say": [
-    "Next, we asked what moves CO2 emissions up or down.",
-    "We looked at how things changed inside each country over time, so fixed differences between countries do not distort the picture.",
+    "The study then tested what goes with CO2 emissions rising or falling.",
+    "It compared changes inside each country over time, so fixed differences between countries do not distort the picture.",
     "When GDP rose within a country, CO2 emissions tended to go up.",
-    "For population, we found no clear link once each country's own differences were taken into account.",
+    "For population, the study found no clear link once each country's own differences were taken into account.",
     "When primary energy consumption rose within a country, CO2 emissions tended to go up.",
-    "When renewables share of primary energy rose within a country, CO2 emissions tended to go down.",
-    "Remember, these are links in the data, not proof that one thing causes another."
+    "When renewables share of primary energy rose within a country, CO2 emissions tended to go down."
    ],
-   "reveal": [
-    0,
-    0,
-    1,
-    2,
-    3,
-    4,
-    4
-   ],
-   "id": "s08"
+   "id": "s10"
   },
   {
    "kind": "goal",
-   "kicker": "The official target",
+   "kicker": "Finding 5: the official target",
    "heading": "Are we on track?",
    "goal": {
     "description": "Updated first NDC (2022): reduce the emissions intensity of GDP by 45% by 2030 from the 2005 level",
@@ -513,69 +634,130 @@
     "target_last_year": 2821.4
    },
    "say": [
-    "There is an official target: updated first NDC (2022): reduce the emissions intensity of GDP by 45% by 2030 from the 2005 level.",
+    "The study also checked the official target: reduce the emissions intensity of GDP by 45% by 2030 from the 2005 level.",
     "By 2022, the cut achieved was 14.5%.",
     "At the current pace, it reaches about 20.5% by 2030.",
     "So on this measure, the target is not on track."
    ],
-   "id": "s09"
+   "id": "s11"
   },
   {
    "kind": "chart",
    "chart": "forecast",
-   "kicker": "Looking ahead",
+   "kicker": "Finding 6: the outlook",
    "heading": "What comes next for CO2 emissions",
    "say": [
-    "Finally, where is this heading?",
-    "Our best model expects about 4,663 million tonnes by 2035, higher than the 3,203 million tonnes of 2025.",
-    "The likely range is between 3,768 million tonnes and 5,769 million tonnes.",
-    "Forecasts assume the past pattern continues, so they can change if policies change."
+    "Finally, the study looked ahead.",
+    "Its best model expects about 4,663 million tonnes by 2035, higher than the 3,203 million tonnes of 2025.",
+    "The likely range is between 3,768 million tonnes and 5,769 million tonnes."
    ],
-   "id": "s10"
+   "id": "s12"
   },
   {
-   "kind": "number",
+   "kind": "race",
    "kicker": "How sure are we?",
-   "heading": "Testing the forecast",
-   "value": "9",
-   "label": "forecasting methods tested",
-   "points": [
-    "Winner off by ~5.3% on unseen years",
-    "Simple trend off by ~8.5%"
+   "heading": "The forecasting contest",
+   "board": [
+    [
+     "Top-3 average",
+     5.254
+    ],
+    [
+     "Theta",
+     5.546
+    ],
+    [
+     "Damped smoothing",
+     6.722
+    ],
+    [
+     "Growth line",
+     8.491
+    ],
+    [
+     "Holt smoothing",
+     8.508
+    ],
+    [
+     "Simple trend",
+     8.523
+    ],
+    [
+     "Ridge regression",
+     8.595
+    ],
+    [
+     "ARIMA",
+     10.027
+    ],
+    [
+     "Gradient boosting",
+     13.111
+    ]
    ],
    "say": [
-    "How do we know the forecast is any good? We made 9 different forecasting methods compete.",
-    "Each one had to predict years it had not seen, like a practice exam.",
-    "The winner was an average of the three best methods. It was off by about 5.3% on average.",
+    "How reliable is that forecast? The study made 9 forecasting methods compete.",
+    "Each had to predict years it had not seen, like a practice exam.",
+    "The winner, an average of the three best methods, was off by about 5.3% on average.",
     "Simply extending the past trend was off by about 8.5%."
    ],
-   "id": "s11"
+   "id": "s13"
   },
   {
    "kind": "points",
-   "kicker": "What could help",
-   "heading": "Ideas from the study",
+   "kicker": "What it means",
+   "heading": "So what does this tell us?",
    "points": [
-    "Clean up electricity first",
-    "Keep using energy more efficiently",
-    "Add a peak year, not just a ratio",
-    "Track progress in the open"
+    "Growth outpaced emissions",
+    "Emissions still rising",
+    "The fuel mix must change"
    ],
    "say": [
-    "So what could help?",
-    "The fuel mix was the one force that got dirtier, so replacing coal power with solar, wind and storage is the biggest lever.",
-    "Efficiency already cut emissions; better factories, appliances and electric transport can cut more.",
-    "A target based on emissions per unit of GDP can be met while total emissions still rise, so pair it with a peak year.",
-    "Publish progress on several measures and update it automatically whenever new data arrive."
+    "India's economy grew faster than its emissions, which is real progress.",
+    "But emissions still rose in every period, and the fuel mix actually got slightly dirtier.",
+    "So using energy more efficiently is not enough; the energy itself has to get cleaner."
    ],
    "reveal": [
-    0,
     1,
     2,
-    3,
-    4
+    3
    ],
-   "id": "s12"
+   "id": "s14"
+  },
+  {
+   "kind": "solutions",
+   "kicker": "The solutions",
+   "heading": "How the study suggests fixing it",
+   "items": [
+    {
+     "short": "Clean up electricity first",
+     "because": "The fuel mix was the one force that got dirtier",
+     "say": "Replacing coal power with solar, wind and storage is the biggest lever."
+    },
+    {
+     "short": "Keep using energy more efficiently",
+     "because": "Efficiency already removed 446 million tonnes",
+     "say": "Better factories, appliances and electric transport can cut even more."
+    },
+    {
+     "short": "Add a peak year, not just a ratio",
+     "because": "The intensity target can be met while emissions rise",
+     "say": "Pair the target with a year by which total emissions stop growing."
+    },
+    {
+     "short": "Track progress in the open",
+     "because": "Progress looks different on different measures",
+     "say": "Publish progress on several measures and update it automatically when new data arrive."
+    }
+   ],
+   "say": [
+    "Based on these findings, the study proposes solutions.",
+    "The fuel mix was the one force that got dirtier. Replacing coal power with solar, wind and storage is the biggest lever.",
+    "Efficiency already removed 446 million tonnes. Better factories, appliances and electric transport can cut even more.",
+    "The intensity target can be met while emissions rise. Pair the target with a year by which total emissions stop growing.",
+    "Progress looks different on different measures. Publish progress on several measures and update it automatically when new data arrive."
+   ],
+   "id": "s15"
   },
   {
    "kind": "points",
@@ -584,13 +766,13 @@
    "points": [
     "Links, not proof of cause",
     "Only 7 countries compared",
-    "Official data can be revised"
+    "Forecasts assume the past continues"
    ],
    "say": [
-    "A few things to keep in mind.",
+    "A few honest limits.",
     "The study finds patterns in the data; it does not prove what causes what.",
     "It compares only 7 countries, so some results are uncertain.",
-    "And official statistics are sometimes revised, which can change the numbers."
+    "And forecasts assume the past pattern continues, so new policies can change the outcome."
    ],
    "reveal": [
     0,
@@ -598,7 +780,7 @@
     2,
     3
    ],
-   "id": "s13"
+   "id": "s16"
   },
   {
    "kind": "end",
@@ -609,7 +791,7 @@
     "The full paper, with all the data and methods, is in this folder.",
     "Research by Aniket Ghosh. Thanks for watching."
    ],
-   "id": "s14"
+   "id": "s17"
   }
  ],
  "series": {
