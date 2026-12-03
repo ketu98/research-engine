@@ -1,0 +1,27 @@
+2026-12-03 08:58:21,208 INFO research_engine.llm: LLM provider 'gemini' not available
+2026-12-03 08:58:21,208 INFO research_engine.llm: LLM provider 'groq' not available
+2026-12-03 08:58:21,331 WARNING research_engine.llm: GitHub Models probe failed: GitHub Models returned non-JSON (text/plain): 'OK\r\n'
+2026-12-03 08:58:21,332 INFO research_engine.llm: LLM provider 'github' not available
+2026-12-03 08:58:21,332 INFO research_engine.llm: LLM provider: ollama (qwen2.5:7b) -> fallbacks template
+2026-12-03 08:58:21,332 INFO research_engine: Study: Agricultural Water Withdrawal and Rising Freshwater Stress in India
+2026-12-03 08:58:21,565 INFO research_engine.sources: Fetched water_stress       196 rows from World Bank WDI
+2026-12-03 08:58:21,687 INFO research_engine.sources: Fetched agri_withdrawal    196 rows from World Bank WDI
+2026-12-03 08:59:51,796 INFO research_engine.sources: Retrying https://api.worldbank.org/v2/country/IND;PAK;CHN;EGY;MEX;USA;AUS/indicator/ER.GDP.FWTL.M3.KD in 15s (ReadTimeout)
+2026-12-03 09:01:36,905 INFO research_engine.sources: Retrying https://api.worldbank.org/v2/country/IND;PAK;CHN;EGY;MEX;USA;AUS/indicator/ER.GDP.FWTL.M3.KD in 30s (ReadTimeout)
+2026-12-03 09:03:37,014 INFO research_engine.sources: Retrying https://api.worldbank.org/v2/country/IND;PAK;CHN;EGY;MEX;USA;AUS/indicator/ER.GDP.FWTL.M3.KD in 60s (ReadTimeout)
+2026-12-03 09:04:37,141 INFO research_engine.sources: Fetched water_productivity   196 rows from World Bank WDI
+2026-12-03 09:06:07,173 INFO research_engine.sources: Retrying https://api.worldbank.org/v2/country/IND;PAK;CHN;EGY;MEX;USA;AUS/indicator/SP.POP.TOTL in 15s (ReadTimeout)
+2026-12-03 09:06:22,306 INFO research_engine.sources: Retrying https://api.worldbank.org/v2/country/IND;PAK;CHN;EGY;MEX;USA;AUS/indicator/SP.POP.TOTL in 30s (HTTPError)
+2026-12-03 09:06:52,414 INFO research_engine.sources: Retrying https://api.worldbank.org/v2/country/IND;PAK;CHN;EGY;MEX;USA;AUS/indicator/SP.POP.TOTL in 60s (HTTPError)
+2026-12-03 09:07:52,512 WARNING research_engine.sources: Indicator pop (worldbank:SP.POP.TOTL) failed: HTTP 502
+2026-12-03 09:07:53,606 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-03 09:08:08,783 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-03 09:08:38,979 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-03 09:09:39,337 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'agricultural water withdrawal water stress' (HTTPError)
+2026-12-03 09:09:40,529 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-03 09:09:55,717 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-03 09:10:25,874 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-03 09:11:26,043 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'water productivity groundwater depletion India' (HTTPError)
+2026-12-03 09:11:26,459 INFO research_engine: References: 25 (0 curated)
+2026-12-03 09:11:31,041 INFO research_engine: Figures: 4
+2026-12-03 09:59:00,210 INFO research_engine: Done: research/water/water-stress-agriculture/2026-12-03_f431b1

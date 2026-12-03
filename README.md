@@ -25,7 +25,18 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_2 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_3 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Evolution of Water Stress in India: Role of Agricultural Withdrawal and Productivity Improvement [1]](research/water/water-stress-agriculture/2026-12-03_f431b1)
+
+`water` · 2026-12-03 · [PDF](research/water/water-stress-agriculture/2026-12-03_f431b1/paper/paper.pdf) · [Word](research/water/water-stress-agriculture/2026-12-03_f431b1/paper/paper.docx) · [Notebook](research/water/water-stress-agriculture/2026-12-03_f431b1/notebook/reproduce.ipynb) · standards 31/32 · similarity 3.1%
+
+- **Problem:** India faces increasing freshwater stress, with agricultural water withdrawal contributing significantly. Understanding this trend is crucial for sustainable water management and policy-making.
+- **What it does:** The study analyzed agricultural water withdrawal and its impact on water stress in India and compared it with other countries over 28 years, using World Bank WDI data.
+- **Answer:** India's water stress has risen, driven by high agricultural water withdrawal, but improved productivity is insufficient.
+- **Proposed solutions:** (1) Enhance water productivity to reduce overall water use in agriculture. (2) Implement more efficient irrigation techniques to offset the high agricultural withdrawal. (3) Develop and enforce water management policies to mitigate stress. (4) Promote water-saving technologies and practices in agricultural sectors. (5) Increase investment in water infrastructure to improve water distribution and storage.
+- **Models:** forecasting = Gradient-boosting AR (best of 9); explanation = Country FE + trends (best of 7); writer = ollama (qwen2.5:7b)
+- **Accuracy:** forecasting 99.95%, explanatory 94.42%; first study of this topic
 
 ### [India's Growth and CO2 Emissions: Relative Decoupling and the Coal Gap](research/climate-energy/india-growth-emissions-decoupling/2026-12-02_e793bd)
 

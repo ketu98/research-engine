@@ -1,0 +1,4 @@
+indicator,label,unit,first_year,first_value,last_year,last_value,change_pct,change_pp,cagr_pct,mean,sd,n
+water_stress,Level of water stress,% of available freshwater,1995,57.0137,2022,66.4921,,9.48,,64.7058,2.8386,28
+agri_withdrawal,Agricultural freshwater withdrawal,% of total,1995,91.7147,2022,90.4074,,-1.31,,90.8205,0.4943,28
+water_productivity,Water productivity,constant 2015 US$ GDP per m3,1995,1.0736,2022,4.6191,330.2,,5.55,2.4138,1.1283,28

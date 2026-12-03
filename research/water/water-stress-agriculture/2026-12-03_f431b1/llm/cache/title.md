@@ -1,0 +1,1 @@
+Evolution of Water Stress in India: Role of Agricultural Withdrawal and Productivity Improvement [1]

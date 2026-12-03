@@ -1,0 +1,16 @@
+{
+  "similarity_index_pct": 3.1,
+  "largest_single_source_pct": 3.1,
+  "words_checked": 1838,
+  "sources_checked": 28,
+  "per_source": [
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-02_d2b935",
+      "matched_words": 57,
+      "pct": 3.1
+    }
+  ],
+  "paraphrase_flags": [],
+  "verdict": "PASS",
+  "thresholds": "PASS if overall < 15%, no single source >= 5%, and at most 2 near-identical sentences (common editorial screening levels; each journal sets its own)."
+}

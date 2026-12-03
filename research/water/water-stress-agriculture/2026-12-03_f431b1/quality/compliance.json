@@ -1,0 +1,334 @@
+{
+  "style": "ieee",
+  "items": [
+    {
+      "check": "Title is concise (≤ 14 words, no question mark)",
+      "status": "PASS",
+      "detail": "14 words"
+    },
+    {
+      "check": "Abstract length (150-250 words)",
+      "status": "PASS",
+      "detail": "183 words"
+    },
+    {
+      "check": "Abstract has no citations / figure references",
+      "status": "PASS",
+      "detail": "checked"
+    },
+    {
+      "check": "Abstract is a single paragraph",
+      "status": "PASS",
+      "detail": "checked"
+    },
+    {
+      "check": "Keywords / Index Terms (3-10)",
+      "status": "PASS",
+      "detail": "5 keywords"
+    },
+    {
+      "check": "Section present: introduction",
+      "status": "PASS",
+      "detail": "Introduction, Related Work, Data and Methods, Results, Discussion and Policy Solutions, Limitations and Future Work, Conclusion"
+    },
+    {
+      "check": "Section present: method",
+      "status": "PASS",
+      "detail": "Introduction, Related Work, Data and Methods, Results, Discussion and Policy Solutions, Limitations and Future Work, Conclusion"
+    },
+    {
+      "check": "Section present: result",
+      "status": "PASS",
+      "detail": "Introduction, Related Work, Data and Methods, Results, Discussion and Policy Solutions, Limitations and Future Work, Conclusion"
+    },
+    {
+      "check": "Section present: discussion",
+      "status": "PASS",
+      "detail": "Introduction, Related Work, Data and Methods, Results, Discussion and Policy Solutions, Limitations and Future Work, Conclusion"
+    },
+    {
+      "check": "Section present: conclusion",
+      "status": "PASS",
+      "detail": "Introduction, Related Work, Data and Methods, Results, Discussion and Policy Solutions, Limitations and Future Work, Conclusion"
+    },
+    {
+      "check": "Figure fig_target_trends placed, captioned and cited",
+      "status": "PASS",
+      "detail": "referenced in text"
+    },
+    {
+      "check": "Figure fig_correlation placed, captioned and cited",
+      "status": "PASS",
+      "detail": "referenced in text"
+    },
+    {
+      "check": "Figure fig_model_competition placed, captioned and cited",
+      "status": "PASS",
+      "detail": "referenced in text"
+    },
+    {
+      "check": "Figure fig_forecast placed, captioned and cited",
+      "status": "PASS",
+      "detail": "referenced in text"
+    },
+    {
+      "check": "Table tab_data cited in text",
+      "status": "PASS",
+      "detail": "checked"
+    },
+    {
+      "check": "Table tab_descriptive cited in text",
+      "status": "PASS",
+      "detail": "checked"
+    },
+    {
+      "check": "Table tab_regression cited in text",
+      "status": "PASS",
+      "detail": "checked"
+    },
+    {
+      "check": "Table tab_models cited in text",
+      "status": "PASS",
+      "detail": "checked"
+    },
+    {
+      "check": "Table tab_accuracy cited in text",
+      "status": "PASS",
+      "detail": "checked"
+    },
+    {
+      "check": "Table tab_forecast cited in text",
+      "status": "PASS",
+      "detail": "checked"
+    },
+    {
+      "check": "Every citation resolves to a reference",
+      "status": "PASS",
+      "detail": "25 cited"
+    },
+    {
+      "check": "Number of references (≥ 15)",
+      "status": "PASS",
+      "detail": "25 cited"
+    },
+    {
+      "check": "Recent literature (≥ 30% from last 5 years)",
+      "status": "PASS",
+      "detail": "10/25 from 2021 or later"
+    },
+    {
+      "check": "Figures at ≥ 300 dpi with vector (PDF) versions",
+      "status": "PASS",
+      "detail": "PNG 300 dpi + PDF vector"
+    },
+    {
+      "check": "Page count (≤ 14)",
+      "status": "PASS",
+      "detail": "7 pages — IEEE journal layout (Transactions / Access articles typically 10-14 pages)"
+    },
+    {
+      "check": "Every reference has a DOI or URL hyperlink",
+      "status": "PASS",
+      "detail": "25/25 linked"
+    },
+    {
+      "check": "In-text citations are clickable (PDF and Word)",
+      "status": "PASS",
+      "detail": "PDF hyperref links: on; Word hyperlinks: 36"
+    },
+    {
+      "check": "Reference links resolve",
+      "status": "PASS",
+      "detail": "all links resolve"
+    },
+    {
+      "check": "Data availability statement",
+      "status": "PASS",
+      "detail": "present"
+    },
+    {
+      "check": "Disclosure of AI-generated content (IEEE policy)",
+      "status": "PASS",
+      "detail": "in Acknowledgment"
+    },
+    {
+      "check": "Discussion evaluates each hypothesis",
+      "status": "PASS",
+      "detail": "mentions ['H1', 'H2']"
+    },
+    {
+      "check": "Numeric fact-check: all numbers in prose trace to computed results",
+      "status": "WARN",
+      "detail": "1 unverified number(s)"
+    }
+  ],
+  "score": "31/32",
+  "pages": 7,
+  "words": 1755,
+  "links": [
+    {
+      "key": "bierkens2019renewable",
+      "link": "https://doi.org/10.1088/1748-9326/ab1a5f",
+      "status": "ok",
+      "http": 200
+    },
+    {
+      "key": "gleick2010peak",
+      "link": "https://doi.org/10.1073/pnas.1004812107",
+      "status": "ok",
+      "http": 403
+    },
+    {
+      "key": "wada2011global",
+      "link": "https://doi.org/10.1029/2010wr009792",
+      "status": "ok",
+      "http": 403
+    },
+    {
+      "key": "zhao2015physical",
+      "link": "https://doi.org/10.1073/pnas.1404130112",
+      "status": "ok",
+      "http": 403
+    },
+    {
+      "key": "dodorico2020global",
+      "link": "https://doi.org/10.1073/pnas.2005835117",
+      "status": "ok",
+      "http": 403
+    },
+    {
+      "key": "jain2021groundwater",
+      "link": "https://doi.org/10.1126/sciadv.abd2849",
+      "status": "ok",
+      "http": 403
+    },
+    {
+      "key": "munia2016water",
+      "link": "https://doi.org/10.1088/1748-9326/11/1/014002",
+      "status": "ok",
+      "http": 200
+    },
+    {
+      "key": "fishman2015improved",
+      "link": "https://doi.org/10.1088/1748-9326/10/8/084022",
+      "status": "ok",
+      "http": 200
+    },
+    {
+      "key": "caldwell2012impacts",
+      "link": "https://doi.org/10.5194/hess-16-2839-2012",
+      "status": "ok",
+      "http": 200
+    },
+    {
+      "key": "wang2021review",
+      "link": "https://doi.org/10.3390/w13020201",
+      "status": "ok",
+      "http": 200
+    },
+    {
+      "key": "bhattarai2021impact",
+      "link": "https://doi.org/10.1088/1748-9326/ac10de",
+      "status": "ok",
+      "http": 200
+    },
+    {
+      "key": "devineni2022solving",
+      "link": "https://doi.org/10.1038/s41467-022-31122-9",
+      "status": "ok",
+      "http": 200
+    },
+    {
+      "key": "bierkens2019shadow",
+      "link": "https://doi.org/10.1029/2018wr023086",
+      "status": "ok",
+      "http": 403
+    },
+    {
+      "key": "bhattarai2023warming",
+      "link": "https://doi.org/10.1126/sciadv.adi1401",
+      "status": "ok",
+      "http": 403
+    },
+    {
+      "key": "shiferaw2008watershed",
+      "link": "https://doi.org/10.1016/j.ecolecon.2008.05.011",
+      "status": "ok",
+      "http": 200
+    },
+    {
+      "key": "joshi2021strongly",
+      "link": "https://doi.org/10.1016/j.jhydrol.2021.126492",
+      "status": "ok",
+      "http": 200
+    },
+    {
+      "key": "mukherji2020sustainable",
+      "link": "https://doi.org/10.1002/aepp.13123",
+      "status": "ok",
+      "http": 403
+    },
+    {
+      "key": "mccartney2007agricultural",
+      "link": "https://doi.org/10.22004/ag.econ.37668",
+      "status": "ok",
+      "http": 202
+    },
+    {
+      "key": "chandrakanth1990groundwater",
+      "link": "https://openalex.org/W2775859996",
+      "status": "ok",
+      "http": 200
+    },
+    {
+      "key": "graham2023agricultural",
+      "link": "https://doi.org/10.1016/j.oneear.2023.08.003",
+      "status": "ok",
+      "http": 200
+    },
+    {
+      "key": "khara2023depleting",
+      "link": "https://doi.org/10.1177/00219096231154239",
+      "status": "ok",
+      "http": 403
+    },
+    {
+      "key": "joseph2026agricultural",
+      "link": "https://doi.org/10.1007/s43832-026-00351-0",
+      "status": "ok",
+      "http": 200
+    },
+    {
+      "key": "zhu2012development",
+      "link": "https://doi.org/10.1109/agro-geoinformatics.2012.6311667",
+      "status": "ok",
+      "http": 202
+    },
+    {
+      "key": "mukherjee2007groundwater",
+      "link": "https://openalex.org/W289448635",
+      "status": "ok",
+      "http": 200
+    },
+    {
+      "key": "mammadov2026water",
+      "link": "https://doi.org/10.5281/zenodo.21294636",
+      "status": "ok",
+      "http": 200
+    }
+  ],
+  "unverified_numbers": [
+    {
+      "number": "80",
+      "context": "ajor consumer of water, with irrigation accounting for over 80% of total water withdrawal [jain2021gro"
+    }
+  ],
+  "fails": [],
+  "warnings": [
+    {
+      "check": "Numeric fact-check: all numbers in prose trace to computed results",
+      "status": "WARN",
+      "detail": "1 unverified number(s)"
+    }
+  ]
+}
