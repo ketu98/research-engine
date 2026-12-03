@@ -25,3 +25,17 @@
 2026-12-03 09:11:26,459 INFO research_engine: References: 25 (0 curated)
 2026-12-03 09:11:31,041 INFO research_engine: Figures: 4
 2026-12-03 09:59:00,210 INFO research_engine: Done: research/water/water-stress-agriculture/2026-12-03_f431b1
+2026-12-03 15:30:55,987 INFO research_engine.llm: LLM provider: manual (qwen2.5:7b) -> fallbacks template
+2026-12-03 15:30:55,987 INFO research_engine: Study: Agricultural Water Withdrawal and Rising Freshwater Stress in India
+2026-12-03 15:30:55,992 INFO research_engine: Resumed with 3 cached raw files
+2026-12-03 15:30:55,993 INFO research_engine: References: 25 (0 curated)
+2026-12-03 15:31:02,819 INFO research_engine: Figures: 4
+2026-12-03 15:31:02,828 WARNING research_engine: Removed 1 sentence(s) with unsupported numbers
+2026-12-03 15:31:16,872 INFO research_engine: Done: /home/claude/research-engine/research/water/water-stress-agriculture/2026-12-03_f431b1
+2026-12-03 15:31:30,838 INFO research_engine.llm: LLM provider: manual (qwen2.5:7b) -> fallbacks template
+2026-12-03 15:31:30,838 INFO research_engine: Study: Agricultural Water Withdrawal and Rising Freshwater Stress in India
+2026-12-03 15:31:30,842 INFO research_engine: Resumed with 3 cached raw files
+2026-12-03 15:31:30,843 INFO research_engine: References: 25 (0 curated)
+2026-12-03 15:31:36,897 INFO research_engine: Figures: 4
+2026-12-03 15:31:36,905 WARNING research_engine: Removed 1 sentence(s) with unsupported numbers
+2026-12-03 15:31:49,910 INFO research_engine: Done: /home/claude/research-engine/research/water/water-stress-agriculture/2026-12-03_f431b1

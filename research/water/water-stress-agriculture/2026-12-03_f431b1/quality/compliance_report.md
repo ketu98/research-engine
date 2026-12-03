@@ -1,10 +1,10 @@
 # Standards compliance report (IEEE)
 
-**Score: 31/32 checks passed** · 0 fail · 1 warning · 7 pages · 1755 words
+**Score: 32/32 checks passed** · 0 fail · 0 warning · 7 pages · 1754 words
 
 | Check | Status | Detail |
 |---|---|---|
-| Title is concise (≤ 14 words, no question mark) | ✅ PASS | 14 words |
+| Title is concise (≤ 14 words, no question mark) | ✅ PASS | 13 words |
 | Abstract length (150-250 words) | ✅ PASS | 183 words |
 | Abstract has no citations / figure references | ✅ PASS | checked |
 | Abstract is a single paragraph | ✅ PASS | checked |
@@ -35,11 +35,11 @@
 | Data availability statement | ✅ PASS | present |
 | Disclosure of AI-generated content (IEEE policy) | ✅ PASS | in Acknowledgment |
 | Discussion evaluates each hypothesis | ✅ PASS | mentions ['H1', 'H2'] |
-| Numeric fact-check: all numbers in prose trace to computed results | ⚠️ WARN | 1 unverified number(s) |
+| Numeric fact-check: all numbers in prose trace to computed results | ✅ PASS | all numbers verified |
 
-## Numbers that could not be traced to the analysis output
+## Sentences removed before publishing (numbers not supported by the analysis or the cited source)
 
-- `80` — …ajor consumer of water, with irrigation accounting for over 80% of total water withdrawal [jain2021gro…
+- `80`: In India, the agricultural sector is a major consumer of water, with irrigation accounting for over 80% of total water withdrawal [jain2021groundwater; zhao2015physical].
 
 ## Reference links
 

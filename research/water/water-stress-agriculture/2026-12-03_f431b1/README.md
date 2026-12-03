@@ -1,4 +1,4 @@
-# Evolution of Water Stress in India: Role of Agricultural Withdrawal and Productivity Improvement [1]
+# Evolution of Water Stress in India: Role of Agricultural Withdrawal and Productivity Improvement
 
 *Domain:* water · *Created:* 2026-12-03 · *Status:* complete · *Writer model:* ollama (qwen2.5:7b)
 
@@ -110,7 +110,7 @@ All scores: [`analysis/model_selection.json`](analysis/model_selection.json).
 ## Quality
 
 - Similarity index: **3.1%** (PASS)
-- Standards checklist: **31/32** passed, 7 pages
+- Standards checklist: **32/32** passed, 7 pages
 
 ## Figures
 

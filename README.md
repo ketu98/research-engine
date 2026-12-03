@@ -27,9 +27,9 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 _3 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
 
-### [Evolution of Water Stress in India: Role of Agricultural Withdrawal and Productivity Improvement [1]](research/water/water-stress-agriculture/2026-12-03_f431b1)
+### [Evolution of Water Stress in India: Role of Agricultural Withdrawal and Productivity Improvement](research/water/water-stress-agriculture/2026-12-03_f431b1)
 
-`water` · 2026-12-03 · [PDF](research/water/water-stress-agriculture/2026-12-03_f431b1/paper/paper.pdf) · [Word](research/water/water-stress-agriculture/2026-12-03_f431b1/paper/paper.docx) · [Notebook](research/water/water-stress-agriculture/2026-12-03_f431b1/notebook/reproduce.ipynb) · standards 31/32 · similarity 3.1%
+`water` · 2026-12-03 · [PDF](research/water/water-stress-agriculture/2026-12-03_f431b1/paper/paper.pdf) · [Word](research/water/water-stress-agriculture/2026-12-03_f431b1/paper/paper.docx) · [Notebook](research/water/water-stress-agriculture/2026-12-03_f431b1/notebook/reproduce.ipynb) · standards 32/32 · similarity 3.1%
 
 - **Problem:** India faces increasing freshwater stress, with agricultural water withdrawal contributing significantly. Understanding this trend is crucial for sustainable water management and policy-making.
 - **What it does:** The study analyzed agricultural water withdrawal and its impact on water stress in India and compared it with other countries over 28 years, using World Bank WDI data.

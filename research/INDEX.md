@@ -18,4 +18,4 @@ Every study produced by research-engine, grouped by domain. Regenerated after ea
 
 | Date | Title | Status | Similarity | Standards | Files |
 |---|---|---|---|---|---|
-| 2026-12-03 | Evolution of Water Stress in India: Role of Agricultural Withdrawal and Productivity Improvement [1] | complete | 3.1% | 31/32 | [PDF](water/water-stress-agriculture/2026-12-03_f431b1/paper/paper.pdf) · [Word](water/water-stress-agriculture/2026-12-03_f431b1/paper/paper.docx) · [folder](water/water-stress-agriculture/2026-12-03_f431b1) |
+| 2026-12-03 | Evolution of Water Stress in India: Role of Agricultural Withdrawal and Productivity Improvement | complete | 3.1% | 32/32 | [PDF](water/water-stress-agriculture/2026-12-03_f431b1/paper/paper.pdf) · [Word](water/water-stress-agriculture/2026-12-03_f431b1/paper/paper.docx) · [folder](water/water-stress-agriculture/2026-12-03_f431b1) |

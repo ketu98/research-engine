@@ -37,29 +37,81 @@ def _numbers_in(obj, acc):
     return acc
 
 
-def fact_check(paper: dict, facts: dict) -> list[dict]:
+_NUM_RE = re.compile(r"(?<![A-Za-z0-9.])-?\d[\d,]*\.?\d*")
+
+
+def _known_numbers(paper, facts):
     known = _numbers_in(facts, set()) | _numbers_in(paper["tables"], set())
     derived = set()
     for v in known:
         derived |= {v, abs(v), 100 * v, abs(100 * v), v / 1000, v / 1e9, v / 1e6, abs(v) / 1000}
+    return derived
+
+
+def _unverified_in(text: str, derived: set, abstracts: dict) -> list[str]:
+    """Numbers in `text` that match neither the analysis output nor an abstract of a source cited in the same sentence."""
+    cited = [k.strip().lstrip("@") for m in CITE_RE.finditer(text) for k in re.split(r"[;,]", m.group(1))]
+    cited_nums = set()
+    for k in cited:
+        cited_nums |= _numbers_in(abstracts.get(k, ""), set())
+    clean = TOKEN_RE.sub("", CITE_RE.sub("", text))
+    clean = re.sub(r"\$[^$]*\$", "", clean)
+    clean = re.sub(r"\b(H|eq|Eq)\d+\b|\bCO2\b|\bLMDI-I\b|\bSDG\s?\d+\b|\bPM2\.5\b", "", clean)
+    bad = []
+    for m in _NUM_RE.finditer(clean):
+        sn = m.group(0).rstrip(".,")
+        try:
+            x = float(sn.replace(",", ""))
+        except ValueError:
+            continue
+        if x.is_integer() and (1900 <= x <= 2100 or abs(x) <= 12):
+            continue
+        dec = len(sn.split(".")[1]) if "." in sn else 0
+        tol = 0.5 * 10 ** (-dec) + 1e-9
+        ok = any(abs(abs(x) - k) <= max(tol, 0.0005 * abs(k)) for k in derived)
+        ok = ok or any(abs(abs(x) - k) <= max(tol, 0.0005 * abs(k)) for k in cited_nums)
+        if not ok:
+            bad.append(sn)
+    return bad
+
+
+def _sentences(t: str) -> list[str]:
+    return re.split(r"(?<=[.!?])\s+(?=[A-Z(])", t)
+
+
+def remove_unverified(paper: dict, facts: dict) -> list[dict]:
+    """Delete prose sentences that state numbers with no support in the analysis or in the cited source's abstract.
+    Only AI-written paragraphs are touched (the deterministic methods text and tables are generated from data)."""
+    derived = _known_numbers(paper, facts)
+    abstracts = {r["key"]: f"{r.get('title', '')} {r.get('abstract', '')}" for r in paper["references"]}
+    removed = []
+
+    def scrub(text):
+        keep = []
+        for sent in _sentences(text):
+            bad = _unverified_in(sent, derived, abstracts)
+            if bad:
+                removed.append({"numbers": bad, "sentence": sent.strip()})
+            else:
+                keep.append(sent)
+        return " ".join(keep).strip()
+    paper["abstract"] = scrub(paper.get("abstract", ""))
+    for sec in paper["sections"]:
+        for b in sec["blocks"]:
+            if b["type"] == "para" and not b.get("math"):
+                b["text"] = scrub(b["text"])
+        sec["blocks"] = [b for b in sec["blocks"] if not (b["type"] == "para" and not b["text"].strip())]
+    return removed
+
+
+def fact_check(paper: dict, facts: dict) -> list[dict]:
+    derived = _known_numbers(paper, facts)
+    abstracts = {r["key"]: f"{r.get('title', '')} {r.get('abstract', '')}" for r in paper["references"]}
     issues = []
     for t in iter_text(paper):
-        clean = TOKEN_RE.sub("", CITE_RE.sub("", t))
-        clean = re.sub(r"\$[^$]*\$", "", clean)
-        clean = re.sub(r"\b(H|eq|Eq)\d+\b|\bCO2\b|\bLMDI-I\b|\bSDG\s?\d+\b|\bPM2\.5\b", "", clean)
-        for m in re.finditer(r"(?<![A-Za-z0-9.])-?\d[\d,]*\.?\d*", clean):
-            s = m.group(0).rstrip(".,")
-            try:
-                x = float(s.replace(",", ""))
-            except ValueError:
-                continue
-            if x.is_integer() and (1900 <= x <= 2100 or abs(x) <= 12):
-                continue
-            dec = len(s.split(".")[1]) if "." in s else 0
-            tol = 0.5 * 10 ** (-dec) + 1e-9
-            if not any(abs(abs(x) - k) <= max(tol, 0.0005 * abs(k)) for k in derived):
-                ctx = clean[max(0, m.start() - 60): m.end() + 40].replace("\n", " ")
-                issues.append({"number": s, "context": ctx})
+        for sent in _sentences(t):
+            for n in _unverified_in(sent, derived, abstracts):
+                issues.append({"number": n, "context": CITE_RE.sub("", sent)[:160]})
     return issues
 
 
@@ -104,7 +156,7 @@ def _pdf_pages(pdf: Path | None) -> int | None:
 
 
 def check(paper: dict, facts: dict, pdf: Path | None, figures: list[dict], tex: Path | None = None,
-          docx: Path | None = None, verify_links: bool = True) -> dict:
+          docx: Path | None = None, verify_links: bool = True, previous_links: list | None = None) -> dict:
     style = paper.get("style", "ieee")
     R = RULES.get(style, RULES["ieee"])
     items = []
@@ -163,6 +215,10 @@ def check(paper: dict, facts: dict, pdf: Path | None, figures: list[dict], tex: 
     add("In-text citations are clickable (PDF and Word)", pdf_links and n_docx_links >= n_cites,
         f"PDF hyperref links: {'on' if pdf_links else 'off'}; Word hyperlinks: {n_docx_links}")
     links = check_links(cited_refs) if verify_links else {"results": [], "checked": False}
+    if not links["checked"] and previous_links:  # offline: keep the results of the last online check
+        prev = {x["key"]: x for x in previous_links if not str(x.get("status", "")).startswith("not checked")}
+        if prev and all(r["key"] in prev for r in cited_refs if ref_link(r)):
+            links = {"results": [prev[r["key"]] for r in cited_refs if r["key"] in prev], "checked": True}
     broken = [x for x in links["results"] if x["status"].startswith(("broken", "error"))]
     add("Reference links resolve", links["checked"] and not broken,
         (f"{len(broken)} broken: " + ", ".join(b["key"] for b in broken)) if broken else
@@ -191,6 +247,9 @@ def report_md(c: dict) -> str:
          "| Check | Status | Detail |", "|---|---|---|"]
     L += [f"| {i['check']} | {'✅' if i['status'] == 'PASS' else '⚠️' if i['status'] == 'WARN' else '❌'} {i['status']} | {i['detail']} |"
           for i in c["items"]]
+    if c.get("removed_claims"):
+        L += ["", "## Sentences removed before publishing (numbers not supported by the analysis or the cited source)", ""]
+        L += [f"- `{', '.join(x['numbers'])}`: {x['sentence']}" for x in c["removed_claims"]]
     if c["unverified_numbers"]:
         L += ["", "## Numbers that could not be traced to the analysis output", ""]
         L += [f"- `{u['number']}` — …{u['context']}…" for u in c["unverified_numbers"]]

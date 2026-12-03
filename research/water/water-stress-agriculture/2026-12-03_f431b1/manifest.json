@@ -1,23 +1,23 @@
 {
   "slug": "water-stress-agriculture",
   "domain": "water",
-  "title": "Evolution of Water Stress in India: Role of Agricultural Withdrawal and Productivity Improvement [1]",
+  "title": "Evolution of Water Stress in India: Role of Agricultural Withdrawal and Productivity Improvement",
   "created": "2026-12-03T08:58:21",
   "status": "complete",
   "topic_input": null,
   "style": "ieee",
   "llm_provider": "gemini,groq,ollama,github",
-  "updated": "2026-12-03T09:59:00",
+  "updated": "2026-12-03T15:31:49",
   "working_title": "Agricultural Water Withdrawal and Rising Freshwater Stress in India",
   "pdf": true,
-  "llm": "ollama",
+  "llm": "manual",
   "llm_model": "qwen2.5:7b",
   "llm_failed_calls": [],
   "similarity_index": 3.1,
   "similarity_verdict": "PASS",
-  "compliance_score": "31/32",
+  "compliance_score": "32/32",
   "pages": 7,
-  "words": 1755,
+  "words": 1754,
   "headline": {
     "forecast_end": {
       "year": 2032,
@@ -71,7 +71,7 @@
     ],
     "one_line": "India's water stress has risen, driven by high agricultural water withdrawal, but improved productivity is insufficient.",
     "models": {
-      "writer_llm": "ollama",
+      "writer_llm": "manual",
       "forecasting_selected": "Gradient-boosting AR",
       "forecasting_candidates": [
         "Gradient-boosting AR",

@@ -140,6 +140,10 @@ def _stages(cfg, plan, run, root) -> Path:
         storage.update_manifest(run, status="failed_llm", llm_failed_calls=failed)
         raise SystemExit(f"The AI model failed for {len(failed)} sections ({', '.join(failed)}); not publishing a "
                          f"paper with template text. Check the provider keys and rate limits.")
+    facts_for_check = writer.build_facts(plan, res, provenance)
+    removed_claims = standards.remove_unverified(paper, facts_for_check)
+    if removed_claims:
+        log.warning("Removed %d sentence(s) with unsupported numbers", len(removed_claims))
     storage.update_manifest(run, title=paper["title"], working_title=plan["title"])
     plan = {**plan, "title": paper["title"]}
     storage.write_json(run / "paper" / "paper.json", {k: v for k, v in paper.items() if k != "references"})
@@ -154,8 +158,11 @@ def _stages(cfg, plan, run, root) -> Path:
     (run / "quality" / "similarity_report.md").write_text(similarity.report_md(sim), encoding="utf-8")
     storage.write_json(run / "quality" / "similarity.json", sim)
     facts = writer.build_facts(plan, res, provenance)
-    comp = standards.check(paper, facts, pdf, figs, tex=tex["tex"], docx=docx)
+    prev_comp = storage.read_json(run / "quality" / "compliance.json", {}) or {}
+    comp = standards.check(paper, facts, pdf, figs, tex=tex["tex"], docx=docx, previous_links=prev_comp.get("links"))
+    comp["removed_claims"] = removed_claims
     (run / "quality" / "compliance_report.md").write_text(standards.report_md(comp), encoding="utf-8")
+    comp.pop("removed_claims", None)
     storage.write_json(run / "quality" / "compliance.json", comp)
     # 7 bookkeeping ----------------------------------------------------------
     fb = sorted({k for x in [llm] for k in getattr(x, "failed_calls", [])})

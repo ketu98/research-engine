@@ -538,6 +538,8 @@ def concise_title(plan, paper, llm) -> str:
                                              abstract=paper.get("abstract", "")[:1200]), SYSTEM, key="title")
     t = (reply or "").strip().splitlines()[0].strip().strip('"\'*#').strip() if reply and reply.strip() else ""
     t = re.sub(r"^(title\s*:\s*)", "", t, flags=re.I).rstrip(".")
+    t = re.sub(r"\s*\[[^\]]*\]", "", t)          # citation markers such as [1] or [@key]
+    t = re.sub(r"\s*\{(?:fig|tab):[^}]*\}", "", t).strip().rstrip(".:;,")
     n = len(t.split())
     if 5 <= n <= 14 and "?" not in t and t.count(":") <= 1:
         return t

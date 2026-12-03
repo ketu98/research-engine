@@ -2,7 +2,7 @@
 
 **Verdict: PASS** — similarity index **3.1%**, largest single source 3.1%, 0 close-paraphrase flag(s).
 
-Words checked: 1838 · Sources compared: 28
+Words checked: 1837 · Sources compared: 28
 
 Thresholds: PASS if overall < 15%, no single source >= 5%, and at most 2 near-identical sentences (common editorial screening levels; each journal sets its own).
 

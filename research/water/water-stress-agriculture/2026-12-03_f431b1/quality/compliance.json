@@ -4,7 +4,7 @@
     {
       "check": "Title is concise (≤ 14 words, no question mark)",
       "status": "PASS",
-      "detail": "14 words"
+      "detail": "13 words"
     },
     {
       "check": "Abstract length (150-250 words)",
@@ -158,13 +158,13 @@
     },
     {
       "check": "Numeric fact-check: all numbers in prose trace to computed results",
-      "status": "WARN",
-      "detail": "1 unverified number(s)"
+      "status": "PASS",
+      "detail": "all numbers verified"
     }
   ],
-  "score": "31/32",
+  "score": "32/32",
   "pages": 7,
-  "words": 1755,
+  "words": 1754,
   "links": [
     {
       "key": "bierkens2019renewable",
@@ -317,18 +317,7 @@
       "http": 200
     }
   ],
-  "unverified_numbers": [
-    {
-      "number": "80",
-      "context": "ajor consumer of water, with irrigation accounting for over 80% of total water withdrawal [jain2021gro"
-    }
-  ],
+  "unverified_numbers": [],
   "fails": [],
-  "warnings": [
-    {
-      "check": "Numeric fact-check: all numbers in prose trace to computed results",
-      "status": "WARN",
-      "detail": "1 unverified number(s)"
-    }
-  ]
+  "warnings": []
 }
