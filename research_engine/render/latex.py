@@ -94,7 +94,7 @@ def build_tex(paper: dict) -> str:
     else:
         head = [r"\IfFileExists{IEEEtran.cls}{\documentclass[journal]{IEEEtran}}"
                 r"{\documentclass[10pt,twocolumn,letterpaper]{article}\usepackage{ieeelike}}"]
-        author = [r"\author{\IEEEauthorblockN{" + esc(a["name"]) + r"}\IEEEauthorblockA{" + esc(a["affiliation"]) +
+        author = [r"\author{\IEEEauthorblockN{" + esc(a["name"]) + r"}\\ \IEEEauthorblockA{" + esc(a["affiliation"]) +
                   r"\\ " + esc(a["city"]) + (r"\\ " + esc(a["email"]) if a.get("email") else "") + "}}"]
         kw = [r"\begin{IEEEkeywords}", _cap(", ".join(esc(k) for k in paper["keywords"])) + ".",
               r"\end{IEEEkeywords}"]

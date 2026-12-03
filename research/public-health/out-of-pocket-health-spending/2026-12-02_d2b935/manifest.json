@@ -7,7 +7,7 @@
   "topic_input": null,
   "style": "ieee",
   "llm_provider": "gemini,groq,ollama,github",
-  "updated": "2026-12-02T16:47:39",
+  "updated": "2026-12-03T19:36:14",
   "pdf": true,
   "llm": "manual",
   "llm_model": "qwen2.5:7b",
@@ -99,5 +99,6 @@
       "model": "Pooled OLS",
       "accuracy_pct": 57.35
     }
-  }
+  },
+  "explainer": "explainers/public-health/out-of-pocket-health-spending/2026-12-02_d2b935"
 }

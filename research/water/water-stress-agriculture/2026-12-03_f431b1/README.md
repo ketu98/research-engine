@@ -99,6 +99,7 @@ All scores: [`analysis/model_selection.json`](analysis/model_selection.json).
 
 - `paper/paper.pdf`: the paper (PDF)
 - `paper/paper.docx`: editable Word version
+- [Plain-language explainer video](../../../../explainers/water/water-stress-agriculture/2026-12-03_f431b1/README.md): a narrated video for non-specialists, with captions
 - `paper/main.tex` + `paper/overleaf_upload.zip`: LaTeX source (upload the zip to Overleaf)
 - `figures/`: all figures (PNG 300 dpi + vector PDF)
 - `analysis/results.json`, `analysis/tables/`: every number

@@ -1,0 +1,447 @@
+{
+ "title": "Is India Running Short of Water?",
+ "paper_title": "Evolution of Water Stress in India: Role of Agricultural Withdrawal and Productivity Improvement",
+ "domain": "water",
+ "country": "India",
+ "author": "Aniket Ghosh",
+ "framing_by_ai": true,
+ "findings": {
+  "target": "water_stress",
+  "label": "Level of water stress",
+  "label_l": "water stress",
+  "unit": "% of available freshwater",
+  "country": "India",
+  "trend": {
+   "indicator": "water_stress",
+   "label": "Level of water stress",
+   "unit": "% of available freshwater",
+   "first_year": 1995,
+   "first_value": 57.0137,
+   "last_year": 2022,
+   "last_value": 66.4921,
+   "change_pct": null,
+   "change_pp": 9.48,
+   "cagr_pct": null,
+   "mean": 64.7058,
+   "sd": 2.8386,
+   "n": 28,
+   "first": "57%",
+   "last": "66.5%",
+   "change": "rose by 9.5 percentage points"
+  },
+  "compare": {
+   "rows": [
+    [
+     "Egypt",
+     141.1658,
+     false
+    ],
+    [
+     "Pakistan",
+     109.9933,
+     false
+    ],
+    [
+     "India",
+     66.4921,
+     true
+    ],
+    [
+     "Mexico",
+     44.9451,
+     false
+    ],
+    [
+     "China",
+     41.5185,
+     false
+    ],
+    [
+     "the United States",
+     28.1553,
+     false
+    ],
+    [
+     "Australia",
+     4.6723,
+     false
+    ]
+   ],
+   "year": 2022,
+   "rank": 3,
+   "n": 7,
+   "top": [
+    "Egypt",
+    "141%"
+   ],
+   "bottom": [
+    "Australia",
+    "4.7%"
+   ]
+  },
+  "drivers": {
+   "items": [
+    {
+     "name": "Agricultural freshwater withdrawal",
+     "clear": false,
+     "say": "For agricultural freshwater withdrawal, we found no clear link once each country's own differences were taken into account."
+    },
+    {
+     "name": "Water productivity",
+     "clear": false,
+     "say": "For water productivity, we found no clear link once each country's own differences were taken into account."
+    }
+   ],
+   "n_countries": 7
+  },
+  "forecast": {
+   "year": 2032,
+   "mean": "66.5%",
+   "lo": "66.4%",
+   "vs_now": "about the same as",
+   "now": "66.5%",
+   "now_year": 2022,
+   "hi": "66.7%",
+   "path": [
+    {
+     "year": 2023,
+     "mean": 66.5,
+     "lo95": 66.48,
+     "hi95": 66.51
+    },
+    {
+     "year": 2024,
+     "mean": 66.5,
+     "lo95": 66.46,
+     "hi95": 66.53
+    },
+    {
+     "year": 2025,
+     "mean": 66.5,
+     "lo95": 66.45,
+     "hi95": 66.56
+    },
+    {
+     "year": 2026,
+     "mean": 66.51,
+     "lo95": 66.43,
+     "hi95": 66.58
+    },
+    {
+     "year": 2027,
+     "mean": 66.51,
+     "lo95": 66.42,
+     "hi95": 66.6
+    },
+    {
+     "year": 2028,
+     "mean": 66.51,
+     "lo95": 66.41,
+     "hi95": 66.61
+    },
+    {
+     "year": 2029,
+     "mean": 66.52,
+     "lo95": 66.41,
+     "hi95": 66.62
+    },
+    {
+     "year": 2030,
+     "mean": 66.52,
+     "lo95": 66.41,
+     "hi95": 66.63
+    },
+    {
+     "year": 2031,
+     "mean": 66.52,
+     "lo95": 66.4,
+     "hi95": 66.64
+    },
+    {
+     "year": 2032,
+     "mean": 66.53,
+     "lo95": 66.4,
+     "hi95": 66.65
+    }
+   ],
+   "last": {
+    "year": 2022,
+    "value": 66.492
+   },
+   "n_models": 9
+  },
+  "accuracy": {
+   "model": "a machine-learning model (gradient boosting)",
+   "mape": 0.046,
+   "bench": 97.58
+  }
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "heading": "Is India Running Short of Water?",
+   "sub": "How fast is India's water stress rising, and do farming and water efficiency explain it?",
+   "say": [
+    "Is India Running Short of Water?",
+    "Here is the research, explained in plain language."
+   ],
+   "id": "s01"
+  },
+  {
+   "kind": "statement",
+   "kicker": "The question",
+   "heading": "How fast is India's water stress rising, and do farming and water efficiency explain it?",
+   "say": [
+    "Every year, India's farms, cities and factories draw water from its rivers, lakes and underground stores.",
+    "This study asks: how close is India to using up the fresh water nature gives it, and what is pushing that number?"
+   ],
+   "id": "s02"
+  },
+  {
+   "kind": "points",
+   "kicker": "Why it matters",
+   "heading": "Why should you care?",
+   "points": [
+    "Wells and rivers under pressure",
+    "Food prices and farm incomes",
+    "Drinking water for cities"
+   ],
+   "say": [
+    "When a country takes too much of its fresh water, wells run dry and rivers shrink.",
+    "Farmers feel it first, then everyone else, through food prices and drinking water.",
+    "Knowing the trend tells us where action is needed most."
+   ],
+   "reveal": [
+    1,
+    2,
+    3
+   ],
+   "id": "s03"
+  },
+  {
+   "kind": "points",
+   "kicker": "What we measured",
+   "heading": "The data behind the study",
+   "points": [
+    "Level of water stress",
+    "Agricultural freshwater withdrawal",
+    "Water productivity"
+   ],
+   "say": [
+    "We used open data from the World Bank, for India and 6 other countries, from 1995 to 2022.",
+    "Water stress compares the fresh water taken out with what is available, a bit like how much of your salary you spend each month.",
+    "Agricultural withdrawal is the share of all water taken out that goes to farming, mostly for irrigation.",
+    "Water productivity is the economic value produced from each cubic metre of water. More value per drop is better."
+   ],
+   "reveal": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "note": "Countries: India, Pakistan, China, Egypt, Mexico, the United States, Australia",
+   "id": "s04"
+  },
+  {
+   "kind": "chart",
+   "chart": "trend",
+   "kicker": "What happened",
+   "heading": "Water stress in India",
+   "say": [
+    "Here is how water stress changed in India.",
+    "In 1995 it was 57%. By 2022 it was 66.5%.",
+    "So over 27 years, it rose by 9.5 percentage points."
+   ],
+   "id": "s05"
+  },
+  {
+   "kind": "chart",
+   "chart": "compare",
+   "kicker": "Compared with others",
+   "heading": "Where India stands (2022)",
+   "say": [
+    "How does India compare with other countries?",
+    "In 2022, India was the third-highest of the 7 countries.",
+    "Egypt was highest at 141%, and Australia was lowest at 4.7%."
+   ],
+   "id": "s06"
+  },
+  {
+   "kind": "points",
+   "kicker": "What moves it",
+   "heading": "What is linked to water stress?",
+   "points": [
+    "Agricultural freshwater withdrawal: no clear link",
+    "Water productivity: no clear link"
+   ],
+   "say": [
+    "Next, we asked what moves water stress up or down.",
+    "We looked at how things changed inside each country over time, so fixed differences between countries do not distort the picture.",
+    "For agricultural freshwater withdrawal, we found no clear link once each country's own differences were taken into account.",
+    "For water productivity, we found no clear link once each country's own differences were taken into account.",
+    "Remember, these are links in the data, not proof that one thing causes another."
+   ],
+   "reveal": [
+    0,
+    0,
+    1,
+    2,
+    2
+   ],
+   "id": "s07"
+  },
+  {
+   "kind": "chart",
+   "chart": "forecast",
+   "kicker": "Looking ahead",
+   "heading": "What comes next for water stress",
+   "say": [
+    "Finally, where is this heading?",
+    "Our best model expects about 66.5% by 2032, about the same as the 66.5% of 2022.",
+    "The likely range is between 66.4% and 66.7%.",
+    "Forecasts assume the past pattern continues, so they can change if policies change."
+   ],
+   "id": "s08"
+  },
+  {
+   "kind": "number",
+   "kicker": "How sure are we?",
+   "heading": "Testing the forecast",
+   "value": "9",
+   "label": "forecasting methods tested",
+   "points": [
+    "Winner off by ~0.05% on unseen years",
+    "Simple trend off by ~2.4%"
+   ],
+   "say": [
+    "How do we know the forecast is any good? We made 9 different forecasting methods compete.",
+    "Each one had to predict years it had not seen, like a practice exam.",
+    "The winner was a machine-learning model (gradient boosting). It was off by about 0.05% on average.",
+    "Simply extending the past trend was off by about 2.4%."
+   ],
+   "id": "s09"
+  },
+  {
+   "kind": "points",
+   "kicker": "What could help",
+   "heading": "Ideas from the study",
+   "points": [
+    "Spread water-saving irrigation",
+    "Get more value from every drop",
+    "Make and enforce water rules",
+    "Store and share water better"
+   ],
+   "say": [
+    "So what could help?",
+    "Drip and sprinkler irrigation can give farms the same harvest with far less water.",
+    "Keep raising water productivity, so the economy grows without taking more water.",
+    "Clear rules on how much can be pumped stop rivers and wells being overdrawn.",
+    "Invest in storage and distribution, so less water is lost before it reaches people and fields."
+   ],
+   "reveal": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "id": "s10"
+  },
+  {
+   "kind": "points",
+   "kicker": "Keep in mind",
+   "heading": "The limits of this study",
+   "points": [
+    "Links, not proof of cause",
+    "Only 7 countries compared",
+    "Official data can be revised"
+   ],
+   "say": [
+    "A few things to keep in mind.",
+    "The study finds patterns in the data; it does not prove what causes what.",
+    "It compares only 7 countries, so some results are uncertain.",
+    "And official statistics are sometimes revised, which can change the numbers."
+   ],
+   "reveal": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "id": "s11"
+  },
+  {
+   "kind": "end",
+   "kicker": "The takeaway",
+   "heading": "India already uses about two-thirds of its available fresh water, and the data shows no sign of this easing on its own: saving water has to be a deliberate choice.",
+   "say": [
+    "India already uses about two-thirds of its available fresh water, and the data shows no sign of this easing on its own: saving water has to be a deliberate choice.",
+    "The full paper, with all the data and methods, is in this folder.",
+    "Research by Aniket Ghosh. Thanks for watching."
+   ],
+   "id": "s12"
+  }
+ ],
+ "series": {
+  "years": [
+   1995,
+   1996,
+   1997,
+   1998,
+   1999,
+   2000,
+   2001,
+   2002,
+   2003,
+   2004,
+   2005,
+   2006,
+   2007,
+   2008,
+   2009,
+   2010,
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022
+  ],
+  "values": [
+   57.01373485,
+   58.14743274,
+   59.28113062,
+   60.41482851,
+   61.54852639,
+   62.68222428,
+   64.22874204,
+   65.77525981,
+   67.32177757,
+   64.2061717,
+   64.58715855,
+   64.96814541,
+   65.34913227,
+   65.73011912,
+   66.11110598,
+   66.49209283,
+   66.49209283,
+   66.49209283,
+   66.49209283,
+   66.49209283,
+   66.49209283,
+   66.49209283,
+   66.49209283,
+   66.49209283,
+   66.49209283,
+   66.49209283,
+   66.49209283,
+   66.49209283
+  ]
+ }
+}

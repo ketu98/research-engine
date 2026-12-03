@@ -1,0 +1,450 @@
+{
+ "title": "Who Pays India's Medical Bills?",
+ "paper_title": "Out-of-Pocket Health Spending in India and Peer Economies",
+ "domain": "public-health",
+ "country": "India",
+ "author": "Aniket Ghosh",
+ "framing_by_ai": true,
+ "findings": {
+  "target": "oop_share",
+  "label": "Out-of-pocket expenditure",
+  "label_l": "out-of-pocket share",
+  "unit": "% of current health expenditure",
+  "country": "India",
+  "trend": {
+   "indicator": "oop_share",
+   "label": "Out-of-pocket expenditure",
+   "unit": "% of current health expenditure",
+   "first_year": 2000,
+   "first_value": 71.702,
+   "last_year": 2023,
+   "last_value": 43.8851,
+   "change_pct": null,
+   "change_pp": -27.82,
+   "cagr_pct": null,
+   "mean": 63.1241,
+   "sd": 10.1179,
+   "n": 24,
+   "first": "71.7%",
+   "last": "43.9%",
+   "change": "fell by 27.8 percentage points"
+  },
+  "compare": {
+   "rows": [
+    [
+     "Bangladesh",
+     79.3071,
+     false
+    ],
+    [
+     "India",
+     43.8851,
+     true
+    ],
+    [
+     "Vietnam",
+     39.2028,
+     false
+    ],
+    [
+     "China",
+     32.1735,
+     false
+    ],
+    [
+     "Indonesia",
+     31.0837,
+     false
+    ],
+    [
+     "Brazil",
+     26.2307,
+     false
+    ],
+    [
+     "Thailand",
+     9.934,
+     false
+    ]
+   ],
+   "year": 2023,
+   "rank": 2,
+   "n": 7,
+   "top": [
+    "Bangladesh",
+    "79.3%"
+   ],
+   "bottom": [
+    "Thailand",
+    "9.9%"
+   ]
+  },
+  "drivers": {
+   "items": [
+    {
+     "name": "Current health expenditure",
+     "clear": true,
+     "up": true,
+     "say": "When current health expenditure rose within a country, out-of-pocket share tended to go up."
+    },
+    {
+     "name": "GDP per capita",
+     "clear": true,
+     "up": true,
+     "say": "When GDP per capita rose within a country, out-of-pocket share tended to go up."
+    },
+    {
+     "name": "Urban population",
+     "clear": true,
+     "up": false,
+     "say": "When urban population rose within a country, out-of-pocket share tended to go down."
+    }
+   ],
+   "n_countries": 7
+  },
+  "forecast": {
+   "year": 2033,
+   "mean": "33.9%",
+   "lo": "23.2%",
+   "vs_now": "lower than",
+   "now": "43.9%",
+   "now_year": 2023,
+   "hi": "49.5%",
+   "path": [
+    {
+     "year": 2024,
+     "mean": 42.76,
+     "lo95": 38.65,
+     "hi95": 47.3
+    },
+    {
+     "year": 2025,
+     "mean": 41.67,
+     "lo95": 35.99,
+     "hi95": 48.24
+    },
+    {
+     "year": 2026,
+     "mean": 40.61,
+     "lo95": 34.32,
+     "hi95": 48.06
+    },
+    {
+     "year": 2027,
+     "mean": 39.58,
+     "lo95": 32.39,
+     "hi95": 48.37
+    },
+    {
+     "year": 2028,
+     "mean": 38.57,
+     "lo95": 29.51,
+     "hi95": 50.41
+    },
+    {
+     "year": 2029,
+     "mean": 37.59,
+     "lo95": 28.04,
+     "hi95": 50.39
+    },
+    {
+     "year": 2030,
+     "mean": 36.63,
+     "lo95": 26.69,
+     "hi95": 50.28
+    },
+    {
+     "year": 2031,
+     "mean": 35.7,
+     "lo95": 25.45,
+     "hi95": 50.08
+    },
+    {
+     "year": 2032,
+     "mean": 34.79,
+     "lo95": 24.3,
+     "hi95": 49.82
+    },
+    {
+     "year": 2033,
+     "mean": 33.91,
+     "lo95": 23.22,
+     "hi95": 49.51
+    }
+   ],
+   "last": {
+    "year": 2023,
+    "value": 43.885
+   },
+   "n_models": 9
+  },
+  "accuracy": {
+   "model": "a regression on the series' own past values",
+   "mape": 12.563,
+   "bench": 86.05
+  }
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "heading": "Who Pays India's Medical Bills?",
+   "sub": "Why do Indian families still pay so much of their health costs themselves, and is that changing?",
+   "say": [
+    "Who Pays India's Medical Bills?",
+    "Here is the research, explained in plain language."
+   ],
+   "id": "s01"
+  },
+  {
+   "kind": "statement",
+   "kicker": "The question",
+   "heading": "Why do Indian families still pay so much of their health costs themselves, and is that changing?",
+   "say": [
+    "When someone in an Indian family falls ill, the bill is often paid straight from the family's savings.",
+    "This study asks: how much of India's health spending comes out of people's own pockets, and is that share falling?"
+   ],
+   "id": "s02"
+  },
+  {
+   "kind": "points",
+   "kicker": "Why it matters",
+   "heading": "Why should you care?",
+   "points": [
+    "Medical bills can mean debt",
+    "People skip treatment",
+    "A test of health protection"
+   ],
+   "say": [
+    "Paying for care from your own pocket can push a family into debt, or make people skip treatment.",
+    "A lower out-of-pocket share usually means insurance or public services carry more of the cost.",
+    "So this number is a simple test of how well a health system protects people."
+   ],
+   "reveal": [
+    1,
+    2,
+    3
+   ],
+   "id": "s03"
+  },
+  {
+   "kind": "points",
+   "kicker": "What we measured",
+   "heading": "The data behind the study",
+   "points": [
+    "Out-of-pocket expenditure",
+    "Current health expenditure",
+    "GDP per capita",
+    "Urban population"
+   ],
+   "say": [
+    "We used open data from the World Bank, for India and 6 other countries, from 2000 to 2023.",
+    "The out-of-pocket share is the part of all health spending that people pay themselves when they get care, not through insurance or the government.",
+    "Current health expenditure is everything spent on health care in a year, compared with the size of the whole economy.",
+    "GDP per capita is the average income per person.",
+    "Urban population is the share of people living in towns and cities."
+   ],
+   "reveal": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "note": "Countries: India, Bangladesh, Indonesia, Vietnam, Thailand, Brazil, China",
+   "id": "s04"
+  },
+  {
+   "kind": "chart",
+   "chart": "trend",
+   "kicker": "What happened",
+   "heading": "Out-of-pocket share in India",
+   "say": [
+    "Here is how out-of-pocket share changed in India.",
+    "In 2000 it was 71.7%. By 2023 it was 43.9%.",
+    "So over 23 years, it fell by 27.8 percentage points."
+   ],
+   "id": "s05"
+  },
+  {
+   "kind": "chart",
+   "chart": "compare",
+   "kicker": "Compared with others",
+   "heading": "Where India stands (2023)",
+   "say": [
+    "How does India compare with other countries?",
+    "In 2023, India was the second-highest of the 7 countries.",
+    "Bangladesh was highest at 79.3%, and Thailand was lowest at 9.9%."
+   ],
+   "id": "s06"
+  },
+  {
+   "kind": "points",
+   "kicker": "What moves it",
+   "heading": "What is linked to out-of-pocket share?",
+   "points": [
+    "Current health expenditure ↑  →  out-of-pocket share ↑",
+    "GDP per capita ↑  →  out-of-pocket share ↑",
+    "Urban population ↑  →  out-of-pocket share ↓"
+   ],
+   "say": [
+    "Next, we asked what moves out-of-pocket share up or down.",
+    "We looked at how things changed inside each country over time, so fixed differences between countries do not distort the picture.",
+    "When current health expenditure rose within a country, out-of-pocket share tended to go up.",
+    "When GDP per capita rose within a country, out-of-pocket share tended to go up.",
+    "When urban population rose within a country, out-of-pocket share tended to go down.",
+    "Remember, these are links in the data, not proof that one thing causes another."
+   ],
+   "reveal": [
+    0,
+    0,
+    1,
+    2,
+    3,
+    3
+   ],
+   "id": "s07"
+  },
+  {
+   "kind": "chart",
+   "chart": "forecast",
+   "kicker": "Looking ahead",
+   "heading": "What comes next for out-of-pocket share",
+   "say": [
+    "Finally, where is this heading?",
+    "Our best model expects about 33.9% by 2033, lower than the 43.9% of 2023.",
+    "The likely range is between 23.2% and 49.5%.",
+    "Forecasts assume the past pattern continues, so they can change if policies change."
+   ],
+   "id": "s08"
+  },
+  {
+   "kind": "number",
+   "kicker": "How sure are we?",
+   "heading": "Testing the forecast",
+   "value": "9",
+   "label": "forecasting methods tested",
+   "points": [
+    "Winner off by ~12.6% on unseen years",
+    "Simple trend off by ~14%"
+   ],
+   "say": [
+    "How do we know the forecast is any good? We made 9 different forecasting methods compete.",
+    "Each one had to predict years it had not seen, like a practice exam.",
+    "The winner was a regression on the series' own past values. It was off by about 12.6% on average.",
+    "Simply extending the past trend was off by about 14%."
+   ],
+   "id": "s09"
+  },
+  {
+   "kind": "points",
+   "kicker": "What could help",
+   "heading": "Ideas from the study",
+   "points": [
+    "Put more public money into health",
+    "Focus help on rural families",
+    "Track the share every year"
+   ],
+   "say": [
+    "So what could help?",
+    "More total spending did not lower the out-of-pocket share in our data, so extra money needs to flow through public funds and insurance.",
+    "Target support where families are most exposed to medical bills, especially in rural areas.",
+    "Watch this number every year and adjust policy as new data come in."
+   ],
+   "reveal": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "id": "s10"
+  },
+  {
+   "kind": "points",
+   "kicker": "Keep in mind",
+   "heading": "The limits of this study",
+   "points": [
+    "Links, not proof of cause",
+    "Only 7 countries compared",
+    "Official data can be revised"
+   ],
+   "say": [
+    "A few things to keep in mind.",
+    "The study finds patterns in the data; it does not prove what causes what.",
+    "It compares only 7 countries, so some results are uncertain.",
+    "And official statistics are sometimes revised, which can change the numbers."
+   ],
+   "reveal": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "id": "s11"
+  },
+  {
+   "kind": "end",
+   "kicker": "The takeaway",
+   "heading": "Indian families now pay a smaller share of their health costs than in 2000, but still more than most peer countries, and more spending alone will not fix that.",
+   "say": [
+    "Indian families now pay a smaller share of their health costs than in 2000, but still more than most peer countries, and more spending alone will not fix that.",
+    "The full paper, with all the data and methods, is in this folder.",
+    "Research by Aniket Ghosh. Thanks for watching."
+   ],
+   "id": "s12"
+  }
+ ],
+ "series": {
+  "years": [
+   2000,
+   2001,
+   2002,
+   2003,
+   2004,
+   2005,
+   2006,
+   2007,
+   2008,
+   2009,
+   2010,
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023
+  ],
+  "values": [
+   71.70202637,
+   74.1062088,
+   73.3739624,
+   73.42475128,
+   72.48267365,
+   73.14936829,
+   72.25708008,
+   70.81672668,
+   69.14794159,
+   66.75775146,
+   65.18476868,
+   62.22489929,
+   63.00013733,
+   69.07303619,
+   67.01399994,
+   64.66441345,
+   63.20619965,
+   55.11247635,
+   53.22994614,
+   52.00421143,
+   49.51094055,
+   45.10914612,
+   44.54133987,
+   43.88510513
+  ]
+ }
+}

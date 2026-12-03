@@ -179,6 +179,13 @@ def _stages(cfg, plan, run, root) -> Path:
     m = storage.update_manifest(run, summary=paper.get("summary"),
                                 llm_label=cfg["llm"].get("label") or f"{llm.name} ({llm.model})" if llm.name not in ("template", "manual")
                                 else cfg["llm"].get("label") or llm.name)
+    # 8 plain-language explainer video ------------------------------------------
+    from . import explainer
+    try:
+        if explainer.make(run, cfg, llm):
+            m = storage.read_json(run / "manifest.json", m)
+    except Exception as e:  # noqa: BLE001 - the study itself is complete; `research explain` can retry
+        log.warning("Explainer video failed (%s); run `research explain %s` to retry", e, run)
     (run / "README.md").write_text(_readme(plan, m, sim, comp, figs, paper.get("summary"), res), encoding="utf-8")
     update_root_readme(root)
     storage.rebuild_index(root)
@@ -222,7 +229,9 @@ def update_root_readme(root: Path):
         p = f"{rel}/{r['_path']}"
         L += [f"### [{r.get('title')}]({p})", "",
               f"`{r.get('domain')}` · {r.get('created', '')[:10]} · [PDF]({p}/paper/paper.pdf) · [Word]({p}/paper/paper.docx) · "
-              f"[Notebook]({p}/notebook/reproduce.ipynb) · standards {r.get('compliance_score', '-')} · "
+              f"[Notebook]({p}/notebook/reproduce.ipynb) · "
+              + (f"[Explainer video]({r['explainer']}/README.md) · " if r.get("explainer") else "")
+              + f"standards {r.get('compliance_score', '-')} · "
               f"similarity {r.get('similarity_index', '-')}%", ""]
         if s_:
             mods = s_.get("models", {})
@@ -333,7 +342,11 @@ def _readme(plan, m, sim, comp, figs, summary=None, res=None) -> str:
 
 
 def _readme_files(plan, m, sim, comp, figs) -> str:
-    L = ["## Outputs", "", "- `paper/paper.pdf`: the paper (PDF)", "- `paper/paper.docx`: editable Word version",
+    L = ["## Outputs", "", "- `paper/paper.pdf`: the paper (PDF)", "- `paper/paper.docx`: editable Word version"]
+    if m.get("explainer"):
+        L.append(f"- [Plain-language explainer video]({'../' * 4}{m['explainer']}/README.md): "
+                 "a narrated video for non-specialists, with captions")
+    L += [
          "- `paper/main.tex` + `paper/overleaf_upload.zip`: LaTeX source (upload the zip to Overleaf)",
          "- `figures/`: all figures (PNG 300 dpi + vector PDF)", "- `analysis/results.json`, `analysis/tables/`: every number",
          "- `data/raw/`, `data/processed/panel.csv`, `data/sources.json`: data and provenance",

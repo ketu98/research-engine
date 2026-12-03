@@ -1,0 +1,215 @@
+1
+00:00:00,450 --> 00:00:02,706
+Can India Grow Without More CO2?
+
+2
+00:00:03,026 --> 00:00:05,810
+Here is the research, explained in plain language.
+
+3
+00:00:07,017 --> 00:00:12,201
+India's economy has grown fast for three decades, lifting millions of people out of poverty.
+
+4
+00:00:12,521 --> 00:00:19,849
+But most of its energy still comes from coal. So this study asks: can India keep growing while its CO2 emissions slow down?
+
+5
+00:00:21,050 --> 00:00:25,210
+Carbon dioxide from burning coal, oil and gas is warming the planet.
+
+6
+00:00:25,530 --> 00:00:32,730
+India is one of the world's biggest emitters, so its path matters for everyone, including for heatwaves and floods at home.
+
+7
+00:00:33,050 --> 00:00:36,362
+Cleaner energy can also mean cleaner air in Indian cities.
+
+8
+00:00:37,583 --> 00:00:44,271
+We used open data from Our World in Data, for India and 6 other countries, from 1990 to 2025.
+
+9
+00:00:44,591 --> 00:00:51,343
+CO2 emissions are the carbon dioxide released when coal, oil and gas are burned, counted in millions of tonnes.
+
+10
+00:00:51,663 --> 00:00:56,191
+GDP is the total value of everything the economy produces in a year.
+
+11
+00:00:56,511 --> 00:00:59,599
+Population is simply the number of people living in the country.
+
+12
+00:00:59,919 --> 00:01:06,111
+Primary energy is all the energy a country uses, from coal, oil and gas to sun, wind and water.
+
+13
+00:01:07,317 --> 00:01:10,101
+Here is how CO2 emissions changed in India.
+
+14
+00:01:10,421 --> 00:01:18,005
+In 1990 it was 584 million tonnes. By 2025 it was 3,203 million tonnes.
+
+15
+00:01:18,325 --> 00:01:22,789
+So over 35 years, it grew to about 5.5 times its starting level.
+
+16
+00:01:24,017 --> 00:01:26,369
+How does India compare with other countries?
+
+17
+00:01:26,689 --> 00:01:30,625
+In 2025, India was the third-highest of the 7 countries.
+
+18
+00:01:30,945 --> 00:01:38,209
+China was highest at 12,417 million tonnes, and the United Kingdom was lowest at 320 million tonnes.
+
+19
+00:01:39,417 --> 00:01:49,449
+Between 1990 and 2022, CO2 emissions in India changed by 2,237 million tonnes. We split that change into four causes.
+
+20
+00:01:49,769 --> 00:01:52,889
+More people: added 710 million tonnes.
+
+21
+00:01:53,209 --> 00:01:57,049
+Higher incomes: added 1,832 million tonnes.
+
+22
+00:01:57,369 --> 00:02:02,137
+Energy used per unit of output: removed 446 million tonnes.
+
+23
+00:02:02,457 --> 00:02:06,425
+Carbon in the energy mix: added 142 million tonnes.
+
+24
+00:02:07,650 --> 00:02:11,522
+Next, we asked what moves CO2 emissions up or down.
+
+25
+00:02:11,842 --> 00:02:18,642
+We looked at how things changed inside each country over time, so fixed differences between countries do not distort the picture.
+
+26
+00:02:18,962 --> 00:02:23,090
+When GDP rose within a country, CO2 emissions tended to go up.
+
+27
+00:02:23,410 --> 00:02:28,562
+For population, we found no clear link once each country's own differences were taken into account.
+
+28
+00:02:28,882 --> 00:02:33,746
+When primary energy consumption rose within a country, CO2 emissions tended to go up.
+
+29
+00:02:34,066 --> 00:02:39,954
+When renewables share of primary energy rose within a country, CO2 emissions tended to go down.
+
+30
+00:02:40,274 --> 00:02:44,514
+Remember, these are links in the data, not proof that one thing causes another.
+
+31
+00:02:45,717 --> 00:02:57,285
+There is an official target: updated first NDC (2022): reduce the emissions intensity of GDP by 45% by 2030 from the 2005 level.
+
+32
+00:02:57,605 --> 00:03:01,781
+By 2022, the cut achieved was 14.5%.
+
+33
+00:03:02,101 --> 00:03:06,709
+At the current pace, it reaches about 20.5% by 2030.
+
+34
+00:03:07,029 --> 00:03:09,461
+So on this measure, the target is not on track.
+
+35
+00:03:10,683 --> 00:03:12,379
+Finally, where is this heading?
+
+36
+00:03:12,699 --> 00:03:22,907
+Our best model expects about 4,663 million tonnes by 2035, higher than the 3,203 million tonnes of 2025.
+
+37
+00:03:23,227 --> 00:03:30,027
+The likely range is between 3,768 million tonnes and 5,769 million tonnes.
+
+38
+00:03:30,347 --> 00:03:34,731
+Forecasts assume the past pattern continues, so they can change if policies change.
+
+39
+00:03:35,950 --> 00:03:40,830
+How do we know the forecast is any good? We made 9 different forecasting methods compete.
+
+40
+00:03:41,150 --> 00:03:45,134
+Each one had to predict years it had not seen, like a practice exam.
+
+41
+00:03:45,454 --> 00:03:51,278
+The winner was an average of the three best methods. It was off by about 5.3% on average.
+
+42
+00:03:51,598 --> 00:03:55,518
+Simply extending the past trend was off by about 8.5%.
+
+43
+00:03:56,750 --> 00:03:57,726
+So what could help?
+
+44
+00:03:58,046 --> 00:04:04,862
+The fuel mix was the one force that got dirtier, so replacing coal power with solar, wind and storage is the biggest lever.
+
+45
+00:04:05,182 --> 00:04:11,070
+Efficiency already cut emissions; better factories, appliances and electric transport can cut more.
+
+46
+00:04:11,390 --> 00:04:18,158
+A target based on emissions per unit of GDP can be met while total emissions still rise, so pair it with a peak year.
+
+47
+00:04:18,478 --> 00:04:23,310
+Publish progress on several measures and update it automatically whenever new data arrive.
+
+48
+00:04:24,517 --> 00:04:26,229
+A few things to keep in mind.
+
+49
+00:04:26,549 --> 00:04:30,613
+The study finds patterns in the data; it does not prove what causes what.
+
+50
+00:04:30,933 --> 00:04:34,773
+It compares only 7 countries, so some results are uncertain.
+
+51
+00:04:35,093 --> 00:04:39,509
+And official statistics are sometimes revised, which can change the numbers.
+
+52
+00:04:40,717 --> 00:04:47,677
+India's emissions are rising more slowly than its economy, but they are still rising; cleaning up coal-heavy power is the missing piece.
+
+53
+00:04:47,997 --> 00:04:51,357
+The full paper, with all the data and methods, is in this folder.
+
+54
+00:04:51,677 --> 00:04:54,461
+Research by Aniket Ghosh. Thanks for watching.
