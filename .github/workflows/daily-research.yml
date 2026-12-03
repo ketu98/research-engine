@@ -73,6 +73,13 @@ jobs:
           OLLAMA_MODELS="$HOME/.ollama/models" ollama pull qwen2.5:7b
           ollama list
 
+      - name: Cache downloaded data (7 days)
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/research-engine
+          key: data-${{ github.run_id }}
+          restore-keys: data-
+
       - name: Research
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

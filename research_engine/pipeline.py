@@ -46,9 +46,10 @@ def run_research(cfg: dict, topic: str | None = None, auto: bool = False, run: P
             return _run_once(cfg, topic, auto, run, skip=set(skipped))
         except InsufficientData as e:
             skipped.append(str(e))
-            log.warning("Skipping topic '%s': not enough data for the outcome series", e)
+            log.warning("Skipping topic '%s': its data could not be downloaded or is too short", e)
             if not (auto or not topic) or run is not None:
-                raise SystemExit(f"Not enough data to study '{e}'. Choose another topic or data source.")
+                raise SystemExit(f"Could not get enough data for '{e}' (source down or series too short). "
+                                 f"Try again later or choose another topic.")
     raise SystemExit("No catalog topic had enough data in this run.")
 
 
@@ -89,7 +90,13 @@ def _stages(cfg, plan, run, root) -> Path:
         provenance = storage.read_json(prov_path)
         log.info("Resumed with %d cached raw files", len(raw))
     else:
-        long, provenance = fetch_all(plan, run, cfg)
+        from .sources import NoData
+        try:
+            long, provenance = fetch_all(plan, run, cfg)
+        except NoData:
+            import shutil
+            shutil.rmtree(run, ignore_errors=True)
+            raise InsufficientData(plan["slug"])
         storage.write_json(prov_path, provenance)
     tgt = next(i["id"] for i in plan["indicators"] if i.get("role") == "target")
     n_obs = int(((long["indicator"] == tgt) & (long["iso3"] == plan["focus_country"])).sum())

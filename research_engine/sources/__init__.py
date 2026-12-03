@@ -27,10 +27,27 @@ def http_get(url: str, params: dict | None = None, *, binary: bool = False, ttl_
     if path.exists() and (dt.datetime.now().timestamp() - path.stat().st_mtime) < ttl_days * 86400:
         data = path.read_bytes()
     else:
-        r = requests.get(url, params=params, headers={**UA, **(headers or {})}, timeout=timeout)
-        r.raise_for_status()
-        data = r.content
-        path.write_bytes(data)
+        import time
+        last = None
+        for attempt in range(4):  # public data APIs are sometimes slow: retry with growing waits
+            try:
+                r = requests.get(url, params=params, headers={**UA, **(headers or {})},
+                                 timeout=(20, min(timeout, 90)))
+                if r.status_code in (429, 500, 502, 503, 504):
+                    raise requests.HTTPError(f"HTTP {r.status_code}", response=r)
+                r.raise_for_status()
+                data = r.content
+                path.write_bytes(data)
+                break
+            except (requests.ConnectionError, requests.Timeout, requests.HTTPError) as e:
+                last = e
+                if isinstance(e, requests.HTTPError) and e.response is not None and e.response.status_code < 429:
+                    raise
+                if attempt < 3:
+                    log.info("Retrying %s in %ss (%s)", url.split("?")[0], 15 * 2 ** attempt, type(e).__name__)
+                    time.sleep(15 * 2 ** attempt)
+        else:
+            raise last
     return data if binary else data.decode("utf-8", errors="replace")
 
 
@@ -159,6 +176,13 @@ FETCHERS = {"owid": fetch_owid, "worldbank": fetch_worldbank, "imf": fetch_imf, 
             "huggingface": fetch_huggingface}
 
 
+class NoData(Exception):
+    pass
+
+
+DOWN_SOURCES: set[str] = set()  # sources that timed out in this process; skipped for the rest of the run
+
+
 def fetch_all(plan: dict, run: Path, cfg: dict) -> tuple[pd.DataFrame, list[dict]]:
     """Fetch every indicator in the plan; save raw files + provenance; return the long panel."""
     from ..config import secret
@@ -167,11 +191,17 @@ def fetch_all(plan: dict, run: Path, cfg: dict) -> tuple[pd.DataFrame, list[dict
     frames, provenance = [], []
     for ind in plan["indicators"]:
         src = ind["source"]
+        if src in DOWN_SOURCES:
+            log.warning("Skipping %s: source '%s' is not responding in this run", ind["id"], src)
+            provenance.append({"indicator": ind["id"], "status": "failed", "error": f"{src} unavailable"})
+            continue
         try:
             kw = {"api_key": secret(cfg, "data_gov_in")} if src == "datagovin" else {}
             df, prov = FETCHERS[src](ind, countries, years, **kw)
         except Exception as e:  # keep going: a study can survive one missing indicator
             log.warning("Indicator %s (%s:%s) failed: %s", ind["id"], src, ind.get("code"), e)
+            if isinstance(e, (requests.ConnectionError, requests.Timeout)) or "timed out" in str(e).lower():
+                DOWN_SOURCES.add(src)
             provenance.append({"indicator": ind["id"], "status": "failed", "error": str(e)})
             continue
         if df.empty:
@@ -186,6 +216,6 @@ def fetch_all(plan: dict, run: Path, cfg: dict) -> tuple[pd.DataFrame, list[dict
         frames.append(df)
         log.info("Fetched %-16s %5d rows from %s", ind["id"], len(df), prov["source"])
     if not frames:
-        raise SystemExit("No data could be fetched for any indicator. Check your internet connection.")
+        raise NoData("No data could be fetched for any indicator (the data source may be down).")
     long = pd.concat(frames, ignore_index=True)
     return long, provenance
