@@ -1,0 +1,20 @@
+2026-12-03 13:58:35,880 INFO research_engine.llm: LLM provider 'gemini' not available
+2026-12-03 13:58:35,880 INFO research_engine.llm: LLM provider 'groq' not available
+2026-12-03 13:58:35,910 WARNING research_engine.llm: GitHub Models probe failed: GitHub Models returned non-JSON (text/plain): 'OK\r\n'
+2026-12-03 13:58:35,910 INFO research_engine.llm: LLM provider 'github' not available
+2026-12-03 13:58:35,910 INFO research_engine.llm: LLM provider: ollama (qwen2.5:7b) -> fallbacks template
+2026-12-03 13:58:35,910 INFO research_engine: Study: Sanitation, Income and Child Stunting in South Asia
+2026-12-03 13:58:48,118 INFO research_engine.sources: Fetched stunting           168 rows from World Bank WDI
+2026-12-03 13:59:10,619 INFO research_engine.sources: Fetched undernourish       161 rows from World Bank WDI
+2026-12-03 13:59:38,640 INFO research_engine.sources: Fetched sanitation         168 rows from World Bank WDI
+2026-12-03 13:59:54,714 INFO research_engine.sources: Fetched gdp_pc             168 rows from World Bank WDI
+2026-12-03 13:59:55,763 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-03 14:00:10,893 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-03 14:00:45,532 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-03 14:01:00,660 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-03 14:01:30,837 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-03 14:02:31,026 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'India stunting determinants' (HTTPError)
+2026-12-03 14:02:31,411 INFO research_engine: References: 25 (0 curated)
+2026-12-03 14:02:39,785 INFO research_engine: Figures: 4
+2026-12-03 15:25:52,561 WARNING research_engine: Removed 5 sentence(s) with unsupported numbers
+2026-12-03 15:26:14,448 INFO research_engine: Done: research/food-security/child-stunting-food-security/2026-12-03_8a95dd

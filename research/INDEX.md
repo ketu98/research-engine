@@ -8,6 +8,12 @@ Every study produced by research-engine, grouped by domain. Regenerated after ea
 |---|---|---|---|---|---|
 | 2026-12-02 | India's Growth and CO2 Emissions: Relative Decoupling and the Coal Gap | complete | 8.0% | 35/37 | [PDF](climate-energy/india-growth-emissions-decoupling/2026-12-02_e793bd/paper/paper.pdf) · [Word](climate-energy/india-growth-emissions-decoupling/2026-12-02_e793bd/paper/paper.docx) · [folder](climate-energy/india-growth-emissions-decoupling/2026-12-02_e793bd) |
 
+## Food Security
+
+| Date | Title | Status | Similarity | Standards | Files |
+|---|---|---|---|---|---|
+| 2026-12-03 | Sanitation Access and Income: Their Impact on Child Stunting in South Asia | complete | 15.2% | 28/32 | [PDF](food-security/child-stunting-food-security/2026-12-03_8a95dd/paper/paper.pdf) · [Word](food-security/child-stunting-food-security/2026-12-03_8a95dd/paper/paper.docx) · [folder](food-security/child-stunting-food-security/2026-12-03_8a95dd) |
+
 ## Public Health
 
 | Date | Title | Status | Similarity | Standards | Files |

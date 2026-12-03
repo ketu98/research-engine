@@ -1,0 +1,1 @@
+Sanitation Access and Income: Their Impact on Child Stunting in South Asia {fig:fig_kaya_lmdi}

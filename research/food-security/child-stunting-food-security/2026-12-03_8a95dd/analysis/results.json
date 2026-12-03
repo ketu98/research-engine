@@ -1,0 +1,696 @@
+{
+  "focus_country": "IND",
+  "focus_name": "India",
+  "countries": {
+    "BGD": "Bangladesh",
+    "ETH": "Ethiopia",
+    "IDN": "Indonesia",
+    "IND": "India",
+    "NGA": "Nigeria",
+    "NPL": "Nepal",
+    "PAK": "Pakistan"
+  },
+  "target": "stunting",
+  "indicators": {
+    "stunting": {
+      "label": "Stunting prevalence (under-5, modeled estimate)",
+      "unit": "%"
+    },
+    "undernourish": {
+      "label": "Prevalence of undernourishment",
+      "unit": "% of population"
+    },
+    "sanitation": {
+      "label": "Basic sanitation services",
+      "unit": "% of population"
+    },
+    "gdp_pc": {
+      "label": "GDP per capita (constant 2015 US$)",
+      "unit": "US$"
+    }
+  },
+  "coverage": {
+    "gdp_pc": {
+      "countries": 7,
+      "years": [
+        2000,
+        2023
+      ],
+      "obs": 168
+    },
+    "sanitation": {
+      "countries": 7,
+      "years": [
+        2000,
+        2023
+      ],
+      "obs": 168
+    },
+    "stunting": {
+      "countries": 7,
+      "years": [
+        2000,
+        2023
+      ],
+      "obs": 168
+    },
+    "undernourish": {
+      "countries": 7,
+      "years": [
+        2001,
+        2023
+      ],
+      "obs": 161
+    }
+  },
+  "descriptive": {
+    "focus": [
+      {
+        "indicator": "stunting",
+        "label": "Stunting prevalence (under-5, modeled estimate)",
+        "unit": "%",
+        "first_year": 2000,
+        "first_value": 50.0,
+        "last_year": 2023,
+        "last_value": 32.8,
+        "change_pct": null,
+        "change_pp": -17.2,
+        "cagr_pct": null,
+        "mean": 41.7667,
+        "sd": 6.0209,
+        "n": 24
+      },
+      {
+        "indicator": "undernourish",
+        "label": "Prevalence of undernourishment",
+        "unit": "% of population",
+        "first_year": 2001,
+        "first_value": 18.1,
+        "last_year": 2023,
+        "last_value": 11.5,
+        "change_pct": null,
+        "change_pp": -6.6,
+        "cagr_pct": null,
+        "mean": 14.9478,
+        "sd": 3.5161,
+        "n": 23
+      },
+      {
+        "indicator": "sanitation",
+        "label": "Basic sanitation services",
+        "unit": "% of population",
+        "first_year": 2000,
+        "first_value": 14.6639,
+        "last_year": 2023,
+        "last_value": 80.6979,
+        "change_pct": null,
+        "change_pp": 66.03,
+        "cagr_pct": null,
+        "mean": 47.1945,
+        "sd": 20.4536,
+        "n": 24
+      },
+      {
+        "indicator": "gdp_pc",
+        "label": "GDP per capita (constant 2015 US$)",
+        "unit": "US$",
+        "first_year": 2000,
+        "first_value": 756.7041,
+        "last_year": 2023,
+        "last_value": 2229.7149,
+        "change_pct": 194.7,
+        "change_pp": null,
+        "cagr_pct": 4.81,
+        "mean": 1377.0602,
+        "sd": 459.5174,
+        "n": 24
+      }
+    ],
+    "latest_by_country": [
+      {
+        "iso3": "ETH",
+        "country": "Ethiopia",
+        "stunting": 35.6,
+        "stunting_year": 2023,
+        "undernourish": 20.6,
+        "undernourish_year": 2023,
+        "sanitation": 10.0168,
+        "sanitation_year": 2023,
+        "gdp_pc": 842.4466,
+        "gdp_pc_year": 2023
+      },
+      {
+        "iso3": "PAK",
+        "country": "Pakistan",
+        "stunting": 33.7,
+        "stunting_year": 2023,
+        "undernourish": 17.0,
+        "undernourish_year": 2023,
+        "sanitation": 71.8243,
+        "sanitation_year": 2023,
+        "gdp_pc": 1610.3312,
+        "gdp_pc_year": 2023
+      },
+      {
+        "iso3": "NGA",
+        "country": "Nigeria",
+        "stunting": 33.6,
+        "stunting_year": 2023,
+        "undernourish": 20.8,
+        "undernourish_year": 2023,
+        "sanitation": 47.7156,
+        "sanitation_year": 2023,
+        "gdp_pc": 2280.6778,
+        "gdp_pc_year": 2023
+      },
+      {
+        "iso3": "IND",
+        "country": "India",
+        "stunting": 32.8,
+        "stunting_year": 2023,
+        "undernourish": 11.5,
+        "undernourish_year": 2023,
+        "sanitation": 80.6979,
+        "sanitation_year": 2023,
+        "gdp_pc": 2229.7149,
+        "gdp_pc_year": 2023
+      },
+      {
+        "iso3": "NPL",
+        "country": "Nepal",
+        "stunting": 26.3,
+        "stunting_year": 2023,
+        "undernourish": 5.3,
+        "undernourish_year": 2023,
+        "sanitation": 82.5878,
+        "sanitation_year": 2023,
+        "gdp_pc": 1136.4277,
+        "gdp_pc_year": 2023
+      },
+      {
+        "iso3": "BGD",
+        "country": "Bangladesh",
+        "stunting": 25.5,
+        "stunting_year": 2023,
+        "undernourish": 8.7,
+        "undernourish_year": 2023,
+        "sanitation": 65.6304,
+        "sanitation_year": 2023,
+        "gdp_pc": 1885.3773,
+        "gdp_pc_year": 2023
+      },
+      {
+        "iso3": "IDN",
+        "country": "Indonesia",
+        "stunting": 23.1,
+        "stunting_year": 2023,
+        "undernourish": 6.5,
+        "undernourish_year": 2023,
+        "sanitation": 86.9363,
+        "sanitation_year": 2023,
+        "gdp_pc": 4192.644,
+        "gdp_pc_year": 2023
+      }
+    ]
+  },
+  "trend": {
+    "BGD": {
+      "country": "Bangladesh",
+      "slope_per_year": -1.3696,
+      "ci95": [
+        -1.426,
+        -1.3131
+      ],
+      "p_value": 0.0,
+      "r2": 0.996,
+      "recent10_slope": -1.1782,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "ETH": {
+      "country": "Ethiopia",
+      "slope_per_year": -1.0189,
+      "ci95": [
+        -1.1331,
+        -0.9046
+      ],
+      "p_value": 0.0,
+      "r2": 0.972,
+      "recent10_slope": -0.5709,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "IDN": {
+      "country": "Indonesia",
+      "slope_per_year": -0.8347,
+      "ci95": [
+        -0.9885,
+        -0.6809
+      ],
+      "p_value": 0.0,
+      "r2": 0.93,
+      "recent10_slope": -1.0418,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "IND": {
+      "country": "India",
+      "slope_per_year": -0.8456,
+      "ci95": [
+        -0.9104,
+        -0.7808
+      ],
+      "p_value": 0.0,
+      "r2": 0.986,
+      "recent10_slope": -0.803,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "NGA": {
+      "country": "Nigeria",
+      "slope_per_year": -0.4241,
+      "ci95": [
+        -0.4591,
+        -0.3891
+      ],
+      "p_value": 0.0,
+      "r2": 0.984,
+      "recent10_slope": -0.3285,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "NPL": {
+      "country": "Nepal",
+      "slope_per_year": -1.3781,
+      "ci95": [
+        -1.4277,
+        -1.3285
+      ],
+      "p_value": 0.0,
+      "r2": 0.997,
+      "recent10_slope": -1.2448,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "PAK": {
+      "country": "Pakistan",
+      "slope_per_year": -0.3771,
+      "ci95": [
+        -0.6398,
+        -0.1144
+      ],
+      "p_value": 0.0049,
+      "r2": 0.499,
+      "recent10_slope": -1.0727,
+      "years": [
+        2000,
+        2023
+      ]
+    }
+  },
+  "correlation": {
+    "method": "Pearson correlation of annual log-growth rates (first differences for % shares)",
+    "pooled": {
+      "stunting": {
+        "stunting": 1.0,
+        "undernourish": 0.253,
+        "sanitation": -0.304,
+        "gdp_pc": -0.235
+      },
+      "undernourish": {
+        "stunting": 0.253,
+        "undernourish": 1.0,
+        "sanitation": -0.001,
+        "gdp_pc": -0.344
+      },
+      "sanitation": {
+        "stunting": -0.304,
+        "undernourish": -0.001,
+        "sanitation": 1.0,
+        "gdp_pc": 0.013
+      },
+      "gdp_pc": {
+        "stunting": -0.235,
+        "undernourish": -0.344,
+        "sanitation": 0.013,
+        "gdp_pc": 1.0
+      }
+    },
+    "focus_with_target": {
+      "undernourish": 0.031,
+      "sanitation": -0.651,
+      "gdp_pc": 0.064
+    },
+    "pooled_with_target": {
+      "undernourish": 0.253,
+      "sanitation": -0.304,
+      "gdp_pc": -0.235
+    },
+    "spearman_pooled_with_target": {
+      "undernourish": 0.32,
+      "sanitation": -0.288,
+      "gdp_pc": -0.313
+    },
+    "n_obs": 161
+  },
+  "panel_regression": {
+    "model": "two-way fixed effects OLS: log stunting on drivers, country and year effects; standard errors clustered by country",
+    "dependent": "log stunting",
+    "coefficients": [
+      {
+        "term": "Prevalence of undernourishment (pp)",
+        "id": "undernourish",
+        "coef": 0.0029,
+        "se": 0.0058,
+        "p_value": 0.6222,
+        "ci95": [
+          -0.0085,
+          0.0143
+        ]
+      },
+      {
+        "term": "Basic sanitation services (pp)",
+        "id": "sanitation",
+        "coef": -0.0047,
+        "se": 0.0031,
+        "p_value": 0.1276,
+        "ci95": [
+          -0.0108,
+          0.0013
+        ]
+      },
+      {
+        "term": "log GDP per capita (constant 2015 US$)",
+        "id": "gdp_pc",
+        "coef": -0.2907,
+        "se": 0.2481,
+        "p_value": 0.2413,
+        "ci95": [
+          -0.777,
+          0.1955
+        ]
+      }
+    ],
+    "n_obs": 161,
+    "n_countries": 7,
+    "years": [
+      2001,
+      2023
+    ],
+    "r2_within": 0.494,
+    "r2_overall": 0.9377,
+    "note": "Few clusters: treat p-values as indicative."
+  },
+  "forecast": {
+    "model": "gradient_boosting_autoregression",
+    "model_family": "machine learning",
+    "selection": "mean MAPE over rolling-origin folds",
+    "cv": {
+      "horizon": 5,
+      "folds": 6,
+      "scheme": "expanding window, rolling origin"
+    },
+    "pi_method": "split-conformal (95th percentile of absolute rolling-origin CV errors)",
+    "leaderboard": [
+      {
+        "model": "gradient_boosting_autoregression",
+        "family": "machine learning",
+        "folds": 6,
+        "mape": 0.732,
+        "rmse": 0.309,
+        "mase": 0.335,
+        "rank": 1
+      },
+      {
+        "model": "auto_arima",
+        "family": "ARIMA",
+        "folds": 6,
+        "mape": 1.045,
+        "rmse": 0.451,
+        "mase": 0.48,
+        "rank": 2
+      },
+      {
+        "model": "ensemble_top3",
+        "family": "ensemble (gradient_boosting_autoregression, auto_arima, ridge_autoregression)",
+        "folds": 6,
+        "mape": 1.117,
+        "rmse": 0.462,
+        "mase": 0.518,
+        "rank": 3
+      },
+      {
+        "model": "ridge_autoregression",
+        "family": "machine learning",
+        "folds": 6,
+        "mape": 1.898,
+        "rmse": 0.745,
+        "mase": 0.892,
+        "rank": 4
+      },
+      {
+        "model": "naive_drift",
+        "family": "benchmark",
+        "folds": 6,
+        "mape": 2.423,
+        "rmse": 0.938,
+        "mase": 1.14,
+        "rank": 5
+      },
+      {
+        "model": "damped_ets_AAdN",
+        "family": "exponential smoothing",
+        "folds": 6,
+        "mape": 4.242,
+        "rmse": 1.636,
+        "mase": 2.03,
+        "rank": 6
+      },
+      {
+        "model": "holt_ets_AAN",
+        "family": "exponential smoothing",
+        "folds": 6,
+        "mape": 4.939,
+        "rmse": 1.826,
+        "mase": 2.332,
+        "rank": 7
+      },
+      {
+        "model": "theta",
+        "family": "Theta method",
+        "folds": 6,
+        "mape": 5.055,
+        "rmse": 1.921,
+        "mase": 2.366,
+        "rank": 8
+      },
+      {
+        "model": "log_linear_trend",
+        "family": "regression",
+        "folds": 6,
+        "mape": 5.172,
+        "rmse": 1.872,
+        "mase": 2.44,
+        "rank": 9
+      }
+    ],
+    "best_cv_mape_pct": 0.732,
+    "candidates_tried": 9,
+    "arima_order": [
+      1,
+      1,
+      0
+    ],
+    "last_observed": {
+      "year": 2023,
+      "value": 32.8
+    },
+    "horizon_end": {
+      "year": 2033,
+      "mean": 28.68,
+      "lo95": 27.22,
+      "hi95": 30.21
+    },
+    "path": [
+      {
+        "year": 2024,
+        "mean": 32.38,
+        "lo95": 32.22,
+        "hi95": 32.54
+      },
+      {
+        "year": 2025,
+        "mean": 31.92,
+        "lo95": 31.66,
+        "hi95": 32.18
+      },
+      {
+        "year": 2026,
+        "mean": 31.51,
+        "lo95": 31.2,
+        "hi95": 31.83
+      },
+      {
+        "year": 2027,
+        "mean": 31.12,
+        "lo95": 30.49,
+        "hi95": 31.75
+      },
+      {
+        "year": 2028,
+        "mean": 30.7,
+        "lo95": 29.59,
+        "hi95": 31.85
+      },
+      {
+        "year": 2029,
+        "mean": 30.28,
+        "lo95": 29.08,
+        "hi95": 31.53
+      },
+      {
+        "year": 2030,
+        "mean": 29.87,
+        "lo95": 28.6,
+        "hi95": 31.2
+      },
+      {
+        "year": 2031,
+        "mean": 29.47,
+        "lo95": 28.13,
+        "hi95": 30.87
+      },
+      {
+        "year": 2032,
+        "mean": 29.07,
+        "lo95": 27.67,
+        "hi95": 30.54
+      },
+      {
+        "year": 2033,
+        "mean": 28.68,
+        "lo95": 27.22,
+        "hi95": 30.21
+      }
+    ]
+  },
+  "regression_models": {
+    "leaderboard": [
+      {
+        "model": "first_difference_ols",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.0341,
+        "mape": 2.733,
+        "rank": 1
+      },
+      {
+        "model": "country_fe_with_trends",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.0631,
+        "mape": 4.543,
+        "rank": 2
+      },
+      {
+        "model": "gradient_boosting",
+        "family": "machine learning",
+        "folds": 3,
+        "rmse_log": 0.0779,
+        "mape": 6.542,
+        "rank": 3
+      },
+      {
+        "model": "country_fixed_effects",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.0856,
+        "mape": 7.159,
+        "rank": 4
+      },
+      {
+        "model": "ridge_fe",
+        "family": "regularised linear",
+        "folds": 3,
+        "rmse_log": 0.1017,
+        "mape": 9.162,
+        "rank": 5
+      },
+      {
+        "model": "random_forest",
+        "family": "machine learning",
+        "folds": 3,
+        "rmse_log": 0.1115,
+        "mape": 9.596,
+        "rank": 6
+      },
+      {
+        "model": "pooled_ols",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.1832,
+        "mape": 17.928,
+        "rank": 7
+      }
+    ],
+    "best": "first_difference_ols",
+    "selection_metric": "RMSE of log outcome, blocked time-series CV",
+    "cv": {
+      "folds": 3,
+      "block_years": 4,
+      "scheme": "train on earlier years, test on next block"
+    },
+    "importance_model": "country_fe_with_trends",
+    "permutation_importance": [
+      {
+        "driver": "sanitation",
+        "importance": 0.91155
+      },
+      {
+        "driver": "gdp_pc",
+        "importance": 0.01074
+      },
+      {
+        "driver": "undernourish",
+        "importance": 0.0
+      }
+    ]
+  },
+  "accuracy": {
+    "definition": "Accuracy = 100% minus the mean absolute percentage error (MAPE) on held-out years in cross-validation",
+    "forecast": {
+      "model": "Gradient-boosting AR",
+      "model_id": "gradient_boosting_autoregression",
+      "mape_pct": 0.732,
+      "accuracy_pct": 99.27
+    },
+    "forecast_benchmark": {
+      "model": "Naive drift",
+      "accuracy_pct": 97.58
+    },
+    "forecast_gain_over_benchmark_pp": 1.69,
+    "explanatory": {
+      "model": "First-difference OLS",
+      "model_id": "first_difference_ols",
+      "mape_pct": 2.733,
+      "accuracy_pct": 97.27
+    },
+    "explanatory_benchmark": {
+      "model": "Pooled OLS",
+      "accuracy_pct": 82.07
+    }
+  },
+  "model_selection_file": "analysis/model_selection.json"
+}

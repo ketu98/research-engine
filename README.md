@@ -25,7 +25,18 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_3 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_4 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Sanitation Access and Income: Their Impact on Child Stunting in South Asia](research/food-security/child-stunting-food-security/2026-12-03_8a95dd)
+
+`food-security` · 2026-12-03 · [PDF](research/food-security/child-stunting-food-security/2026-12-03_8a95dd/paper/paper.pdf) · [Word](research/food-security/child-stunting-food-security/2026-12-03_8a95dd/paper/paper.docx) · [Notebook](research/food-security/child-stunting-food-security/2026-12-03_8a95dd/notebook/reproduce.ipynb) · standards 28/32 · similarity 15.22%
+
+- **Problem:** Child stunting remains a significant public health issue in South Asia, particularly in countries like India, where 32.8% of under-5 children are stunted. This study investigates the factors driving stunting, including sanitation, income, and undernourishment, to inform targeted interventions.
+- **What it does:** We analyzed data on stunting, undernourishment, sanitation, and GDP per capita from 2000 to 2023 across seven South Asian countries using panel regression and machine learning models.
+- **Answer:** Improving sanitation access is the most effective strategy to reduce child stunting in South Asia.
+- **Proposed solutions:** (1) Increase sanitation infrastructure to reduce stunting by 0.47 percentage points for every 100 percentage point increase in sanitation services. (2) Implement targeted nutrition programs to address the 0.253 correlation between undernourishment and stunting. (3) Promote economic growth to reduce stunting, given the 0.235 correlation with GDP per capita. (4) Focus on countries with the most significant improvements, such as Bangladesh, Ethiopia, and Indonesia, to learn best practices. (5) Use gradient-boosting autoregression models for accurate forecasting and planning.
+- **Models:** forecasting = Gradient-boosting AR (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
+- **Accuracy:** forecasting 99.27%, explanatory 97.27%; first study of this topic
 
 ### [Evolution of Water Stress in India: Role of Agricultural Withdrawal and Productivity Improvement](research/water/water-stress-agriculture/2026-12-03_f431b1)
 

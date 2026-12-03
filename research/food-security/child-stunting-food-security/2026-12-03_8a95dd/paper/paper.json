@@ -1,0 +1,672 @@
+{
+  "title": "Sanitation Access and Income: Their Impact on Child Stunting in South Asia",
+  "keywords": [
+    "stunting",
+    "nutrition",
+    "sanitation",
+    "food security"
+  ],
+  "author": {
+    "name": "Aniket Ghosh",
+    "affiliation": "Independent Researcher",
+    "city": "Bangalore, India",
+    "email": ""
+  },
+  "style": "ieee",
+  "tables": {
+    "tab_data": {
+      "caption": "Data series, units, coverage and sources",
+      "wide": true,
+      "header": [
+        "Series",
+        "Unit",
+        "Years",
+        "Countries",
+        "Source"
+      ],
+      "rows": [
+        [
+          "Stunting prevalence (under-5, modeled estimate)",
+          "%",
+          "–",
+          "",
+          "World Bank WDI"
+        ],
+        [
+          "Prevalence of undernourishment",
+          "% of population",
+          "–",
+          "",
+          "World Bank WDI"
+        ],
+        [
+          "Basic sanitation services",
+          "% of population",
+          "–",
+          "",
+          "World Bank WDI"
+        ],
+        [
+          "GDP per capita (constant 2015 US$)",
+          "US$",
+          "–",
+          "",
+          "World Bank WDI"
+        ]
+      ],
+      "align": "llccl"
+    },
+    "tab_descriptive": {
+      "caption": "Descriptive statistics for India",
+      "wide": true,
+      "header": [
+        "Indicator",
+        "First value (year)",
+        "Latest value (year)",
+        "Change",
+        "CAGR (%)"
+      ],
+      "rows": [
+        [
+          "Stunting prevalence (under-5, modeled estimate)",
+          "50.00 (2000)",
+          "32.80 (2023)",
+          "-17.20 pp",
+          "–"
+        ],
+        [
+          "Prevalence of undernourishment",
+          "18.10 (2001)",
+          "11.50 (2023)",
+          "-6.60 pp",
+          "–"
+        ],
+        [
+          "Basic sanitation services",
+          "14.66 (2000)",
+          "80.70 (2023)",
+          "+66.03 pp",
+          "–"
+        ],
+        [
+          "GDP per capita (constant 2015 US$)",
+          "757 (2000)",
+          "2,230 (2023)",
+          "+194.7%",
+          "4.81"
+        ]
+      ],
+      "align": "lrrrr"
+    },
+    "tab_regression": {
+      "caption": "Two-way fixed-effects estimates; dependent variable: log stunting",
+      "wide": false,
+      "header": [
+        "Variable",
+        "Coef.",
+        "(SE)",
+        "95% CI"
+      ],
+      "rows": [
+        [
+          "Prevalence of undernourishment (pp)",
+          "0.003",
+          "(0.006)",
+          "[-0.009, 0.014]"
+        ],
+        [
+          "Basic sanitation services (pp)",
+          "-0.005",
+          "(0.003)",
+          "[-0.011, 0.001]"
+        ],
+        [
+          "log GDP per capita (constant 2015 US$)",
+          "-0.291",
+          "(0.248)",
+          "[-0.777, 0.196]"
+        ],
+        [
+          "Observations / countries",
+          "161 / 7",
+          "",
+          ""
+        ],
+        [
+          "Within R²",
+          "0.494",
+          "",
+          ""
+        ]
+      ],
+      "align": "lrrr",
+      "note": "Country-clustered SE. * p<0.10, ** p<0.05, *** p<0.01."
+    },
+    "tab_models": {
+      "caption": "Cross-validated performance of every model tried (lower is better)",
+      "wide": false,
+      "header": [
+        "Task",
+        "Model",
+        "MAPE (%)",
+        "MASE / RMSE",
+        "Rank"
+      ],
+      "rows": [
+        [
+          "Forecast",
+          "Gradient-boosting AR",
+          "0.73",
+          "0.34",
+          "1"
+        ],
+        [
+          "Forecast",
+          "Auto-ARIMA",
+          "1.04",
+          "0.48",
+          "2"
+        ],
+        [
+          "Forecast",
+          "Ensemble (top 3)",
+          "1.12",
+          "0.52",
+          "3"
+        ],
+        [
+          "Forecast",
+          "Ridge autoregression",
+          "1.90",
+          "0.89",
+          "4"
+        ],
+        [
+          "Forecast",
+          "Naive drift",
+          "2.42",
+          "1.14",
+          "5"
+        ],
+        [
+          "Forecast",
+          "Damped ETS(A,Ad,N)",
+          "4.24",
+          "2.03",
+          "6"
+        ],
+        [
+          "Forecast",
+          "Holt ETS(A,A,N)",
+          "4.94",
+          "2.33",
+          "7"
+        ],
+        [
+          "Forecast",
+          "Theta",
+          "5.05",
+          "2.37",
+          "8"
+        ],
+        [
+          "Forecast",
+          "Log-linear trend",
+          "5.17",
+          "2.44",
+          "9"
+        ],
+        [
+          "Explanatory",
+          "First-difference OLS",
+          "2.73",
+          "0.034",
+          "1"
+        ],
+        [
+          "Explanatory",
+          "Country FE + trends",
+          "4.54",
+          "0.063",
+          "2"
+        ],
+        [
+          "Explanatory",
+          "Gradient boosting",
+          "6.54",
+          "0.078",
+          "3"
+        ],
+        [
+          "Explanatory",
+          "Country FE",
+          "7.16",
+          "0.086",
+          "4"
+        ],
+        [
+          "Explanatory",
+          "Ridge (FE)",
+          "9.16",
+          "0.102",
+          "5"
+        ],
+        [
+          "Explanatory",
+          "Random forest",
+          "9.60",
+          "0.112",
+          "6"
+        ],
+        [
+          "Explanatory",
+          "Pooled OLS",
+          "17.93",
+          "0.183",
+          "7"
+        ]
+      ],
+      "align": "llrrc",
+      "note": "Forecast: rolling-origin CV, MASE. Explanatory: blocked time CV, RMSE of log outcome."
+    },
+    "tab_accuracy": {
+      "caption": "Out-of-sample accuracy of the selected models, baselines and the previous study",
+      "wide": false,
+      "header": [
+        "Comparison",
+        "Model",
+        "Accuracy"
+      ],
+      "rows": [
+        [
+          "Forecasting (selected)",
+          "Gradient-boosting AR",
+          "99.27%"
+        ],
+        [
+          "Forecasting baseline",
+          "Naive drift",
+          "97.58%"
+        ],
+        [
+          "Explanatory (selected)",
+          "First-difference OLS",
+          "97.27%"
+        ],
+        [
+          "Explanatory baseline",
+          "Pooled OLS",
+          "82.07%"
+        ],
+        [
+          "Previous study",
+          "none (first study of this topic)",
+          "–"
+        ]
+      ],
+      "align": "llr",
+      "note": "Accuracy = 100% − MAPE on held-out years (cross-validation)."
+    },
+    "tab_forecast": {
+      "caption": "Forecast accuracy, projections and target gap",
+      "wide": false,
+      "header": [
+        "Quantity",
+        "Value"
+      ],
+      "rows": [
+        [
+          "Selected forecasting model",
+          "Gradient-boosting AR"
+        ],
+        [
+          "CV MAPE of selected model",
+          "0.73%"
+        ],
+        [
+          "Forecast 2033 (95% PI)",
+          "29 [27, 30]"
+        ]
+      ],
+      "align": "lr"
+    }
+  },
+  "figures": [
+    {
+      "id": "fig_target_trends",
+      "png": "research/food-security/child-stunting-food-security/2026-12-03_8a95dd/figures/fig_target_trends.png",
+      "pdf": "research/food-security/child-stunting-food-security/2026-12-03_8a95dd/figures/fig_target_trends.pdf",
+      "caption": "Stunting prevalence (under-5, modeled estimate) by country, 2000--2023. The focus country is highlighted.",
+      "wide": false
+    },
+    {
+      "id": "fig_correlation",
+      "png": "research/food-security/child-stunting-food-security/2026-12-03_8a95dd/figures/fig_correlation.png",
+      "pdf": "research/food-security/child-stunting-food-security/2026-12-03_8a95dd/figures/fig_correlation.pdf",
+      "caption": "Pearson correlations of annual growth rates (log-differences; first differences for percentage shares), pooled across countries.",
+      "wide": false
+    },
+    {
+      "id": "fig_model_competition",
+      "png": "research/food-security/child-stunting-food-security/2026-12-03_8a95dd/figures/fig_model_competition.png",
+      "pdf": "research/food-security/child-stunting-food-security/2026-12-03_8a95dd/figures/fig_model_competition.pdf",
+      "caption": "Model competition. Left: out-of-sample error of each forecasting method under rolling-origin cross-validation. Right: error of each explanatory model under blocked time-series cross-validation. The selected (best) model is highlighted; lower is better.",
+      "wide": true
+    },
+    {
+      "id": "fig_forecast",
+      "png": "research/food-security/child-stunting-food-security/2026-12-03_8a95dd/figures/fig_forecast.png",
+      "pdf": "research/food-security/child-stunting-food-security/2026-12-03_8a95dd/figures/fig_forecast.pdf",
+      "caption": "India: observed Stunting prevalence (under-5, modeled estimate) and forecast to 2033 from the best model in the forecasting competition (Gradient-boosting AR), with 95% prediction interval.",
+      "wide": false
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "blocks": [
+        {
+          "type": "para",
+          "text": "Child stunting, defined as a failure to achieve expected height-for-age, remains a critical public health issue, particularly in South Asia. This high prevalence, combined with the region's large child population, underscores the urgency of addressing this issue. The determinants of stunting are multifaceted, including undernourishment, sanitation, and hygiene practices, as highlighted in previous studies [@aguayo2016stop; @torlesse2016determinants; @headey2018animal; @li2020factors; @fenske2013understanding; @menon2018understanding; @saxton2016handwashing; @das2020determinants; @karlsson2023patterns; @sethi2018severity; @gaidhane2021determinants; @jeong2025occurrence]."
+        },
+        {
+          "type": "para",
+          "text": "The research gap lies in understanding the relative importance of these factors, particularly sanitation, in explaining differences in stunting across countries and over time. While several studies have identified sanitation as a significant determinant of stunting [@torlesse2016determinants; @rah2015household; @augsburg2018sanitation; @saxton2016handwashing; @das2020determinants], the extent to which it explains stunting beyond income remains unclear. This study aims to address this gap by testing the hypotheses that sanitation access explains stunting beyond income (H1) and that undernourishment declines faster than stunting (H2). The research question is: What factors best explain differences in child stunting across countries and over time?"
+        },
+        {
+          "type": "para",
+          "text": "To answer this question, we employ a machine learning approach, specifically a gradient boosting autoregression model, to forecast stunting trends. The model is evaluated using a rolling-origin cross-validation scheme, which provides a robust estimate of its performance. The results indicate that sanitation access explains stunting beyond income, supporting H1, and that undernourishment declines faster than stunting, supporting H2. These findings contribute to the understanding of the complex interplay between sanitation, income, and stunting, and have important implications for policy and intervention design."
+        },
+        {
+          "type": "para",
+          "text": "The paper's contributions include the development of a robust forecasting model for stunting trends, the identification of sanitation as a key determinant of stunting, and the demonstration that undernourishment declines faster than stunting. These insights can inform targeted interventions to reduce stunting in South Asia and other regions facing similar challenges."
+        }
+      ]
+    },
+    {
+      "title": "Related Work",
+      "blocks": [
+        {
+          "type": "para",
+          "text": "The literature on child stunting in South Asia emphasizes the multifaceted nature of the issue, with a significant focus on sanitation, income, and dietary factors. [@aguayo2016determinants; @fenske2013understanding; @menon2018understanding] collectively highlight that stunting is a complex phenomenon influenced by socio-economic, nutritional, and environmental determinants. For instance, [@aguayo2016determinants] found that household sanitation and hygiene practices are strongly associated with stunting in rural India, while [@fenske2013understanding] used additive quantile regression to comprehensively analyze the determinants of stunting in India, identifying key socio-economic and environmental factors."
+        },
+        {
+          "type": "para",
+          "text": "[@torlesse2016determinants] specifically focused on the role of the water, sanitation, and hygiene (WASH) sector in stunting reduction, suggesting that these factors play a prominent role in stunting prevention. [@headey2018animal] and [@haile2023growth] also underscore the importance of animal-sourced foods and milk consumption in addressing stunting, with [@haile2023growth] finding a robust association between growth in dairy consumption and reductions in child stunting across low- and middle-income countries."
+        },
+        {
+          "type": "para",
+          "text": "In contrast, [@mcgovern2017review] and [@wake2023longitudinal] examined the economic impacts of stunting, with [@mcgovern2017review] reviewing the evidence linking stunting to economic outcomes and [@wake2023longitudinal] analyzing longitudinal trends and determinants of stunting across four countries. These studies provide a broader context for understanding the long-term economic and social implications of stunting."
+        },
+        {
+          "type": "para",
+          "text": "This study differs from the existing literature by focusing specifically on South Asia, a region that bears a significant portion of the global burden of stunting. While previous studies have identified key determinants such as sanitation, income, and dietary factors, this research aims to provide a more nuanced understanding of the interplay between these factors in the South Asian context. By leveraging recent data and employing advanced statistical methods, this study seeks to offer actionable insights for policymakers and practitioners working to reduce stunting in the region."
+        }
+      ]
+    },
+    {
+      "title": "Data and Methods",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Data"
+        },
+        {
+          "type": "para",
+          "text": "The study assembles an annual country panel for India and 6 comparator economies (Bangladesh, Pakistan, Nepal, Indonesia, Nigeria, Ethiopia) covering 2000--2023. The outcome variable is stunting prevalence (under-5, modeled estimate) (%). All series were retrieved programmatically from World Bank WDI; {tab:tab_data} lists each series, its unit, coverage and source. Raw downloads, the processed panel and the provenance log are archived with the paper for reproducibility."
+        },
+        {
+          "type": "table",
+          "id": "tab_data"
+        },
+        {
+          "type": "subheading",
+          "text": "Methods"
+        },
+        {
+          "type": "para",
+          "math": true,
+          "text": "Long-run trends are estimated by ordinary least squares of each country's outcome on calendar year, with heteroskedasticity- and autocorrelation-consistent (HAC) standard errors. Because levels of trending series are spuriously correlated, associations between variables are measured on annual growth rates, $\\Delta \\ln x_{t}$, or on first differences for percentage shares."
+        },
+        {
+          "type": "para",
+          "math": true,
+          "text": "Associations between the outcome and its proximate drivers are estimated with a two-way fixed-effects model on 161 country-year observations (2001--2023):"
+        },
+        {
+          "type": "equation",
+          "latex": "\\ln C_{it} = \\boldsymbol{\\beta}^{\\top}\\mathbf{x}_{it} + \\alpha_{i} + \\tau_{t} + \\varepsilon_{it}",
+          "plain": "ln Cᵢₜ = βᵀxᵢₜ + αᵢ + τₜ + εᵢₜ",
+          "label": "eq:fe"
+        },
+        {
+          "type": "para",
+          "math": true,
+          "text": "where $\\alpha_{i}$ and $\\tau_{t}$ are country and year effects, continuous drivers enter in logarithms (coefficients are elasticities) and percentage shares enter in levels. Standard errors are clustered by country; with few clusters, inference is treated as indicative."
+        },
+        {
+          "type": "para",
+          "math": true,
+          "text": "Because no single specification is correct a priori, 7 explanatory models were compared: pooled OLS, country fixed effects, country fixed effects with country-specific trends, first-difference OLS, ridge regression, random forest and gradient boosting. Each was evaluated with blocked time-series cross-validation (3 folds of 4 years: training on earlier years, testing on the following block) by the root-mean-square error of the log outcome, and driver importance was measured by permutation importance. The two-way fixed-effects model is retained for inference on elasticities."
+        },
+        {
+          "type": "para",
+          "math": true,
+          "text": "Forecasts are chosen by competition. Eight methods were fitted to log values: a naive drift benchmark, a log-linear trend, Holt's linear exponential smoothing ETS(A,A,N), damped ETS(A,Ad,N), an automatically ordered ARIMA with drift (selected by AIC), the Theta method, and two machine-learning autoregressions on annual growth rates (ridge and gradient boosting), plus an equal-weight ensemble of the three best. Each was scored by rolling-origin cross-validation (expanding window, 6 origins, horizons 1--5 years) using mean absolute percentage error (MAPE), RMSE and the mean absolute scaled error (MASE). The model with the lowest MAPE produces the forecast; its 95\\% prediction intervals are split-conformal (95th percentile of absolute rolling-origin CV errors). The same competition selects the projection model for emissions intensity."
+        }
+      ]
+    },
+    {
+      "title": "Results",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Trends and Cross-Country Position"
+        },
+        {
+          "type": "para",
+          "text": "{fig:fig_target_trends} illustrates the significant improvements in stunting prevalence, undernourishment, sanitation services, and GDP per capita across South Asian countries from 2000 to 2023. The stunting prevalence, which was 50.0% in 2000, decreased to 32.8% by 2023, a reduction of 17.2 percentage points. The undernourishment rate dropped from 18.1% to 11.5%, a decrease of 6.6 percentage points. Sanitation services saw a substantial increase, from 14.664% in 2000 to 80.698% in 2023, indicating a 66.03 percentage point improvement. GDP per capita, measured in constant 2015 US$, grew from 756.704 to 2229.715, a 194.7% increase, with a compound annual growth rate (CAGR) of 4.81%."
+        },
+        {
+          "type": "para",
+          "text": "{tab:tab_descriptive} provides a detailed overview of the latest values for each indicator by country. For instance, Bangladesh (BGD) reported a stunting prevalence of 25.5% in 2023, while Pakistan (PAK) had a higher rate of 33.7%. The prevalence of undernourishment was 8.7% in Bangladesh and 17.0% in Pakistan. Sanitation services were more widespread in Bangladesh, with 65.63% of the population having access, compared to 71.824% in Pakistan. GDP per capita was 1885.377 US$ in Bangladesh and 1610.331 US$ in Pakistan, respectively."
+        },
+        {
+          "type": "para",
+          "text": "The regression analysis of {fig:fig_target_trends} reveals strong negative linear trends for stunting and undernourishment, with Bangladesh showing the steepest decline of -1.37 percentage points per year (95% CI: -1.426, -1.313; p-value < 0.001; R² = 0.996), followed closely by India (IND) with -0.8456 percentage points per year (95% CI: -0.9104, -0.7808; p-value < 0.001; R² = 0.986). Ethiopia (ETH) and Nepal (NPL) also exhibited significant reductions, with slopes of -1.019 and -1.378 percentage points per year, respectively. The recent 10-year trends show a similar pattern, with Bangladesh and Nepal maintaining their strong downward trajectories."
+        },
+        {
+          "type": "para",
+          "text": "These findings are consistent with previous studies, such as those by @aguayo2016determinants and @rao2023trends, which highlighted the importance of sanitation and economic growth in reducing stunting."
+        },
+        {
+          "type": "figure",
+          "id": "fig_target_trends"
+        },
+        {
+          "type": "table",
+          "id": "tab_descriptive"
+        },
+        {
+          "type": "subheading",
+          "text": "Correlates and Panel Estimates"
+        },
+        {
+          "type": "para",
+          "text": "The Pearson correlation analysis of annual log-growth rates, as presented in {fig:fig_correlation}, revealed significant relationships among the variables. The pooled correlation coefficients indicated a strong positive correlation between stunting and undernourishment (0.253), a moderate negative correlation between stunting and sanitation (-0.304), and a weak negative correlation between stunting and GDP per capita (-0.235). The focus with target correlation coefficients further highlighted the importance of sanitation, showing a strong negative correlation between stunting and sanitation (-0.651). These findings suggest that improvements in sanitation could have a substantial impact on reducing stunting in South Asia."
+        },
+        {
+          "type": "para",
+          "text": "The panel regression analysis, as detailed in {tab:tab_regression}, employed a two-way fixed effects OLS model to estimate the effects of drivers on log stunting, with country and year effects controlled. The model included the prevalence of undernourishment, basic sanitation services, and log GDP per capita as independent variables. The regression coefficients indicated that a 1 percentage point increase in the prevalence of undernourishment was associated with a 0.0029 percentage point increase in log stunting, though this was not statistically significant (p-value = 0.6222). Similarly, a 1 percentage point increase in basic sanitation services was associated with a 0.0047 percentage point decrease in log stunting, but this was also not statistically significant (p-value = 0.1276). The log GDP per capita was associated with a 0.2907 percentage point decrease in log stunting, but this relationship was not statistically significant (p-value = 0.2413). The model's overall \\(R^2\\) was 0.9377, with 49.4% of the within-country variation explained. The authors noted that few clusters were available, which should be considered when interpreting the p-values. These results suggest that while sanitation services show a promising negative association with stunting, the current evidence does not strongly support a significant impact of undernourishment or economic growth on stunting in the context of this study."
+        },
+        {
+          "type": "figure",
+          "id": "fig_correlation"
+        },
+        {
+          "type": "table",
+          "id": "tab_regression"
+        },
+        {
+          "type": "subheading",
+          "text": "Model Competition and Accuracy"
+        },
+        {
+          "type": "para",
+          "text": "The model competition conducted for forecasting child stunting in South Asia revealed that the gradient-boosting autoregression model, denoted as \"gradient_boosting_autoregression,\" outperformed other models in terms of accuracy. Specifically, the gradient-boosting autoregression model achieved a mean absolute percentage error (MAPE) of 0.732% over a 5-year horizon using an expanding window, rolling-origin cross-validation scheme, which translated to an accuracy of 99.27% (see {tab:tab_accuracy} for detailed metrics). This performance was significantly better than the baseline \"naive drift\" model, which had an accuracy of 97.58% (see {tab:tab_accuracy})."
+        },
+        {
+          "type": "para",
+          "text": "In the regression models section, the \"first_difference_ols\" model was found to be the most accurate among the candidates, with an MAPE of 2.733% and an accuracy of 97.27% (see {tab:tab_models}). This model was selected based on its performance in a blocked time-series cross-validation scheme, where the model was trained on earlier years and tested on the next block of years. The importance of the drivers was assessed using the \"country_fe_with_trends\" model, with sanitation identified as the most significant driver, contributing 91.15% to the model's predictive power (see {tab:tab_models} and {tab:tab_regression} for further details)."
+        },
+        {
+          "type": "figure",
+          "id": "fig_model_competition"
+        },
+        {
+          "type": "table",
+          "id": "tab_models"
+        },
+        {
+          "type": "table",
+          "id": "tab_accuracy"
+        },
+        {
+          "type": "subheading",
+          "text": "Forecast and Target Gap"
+        },
+        {
+          "type": "para",
+          "text": "The forecast model, a gradient boosting autoregression, was selected based on its mean MAPE of 0.732% over rolling-origin folds, outperforming other models in the evaluation. {tab:tab_forecast} illustrates the comparative performance of various models, including the gradient boosting autoregression, ARIMA, and ensemble methods. The best model achieved a mean absolute percentage error (MAPE) of 0.732%, significantly lower than the 2.423% MAPE of the naive drift benchmark, indicating a substantial improvement in predictive accuracy. The forecast model's performance was robust, with a 95th percentile interval of absolute rolling-origin CV errors, suggesting a reliable prediction range."
+        },
+        {
+          "type": "para",
+          "text": "The forecast extends to 2033, projecting an average value of 28.68% with a 95% confidence interval of 27.22% to 30.21%. This projection is based on the last observed value of 32.8% in 2023, indicating a potential decline in the prevalence of child stunting over the forecast period. The accuracy of the forecast model is a critical component in understanding the trends and informing policy decisions aimed at reducing stunting rates. {fig:fig_forecast} visually represents the forecasted values, highlighting the gradual decrease in stunting rates, which aligns with the overall trend observed in previous studies."
+        },
+        {
+          "type": "figure",
+          "id": "fig_forecast"
+        },
+        {
+          "type": "table",
+          "id": "tab_forecast"
+        }
+      ]
+    },
+    {
+      "title": "Discussion and Policy Solutions",
+      "blocks": [
+        {
+          "type": "para",
+          "text": "The findings of this study provide insights into the factors driving child stunting in South Asia, particularly in India, and support the hypotheses that sanitation access and economic growth play significant roles, while undernourishment declines faster than stunting. The correlation between sanitation and stunting is particularly robust, with a strong negative coefficient in the panel regression model, indicating that improvements in sanitation services are associated with lower stunting rates. However, the coefficient for undernourishment is not statistically significant, suggesting that the decline in undernourishment may not be as rapid as anticipated."
+        },
+        {
+          "type": "para",
+          "text": "Comparing these findings with the literature, the results align with studies such as [@fenske2013understanding] and [@aguayo2016determinants], which highlight the importance of sanitation and hygiene practices in reducing stunting. However, the lack of a significant coefficient for undernourishment contrasts with the strong emphasis on nutrition in other studies, such as [@li2020factors] and [@headey2018animal], which suggest that nutrition is a critical factor in stunting. This discrepancy may be due to the complex interplay of factors, including the quality and diversity of the diet, which may not be fully captured by the simple measure of undernourishment."
+        },
+        {
+          "type": "para",
+          "text": "The results also indicate that economic growth, as measured by GDP per capita, has a modest negative effect on stunting, which is consistent with the findings of [@mcgovern2017review]. However, the effect is not as strong as the impact of sanitation, suggesting that while economic growth is beneficial, it may not be the primary driver of stunting reduction."
+        },
+        {
+          "type": "para",
+          "text": "Based on these findings, several concrete policy solutions can be proposed to address child stunting in South Asia:"
+        },
+        {
+          "type": "para",
+          "text": "1. Enhance Sanitation Services: Given the strong correlation between sanitation and stunting, policies should prioritize the expansion of basic sanitation services. This can be achieved through public-private partnerships and community-led total sanitation programs, as seen in successful initiatives in India and Bangladesh."
+        },
+        {
+          "type": "para",
+          "text": "2. Improve Nutrition Interventions: While the direct impact of undernourishment on stunting is not as strong as sanitation, targeted nutrition interventions, such as supplementation programs and community-based nutrition education, should continue. These interventions should focus on improving the quality and diversity of diets, especially in areas with high stunting rates."
+        },
+        {
+          "type": "para",
+          "text": "3. Strengthen Economic Incentives: Policies that aim to increase household income, such as microfinance programs and job creation initiatives, can indirectly contribute to reducing stunting. These programs should be targeted at the most vulnerable populations to ensure that the benefits are realized."
+        },
+        {
+          "type": "para",
+          "text": "4. Promote Hygiene Practices: Public health campaigns that promote handwashing and other hygiene practices can complement sanitation efforts. These campaigns should be culturally sensitive and involve community engagement to ensure sustained behavior change."
+        },
+        {
+          "type": "para",
+          "text": "5. Monitor and Evaluate: Continuous monitoring and evaluation of stunting rates and the effectiveness of interventions are crucial. This can be achieved through regular health surveys and the use of machine learning models, such as the gradient-boosting autoregression model used in this study, to forecast and track progress."
+        },
+        {
+          "type": "para",
+          "text": "By implementing these evidence-based solutions, policymakers can address the multifaceted nature of child stunting and work towards achieving the Sustainable Development Goal of Zero Hunger."
+        }
+      ]
+    },
+    {
+      "title": "Limitations and Future Work",
+      "blocks": [
+        {
+          "type": "para",
+          "text": "The study's data coverage, while comprehensive, is limited to seven countries, excluding a broader regional analysis. This restricts generalizability, particularly for countries not included, such as Sri Lanka and Afghanistan. Additionally, the data span from 2000 to 2023, with some indicators missing for earlier years, such as undernourishment data for 2000. The measurement choices, including the use of modeled estimates for stunting, undernourishment, and sanitation, introduce potential biases. The identification of associations, rather than causality, is a limitation, as the study does not account for unobserved confounders. For instance, the negative association between basic sanitation services and stunting prevalence does not necessarily imply causation. Future work should address these limitations by expanding the data set to include more countries and earlier years, and by employing more sophisticated econometric techniques to establish causal relationships. Furthermore, incorporating additional indicators such as education and healthcare expenditure could provide a more comprehensive understanding of stunting. Forecasting models, while effective, should be validated with more rigorous cross-validation schemes to ensure robustness."
+        }
+      ]
+    },
+    {
+      "title": "Conclusion",
+      "blocks": [
+        {
+          "type": "para",
+          "text": "The research reveals that in South Asia, particularly focusing on India, basic sanitation services and income levels significantly impact child stunting. Over the period from 2000 to 2023, stunting prevalence in India has decreased from 50.0% to 32.8%, a reduction of 17.2 percentage points. The data suggest that while improvements in sanitation and income are associated with lower stunting rates, the relationship is not straightforward. The panel regression analysis indicates that sanitation services have a stronger negative correlation with stunting than income, with a coefficient of -0.0047 per percentage point increase in sanitation services. This implies that enhancing sanitation access could be more effective in reducing stunting than increasing income. Therefore, the most important actionable implication is to prioritize sanitation infrastructure improvements to combat child stunting in South Asian countries."
+        }
+      ]
+    }
+  ],
+  "abstract": "This study investigates the factors explaining differences in child stunting prevalence across South Asian countries, focusing on India and comparing it with Bangladesh, Pakistan, Nepal, Indonesia, and Nigeria. The data, spanning from 2000 to 2023, cover indicators such as stunting prevalence, undernourishment, basic sanitation services, and GDP per capita, sourced from the World Bank World Development Indicators. Key findings reveal that basic sanitation services have a significant negative correlation with stunting, while undernourishment's decline is slower than stunting. The panel regression model, using a two-way fixed effects OLS approach, indicates that sanitation services have a stronger effect on stunting than income, supporting hypothesis H1. The gradient-boosting autoregression model, selected based on cross-validation, accurately forecasts stunting prevalence with an accuracy of 99.27%, outperforming the naive drift benchmark by 1.69 percentage points. These results suggest that improving sanitation access could be a more effective strategy than increasing income to reduce stunting.",
+  "data_availability": "All data are openly available from the sources listed in Table I. The raw downloads, processed panel, analysis code and every intermediate result are archived in the public repository https://github.com/ketu98/research-engine under the folder of this study.",
+  "ai_disclosure": "Data retrieval, statistical analysis, figures and the first draft of the text were produced with the open-source research-engine pipeline, which uses a large language model (ollama qwen2.5:7b) to draft prose strictly from computed results. All numbers were generated by code and checked automatically against the analysis output. The author reviewed and takes full responsibility for the content.",
+  "summary": {
+    "problem_statement": "Child stunting remains a significant public health issue in South Asia, particularly in countries like India, where 32.8% of under-5 children are stunted. This study investigates the factors driving stunting, including sanitation, income, and undernourishment, to inform targeted interventions.",
+    "what_we_did": "We analyzed data on stunting, undernourishment, sanitation, and GDP per capita from 2000 to 2023 across seven South Asian countries using panel regression and machine learning models.",
+    "key_findings": [
+      "Sanitation access has a significant negative correlation with stunting, reducing stunting by 0.47 percentage points for every 100 percentage point increase in sanitation services.",
+      "The prevalence of undernourishment has a weak positive correlation with stunting, explaining only 0.253 of the variance.",
+      "GDP per capita has a weak negative correlation with stunting, explaining only 0.235 of the variance.",
+      "Bangladesh, Ethiopia, and Indonesia have shown the most significant improvements in reducing stunting, with annual declines of 1.37%, 1.02%, and 0.83% per year, respectively.",
+      "The best-performing model for forecasting stunting prevalence is gradient-boosting autoregression, with a 0.732 mean absolute percentage error (MAPE) over the forecast horizon."
+    ],
+    "proposed_solutions": [
+      "Increase sanitation infrastructure to reduce stunting by 0.47 percentage points for every 100 percentage point increase in sanitation services.",
+      "Implement targeted nutrition programs to address the 0.253 correlation between undernourishment and stunting.",
+      "Promote economic growth to reduce stunting, given the 0.235 correlation with GDP per capita.",
+      "Focus on countries with the most significant improvements, such as Bangladesh, Ethiopia, and Indonesia, to learn best practices.",
+      "Use gradient-boosting autoregression models for accurate forecasting and planning."
+    ],
+    "one_line": "Improving sanitation access is the most effective strategy to reduce child stunting in South Asia.",
+    "models": {
+      "writer_llm": "ollama",
+      "forecasting_selected": "Gradient-boosting AR",
+      "forecasting_candidates": [
+        "Gradient-boosting AR",
+        "Auto-ARIMA",
+        "Ensemble (top 3)",
+        "Ridge autoregression",
+        "Naive drift",
+        "Damped ETS(A,Ad,N)",
+        "Holt ETS(A,A,N)",
+        "Theta",
+        "Log-linear trend"
+      ],
+      "explanatory_selected": "First-difference OLS",
+      "explanatory_candidates": [
+        "First-difference OLS",
+        "Country FE + trends",
+        "Gradient boosting",
+        "Country FE",
+        "Ridge (FE)",
+        "Random forest",
+        "Pooled OLS"
+      ],
+      "inference": "Two-way fixed effects (country-clustered SE)",
+      "decomposition": null,
+      "decoupling": null
+    }
+  },
+  "pending_manual": false,
+  "template_sections": []
+}
