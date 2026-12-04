@@ -1,0 +1,1714 @@
+{
+ "title": "Debt in India",
+ "paper_title": "Growth, Inflation and Public Debt Sustainability in Emerging Markets",
+ "domain": "macroeconomics",
+ "country": "IND",
+ "author": "Aniket Ghosh",
+ "framing_by_ai": true,
+ "findings": {
+  "target": "debt",
+  "label": "General government gross debt",
+  "label_l": "government debt",
+  "unit": "% of GDP",
+  "country": "IND",
+  "trend": {
+   "indicator": "debt",
+   "label": "General government gross debt",
+   "unit": "% of GDP",
+   "first_year": 2000,
+   "first_value": 74.9,
+   "last_year": 2029,
+   "last_value": 78.4,
+   "change_pct": null,
+   "change_pp": 3.5,
+   "cagr_pct": null,
+   "mean": 77.5933,
+   "sd": 6.9028,
+   "n": 30,
+   "first": "74.9%",
+   "last": "78.4%",
+   "change": "rose by 3.5 percentage points"
+  },
+  "compare": {
+   "rows": [
+    [
+     "ERI",
+     260.4,
+     false
+    ],
+    [
+     "SDN",
+     225.2,
+     false
+    ],
+    [
+     "JPN",
+     191.5,
+     false
+    ],
+    [
+     "SGP",
+     168.5,
+     false
+    ],
+    [
+     "LBY",
+     158.6,
+     false
+    ],
+    [
+     "BHR",
+     155.1,
+     false
+    ],
+    [
+     "LBN",
+     139.4,
+     false
+    ],
+    [
+     "USA",
+     136.4,
+     false
+    ],
+    [
+     "ITA",
+     136.2,
+     false
+    ],
+    [
+     "MDV",
+     130.1,
+     false
+    ],
+    [
+     "NMQ",
+     130.0,
+     false
+    ],
+    [
+     "MAE",
+     129.6,
+     false
+    ],
+    [
+     "BTN",
+     127.9,
+     false
+    ],
+    [
+     "SEN",
+     127.7,
+     false
+    ],
+    [
+     "VCT",
+     125.5,
+     false
+    ],
+    [
+     "WHQ",
+     122.7,
+     false
+    ],
+    [
+     "FRA",
+     122.6,
+     false
+    ],
+    [
+     "GRC",
+     119.9,
+     false
+    ],
+    [
+     "CHN",
+     116.4,
+     false
+    ],
+    [
+     "BEL",
+     116.4,
+     false
+    ],
+    [
+     "EAQ",
+     116.2,
+     false
+    ],
+    [
+     "ADVEC",
+     111.7,
+     false
+    ],
+    [
+     "CAN",
+     110.4,
+     false
+    ],
+    [
+     "MOZ",
+     109.8,
+     false
+    ],
+    [
+     "GAB",
+     109.5,
+     false
+    ],
+    [
+     "UKR",
+     107.3,
+     false
+    ],
+    [
+     "BRA",
+     103.2,
+     false
+    ],
+    [
+     "GBR",
+     101.6,
+     false
+    ],
+    [
+     "DA",
+     100.4,
+     false
+    ],
+    [
+     "WEOWORLD",
+     98.9,
+     false
+    ],
+    [
+     "FIN",
+     97.1,
+     false
+    ],
+    [
+     "APQ",
+     96.7,
+     false
+    ],
+    [
+     "CPV",
+     92.3,
+     false
+    ],
+    [
+     "ESP",
+     92.0,
+     false
+    ],
+    [
+     "TUN",
+     90.8,
+     false
+    ],
+    [
+     "DMA",
+     90.2,
+     false
+    ],
+    [
+     "EURO",
+     89.4,
+     false
+    ],
+    [
+     "BOL",
+     88.9,
+     false
+    ],
+    [
+     "MUS",
+     88.7,
+     false
+    ],
+    [
+     "LKA",
+     87.4,
+     false
+    ],
+    [
+     "WEQ",
+     86.9,
+     false
+    ],
+    [
+     "FJI",
+     86.0,
+     false
+    ],
+    [
+     "EU",
+     85.3,
+     false
+    ],
+    [
+     "HUN",
+     85.1,
+     false
+    ],
+    [
+     "SLV",
+     85.0,
+     false
+    ],
+    [
+     "AUT",
+     82.9,
+     false
+    ],
+    [
+     "SMQ",
+     82.4,
+     false
+    ],
+    [
+     "OEMDC",
+     82.0,
+     false
+    ],
+    [
+     "TTO",
+     80.4,
+     false
+    ],
+    [
+     "BRB",
+     80.3,
+     false
+    ],
+    [
+     "EUQ",
+     80.2,
+     false
+    ],
+    [
+     "ZAF",
+     79.5,
+     false
+    ],
+    [
+     "JOR",
+     78.4,
+     false
+    ],
+    [
+     "IND",
+     78.4,
+     true
+    ],
+    [
+     "LCA",
+     78.3,
+     false
+    ],
+    [
+     "EGY",
+     78.0,
+     false
+    ],
+    [
+     "NAQ",
+     77.3,
+     false
+    ],
+    [
+     "POL",
+     77.0,
+     false
+    ],
+    [
+     "PRT",
+     75.3,
+     false
+    ],
+    [
+     "KEN",
+     74.4,
+     false
+    ],
+    [
+     "SAQ",
+     74.2,
+     false
+    ],
+    [
+     "WE",
+     74.0,
+     false
+    ],
+    [
+     "KNA",
+     74.0,
+     false
+    ],
+    [
+     "AS5",
+     72.9,
+     false
+    ],
+    [
+     "DEU",
+     71.5,
+     false
+    ],
+    [
+     "ISR",
+     71.2,
+     false
+    ],
+    [
+     "DZA",
+     71.0,
+     false
+    ],
+    [
+     "URY",
+     69.8,
+     false
+    ],
+    [
+     "MWI",
+     69.6,
+     false
+    ],
+    [
+     "COG",
+     69.5,
+     false
+    ],
+    [
+     "THA",
+     69.4,
+     false
+    ],
+    [
+     "NAM",
+     69.2,
+     false
+    ],
+    [
+     "GNB",
+     68.2,
+     false
+    ],
+    [
+     "ROU",
+     68.1,
+     false
+    ],
+    [
+     "GRD",
+     67.6,
+     false
+    ],
+    [
+     "SVK",
+     67.3,
+     false
+    ],
+    [
+     "ZMB",
+     67.2,
+     false
+    ],
+    [
+     "MYS",
+     66.7,
+     false
+    ],
+    [
+     "BLZ",
+     66.3,
+     false
+    ],
+    [
+     "SVN",
+     65.9,
+     false
+    ],
+    [
+     "COL",
+     65.9,
+     false
+    ],
+    [
+     "SEQ",
+     65.7,
+     false
+    ],
+    [
+     "IRQ",
+     65.3,
+     false
+    ],
+    [
+     "MEX",
+     64.0,
+     false
+    ],
+    [
+     "MAR",
+     63.9,
+     false
+    ],
+    [
+     "CRI",
+     63.3,
+     false
+    ],
+    [
+     "ATG",
+     63.1,
+     false
+    ],
+    [
+     "MNE",
+     62.4,
+     false
+    ],
+    [
+     "JAM",
+     62.4,
+     false
+    ],
+    [
+     "RWA",
+     62.0,
+     false
+    ],
+    [
+     "LAO",
+     61.8,
+     false
+    ],
+    [
+     "AFQ",
+     61.6,
+     false
+    ],
+    [
+     "PAK",
+     61.3,
+     false
+    ],
+    [
+     "BHS",
+     60.5,
+     false
+    ],
+    [
+     "ARG",
+     60.3,
+     false
+    ],
+    [
+     "TGO",
+     60.2,
+     false
+    ],
+    [
+     "GMB",
+     60.1,
+     false
+    ],
+    [
+     "PHL",
+     59.7,
+     false
+    ],
+    [
+     "HRV",
+     57.3,
+     false
+    ],
+    [
+     "NZL",
+     57.1,
+     false
+    ],
+    [
+     "MNG",
+     56.5,
+     false
+    ],
+    [
+     "UGA",
+     56.0,
+     false
+    ],
+    [
+     "WBG",
+     55.9,
+     false
+    ],
+    [
+     "SSQ",
+     55.3,
+     false
+    ],
+    [
+     "MMR",
+     55.3,
+     false
+    ],
+    [
+     "MKD",
+     55.0,
+     false
+    ],
+    [
+     "ECU",
+     54.5,
+     false
+    ],
+    [
+     "AZQ",
+     54.4,
+     false
+    ],
+    [
+     "BWA",
+     54.4,
+     false
+    ],
+    [
+     "AUS",
+     54.1,
+     false
+    ],
+    [
+     "CIV",
+     53.7,
+     false
+    ],
+    [
+     "SWZ",
+     53.7,
+     false
+    ],
+    [
+     "SSA",
+     53.6,
+     false
+    ],
+    [
+     "AGO",
+     53.5,
+     false
+    ],
+    [
+     "PAN",
+     53.5,
+     false
+    ],
+    [
+     "DOM",
+     53.4,
+     false
+    ],
+    [
+     "LTU",
+     53.1,
+     false
+    ],
+    [
+     "BEN",
+     53.1,
+     false
+    ],
+    [
+     "LBR",
+     52.8,
+     false
+    ],
+    [
+     "EEQ",
+     51.9,
+     false
+    ],
+    [
+     "LVA",
+     51.8,
+     false
+    ],
+    [
+     "MDG",
+     50.9,
+     false
+    ],
+    [
+     "ABW",
+     50.9,
+     false
+    ],
+    [
+     "CZE",
+     50.9,
+     false
+    ],
+    [
+     "PLW",
+     50.6,
+     false
+    ],
+    [
+     "BFA",
+     50.4,
+     false
+    ],
+    [
+     "ISL",
+     50.0,
+     false
+    ],
+    [
+     "SYC",
+     50.0,
+     false
+    ],
+    [
+     "OAE",
+     50.0,
+     false
+    ],
+    [
+     "NPL",
+     49.9,
+     false
+    ],
+    [
+     "CMQ",
+     49.9,
+     false
+    ],
+    [
+     "STP",
+     49.6,
+     false
+    ],
+    [
+     "LSO",
+     49.2,
+     false
+    ],
+    [
+     "SMR",
+     49.1,
+     false
+    ],
+    [
+     "GHA",
+     49.0,
+     false
+    ],
+    [
+     "MECA",
+     48.8,
+     false
+    ],
+    [
+     "MEQ",
+     48.3,
+     false
+    ],
+    [
+     "KOR",
+     48.2,
+     false
+    ],
+    [
+     "MDA",
+     47.7,
+     false
+    ],
+    [
+     "ARM",
+     47.5,
+     false
+    ],
+    [
+     "CHL",
+     47.2,
+     false
+    ],
+    [
+     "ALB",
+     47.1,
+     false
+    ],
+    [
+     "NLD",
+     46.3,
+     false
+    ],
+    [
+     "CAF",
+     46.1,
+     false
+    ],
+    [
+     "MLT",
+     45.5,
+     false
+    ],
+    [
+     "BGD",
+     45.5,
+     false
+    ],
+    [
+     "SSD",
+     45.4,
+     false
+    ],
+    [
+     "CBQ",
+     44.2,
+     false
+    ],
+    [
+     "NER",
+     44.2,
+     false
+    ],
+    [
+     "TON",
+     44.2,
+     false
+    ],
+    [
+     "TZA",
+     43.9,
+     false
+    ],
+    [
+     "EDE",
+     43.8,
+     false
+    ],
+    [
+     "SAU",
+     43.1,
+     false
+    ],
+    [
+     "PIQ",
+     42.9,
+     false
+    ],
+    [
+     "SRB",
+     42.2,
+     false
+    ],
+    [
+     "IRN",
+     41.7,
+     false
+    ],
+    [
+     "IDN",
+     41.5,
+     false
+    ],
+    [
+     "GNQ",
+     40.9,
+     false
+    ],
+    [
+     "VUT",
+     40.8,
+     false
+    ],
+    [
+     "HND",
+     40.2,
+     false
+    ],
+    [
+     "MLI",
+     39.1,
+     false
+    ],
+    [
+     "BIH",
+     38.9,
+     false
+    ],
+    [
+     "SLE",
+     38.8,
+     false
+    ],
+    [
+     "CYP",
+     38.5,
+     false
+    ],
+    [
+     "MRT",
+     38.3,
+     false
+    ],
+    [
+     "BGR",
+     38.2,
+     false
+    ],
+    [
+     "EST",
+     38.2,
+     false
+    ],
+    [
+     "BDI",
+     37.6,
+     false
+    ],
+    [
+     "CHE",
+     37.0,
+     false
+    ],
+    [
+     "CMR",
+     36.8,
+     false
+    ],
+    [
+     "QAT",
+     36.8,
+     false
+    ],
+    [
+     "PNG",
+     36.6,
+     false
+    ],
+    [
+     "PRY",
+     36.6,
+     false
+    ],
+    [
+     "SLB",
+     35.4,
+     false
+    ],
+    [
+     "SUR",
+     35.4,
+     false
+    ],
+    [
+     "KWT",
+     34.7,
+     false
+    ],
+    [
+     "LUX",
+     34.7,
+     false
+    ],
+    [
+     "SWE",
+     33.6,
+     false
+    ],
+    [
+     "NOR",
+     33.0,
+     false
+    ],
+    [
+     "NGA",
+     32.5,
+     false
+    ],
+    [
+     "ETH",
+     31.8,
+     false
+    ],
+    [
+     "GEO",
+     31.7,
+     false
+    ],
+    [
+     "KGZ",
+     30.8,
+     false
+    ],
+    [
+     "COM",
+     30.8,
+     false
+    ],
+    [
+     "COD",
+     30.0,
+     false
+    ],
+    [
+     "SYR",
+     30.0,
+     false
+    ],
+    [
+     "OMN",
+     29.8,
+     false
+    ],
+    [
+     "PER",
+     29.8,
+     false
+    ],
+    [
+     "GTM",
+     29.7,
+     false
+    ],
+    [
+     "BLR",
+     28.4,
+     false
+    ],
+    [
+     "KAZ",
+     28.3,
+     false
+    ],
+    [
+     "KIR",
+     28.2,
+     false
+    ],
+    [
+     "ZWE",
+     28.1,
+     false
+    ],
+    [
+     "GUY",
+     27.9,
+     false
+    ],
+    [
+     "NIC",
+     27.9,
+     false
+    ],
+    [
+     "ARE",
+     27.4,
+     false
+    ],
+    [
+     "TCD",
+     27.3,
+     false
+    ],
+    [
+     "RUS",
+     27.2,
+     false
+    ],
+    [
+     "IRL",
+     26.9,
+     false
+    ],
+    [
+     "DNK",
+     26.3,
+     false
+    ],
+    [
+     "KHM",
+     25.4,
+     false
+    ],
+    [
+     "AND",
+     25.3,
+     false
+    ],
+    [
+     "UZB",
+     25.0,
+     false
+    ],
+    [
+     "VNM",
+     24.6,
+     false
+    ],
+    [
+     "GIN",
+     24.4,
+     false
+    ],
+    [
+     "CAQ",
+     24.4,
+     false
+    ],
+    [
+     "TUR",
+     24.1,
+     false
+    ],
+    [
+     "WSM",
+     22.2,
+     false
+    ],
+    [
+     "UVK",
+     20.7,
+     false
+    ],
+    [
+     "TJK",
+     20.7,
+     false
+    ],
+    [
+     "DJI",
+     20.5,
+     false
+    ],
+    [
+     "TWN",
+     18.6,
+     false
+    ],
+    [
+     "HKG",
+     18.4,
+     false
+    ],
+    [
+     "PRI",
+     18.3,
+     false
+    ],
+    [
+     "AZE",
+     16.5,
+     false
+    ],
+    [
+     "TLS",
+     13.8,
+     false
+    ],
+    [
+     "MHL",
+     11.5,
+     false
+    ],
+    [
+     "HTI",
+     9.5,
+     false
+    ],
+    [
+     "FSM",
+     8.2,
+     false
+    ],
+    [
+     "AFG",
+     7.6,
+     false
+    ],
+    [
+     "TUV",
+     2.7,
+     false
+    ],
+    [
+     "TKM",
+     2.6,
+     false
+    ],
+    [
+     "BRN",
+     1.4,
+     false
+    ],
+    [
+     "LIE",
+     0.5,
+     false
+    ],
+    [
+     "NRU",
+     0.4,
+     false
+    ],
+    [
+     "MAC",
+     0.0,
+     false
+    ],
+    [
+     "SOM",
+     NaN,
+     false
+    ],
+    [
+     "VEN",
+     NaN,
+     false
+    ],
+    [
+     "YEM",
+     NaN,
+     false
+    ]
+   ],
+   "year": 2019.0,
+   "rank": 54,
+   "n": 229,
+   "top": [
+    "ERI",
+    "260%"
+   ],
+   "bottom": [
+    "YEM",
+    "nan%"
+   ]
+  },
+  "drivers": {
+   "items": [
+    {
+     "name": "Real GDP growth",
+     "clear": true,
+     "up": false,
+     "say": "When real GDP growth rose within a country, government debt tended to go down."
+    },
+    {
+     "name": "Inflation, average consumer prices",
+     "clear": true,
+     "up": false,
+     "say": "When inflation, average consumer prices rose within a country, government debt tended to go down."
+    }
+   ],
+   "n_countries": 224
+  },
+  "forecast": {
+   "year": 2039,
+   "mean": "79.2%",
+   "lo": "60.7%",
+   "vs_now": "about the same as",
+   "now": "78.4%",
+   "now_year": 2029,
+   "hi": "103%",
+   "path": [
+    {
+     "year": 2030,
+     "mean": 78.48,
+     "lo95": 72.14,
+     "hi95": 85.38
+    },
+    {
+     "year": 2031,
+     "mean": 78.56,
+     "lo95": 69.73,
+     "hi95": 88.5
+    },
+    {
+     "year": 2032,
+     "mean": 78.64,
+     "lo95": 67.96,
+     "hi95": 90.99
+    },
+    {
+     "year": 2033,
+     "mean": 78.71,
+     "lo95": 66.51,
+     "hi95": 93.16
+    },
+    {
+     "year": 2034,
+     "mean": 78.79,
+     "lo95": 65.26,
+     "hi95": 95.12
+    },
+    {
+     "year": 2035,
+     "mean": 78.87,
+     "lo95": 64.17,
+     "hi95": 96.95
+    },
+    {
+     "year": 2036,
+     "mean": 78.95,
+     "lo95": 63.18,
+     "hi95": 98.66
+    },
+    {
+     "year": 2037,
+     "mean": 79.03,
+     "lo95": 62.27,
+     "hi95": 100.29
+    },
+    {
+     "year": 2038,
+     "mean": 79.11,
+     "lo95": 61.44,
+     "hi95": 101.85
+    },
+    {
+     "year": 2039,
+     "mean": 79.19,
+     "lo95": 60.67,
+     "hi95": 103.36
+    }
+   ],
+   "last": {
+    "year": 2029,
+    "value": 78.4
+   },
+   "n_models": 9
+  },
+  "accuracy": {
+   "model": "the Theta method, a classic trend model",
+   "mape": 4.503,
+   "bench": 93.91,
+   "board": [
+    [
+     "Theta",
+     4.503
+    ],
+    [
+     "Ridge regression",
+     5.011
+    ],
+    [
+     "Top-3 average",
+     5.165
+    ],
+    [
+     "Simple trend",
+     6.092
+    ],
+    [
+     "Damped smoothing",
+     10.492
+    ],
+    [
+     "Holt smoothing",
+     10.692
+    ],
+    [
+     "ARIMA",
+     12.538
+    ],
+    [
+     "Growth line",
+     13.34
+    ],
+    [
+     "Gradient boosting",
+     15.785
+    ]
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "heading": "Debt in India",
+   "sub": "Is India’s debt growing too fast?",
+   "say": [
+    "Debt in India.",
+    "Here is the research, explained in plain language."
+   ],
+   "id": "s01"
+  },
+  {
+   "kind": "stats",
+   "kicker": "The problem",
+   "heading": "The problem",
+   "stats": [
+    {
+     "value": 78.4,
+     "unit": "% of GDP",
+     "label": "Government debt in IND, 2029",
+     "icon": null,
+     "say": "In 2029, government debt in IND stood at 78.4%."
+    },
+    {
+     "value": 6.9,
+     "unit": "%",
+     "label": "Real GDP growth, 2029",
+     "icon": null,
+     "say": "And real GDP growth is 6.9%."
+    }
+   ],
+   "say": [
+    "India’s debt is growing, from 74.9% to 78.4% in 20 years.",
+    "It’s the 54th-highest among 229 countries.",
+    "In 2029, government debt in IND stood at 78.4%.",
+    "And real GDP growth is 6.9%."
+   ],
+   "id": "s02"
+  },
+  {
+   "kind": "points",
+   "kicker": "Why it matters",
+   "heading": "Why should you care?",
+   "points": [
+    "future taxes",
+    "services funding"
+   ],
+   "say": [
+    "Affects future taxes and services",
+    "Limits money for other needs"
+   ],
+   "reveal": [
+    1,
+    2
+   ],
+   "id": "s03"
+  },
+  {
+   "kind": "statement",
+   "kicker": "The research question",
+   "heading": "Is India’s debt growing too fast?",
+   "say": [
+    "India’s government debt is rising. Is it a problem?",
+    "Will India’s economy handle the debt?"
+   ],
+   "id": "s04"
+  },
+  {
+   "kind": "flow",
+   "kicker": "How the study worked",
+   "heading": "What the study did",
+   "steps": [
+    {
+     "icon": "database",
+     "label": "30 years of official data",
+     "say": "It collected 30 years of official data from the IMF."
+    },
+    {
+     "icon": "globe",
+     "label": "IND + 6 countries",
+     "say": "It put IND side by side with 6 other countries."
+    },
+    {
+     "icon": "chart-line",
+     "label": "Measured the trend",
+     "say": "It measured how fast things changed, and whether the change is real or just noise."
+    },
+    {
+     "icon": "search",
+     "label": "Tested what moves it",
+     "say": "It tested which factors move government debt up or down."
+    },
+    {
+     "icon": "trophy",
+     "label": "9 models competed to forecast",
+     "say": "And it made 9 forecasting models compete, then used the most accurate one to look ahead."
+    }
+   ],
+   "say": [
+    "Here is what the study actually did, step by step.",
+    "It collected 30 years of official data from the IMF.",
+    "It put IND side by side with 6 other countries.",
+    "It measured how fast things changed, and whether the change is real or just noise.",
+    "It tested which factors move government debt up or down.",
+    "And it made 9 forecasting models compete, then used the most accurate one to look ahead."
+   ],
+   "id": "s05"
+  },
+  {
+   "kind": "points",
+   "kicker": "Key terms",
+   "heading": "What the numbers mean",
+   "points": [
+    "General government gross debt",
+    "Real GDP growth",
+    "Inflation, average consumer prices"
+   ],
+   "say": [
+    "First, a quick guide to what was measured.",
+    "Money a country owes, like a big loan",
+    "Real GDP growth is measured in %.",
+    "Inflation, average consumer prices is measured in %."
+   ],
+   "reveal": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "id": "s06"
+  },
+  {
+   "kind": "chart",
+   "chart": "trend",
+   "kicker": "Finding 1: the trend",
+   "heading": "Government debt in IND",
+   "say": [
+    "The first finding is the trend.",
+    "In 2000, government debt was 74.9%. By 2029 it was 78.4%.",
+    "So over 29 years, it rose by 3.5 percentage points."
+   ],
+   "id": "s07"
+  },
+  {
+   "kind": "chart",
+   "chart": "compare",
+   "kicker": "Finding 2: compared with others",
+   "heading": "Where IND stands (2019.0)",
+   "say": [
+    "Next, the study compared IND with other countries.",
+    "In 2019.0, IND was the 54th-highest of the 229 countries.",
+    "ERI was highest at 260%, and YEM was lowest at nan%."
+   ],
+   "id": "s08"
+  },
+  {
+   "kind": "drivers",
+   "kicker": "Finding 3: what is linked to it",
+   "heading": "What moves government debt?",
+   "items": [
+    {
+     "name": "Real GDP growth",
+     "clear": true,
+     "up": false,
+     "say": "When real GDP growth rose within a country, government debt tended to go down."
+    },
+    {
+     "name": "Inflation, average consumer prices",
+     "clear": true,
+     "up": false,
+     "say": "When inflation, average consumer prices rose within a country, government debt tended to go down."
+    }
+   ],
+   "say": [
+    "The study then tested what goes with government debt rising or falling.",
+    "It compared changes inside each country over time, so fixed differences between countries do not distort the picture.",
+    "When real GDP growth rose within a country, government debt tended to go down.",
+    "When inflation, average consumer prices rose within a country, government debt tended to go down."
+   ],
+   "id": "s09"
+  },
+  {
+   "kind": "chart",
+   "chart": "forecast",
+   "kicker": "Finding 4: the outlook",
+   "heading": "What comes next for government debt",
+   "say": [
+    "Finally, the study looked ahead.",
+    "Its best model expects about 79.2% by 2039, about the same as the 78.4% of 2029.",
+    "The likely range is between 60.7% and 103%."
+   ],
+   "id": "s10"
+  },
+  {
+   "kind": "race",
+   "kicker": "How sure are we?",
+   "heading": "The forecasting contest",
+   "board": [
+    [
+     "Theta",
+     4.503
+    ],
+    [
+     "Ridge regression",
+     5.011
+    ],
+    [
+     "Top-3 average",
+     5.165
+    ],
+    [
+     "Simple trend",
+     6.092
+    ],
+    [
+     "Damped smoothing",
+     10.492
+    ],
+    [
+     "Holt smoothing",
+     10.692
+    ],
+    [
+     "ARIMA",
+     12.538
+    ],
+    [
+     "Growth line",
+     13.34
+    ],
+    [
+     "Gradient boosting",
+     15.785
+    ]
+   ],
+   "say": [
+    "How reliable is that forecast? The study made 9 forecasting methods compete.",
+    "Each had to predict years it had not seen, like a practice exam.",
+    "The winner, the Theta method, a classic trend model, was off by about 4.5% on average.",
+    "Simply extending the past trend was off by about 6.1%."
+   ],
+   "id": "s11"
+  },
+  {
+   "kind": "points",
+   "kicker": "What it means",
+   "heading": "So what does this tell us?",
+   "points": [
+    "debt growth slows growth",
+    "inflation reduces debt"
+   ],
+   "say": [
+    "Debt goes up with slower growth",
+    "Inflation helps lower debt"
+   ],
+   "reveal": [
+    1,
+    2
+   ],
+   "id": "s12"
+  },
+  {
+   "kind": "solutions",
+   "kicker": "The solutions",
+   "heading": "How the study suggests fixing it",
+   "items": [
+    {
+     "short": "Watch growth and inflation",
+     "because": "They affect debt",
+     "say": "Keep an eye on how the economy is doing."
+    },
+    {
+     "short": "Plan for the future",
+     "because": "Debt could rise",
+     "say": "Plan ahead to avoid big problems."
+    }
+   ],
+   "say": [
+    "Based on these findings, the study proposes solutions.",
+    "They affect debt. Keep an eye on how the economy is doing.",
+    "Debt could rise. Plan ahead to avoid big problems."
+   ],
+   "id": "s13"
+  },
+  {
+   "kind": "points",
+   "kicker": "Keep in mind",
+   "heading": "The limits of this study",
+   "points": [
+    "Links, not proof of cause",
+    "Only 224 countries compared",
+    "Forecasts assume the past continues"
+   ],
+   "say": [
+    "A few honest limits.",
+    "The study finds patterns in the data; it does not prove what causes what.",
+    "It compares only 224 countries, so some results are uncertain.",
+    "And forecasts assume the past pattern continues, so new policies can change the outcome."
+   ],
+   "reveal": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "id": "s14"
+  },
+  {
+   "kind": "end",
+   "kicker": "The takeaway",
+   "heading": "India’s debt is rising, but it’s not the highest.",
+   "say": [
+    "India’s debt is rising, but it’s not the highest.",
+    "The full paper, with all the data and methods, is in this folder.",
+    "Research by Aniket Ghosh. Thanks for watching."
+   ],
+   "id": "s15"
+  }
+ ],
+ "series": {
+  "years": [
+   2000,
+   2001,
+   2002,
+   2003,
+   2004,
+   2005,
+   2006,
+   2007,
+   2008,
+   2009,
+   2010,
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026,
+   2027,
+   2028,
+   2029
+  ],
+  "values": [
+   74.9,
+   80.1,
+   84.3,
+   85.9,
+   84.9,
+   82.4,
+   77.9,
+   75.4,
+   74.3,
+   72.7,
+   67.7,
+   68.7,
+   68.1,
+   68.0,
+   67.6,
+   69.7,
+   69.7,
+   70.7,
+   71.6,
+   76.5,
+   90.4,
+   85.5,
+   84.4,
+   84.7,
+   84.8,
+   84.3,
+   83.1,
+   81.3,
+   79.8,
+   78.4
+  ]
+ }
+}

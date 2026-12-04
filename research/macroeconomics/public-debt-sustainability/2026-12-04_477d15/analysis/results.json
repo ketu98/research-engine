@@ -1,0 +1,6355 @@
+{
+  "focus_country": "IND",
+  "focus_name": "IND",
+  "countries": {
+    "SDN": "SDN",
+    "AFG": "AFG",
+    "ALB": "ALB",
+    "DZA": "DZA",
+    "AND": "AND",
+    "AGO": "AGO",
+    "ATG": "ATG",
+    "ARG": "ARG",
+    "ARM": "ARM",
+    "ABW": "ABW",
+    "AUS": "AUS",
+    "AUT": "AUT",
+    "AZE": "AZE",
+    "BHR": "BHR",
+    "BGD": "BGD",
+    "BRB": "BRB",
+    "BLR": "BLR",
+    "BEL": "BEL",
+    "BLZ": "BLZ",
+    "BEN": "BEN",
+    "BTN": "BTN",
+    "BOL": "BOL",
+    "BIH": "BIH",
+    "BWA": "BWA",
+    "BRA": "BRA",
+    "BRN": "BRN",
+    "BGR": "BGR",
+    "BFA": "BFA",
+    "BDI": "BDI",
+    "CPV": "CPV",
+    "KHM": "KHM",
+    "CMR": "CMR",
+    "CAN": "CAN",
+    "CAF": "CAF",
+    "TCD": "TCD",
+    "CHL": "CHL",
+    "CHN": "CHN",
+    "COL": "COL",
+    "COM": "COM",
+    "COD": "COD",
+    "CRI": "CRI",
+    "CIV": "CIV",
+    "HRV": "HRV",
+    "CYP": "CYP",
+    "CZE": "CZE",
+    "TLS": "TLS",
+    "DNK": "DNK",
+    "DJI": "DJI",
+    "DMA": "DMA",
+    "DOM": "DOM",
+    "ECU": "ECU",
+    "EGY": "EGY",
+    "SLV": "SLV",
+    "GNQ": "GNQ",
+    "ERI": "ERI",
+    "EST": "EST",
+    "SWZ": "SWZ",
+    "ETH": "ETH",
+    "FJI": "FJI",
+    "FIN": "FIN",
+    "FRA": "FRA",
+    "GAB": "GAB",
+    "GEO": "GEO",
+    "DEU": "DEU",
+    "GHA": "GHA",
+    "GRC": "GRC",
+    "GRD": "GRD",
+    "GTM": "GTM",
+    "GIN": "GIN",
+    "GNB": "GNB",
+    "GUY": "GUY",
+    "HTI": "HTI",
+    "HND": "HND",
+    "HKG": "HKG",
+    "HUN": "HUN",
+    "ISL": "ISL",
+    "IND": "IND",
+    "IDN": "IDN",
+    "IRN": "IRN",
+    "IRQ": "IRQ",
+    "IRL": "IRL",
+    "ISR": "ISR",
+    "ITA": "ITA",
+    "JAM": "JAM",
+    "JPN": "JPN",
+    "JOR": "JOR",
+    "KAZ": "KAZ",
+    "KEN": "KEN",
+    "KIR": "KIR",
+    "KOR": "KOR",
+    "UVK": "UVK",
+    "KWT": "KWT",
+    "KGZ": "KGZ",
+    "LAO": "LAO",
+    "LVA": "LVA",
+    "LBN": "LBN",
+    "LSO": "LSO",
+    "LBR": "LBR",
+    "LTU": "LTU",
+    "LUX": "LUX",
+    "MAC": "MAC",
+    "MDG": "MDG",
+    "MWI": "MWI",
+    "MYS": "MYS",
+    "MDV": "MDV",
+    "MLI": "MLI",
+    "MLT": "MLT",
+    "MHL": "MHL",
+    "MRT": "MRT",
+    "MUS": "MUS",
+    "MEX": "MEX",
+    "FSM": "FSM",
+    "MDA": "MDA",
+    "MNG": "MNG",
+    "MNE": "MNE",
+    "MAR": "MAR",
+    "MOZ": "MOZ",
+    "MMR": "MMR",
+    "NAM": "NAM",
+    "NRU": "NRU",
+    "NPL": "NPL",
+    "NLD": "NLD",
+    "NZL": "NZL",
+    "NIC": "NIC",
+    "NER": "NER",
+    "NGA": "NGA",
+    "MKD": "MKD",
+    "NOR": "NOR",
+    "OMN": "OMN",
+    "PAK": "PAK",
+    "PLW": "PLW",
+    "PAN": "PAN",
+    "PNG": "PNG",
+    "PRY": "PRY",
+    "PER": "PER",
+    "PHL": "PHL",
+    "POL": "POL",
+    "PRT": "PRT",
+    "PRI": "PRI",
+    "QAT": "QAT",
+    "COG": "COG",
+    "ROU": "ROU",
+    "RUS": "RUS",
+    "RWA": "RWA",
+    "WSM": "WSM",
+    "SMR": "SMR",
+    "STP": "STP",
+    "SAU": "SAU",
+    "SEN": "SEN",
+    "SRB": "SRB",
+    "SYC": "SYC",
+    "SLE": "SLE",
+    "SGP": "SGP",
+    "SVK": "SVK",
+    "SVN": "SVN",
+    "SLB": "SLB",
+    "ZAF": "ZAF",
+    "SSD": "SSD",
+    "ESP": "ESP",
+    "LKA": "LKA",
+    "KNA": "KNA",
+    "LCA": "LCA",
+    "VCT": "VCT",
+    "SUR": "SUR",
+    "SWE": "SWE",
+    "CHE": "CHE",
+    "SYR": "SYR",
+    "TWN": "TWN",
+    "TJK": "TJK",
+    "TZA": "TZA",
+    "THA": "THA",
+    "BHS": "BHS",
+    "GMB": "GMB",
+    "TGO": "TGO",
+    "TON": "TON",
+    "TTO": "TTO",
+    "TUN": "TUN",
+    "TUR": "TUR",
+    "TKM": "TKM",
+    "TUV": "TUV",
+    "UGA": "UGA",
+    "UKR": "UKR",
+    "ARE": "ARE",
+    "GBR": "GBR",
+    "USA": "USA",
+    "URY": "URY",
+    "UZB": "UZB",
+    "VUT": "VUT",
+    "VNM": "VNM",
+    "WBG": "WBG",
+    "ZMB": "ZMB",
+    "ZWE": "ZWE",
+    "LBY": "LBY",
+    "LIE": "LIE",
+    "ADVEC": "ADVEC",
+    "AFQ": "AFQ",
+    "SSQ": "SSQ",
+    "AS5": "AS5",
+    "APQ": "APQ",
+    "AZQ": "AZQ",
+    "CBQ": "CBQ",
+    "CMQ": "CMQ",
+    "CAQ": "CAQ",
+    "EAQ": "EAQ",
+    "EEQ": "EEQ",
+    "DA": "DA",
+    "EDE": "EDE",
+    "OEMDC": "OEMDC",
+    "EURO": "EURO",
+    "EUQ": "EUQ",
+    "EU": "EU",
+    "WE": "WE",
+    "MAE": "MAE",
+    "MEQ": "MEQ",
+    "MECA": "MECA",
+    "NAQ": "NAQ",
+    "NMQ": "NMQ",
+    "OAE": "OAE",
+    "PIQ": "PIQ",
+    "SMQ": "SMQ",
+    "SAQ": "SAQ",
+    "SEQ": "SEQ",
+    "SSA": "SSA",
+    "WEQ": "WEQ",
+    "WHQ": "WHQ",
+    "WEOWORLD": "WEOWORLD",
+    "SOM": "SOM",
+    "VEN": "VEN",
+    "YEM": "YEM"
+  },
+  "target": "debt",
+  "indicators": {
+    "debt": {
+      "label": "General government gross debt",
+      "unit": "% of GDP"
+    },
+    "growth": {
+      "label": "Real GDP growth",
+      "unit": "%"
+    },
+    "inflation": {
+      "label": "Inflation, average consumer prices",
+      "unit": "%"
+    }
+  },
+  "coverage": {
+    "debt": {
+      "countries": 226,
+      "years": [
+        2000,
+        2029
+      ],
+      "obs": 6586
+    },
+    "growth": {
+      "countries": 229,
+      "years": [
+        2000,
+        2029
+      ],
+      "obs": 6764
+    },
+    "inflation": {
+      "countries": 228,
+      "years": [
+        2000,
+        2029
+      ],
+      "obs": 6707
+    }
+  },
+  "descriptive": {
+    "focus": [
+      {
+        "indicator": "debt",
+        "label": "General government gross debt",
+        "unit": "% of GDP",
+        "first_year": 2000,
+        "first_value": 74.9,
+        "last_year": 2029,
+        "last_value": 78.4,
+        "change_pct": null,
+        "change_pp": 3.5,
+        "cagr_pct": null,
+        "mean": 77.5933,
+        "sd": 6.9028,
+        "n": 30
+      },
+      {
+        "indicator": "growth",
+        "label": "Real GDP growth",
+        "unit": "%",
+        "first_year": 2000,
+        "first_value": 3.8,
+        "last_year": 2029,
+        "last_value": 6.9,
+        "change_pct": null,
+        "change_pp": 3.1,
+        "cagr_pct": null,
+        "mean": 6.3667,
+        "sd": 2.7951,
+        "n": 30
+      },
+      {
+        "indicator": "inflation",
+        "label": "Inflation, average consumer prices",
+        "unit": "%",
+        "first_year": 2000,
+        "first_value": 3.8,
+        "last_year": 2029,
+        "last_value": 4.0,
+        "change_pct": null,
+        "change_pp": 0.2,
+        "cagr_pct": null,
+        "mean": 5.6467,
+        "sd": 2.2302,
+        "n": 30
+      }
+    ],
+    "latest_by_country": [
+      {
+        "iso3": "ERI",
+        "country": "ERI",
+        "debt": 260.4,
+        "debt_year": 2019.0,
+        "growth": 3.8,
+        "growth_year": 2019,
+        "inflation": 1.3,
+        "inflation_year": 2019.0
+      },
+      {
+        "iso3": "SDN",
+        "country": "SDN",
+        "debt": 225.2,
+        "debt_year": 2029.0,
+        "growth": 8.0,
+        "growth_year": 2029,
+        "inflation": 12.3,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "JPN",
+        "country": "JPN",
+        "debt": 191.5,
+        "debt_year": 2029.0,
+        "growth": 0.6,
+        "growth_year": 2029,
+        "inflation": 2.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "SGP",
+        "country": "SGP",
+        "debt": 168.5,
+        "debt_year": 2029.0,
+        "growth": 2.5,
+        "growth_year": 2029,
+        "inflation": 2.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "LBY",
+        "country": "LBY",
+        "debt": 158.6,
+        "debt_year": 2029.0,
+        "growth": 2.5,
+        "growth_year": 2029,
+        "inflation": 12.8,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "BHR",
+        "country": "BHR",
+        "debt": 155.1,
+        "debt_year": 2029.0,
+        "growth": 2.9,
+        "growth_year": 2029,
+        "inflation": 1.8,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "LBN",
+        "country": "LBN",
+        "debt": 139.4,
+        "debt_year": 2025.0,
+        "growth": 4.0,
+        "growth_year": 2025,
+        "inflation": 14.6,
+        "inflation_year": 2025.0
+      },
+      {
+        "iso3": "USA",
+        "country": "USA",
+        "debt": 136.4,
+        "debt_year": 2029.0,
+        "growth": 1.9,
+        "growth_year": 2029,
+        "inflation": 1.9,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "ITA",
+        "country": "ITA",
+        "debt": 136.2,
+        "debt_year": 2029.0,
+        "growth": 0.6,
+        "growth_year": 2029,
+        "inflation": 2.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "MDV",
+        "country": "MDV",
+        "debt": 130.1,
+        "debt_year": 2029.0,
+        "growth": 4.0,
+        "growth_year": 2029,
+        "inflation": 2.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "NMQ",
+        "country": "NMQ",
+        "debt": 130.0,
+        "debt_year": 2029.0,
+        "growth": 1.9,
+        "growth_year": 2029,
+        "inflation": 2.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "MAE",
+        "country": "MAE",
+        "debt": 129.6,
+        "debt_year": 2029.0,
+        "growth": 1.5,
+        "growth_year": 2029,
+        "inflation": 1.9,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "BTN",
+        "country": "BTN",
+        "debt": 127.9,
+        "debt_year": 2029.0,
+        "growth": 7.2,
+        "growth_year": 2029,
+        "inflation": 4.3,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "SEN",
+        "country": "SEN",
+        "debt": 127.7,
+        "debt_year": 2025.0,
+        "growth": 6.7,
+        "growth_year": 2025,
+        "inflation": 1.4,
+        "inflation_year": 2025.0
+      },
+      {
+        "iso3": "VCT",
+        "country": "VCT",
+        "debt": 125.5,
+        "debt_year": 2029.0,
+        "growth": 2.7,
+        "growth_year": 2029,
+        "inflation": 2.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "WHQ",
+        "country": "WHQ",
+        "debt": 122.7,
+        "debt_year": 2029.0,
+        "growth": 2.2,
+        "growth_year": 2029,
+        "inflation": 2.4,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "FRA",
+        "country": "FRA",
+        "debt": 122.6,
+        "debt_year": 2029.0,
+        "growth": 1.1,
+        "growth_year": 2029,
+        "inflation": 1.9,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "GRC",
+        "country": "GRC",
+        "debt": 119.9,
+        "debt_year": 2029.0,
+        "growth": 1.6,
+        "growth_year": 2029,
+        "inflation": 2.1,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "CHN",
+        "country": "CHN",
+        "debt": 116.4,
+        "debt_year": 2029.0,
+        "growth": 3.7,
+        "growth_year": 2029,
+        "inflation": 1.9,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "BEL",
+        "country": "BEL",
+        "debt": 116.4,
+        "debt_year": 2029.0,
+        "growth": 1.3,
+        "growth_year": 2029,
+        "inflation": 2.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "EAQ",
+        "country": "EAQ",
+        "debt": 116.2,
+        "debt_year": 2029.0,
+        "growth": 3.2,
+        "growth_year": 2029,
+        "inflation": 1.9,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "ADVEC",
+        "country": "ADVEC",
+        "debt": 111.7,
+        "debt_year": 2029.0,
+        "growth": 1.6,
+        "growth_year": 2029,
+        "inflation": 1.9,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "CAN",
+        "country": "CAN",
+        "debt": 110.4,
+        "debt_year": 2029.0,
+        "growth": 1.7,
+        "growth_year": 2029,
+        "inflation": 2.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "MOZ",
+        "country": "MOZ",
+        "debt": 109.8,
+        "debt_year": 2029.0,
+        "growth": 3.1,
+        "growth_year": 2029,
+        "inflation": 5.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "GAB",
+        "country": "GAB",
+        "debt": 109.5,
+        "debt_year": 2029.0,
+        "growth": 2.9,
+        "growth_year": 2029,
+        "inflation": 2.1,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "UKR",
+        "country": "UKR",
+        "debt": 107.3,
+        "debt_year": 2029.0,
+        "growth": 3.9,
+        "growth_year": 2029,
+        "inflation": 5.5,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "BRA",
+        "country": "BRA",
+        "debt": 103.2,
+        "debt_year": 2029.0,
+        "growth": 2.5,
+        "growth_year": 2029,
+        "inflation": 3.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "GBR",
+        "country": "GBR",
+        "debt": 101.6,
+        "debt_year": 2029.0,
+        "growth": 1.5,
+        "growth_year": 2029,
+        "inflation": 2.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "DA",
+        "country": "DA",
+        "debt": 100.4,
+        "debt_year": 2029.0,
+        "growth": 4.7,
+        "growth_year": 2029,
+        "inflation": 2.8,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "WEOWORLD",
+        "country": "WEOWORLD",
+        "debt": 98.9,
+        "debt_year": 2029.0,
+        "growth": 3.2,
+        "growth_year": 2029,
+        "inflation": 3.3,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "FIN",
+        "country": "FIN",
+        "debt": 97.1,
+        "debt_year": 2029.0,
+        "growth": 1.2,
+        "growth_year": 2029,
+        "inflation": 2.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "APQ",
+        "country": "APQ",
+        "debt": 96.7,
+        "debt_year": 2029.0,
+        "growth": 4.1,
+        "growth_year": 2029,
+        "inflation": 3.3,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "CPV",
+        "country": "CPV",
+        "debt": 92.3,
+        "debt_year": 2029.0,
+        "growth": 5.1,
+        "growth_year": 2029,
+        "inflation": 2.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "ESP",
+        "country": "ESP",
+        "debt": 92.0,
+        "debt_year": 2029.0,
+        "growth": 1.7,
+        "growth_year": 2029,
+        "inflation": 2.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "TUN",
+        "country": "TUN",
+        "debt": 90.8,
+        "debt_year": 2029.0,
+        "growth": 1.5,
+        "growth_year": 2029,
+        "inflation": 7.9,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "DMA",
+        "country": "DMA",
+        "debt": 90.2,
+        "debt_year": 2029.0,
+        "growth": 2.4,
+        "growth_year": 2029,
+        "inflation": 2.2,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "EURO",
+        "country": "EURO",
+        "debt": 89.4,
+        "debt_year": 2029.0,
+        "growth": 1.2,
+        "growth_year": 2029,
+        "inflation": 2.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "BOL",
+        "country": "BOL",
+        "debt": 88.9,
+        "debt_year": 2029.0,
+        "growth": 2.5,
+        "growth_year": 2029,
+        "inflation": 7.3,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "MUS",
+        "country": "MUS",
+        "debt": 88.7,
+        "debt_year": 2029.0,
+        "growth": 3.3,
+        "growth_year": 2029,
+        "inflation": 3.5,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "LKA",
+        "country": "LKA",
+        "debt": 87.4,
+        "debt_year": 2029.0,
+        "growth": 3.5,
+        "growth_year": 2029,
+        "inflation": 5.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "WEQ",
+        "country": "WEQ",
+        "debt": 86.9,
+        "debt_year": 2029.0,
+        "growth": 1.2,
+        "growth_year": 2029,
+        "inflation": 2.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "FJI",
+        "country": "FJI",
+        "debt": 86.0,
+        "debt_year": 2029.0,
+        "growth": 3.1,
+        "growth_year": 2029,
+        "inflation": 2.5,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "EU",
+        "country": "EU",
+        "debt": 85.3,
+        "debt_year": 2029.0,
+        "growth": 1.4,
+        "growth_year": 2029,
+        "inflation": 2.1,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "HUN",
+        "country": "HUN",
+        "debt": 85.1,
+        "debt_year": 2029.0,
+        "growth": 2.5,
+        "growth_year": 2029,
+        "inflation": 3.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "SLV",
+        "country": "SLV",
+        "debt": 85.0,
+        "debt_year": 2029.0,
+        "growth": 3.3,
+        "growth_year": 2029,
+        "inflation": 1.8,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "AUT",
+        "country": "AUT",
+        "debt": 82.9,
+        "debt_year": 2029.0,
+        "growth": 1.0,
+        "growth_year": 2029,
+        "inflation": 2.1,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "SMQ",
+        "country": "SMQ",
+        "debt": 82.4,
+        "debt_year": 2029.0,
+        "growth": 2.8,
+        "growth_year": 2029,
+        "inflation": NaN,
+        "inflation_year": NaN
+      },
+      {
+        "iso3": "OEMDC",
+        "country": "OEMDC",
+        "debt": 82.0,
+        "debt_year": 2029.0,
+        "growth": 4.1,
+        "growth_year": 2029,
+        "inflation": 4.1,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "TTO",
+        "country": "TTO",
+        "debt": 80.4,
+        "debt_year": 2029.0,
+        "growth": 2.8,
+        "growth_year": 2029,
+        "inflation": 2.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "BRB",
+        "country": "BRB",
+        "debt": 80.3,
+        "debt_year": 2029.0,
+        "growth": 2.0,
+        "growth_year": 2029,
+        "inflation": 2.4,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "EUQ",
+        "country": "EUQ",
+        "debt": 80.2,
+        "debt_year": 2029.0,
+        "growth": 1.4,
+        "growth_year": 2029,
+        "inflation": 2.5,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "ZAF",
+        "country": "ZAF",
+        "debt": 79.5,
+        "debt_year": 2029.0,
+        "growth": 1.7,
+        "growth_year": 2029,
+        "inflation": 3.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "JOR",
+        "country": "JOR",
+        "debt": 78.4,
+        "debt_year": 2029.0,
+        "growth": 3.0,
+        "growth_year": 2029,
+        "inflation": 2.2,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "IND",
+        "country": "IND",
+        "debt": 78.4,
+        "debt_year": 2029.0,
+        "growth": 6.9,
+        "growth_year": 2029,
+        "inflation": 4.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "LCA",
+        "country": "LCA",
+        "debt": 78.3,
+        "debt_year": 2029.0,
+        "growth": 1.6,
+        "growth_year": 2029,
+        "inflation": 2.1,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "EGY",
+        "country": "EGY",
+        "debt": 78.0,
+        "debt_year": 2029.0,
+        "growth": 5.5,
+        "growth_year": 2029,
+        "inflation": 6.5,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "NAQ",
+        "country": "NAQ",
+        "debt": 77.3,
+        "debt_year": 2029.0,
+        "growth": 4.6,
+        "growth_year": 2029,
+        "inflation": 5.7,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "POL",
+        "country": "POL",
+        "debt": 77.0,
+        "debt_year": 2029.0,
+        "growth": 2.5,
+        "growth_year": 2029,
+        "inflation": 2.7,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "PRT",
+        "country": "PRT",
+        "debt": 75.3,
+        "debt_year": 2029.0,
+        "growth": 1.7,
+        "growth_year": 2029,
+        "inflation": 2.1,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "KEN",
+        "country": "KEN",
+        "debt": 74.4,
+        "debt_year": 2029.0,
+        "growth": 5.0,
+        "growth_year": 2029,
+        "inflation": 5.2,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "SAQ",
+        "country": "SAQ",
+        "debt": 74.2,
+        "debt_year": 2029.0,
+        "growth": 6.3,
+        "growth_year": 2029,
+        "inflation": 4.5,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "WE",
+        "country": "WE",
+        "debt": 74.0,
+        "debt_year": 2029.0,
+        "growth": 2.9,
+        "growth_year": 2029,
+        "inflation": 3.7,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "KNA",
+        "country": "KNA",
+        "debt": 74.0,
+        "debt_year": 2029.0,
+        "growth": 2.6,
+        "growth_year": 2029,
+        "inflation": 2.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "AS5",
+        "country": "AS5",
+        "debt": 72.9,
+        "debt_year": 2029.0,
+        "growth": 4.5,
+        "growth_year": 2029,
+        "inflation": 2.3,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "DEU",
+        "country": "DEU",
+        "debt": 71.5,
+        "debt_year": 2029.0,
+        "growth": 0.9,
+        "growth_year": 2029,
+        "inflation": 2.1,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "ISR",
+        "country": "ISR",
+        "debt": 71.2,
+        "debt_year": 2029.0,
+        "growth": 3.6,
+        "growth_year": 2029,
+        "inflation": 2.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "DZA",
+        "country": "DZA",
+        "debt": 71.0,
+        "debt_year": 2029.0,
+        "growth": 3.1,
+        "growth_year": 2029,
+        "inflation": 3.9,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "URY",
+        "country": "URY",
+        "debt": 69.8,
+        "debt_year": 2029.0,
+        "growth": 2.2,
+        "growth_year": 2029,
+        "inflation": 4.5,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "MWI",
+        "country": "MWI",
+        "debt": 69.6,
+        "debt_year": 2029.0,
+        "growth": 2.7,
+        "growth_year": 2029,
+        "inflation": 17.3,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "COG",
+        "country": "COG",
+        "debt": 69.5,
+        "debt_year": 2029.0,
+        "growth": 3.9,
+        "growth_year": 2029,
+        "inflation": 3.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "THA",
+        "country": "THA",
+        "debt": 69.4,
+        "debt_year": 2029.0,
+        "growth": 2.5,
+        "growth_year": 2029,
+        "inflation": 1.7,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "NAM",
+        "country": "NAM",
+        "debt": 69.2,
+        "debt_year": 2029.0,
+        "growth": 3.1,
+        "growth_year": 2029,
+        "inflation": 3.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "GNB",
+        "country": "GNB",
+        "debt": 68.2,
+        "debt_year": 2029.0,
+        "growth": 4.5,
+        "growth_year": 2029,
+        "inflation": 2.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "ROU",
+        "country": "ROU",
+        "debt": 68.1,
+        "debt_year": 2029.0,
+        "growth": 2.8,
+        "growth_year": 2029,
+        "inflation": 2.9,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "GRD",
+        "country": "GRD",
+        "debt": 67.6,
+        "debt_year": 2029.0,
+        "growth": 2.7,
+        "growth_year": 2029,
+        "inflation": 2.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "SVK",
+        "country": "SVK",
+        "debt": 67.3,
+        "debt_year": 2029.0,
+        "growth": 2.5,
+        "growth_year": 2029,
+        "inflation": 2.3,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "ZMB",
+        "country": "ZMB",
+        "debt": 67.2,
+        "debt_year": 2029.0,
+        "growth": 5.3,
+        "growth_year": 2029,
+        "inflation": 7.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "MYS",
+        "country": "MYS",
+        "debt": 66.7,
+        "debt_year": 2029.0,
+        "growth": 4.3,
+        "growth_year": 2029,
+        "inflation": 2.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "BLZ",
+        "country": "BLZ",
+        "debt": 66.3,
+        "debt_year": 2029.0,
+        "growth": 2.0,
+        "growth_year": 2029,
+        "inflation": 1.3,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "SVN",
+        "country": "SVN",
+        "debt": 65.9,
+        "debt_year": 2029.0,
+        "growth": 2.1,
+        "growth_year": 2029,
+        "inflation": 2.2,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "COL",
+        "country": "COL",
+        "debt": 65.9,
+        "debt_year": 2029.0,
+        "growth": 2.6,
+        "growth_year": 2029,
+        "inflation": 3.3,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "SEQ",
+        "country": "SEQ",
+        "debt": 65.7,
+        "debt_year": 2029.0,
+        "growth": 4.6,
+        "growth_year": 2029,
+        "inflation": 2.8,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "IRQ",
+        "country": "IRQ",
+        "debt": 65.3,
+        "debt_year": 2029.0,
+        "growth": 3.4,
+        "growth_year": 2029,
+        "inflation": 3.2,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "MEX",
+        "country": "MEX",
+        "debt": 64.0,
+        "debt_year": 2029.0,
+        "growth": 2.1,
+        "growth_year": 2029,
+        "inflation": 3.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "MAR",
+        "country": "MAR",
+        "debt": 63.9,
+        "debt_year": 2029.0,
+        "growth": 4.4,
+        "growth_year": 2029,
+        "inflation": 2.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "CRI",
+        "country": "CRI",
+        "debt": 63.3,
+        "debt_year": 2029.0,
+        "growth": 3.5,
+        "growth_year": 2029,
+        "inflation": 2.6,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "ATG",
+        "country": "ATG",
+        "debt": 63.1,
+        "debt_year": 2029.0,
+        "growth": 2.5,
+        "growth_year": 2029,
+        "inflation": 2.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "MNE",
+        "country": "MNE",
+        "debt": 62.4,
+        "debt_year": 2029.0,
+        "growth": 3.0,
+        "growth_year": 2029,
+        "inflation": 2.2,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "JAM",
+        "country": "JAM",
+        "debt": 62.4,
+        "debt_year": 2029.0,
+        "growth": 1.6,
+        "growth_year": 2029,
+        "inflation": 5.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "RWA",
+        "country": "RWA",
+        "debt": 62.0,
+        "debt_year": 2029.0,
+        "growth": 7.0,
+        "growth_year": 2029,
+        "inflation": 5.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "LAO",
+        "country": "LAO",
+        "debt": 61.8,
+        "debt_year": 2029.0,
+        "growth": 3.5,
+        "growth_year": 2029,
+        "inflation": 8.3,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "AFQ",
+        "country": "AFQ",
+        "debt": 61.6,
+        "debt_year": 2029.0,
+        "growth": 4.7,
+        "growth_year": 2029,
+        "inflation": 6.6,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "PAK",
+        "country": "PAK",
+        "debt": 61.3,
+        "debt_year": 2029.0,
+        "growth": 4.5,
+        "growth_year": 2029,
+        "inflation": 6.5,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "BHS",
+        "country": "BHS",
+        "debt": 60.5,
+        "debt_year": 2029.0,
+        "growth": 1.5,
+        "growth_year": 2029,
+        "inflation": 2.1,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "ARG",
+        "country": "ARG",
+        "debt": 60.3,
+        "debt_year": 2029.0,
+        "growth": 3.8,
+        "growth_year": 2029,
+        "inflation": 9.6,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "TGO",
+        "country": "TGO",
+        "debt": 60.2,
+        "debt_year": 2029.0,
+        "growth": 5.5,
+        "growth_year": 2029,
+        "inflation": 2.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "GMB",
+        "country": "GMB",
+        "debt": 60.1,
+        "debt_year": 2029.0,
+        "growth": 5.0,
+        "growth_year": 2029,
+        "inflation": 5.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "PHL",
+        "country": "PHL",
+        "debt": 59.7,
+        "debt_year": 2029.0,
+        "growth": 5.8,
+        "growth_year": 2029,
+        "inflation": 3.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "HRV",
+        "country": "HRV",
+        "debt": 57.3,
+        "debt_year": 2029.0,
+        "growth": 2.4,
+        "growth_year": 2029,
+        "inflation": 2.5,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "NZL",
+        "country": "NZL",
+        "debt": 57.1,
+        "debt_year": 2029.0,
+        "growth": 2.5,
+        "growth_year": 2029,
+        "inflation": 2.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "MNG",
+        "country": "MNG",
+        "debt": 56.5,
+        "debt_year": 2029.0,
+        "growth": 5.1,
+        "growth_year": 2029,
+        "inflation": 7.4,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "UGA",
+        "country": "UGA",
+        "debt": 56.0,
+        "debt_year": 2029.0,
+        "growth": 6.3,
+        "growth_year": 2029,
+        "inflation": 5.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "WBG",
+        "country": "WBG",
+        "debt": 55.9,
+        "debt_year": 2025.0,
+        "growth": 4.3,
+        "growth_year": 2025,
+        "inflation": 10.5,
+        "inflation_year": 2025.0
+      },
+      {
+        "iso3": "SSQ",
+        "country": "SSQ",
+        "debt": 55.3,
+        "debt_year": 2029.0,
+        "growth": 4.7,
+        "growth_year": 2029,
+        "inflation": 7.1,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "MMR",
+        "country": "MMR",
+        "debt": 55.3,
+        "debt_year": 2029.0,
+        "growth": 1.2,
+        "growth_year": 2029,
+        "inflation": 7.8,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "MKD",
+        "country": "MKD",
+        "debt": 55.0,
+        "debt_year": 2029.0,
+        "growth": 3.0,
+        "growth_year": 2029,
+        "inflation": 3.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "ECU",
+        "country": "ECU",
+        "debt": 54.5,
+        "debt_year": 2025.0,
+        "growth": 2.8,
+        "growth_year": 2029,
+        "inflation": 1.5,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "AZQ",
+        "country": "AZQ",
+        "debt": 54.4,
+        "debt_year": 2029.0,
+        "growth": 2.0,
+        "growth_year": 2029,
+        "inflation": 2.4,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "BWA",
+        "country": "BWA",
+        "debt": 54.4,
+        "debt_year": 2029.0,
+        "growth": 3.9,
+        "growth_year": 2029,
+        "inflation": 4.4,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "AUS",
+        "country": "AUS",
+        "debt": 54.1,
+        "debt_year": 2029.0,
+        "growth": 2.0,
+        "growth_year": 2029,
+        "inflation": 2.5,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "CIV",
+        "country": "CIV",
+        "debt": 53.7,
+        "debt_year": 2029.0,
+        "growth": 7.0,
+        "growth_year": 2029,
+        "inflation": 2.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "SWZ",
+        "country": "SWZ",
+        "debt": 53.7,
+        "debt_year": 2029.0,
+        "growth": 3.3,
+        "growth_year": 2029,
+        "inflation": 3.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "SSA",
+        "country": "SSA",
+        "debt": 53.6,
+        "debt_year": 2029.0,
+        "growth": 4.7,
+        "growth_year": 2029,
+        "inflation": 7.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "AGO",
+        "country": "AGO",
+        "debt": 53.5,
+        "debt_year": 2029.0,
+        "growth": 3.2,
+        "growth_year": 2029,
+        "inflation": 11.3,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "PAN",
+        "country": "PAN",
+        "debt": 53.5,
+        "debt_year": 2029.0,
+        "growth": 4.8,
+        "growth_year": 2029,
+        "inflation": 2.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "DOM",
+        "country": "DOM",
+        "debt": 53.4,
+        "debt_year": 2029.0,
+        "growth": 4.7,
+        "growth_year": 2029,
+        "inflation": 4.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "LTU",
+        "country": "LTU",
+        "debt": 53.1,
+        "debt_year": 2029.0,
+        "growth": 2.5,
+        "growth_year": 2029,
+        "inflation": 2.5,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "BEN",
+        "country": "BEN",
+        "debt": 53.1,
+        "debt_year": 2029.0,
+        "growth": 6.7,
+        "growth_year": 2029,
+        "inflation": 2.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "LBR",
+        "country": "LBR",
+        "debt": 52.8,
+        "debt_year": 2029.0,
+        "growth": 5.4,
+        "growth_year": 2029,
+        "inflation": 5.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "EEQ",
+        "country": "EEQ",
+        "debt": 51.9,
+        "debt_year": 2029.0,
+        "growth": 1.8,
+        "growth_year": 2029,
+        "inflation": 3.5,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "LVA",
+        "country": "LVA",
+        "debt": 51.8,
+        "debt_year": 2029.0,
+        "growth": 2.0,
+        "growth_year": 2029,
+        "inflation": 2.6,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "MDG",
+        "country": "MDG",
+        "debt": 50.9,
+        "debt_year": 2029.0,
+        "growth": 4.7,
+        "growth_year": 2029,
+        "inflation": 6.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "ABW",
+        "country": "ABW",
+        "debt": 50.9,
+        "debt_year": 2029.0,
+        "growth": 1.4,
+        "growth_year": 2029,
+        "inflation": 2.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "CZE",
+        "country": "CZE",
+        "debt": 50.9,
+        "debt_year": 2029.0,
+        "growth": 2.0,
+        "growth_year": 2029,
+        "inflation": 2.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "PLW",
+        "country": "PLW",
+        "debt": 50.6,
+        "debt_year": 2029.0,
+        "growth": 2.2,
+        "growth_year": 2029,
+        "inflation": 2.2,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "BFA",
+        "country": "BFA",
+        "debt": 50.4,
+        "debt_year": 2029.0,
+        "growth": 4.8,
+        "growth_year": 2029,
+        "inflation": 2.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "ISL",
+        "country": "ISL",
+        "debt": 50.0,
+        "debt_year": 2029.0,
+        "growth": 2.4,
+        "growth_year": 2029,
+        "inflation": 2.5,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "SYC",
+        "country": "SYC",
+        "debt": 50.0,
+        "debt_year": 2029.0,
+        "growth": 3.1,
+        "growth_year": 2029,
+        "inflation": 2.4,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "OAE",
+        "country": "OAE",
+        "debt": 50.0,
+        "debt_year": 2029.0,
+        "growth": 2.1,
+        "growth_year": 2029,
+        "inflation": 1.9,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "NPL",
+        "country": "NPL",
+        "debt": 49.9,
+        "debt_year": 2029.0,
+        "growth": 5.1,
+        "growth_year": 2029,
+        "inflation": 5.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "CMQ",
+        "country": "CMQ",
+        "debt": 49.9,
+        "debt_year": 2029.0,
+        "growth": 4.1,
+        "growth_year": 2029,
+        "inflation": 3.2,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "STP",
+        "country": "STP",
+        "debt": 49.6,
+        "debt_year": 2029.0,
+        "growth": 2.8,
+        "growth_year": 2029,
+        "inflation": 5.9,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "LSO",
+        "country": "LSO",
+        "debt": 49.2,
+        "debt_year": 2029.0,
+        "growth": 1.5,
+        "growth_year": 2029,
+        "inflation": 4.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "SMR",
+        "country": "SMR",
+        "debt": 49.1,
+        "debt_year": 2029.0,
+        "growth": 1.3,
+        "growth_year": 2029,
+        "inflation": 2.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "GHA",
+        "country": "GHA",
+        "debt": 49.0,
+        "debt_year": 2029.0,
+        "growth": 5.0,
+        "growth_year": 2029,
+        "inflation": 8.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "MECA",
+        "country": "MECA",
+        "debt": 48.8,
+        "debt_year": 2029.0,
+        "growth": 4.1,
+        "growth_year": 2029,
+        "inflation": 6.8,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "MEQ",
+        "country": "MEQ",
+        "debt": 48.3,
+        "debt_year": 2029.0,
+        "growth": 3.5,
+        "growth_year": 2029,
+        "inflation": 7.4,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "KOR",
+        "country": "KOR",
+        "debt": 48.2,
+        "debt_year": 2029.0,
+        "growth": 2.1,
+        "growth_year": 2029,
+        "inflation": 2.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "MDA",
+        "country": "MDA",
+        "debt": 47.7,
+        "debt_year": 2029.0,
+        "growth": 3.5,
+        "growth_year": 2029,
+        "inflation": 5.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "ARM",
+        "country": "ARM",
+        "debt": 47.5,
+        "debt_year": 2029.0,
+        "growth": 5.0,
+        "growth_year": 2029,
+        "inflation": 3.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "CHL",
+        "country": "CHL",
+        "debt": 47.2,
+        "debt_year": 2029.0,
+        "growth": 2.3,
+        "growth_year": 2029,
+        "inflation": 3.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "ALB",
+        "country": "ALB",
+        "debt": 47.1,
+        "debt_year": 2029.0,
+        "growth": 3.2,
+        "growth_year": 2029,
+        "inflation": 3.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "NLD",
+        "country": "NLD",
+        "debt": 46.3,
+        "debt_year": 2029.0,
+        "growth": 1.3,
+        "growth_year": 2029,
+        "inflation": 2.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "CAF",
+        "country": "CAF",
+        "debt": 46.1,
+        "debt_year": 2029.0,
+        "growth": 3.5,
+        "growth_year": 2029,
+        "inflation": 3.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "MLT",
+        "country": "MLT",
+        "debt": 45.5,
+        "debt_year": 2029.0,
+        "growth": 4.0,
+        "growth_year": 2029,
+        "inflation": 2.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "BGD",
+        "country": "BGD",
+        "debt": 45.5,
+        "debt_year": 2029.0,
+        "growth": 2.8,
+        "growth_year": 2029,
+        "inflation": 7.6,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "SSD",
+        "country": "SSD",
+        "debt": 45.4,
+        "debt_year": 2029.0,
+        "growth": 3.3,
+        "growth_year": 2029,
+        "inflation": 6.3,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "CBQ",
+        "country": "CBQ",
+        "debt": 44.2,
+        "debt_year": 2029.0,
+        "growth": 6.2,
+        "growth_year": 2029,
+        "inflation": 4.6,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "NER",
+        "country": "NER",
+        "debt": 44.2,
+        "debt_year": 2029.0,
+        "growth": 6.0,
+        "growth_year": 2029,
+        "inflation": 2.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "TON",
+        "country": "TON",
+        "debt": 44.2,
+        "debt_year": 2029.0,
+        "growth": 1.6,
+        "growth_year": 2029,
+        "inflation": 3.4,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "TZA",
+        "country": "TZA",
+        "debt": 43.9,
+        "debt_year": 2029.0,
+        "growth": 6.0,
+        "growth_year": 2029,
+        "inflation": 4.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "EDE",
+        "country": "EDE",
+        "debt": 43.8,
+        "debt_year": 2029.0,
+        "growth": 2.3,
+        "growth_year": 2029,
+        "inflation": 6.9,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "SAU",
+        "country": "SAU",
+        "debt": 43.1,
+        "debt_year": 2029.0,
+        "growth": 3.4,
+        "growth_year": 2029,
+        "inflation": 2.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "PIQ",
+        "country": "PIQ",
+        "debt": 42.9,
+        "debt_year": 2029.0,
+        "growth": 3.0,
+        "growth_year": 2029,
+        "inflation": 4.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "SRB",
+        "country": "SRB",
+        "debt": 42.2,
+        "debt_year": 2029.0,
+        "growth": 3.5,
+        "growth_year": 2029,
+        "inflation": 3.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "IRN",
+        "country": "IRN",
+        "debt": 41.7,
+        "debt_year": 2029.0,
+        "growth": 1.8,
+        "growth_year": 2029,
+        "inflation": 30.2,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "IDN",
+        "country": "IDN",
+        "debt": 41.5,
+        "debt_year": 2029.0,
+        "growth": 5.2,
+        "growth_year": 2029,
+        "inflation": 2.5,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "GNQ",
+        "country": "GNQ",
+        "debt": 40.9,
+        "debt_year": 2029.0,
+        "growth": 2.2,
+        "growth_year": 2029,
+        "inflation": 2.5,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "VUT",
+        "country": "VUT",
+        "debt": 40.8,
+        "debt_year": 2029.0,
+        "growth": 2.5,
+        "growth_year": 2029,
+        "inflation": 2.3,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "HND",
+        "country": "HND",
+        "debt": 40.2,
+        "debt_year": 2029.0,
+        "growth": 3.8,
+        "growth_year": 2029,
+        "inflation": 4.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "MLI",
+        "country": "MLI",
+        "debt": 39.1,
+        "debt_year": 2029.0,
+        "growth": 5.3,
+        "growth_year": 2029,
+        "inflation": 2.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "BIH",
+        "country": "BIH",
+        "debt": 38.9,
+        "debt_year": 2029.0,
+        "growth": 3.0,
+        "growth_year": 2029,
+        "inflation": 2.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "SLE",
+        "country": "SLE",
+        "debt": 38.8,
+        "debt_year": 2029.0,
+        "growth": 4.6,
+        "growth_year": 2029,
+        "inflation": 9.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "CYP",
+        "country": "CYP",
+        "debt": 38.5,
+        "debt_year": 2029.0,
+        "growth": 3.0,
+        "growth_year": 2029,
+        "inflation": 2.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "MRT",
+        "country": "MRT",
+        "debt": 38.3,
+        "debt_year": 2029.0,
+        "growth": 4.9,
+        "growth_year": 2029,
+        "inflation": 4.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "BGR",
+        "country": "BGR",
+        "debt": 38.2,
+        "debt_year": 2029.0,
+        "growth": 2.5,
+        "growth_year": 2029,
+        "inflation": 2.5,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "EST",
+        "country": "EST",
+        "debt": 38.2,
+        "debt_year": 2029.0,
+        "growth": 1.7,
+        "growth_year": 2029,
+        "inflation": 2.3,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "BDI",
+        "country": "BDI",
+        "debt": 37.6,
+        "debt_year": 2029.0,
+        "growth": 4.6,
+        "growth_year": 2029,
+        "inflation": 12.3,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "CHE",
+        "country": "CHE",
+        "debt": 37.0,
+        "debt_year": 2029.0,
+        "growth": 1.2,
+        "growth_year": 2029,
+        "inflation": 0.7,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "CMR",
+        "country": "CMR",
+        "debt": 36.8,
+        "debt_year": 2029.0,
+        "growth": 4.2,
+        "growth_year": 2029,
+        "inflation": 3.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "QAT",
+        "country": "QAT",
+        "debt": 36.8,
+        "debt_year": 2029.0,
+        "growth": 5.5,
+        "growth_year": 2029,
+        "inflation": 2.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "PNG",
+        "country": "PNG",
+        "debt": 36.6,
+        "debt_year": 2029.0,
+        "growth": 3.1,
+        "growth_year": 2029,
+        "inflation": 4.5,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "PRY",
+        "country": "PRY",
+        "debt": 36.6,
+        "debt_year": 2029.0,
+        "growth": 3.8,
+        "growth_year": 2029,
+        "inflation": 3.5,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "SLB",
+        "country": "SLB",
+        "debt": 35.4,
+        "debt_year": 2029.0,
+        "growth": 2.9,
+        "growth_year": 2029,
+        "inflation": 4.1,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "SUR",
+        "country": "SUR",
+        "debt": 35.4,
+        "debt_year": 2029.0,
+        "growth": 43.0,
+        "growth_year": 2029,
+        "inflation": 5.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "KWT",
+        "country": "KWT",
+        "debt": 34.7,
+        "debt_year": 2029.0,
+        "growth": 2.3,
+        "growth_year": 2029,
+        "inflation": 2.1,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "LUX",
+        "country": "LUX",
+        "debt": 34.7,
+        "debt_year": 2029.0,
+        "growth": 2.1,
+        "growth_year": 2029,
+        "inflation": 2.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "SWE",
+        "country": "SWE",
+        "debt": 33.6,
+        "debt_year": 2029.0,
+        "growth": 1.9,
+        "growth_year": 2029,
+        "inflation": 2.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "NOR",
+        "country": "NOR",
+        "debt": 33.0,
+        "debt_year": 2029.0,
+        "growth": 1.1,
+        "growth_year": 2029,
+        "inflation": 2.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "NGA",
+        "country": "NGA",
+        "debt": 32.5,
+        "debt_year": 2029.0,
+        "growth": 4.2,
+        "growth_year": 2029,
+        "inflation": 11.5,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "ETH",
+        "country": "ETH",
+        "debt": 31.8,
+        "debt_year": 2029.0,
+        "growth": 8.2,
+        "growth_year": 2029,
+        "inflation": 7.8,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "GEO",
+        "country": "GEO",
+        "debt": 31.7,
+        "debt_year": 2029.0,
+        "growth": 5.0,
+        "growth_year": 2029,
+        "inflation": 3.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "KGZ",
+        "country": "KGZ",
+        "debt": 30.8,
+        "debt_year": 2029.0,
+        "growth": 6.5,
+        "growth_year": 2029,
+        "inflation": 9.9,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "COM",
+        "country": "COM",
+        "debt": 30.8,
+        "debt_year": 2029.0,
+        "growth": 3.6,
+        "growth_year": 2029,
+        "inflation": 2.1,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "COD",
+        "country": "COD",
+        "debt": 30.0,
+        "debt_year": 2029.0,
+        "growth": 5.5,
+        "growth_year": 2029,
+        "inflation": 7.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "SYR",
+        "country": "SYR",
+        "debt": 30.0,
+        "debt_year": 2010.0,
+        "growth": 3.4,
+        "growth_year": 2010,
+        "inflation": 4.4,
+        "inflation_year": 2010.0
+      },
+      {
+        "iso3": "OMN",
+        "country": "OMN",
+        "debt": 29.8,
+        "debt_year": 2029.0,
+        "growth": 2.9,
+        "growth_year": 2029,
+        "inflation": 2.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "PER",
+        "country": "PER",
+        "debt": 29.8,
+        "debt_year": 2029.0,
+        "growth": 3.0,
+        "growth_year": 2029,
+        "inflation": 2.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "GTM",
+        "country": "GTM",
+        "debt": 29.7,
+        "debt_year": 2029.0,
+        "growth": 3.9,
+        "growth_year": 2029,
+        "inflation": 3.8,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "BLR",
+        "country": "BLR",
+        "debt": 28.4,
+        "debt_year": 2029.0,
+        "growth": 0.9,
+        "growth_year": 2029,
+        "inflation": 5.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "KAZ",
+        "country": "KAZ",
+        "debt": 28.3,
+        "debt_year": 2029.0,
+        "growth": 3.8,
+        "growth_year": 2029,
+        "inflation": 5.8,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "KIR",
+        "country": "KIR",
+        "debt": 28.2,
+        "debt_year": 2029.0,
+        "growth": 2.2,
+        "growth_year": 2029,
+        "inflation": 2.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "ZWE",
+        "country": "ZWE",
+        "debt": 28.1,
+        "debt_year": 2029.0,
+        "growth": 4.2,
+        "growth_year": 2029,
+        "inflation": 6.9,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "GUY",
+        "country": "GUY",
+        "debt": 27.9,
+        "debt_year": 2029.0,
+        "growth": 4.3,
+        "growth_year": 2029,
+        "inflation": 5.4,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "NIC",
+        "country": "NIC",
+        "debt": 27.9,
+        "debt_year": 2029.0,
+        "growth": 3.5,
+        "growth_year": 2029,
+        "inflation": 3.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "ARE",
+        "country": "ARE",
+        "debt": 27.4,
+        "debt_year": 2029.0,
+        "growth": 5.9,
+        "growth_year": 2029,
+        "inflation": 2.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "TCD",
+        "country": "TCD",
+        "debt": 27.3,
+        "debt_year": 2029.0,
+        "growth": 5.1,
+        "growth_year": 2029,
+        "inflation": 3.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "RUS",
+        "country": "RUS",
+        "debt": 27.2,
+        "debt_year": 2029.0,
+        "growth": 1.0,
+        "growth_year": 2029,
+        "inflation": 4.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "IRL",
+        "country": "IRL",
+        "debt": 26.9,
+        "debt_year": 2029.0,
+        "growth": 2.4,
+        "growth_year": 2029,
+        "inflation": 2.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "DNK",
+        "country": "DNK",
+        "debt": 26.3,
+        "debt_year": 2029.0,
+        "growth": 1.6,
+        "growth_year": 2029,
+        "inflation": 2.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "KHM",
+        "country": "KHM",
+        "debt": 25.4,
+        "debt_year": 2029.0,
+        "growth": 5.1,
+        "growth_year": 2029,
+        "inflation": 2.8,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "AND",
+        "country": "AND",
+        "debt": 25.3,
+        "debt_year": 2029.0,
+        "growth": 1.6,
+        "growth_year": 2029,
+        "inflation": 2.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "UZB",
+        "country": "UZB",
+        "debt": 25.0,
+        "debt_year": 2029.0,
+        "growth": 5.8,
+        "growth_year": 2029,
+        "inflation": 5.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "VNM",
+        "country": "VNM",
+        "debt": 24.6,
+        "debt_year": 2029.0,
+        "growth": 5.9,
+        "growth_year": 2029,
+        "inflation": 4.6,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "GIN",
+        "country": "GIN",
+        "debt": 24.4,
+        "debt_year": 2029.0,
+        "growth": 10.2,
+        "growth_year": 2029,
+        "inflation": 4.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "CAQ",
+        "country": "CAQ",
+        "debt": 24.4,
+        "debt_year": 2029.0,
+        "growth": 4.1,
+        "growth_year": 2029,
+        "inflation": 12.5,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "TUR",
+        "country": "TUR",
+        "debt": 24.1,
+        "debt_year": 2029.0,
+        "growth": 4.0,
+        "growth_year": 2029,
+        "inflation": 17.1,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "WSM",
+        "country": "WSM",
+        "debt": 22.2,
+        "debt_year": 2029.0,
+        "growth": 2.5,
+        "growth_year": 2029,
+        "inflation": 3.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "UVK",
+        "country": "UVK",
+        "debt": 20.7,
+        "debt_year": 2029.0,
+        "growth": 4.0,
+        "growth_year": 2029,
+        "inflation": 2.3,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "TJK",
+        "country": "TJK",
+        "debt": 20.7,
+        "debt_year": 2029.0,
+        "growth": 6.0,
+        "growth_year": 2029,
+        "inflation": 5.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "DJI",
+        "country": "DJI",
+        "debt": 20.5,
+        "debt_year": 2029.0,
+        "growth": 5.4,
+        "growth_year": 2029,
+        "inflation": 1.4,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "TWN",
+        "country": "TWN",
+        "debt": 18.6,
+        "debt_year": 2029.0,
+        "growth": 2.6,
+        "growth_year": 2029,
+        "inflation": 1.5,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "HKG",
+        "country": "HKG",
+        "debt": 18.4,
+        "debt_year": 2029.0,
+        "growth": 1.9,
+        "growth_year": 2029,
+        "inflation": 2.1,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "PRI",
+        "country": "PRI",
+        "debt": 18.3,
+        "debt_year": 2029.0,
+        "growth": 0.8,
+        "growth_year": 2029,
+        "inflation": 2.4,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "AZE",
+        "country": "AZE",
+        "debt": 16.5,
+        "debt_year": 2029.0,
+        "growth": 2.5,
+        "growth_year": 2029,
+        "inflation": 4.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "TLS",
+        "country": "TLS",
+        "debt": 13.8,
+        "debt_year": 2029.0,
+        "growth": 3.4,
+        "growth_year": 2029,
+        "inflation": 2.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "MHL",
+        "country": "MHL",
+        "debt": 11.5,
+        "debt_year": 2029.0,
+        "growth": 1.8,
+        "growth_year": 2029,
+        "inflation": 2.7,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "HTI",
+        "country": "HTI",
+        "debt": 9.5,
+        "debt_year": 2029.0,
+        "growth": 0.9,
+        "growth_year": 2029,
+        "inflation": 9.4,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "FSM",
+        "country": "FSM",
+        "debt": 8.2,
+        "debt_year": 2029.0,
+        "growth": 1.0,
+        "growth_year": 2029,
+        "inflation": 2.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "AFG",
+        "country": "AFG",
+        "debt": 7.6,
+        "debt_year": 2025.0,
+        "growth": 1.5,
+        "growth_year": 2025,
+        "inflation": 3.6,
+        "inflation_year": 2025.0
+      },
+      {
+        "iso3": "TUV",
+        "country": "TUV",
+        "debt": 2.7,
+        "debt_year": 2029.0,
+        "growth": 2.0,
+        "growth_year": 2029,
+        "inflation": 2.5,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "TKM",
+        "country": "TKM",
+        "debt": 2.6,
+        "debt_year": 2029.0,
+        "growth": 2.6,
+        "growth_year": 2029,
+        "inflation": 4.4,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "BRN",
+        "country": "BRN",
+        "debt": 1.4,
+        "debt_year": 2029.0,
+        "growth": 2.2,
+        "growth_year": 2029,
+        "inflation": 1.0,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "LIE",
+        "country": "LIE",
+        "debt": 0.5,
+        "debt_year": 2029.0,
+        "growth": 1.5,
+        "growth_year": 2029,
+        "inflation": 0.7,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "NRU",
+        "country": "NRU",
+        "debt": 0.4,
+        "debt_year": 2029.0,
+        "growth": 2.0,
+        "growth_year": 2029,
+        "inflation": 2.7,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "MAC",
+        "country": "MAC",
+        "debt": 0.0,
+        "debt_year": 2029.0,
+        "growth": 3.0,
+        "growth_year": 2029,
+        "inflation": 2.1,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "SOM",
+        "country": "SOM",
+        "debt": NaN,
+        "debt_year": NaN,
+        "growth": 3.6,
+        "growth_year": 2029,
+        "inflation": 4.5,
+        "inflation_year": 2029.0
+      },
+      {
+        "iso3": "VEN",
+        "country": "VEN",
+        "debt": NaN,
+        "debt_year": NaN,
+        "growth": 7.0,
+        "growth_year": 2027,
+        "inflation": 174.7,
+        "inflation_year": 2027.0
+      },
+      {
+        "iso3": "YEM",
+        "country": "YEM",
+        "debt": NaN,
+        "debt_year": NaN,
+        "growth": 1.5,
+        "growth_year": 2029,
+        "inflation": 12.0,
+        "inflation_year": 2029.0
+      }
+    ]
+  },
+  "trend": {
+    "ABW": {
+      "country": "ABW",
+      "slope_per_year": 1.2502,
+      "ci95": [
+        0.1546,
+        2.3458
+      ],
+      "p_value": 0.02532,
+      "r2": 0.3,
+      "recent10_slope": -7.6558,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "ADVEC": {
+      "country": "ADVEC",
+      "slope_per_year": 1.6527,
+      "ci95": [
+        1.2513,
+        2.0541
+      ],
+      "p_value": 0.0,
+      "r2": 0.803,
+      "recent10_slope": -0.5,
+      "years": [
+        2001,
+        2029
+      ]
+    },
+    "AFG": {
+      "country": "AFG",
+      "slope_per_year": -9.4158,
+      "ci95": [
+        -17.0413,
+        -1.7902
+      ],
+      "p_value": 0.01552,
+      "r2": 0.443,
+      "recent10_slope": 0.1267,
+      "years": [
+        2002,
+        2025
+      ]
+    },
+    "AFQ": {
+      "country": "AFQ",
+      "slope_per_year": 0.8531,
+      "ci95": [
+        0.0406,
+        1.6655
+      ],
+      "p_value": 0.0396,
+      "r2": 0.293,
+      "recent10_slope": -0.0164,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "AGO": {
+      "country": "AGO",
+      "slope_per_year": 0.3497,
+      "ci95": [
+        -1.3406,
+        2.04
+      ],
+      "p_value": 0.68514,
+      "r2": 0.013,
+      "recent10_slope": -5.1479,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "ALB": {
+      "country": "ALB",
+      "slope_per_year": -0.1779,
+      "ci95": [
+        -0.6546,
+        0.2988
+      ],
+      "p_value": 0.46447,
+      "r2": 0.036,
+      "recent10_slope": -3.3115,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "AND": {
+      "country": "AND",
+      "slope_per_year": 0.5686,
+      "ci95": [
+        -0.0783,
+        1.2154
+      ],
+      "p_value": 0.08492,
+      "r2": 0.222,
+      "recent10_slope": -2.6406,
+      "years": [
+        2001,
+        2029
+      ]
+    },
+    "APQ": {
+      "country": "APQ",
+      "slope_per_year": 0.3021,
+      "ci95": [
+        -0.1789,
+        0.783
+      ],
+      "p_value": 0.21835,
+      "r2": 0.106,
+      "recent10_slope": 0.9158,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "ARE": {
+      "country": "ARE",
+      "slope_per_year": 1.1742,
+      "ci95": [
+        0.9357,
+        1.4126
+      ],
+      "p_value": 0.0,
+      "r2": 0.86,
+      "recent10_slope": -0.4321,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "ARG": {
+      "country": "ARG",
+      "slope_per_year": 0.1349,
+      "ci95": [
+        -1.5641,
+        1.834
+      ],
+      "p_value": 0.87629,
+      "r2": 0.002,
+      "recent10_slope": -5.0036,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "ARM": {
+      "country": "ARM",
+      "slope_per_year": 0.9781,
+      "ci95": [
+        0.42,
+        1.5362
+      ],
+      "p_value": 0.00059,
+      "r2": 0.459,
+      "recent10_slope": -1.4236,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "AS5": {
+      "country": "AS5",
+      "slope_per_year": 0.6556,
+      "ci95": [
+        -0.0335,
+        1.3447
+      ],
+      "p_value": 0.06222,
+      "r2": 0.252,
+      "recent10_slope": 1.2497,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "ATG": {
+      "country": "ATG",
+      "slope_per_year": -1.0501,
+      "ci95": [
+        -1.6863,
+        -0.4139
+      ],
+      "p_value": 0.00122,
+      "r2": 0.407,
+      "recent10_slope": -3.8921,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "AUS": {
+      "country": "AUS",
+      "slope_per_year": 1.8253,
+      "ci95": [
+        1.4399,
+        2.2107
+      ],
+      "p_value": 0.0,
+      "r2": 0.877,
+      "recent10_slope": -0.0636,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "AUT": {
+      "country": "AUT",
+      "slope_per_year": 0.5596,
+      "ci95": [
+        0.3525,
+        0.7666
+      ],
+      "p_value": 0.0,
+      "r2": 0.478,
+      "recent10_slope": 0.203,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "AZE": {
+      "country": "AZE",
+      "slope_per_year": 0.4997,
+      "ci95": [
+        0.2163,
+        0.783
+      ],
+      "p_value": 0.00055,
+      "r2": 0.418,
+      "recent10_slope": -0.8103,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "AZQ": {
+      "country": "AZQ",
+      "slope_per_year": 1.7609,
+      "ci95": [
+        1.3948,
+        2.1269
+      ],
+      "p_value": 0.0,
+      "r2": 0.885,
+      "recent10_slope": 0.1582,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "BDI": {
+      "country": "BDI",
+      "slope_per_year": -3.5186,
+      "ci95": [
+        -5.0638,
+        -1.9733
+      ],
+      "p_value": 1e-05,
+      "r2": 0.524,
+      "recent10_slope": -3.9673,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "BEL": {
+      "country": "BEL",
+      "slope_per_year": 0.3994,
+      "ci95": [
+        0.0038,
+        0.7951
+      ],
+      "p_value": 0.04784,
+      "r2": 0.281,
+      "recent10_slope": 0.9103,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "BEN": {
+      "country": "BEN",
+      "slope_per_year": 1.4565,
+      "ci95": [
+        0.7419,
+        2.1712
+      ],
+      "p_value": 6e-05,
+      "r2": 0.597,
+      "recent10_slope": 0.1812,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "BFA": {
+      "country": "BFA",
+      "slope_per_year": 1.0466,
+      "ci95": [
+        0.3799,
+        1.7133
+      ],
+      "p_value": 0.00209,
+      "r2": 0.47,
+      "recent10_slope": -0.2776,
+      "years": [
+        2002,
+        2029
+      ]
+    },
+    "BGD": {
+      "country": "BGD",
+      "slope_per_year": 0.3491,
+      "ci95": [
+        0.0232,
+        0.6749
+      ],
+      "p_value": 0.03575,
+      "r2": 0.278,
+      "recent10_slope": 1.0018,
+      "years": [
+        2003,
+        2029
+      ]
+    },
+    "BGR": {
+      "country": "BGR",
+      "slope_per_year": -0.5421,
+      "ci95": [
+        -1.6434,
+        0.5592
+      ],
+      "p_value": 0.33467,
+      "r2": 0.105,
+      "recent10_slope": 1.9527,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "BHR": {
+      "country": "BHR",
+      "slope_per_year": 5.5712,
+      "ci95": [
+        4.4317,
+        6.7106
+      ],
+      "p_value": 0.0,
+      "r2": 0.886,
+      "recent10_slope": 4.8242,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "BHS": {
+      "country": "BHS",
+      "slope_per_year": 2.3062,
+      "ci95": [
+        1.677,
+        2.9354
+      ],
+      "p_value": 0.0,
+      "r2": 0.826,
+      "recent10_slope": -2.52,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "BIH": {
+      "country": "BIH",
+      "slope_per_year": 0.1648,
+      "ci95": [
+        -0.1825,
+        0.5121
+      ],
+      "p_value": 0.35236,
+      "r2": 0.039,
+      "recent10_slope": 0.2067,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "BLR": {
+      "country": "BLR",
+      "slope_per_year": 0.6437,
+      "ci95": [
+        -0.4063,
+        1.6937
+      ],
+      "p_value": 0.22951,
+      "r2": 0.13,
+      "recent10_slope": -2.083,
+      "years": [
+        2004,
+        2029
+      ]
+    },
+    "BLZ": {
+      "country": "BLZ",
+      "slope_per_year": 0.2924,
+      "ci95": [
+        -0.2058,
+        0.7905
+      ],
+      "p_value": 0.25001,
+      "r2": 0.07,
+      "recent10_slope": -2.6618,
+      "years": [
+        2001,
+        2029
+      ]
+    },
+    "BOL": {
+      "country": "BOL",
+      "slope_per_year": 0.9687,
+      "ci95": [
+        -0.5289,
+        2.4664
+      ],
+      "p_value": 0.20489,
+      "r2": 0.129,
+      "recent10_slope": 3.3818,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "BRA": {
+      "country": "BRA",
+      "slope_per_year": 1.355,
+      "ci95": [
+        0.898,
+        1.8119
+      ],
+      "p_value": 0.0,
+      "r2": 0.7,
+      "recent10_slope": 1.66,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "BRB": {
+      "country": "BRB",
+      "slope_per_year": 1.5481,
+      "ci95": [
+        0.412,
+        2.6842
+      ],
+      "p_value": 0.00757,
+      "r2": 0.339,
+      "recent10_slope": -4.3964,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "BRN": {
+      "country": "BRN",
+      "slope_per_year": 0.0586,
+      "ci95": [
+        0.0169,
+        0.1002
+      ],
+      "p_value": 0.00586,
+      "r2": 0.297,
+      "recent10_slope": -0.0479,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "BTN": {
+      "country": "BTN",
+      "slope_per_year": 2.572,
+      "ci95": [
+        2.0458,
+        3.0983
+      ],
+      "p_value": 0.0,
+      "r2": 0.822,
+      "recent10_slope": 0.1236,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "BWA": {
+      "country": "BWA",
+      "slope_per_year": 1.2574,
+      "ci95": [
+        0.8323,
+        1.6824
+      ],
+      "p_value": 0.0,
+      "r2": 0.726,
+      "recent10_slope": 3.9739,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "CAF": {
+      "country": "CAF",
+      "slope_per_year": -0.3985,
+      "ci95": [
+        -1.3264,
+        0.5294
+      ],
+      "p_value": 0.39998,
+      "r2": 0.056,
+      "recent10_slope": 1.8515,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "CAN": {
+      "country": "CAN",
+      "slope_per_year": 1.6246,
+      "ci95": [
+        1.1986,
+        2.0506
+      ],
+      "p_value": 0.0,
+      "r2": 0.807,
+      "recent10_slope": 0.0588,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "CAQ": {
+      "country": "CAQ",
+      "slope_per_year": -0.9376,
+      "ci95": [
+        -1.5782,
+        -0.297
+      ],
+      "p_value": 0.00412,
+      "r2": 0.472,
+      "recent10_slope": -1.2558,
+      "years": [
+        2002,
+        2029
+      ]
+    },
+    "CBQ": {
+      "country": "CBQ",
+      "slope_per_year": -0.0739,
+      "ci95": [
+        -0.5486,
+        0.4007
+      ],
+      "p_value": 0.76016,
+      "r2": 0.008,
+      "recent10_slope": -3.7873,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "CHE": {
+      "country": "CHE",
+      "slope_per_year": -0.5813,
+      "ci95": [
+        -0.7481,
+        -0.4144
+      ],
+      "p_value": 0.0,
+      "r2": 0.766,
+      "recent10_slope": -0.7945,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "CHL": {
+      "country": "CHL",
+      "slope_per_year": 1.5032,
+      "ci95": [
+        1.0522,
+        1.9542
+      ],
+      "p_value": 0.0,
+      "r2": 0.818,
+      "recent10_slope": 1.4745,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "CHN": {
+      "country": "CHN",
+      "slope_per_year": 3.3424,
+      "ci95": [
+        2.6291,
+        4.0557
+      ],
+      "p_value": 0.0,
+      "r2": 0.897,
+      "recent10_slope": 5.6236,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "CIV": {
+      "country": "CIV",
+      "slope_per_year": -0.27,
+      "ci95": [
+        -1.0085,
+        0.4686
+      ],
+      "p_value": 0.47374,
+      "r2": 0.032,
+      "recent10_slope": 0.6527,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "CMQ": {
+      "country": "CMQ",
+      "slope_per_year": 0.6537,
+      "ci95": [
+        0.3701,
+        0.9372
+      ],
+      "p_value": 1e-05,
+      "r2": 0.543,
+      "recent10_slope": -0.8388,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "CMR": {
+      "country": "CMR",
+      "slope_per_year": -0.0926,
+      "ci95": [
+        -1.1807,
+        0.9955
+      ],
+      "p_value": 0.86754,
+      "r2": 0.002,
+      "recent10_slope": -1.1061,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "COD": {
+      "country": "COD",
+      "slope_per_year": -4.7529,
+      "ci95": [
+        -6.856,
+        -2.6497
+      ],
+      "p_value": 1e-05,
+      "r2": 0.594,
+      "recent10_slope": 1.9303,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "COG": {
+      "country": "COG",
+      "slope_per_year": -1.9107,
+      "ci95": [
+        -4.0537,
+        0.2324
+      ],
+      "p_value": 0.08057,
+      "r2": 0.187,
+      "recent10_slope": -3.5848,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "COL": {
+      "country": "COL",
+      "slope_per_year": 1.0805,
+      "ci95": [
+        0.7052,
+        1.4557
+      ],
+      "p_value": 0.0,
+      "r2": 0.693,
+      "recent10_slope": 0.1788,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "COM": {
+      "country": "COM",
+      "slope_per_year": -0.6383,
+      "ci95": [
+        -1.2693,
+        -0.0074
+      ],
+      "p_value": 0.04738,
+      "r2": 0.231,
+      "recent10_slope": 0.6364,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "CPV": {
+      "country": "CPV",
+      "slope_per_year": 2.6899,
+      "ci95": [
+        1.215,
+        4.1647
+      ],
+      "p_value": 0.00035,
+      "r2": 0.483,
+      "recent10_slope": -8.8964,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "CRI": {
+      "country": "CRI",
+      "slope_per_year": 1.2632,
+      "ci95": [
+        0.7693,
+        1.7571
+      ],
+      "p_value": 0.0,
+      "r2": 0.643,
+      "recent10_slope": -0.2545,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "CYP": {
+      "country": "CYP",
+      "slope_per_year": 0.1955,
+      "ci95": [
+        -1.1325,
+        1.5236
+      ],
+      "p_value": 0.77291,
+      "r2": 0.005,
+      "recent10_slope": -7.8152,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "CZE": {
+      "country": "CZE",
+      "slope_per_year": 0.8366,
+      "ci95": [
+        0.6771,
+        0.9961
+      ],
+      "p_value": 0.0,
+      "r2": 0.735,
+      "recent10_slope": 1.3358,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "DA": {
+      "country": "DA",
+      "slope_per_year": 2.1418,
+      "ci95": [
+        1.4373,
+        2.8462
+      ],
+      "p_value": 0.0,
+      "r2": 0.776,
+      "recent10_slope": 3.8527,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "DEU": {
+      "country": "DEU",
+      "slope_per_year": 0.0379,
+      "ci95": [
+        -0.2738,
+        0.3496
+      ],
+      "p_value": 0.81169,
+      "r2": 0.003,
+      "recent10_slope": 0.4424,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "DJI": {
+      "country": "DJI",
+      "slope_per_year": -0.1177,
+      "ci95": [
+        -0.9558,
+        0.7205
+      ],
+      "p_value": 0.78321,
+      "r2": 0.007,
+      "recent10_slope": -2.417,
+      "years": [
+        2009,
+        2029
+      ]
+    },
+    "DMA": {
+      "country": "DMA",
+      "slope_per_year": 0.9071,
+      "ci95": [
+        0.1125,
+        1.7016
+      ],
+      "p_value": 0.02525,
+      "r2": 0.246,
+      "recent10_slope": -2.98,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "DNK": {
+      "country": "DNK",
+      "slope_per_year": -0.7109,
+      "ci95": [
+        -1.0242,
+        -0.3977
+      ],
+      "p_value": 1e-05,
+      "r2": 0.519,
+      "recent10_slope": -1.9436,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "DOM": {
+      "country": "DOM",
+      "slope_per_year": 1.2866,
+      "ci95": [
+        0.8613,
+        1.7119
+      ],
+      "p_value": 0.0,
+      "r2": 0.735,
+      "recent10_slope": -1.5533,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "DZA": {
+      "country": "DZA",
+      "slope_per_year": 1.1017,
+      "ci95": [
+        -0.1327,
+        2.3362
+      ],
+      "p_value": 0.08024,
+      "r2": 0.225,
+      "recent10_slope": 2.2624,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "EAQ": {
+      "country": "EAQ",
+      "slope_per_year": 0.7273,
+      "ci95": [
+        0.1113,
+        1.3433
+      ],
+      "p_value": 0.02065,
+      "r2": 0.292,
+      "recent10_slope": 2.0206,
+      "years": [
+        2005,
+        2029
+      ]
+    },
+    "ECU": {
+      "country": "ECU",
+      "slope_per_year": 0.7865,
+      "ci95": [
+        -0.3877,
+        1.9606
+      ],
+      "p_value": 0.18923,
+      "r2": 0.142,
+      "recent10_slope": 0.9758,
+      "years": [
+        2001,
+        2025
+      ]
+    },
+    "EDE": {
+      "country": "EDE",
+      "slope_per_year": -0.0663,
+      "ci95": [
+        -0.6556,
+        0.5231
+      ],
+      "p_value": 0.82561,
+      "r2": 0.006,
+      "recent10_slope": 0.9697,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "EEQ": {
+      "country": "EEQ",
+      "slope_per_year": 0.4649,
+      "ci95": [
+        -0.0825,
+        1.0123
+      ],
+      "p_value": 0.09597,
+      "r2": 0.26,
+      "recent10_slope": 1.7594,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "EGY": {
+      "country": "EGY",
+      "slope_per_year": 0.165,
+      "ci95": [
+        -0.3356,
+        0.6656
+      ],
+      "p_value": 0.51822,
+      "r2": 0.025,
+      "recent10_slope": -1.2188,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "ERI": {
+      "country": "ERI",
+      "slope_per_year": 1.8589,
+      "ci95": [
+        -1.0683,
+        4.7861
+      ],
+      "p_value": 0.21327,
+      "r2": 0.1,
+      "recent10_slope": 11.5952,
+      "years": [
+        2000,
+        2019
+      ]
+    },
+    "ESP": {
+      "country": "ESP",
+      "slope_per_year": 2.4754,
+      "ci95": [
+        1.533,
+        3.4179
+      ],
+      "p_value": 0.0,
+      "r2": 0.644,
+      "recent10_slope": -3.0018,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "EST": {
+      "country": "EST",
+      "slope_per_year": 0.9902,
+      "ci95": [
+        0.6793,
+        1.3012
+      ],
+      "p_value": 0.0,
+      "r2": 0.799,
+      "recent10_slope": 2.2309,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "ETH": {
+      "country": "ETH",
+      "slope_per_year": -2.0175,
+      "ci95": [
+        -2.9036,
+        -1.1314
+      ],
+      "p_value": 1e-05,
+      "r2": 0.583,
+      "recent10_slope": -2.203,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "EU": {
+      "country": "EU",
+      "slope_per_year": 0.7851,
+      "ci95": [
+        0.5079,
+        1.0623
+      ],
+      "p_value": 0.0,
+      "r2": 0.574,
+      "recent10_slope": -0.4103,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "EUQ": {
+      "country": "EUQ",
+      "slope_per_year": 0.8715,
+      "ci95": [
+        0.6445,
+        1.0984
+      ],
+      "p_value": 0.0,
+      "r2": 0.707,
+      "recent10_slope": -0.2024,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "EURO": {
+      "country": "EURO",
+      "slope_per_year": 0.854,
+      "ci95": [
+        0.5591,
+        1.1489
+      ],
+      "p_value": 0.0,
+      "r2": 0.604,
+      "recent10_slope": -0.5061,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "FIN": {
+      "country": "FIN",
+      "slope_per_year": 2.1524,
+      "ci95": [
+        1.7748,
+        2.53
+      ],
+      "p_value": 0.0,
+      "r2": 0.913,
+      "recent10_slope": 2.9218,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "FJI": {
+      "country": "FJI",
+      "slope_per_year": 1.6357,
+      "ci95": [
+        1.2209,
+        2.0505
+      ],
+      "p_value": 0.0,
+      "r2": 0.682,
+      "recent10_slope": 0.6248,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "FRA": {
+      "country": "FRA",
+      "slope_per_year": 2.3649,
+      "ci95": [
+        2.1795,
+        2.5503
+      ],
+      "p_value": 0.0,
+      "r2": 0.958,
+      "recent10_slope": 1.2515,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "FSM": {
+      "country": "FSM",
+      "slope_per_year": -0.7385,
+      "ci95": [
+        -1.0196,
+        -0.4574
+      ],
+      "p_value": 0.0,
+      "r2": 0.693,
+      "recent10_slope": -1.263,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "GAB": {
+      "country": "GAB",
+      "slope_per_year": 1.4582,
+      "ci95": [
+        -0.1148,
+        3.0311
+      ],
+      "p_value": 0.06923,
+      "r2": 0.253,
+      "recent10_slope": 3.8067,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "GBR": {
+      "country": "GBR",
+      "slope_per_year": 2.7307,
+      "ci95": [
+        2.2287,
+        3.2327
+      ],
+      "p_value": 0.0,
+      "r2": 0.878,
+      "recent10_slope": 0.0648,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "GEO": {
+      "country": "GEO",
+      "slope_per_year": -0.2753,
+      "ci95": [
+        -0.8406,
+        0.29
+      ],
+      "p_value": 0.3398,
+      "r2": 0.062,
+      "recent10_slope": -2.5582,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "GHA": {
+      "country": "GHA",
+      "slope_per_year": 0.9214,
+      "ci95": [
+        -0.2427,
+        2.0856
+      ],
+      "p_value": 0.12083,
+      "r2": 0.174,
+      "recent10_slope": -5.117,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "GIN": {
+      "country": "GIN",
+      "slope_per_year": -1.6823,
+      "ci95": [
+        -2.3859,
+        -0.9786
+      ],
+      "p_value": 0.0,
+      "r2": 0.577,
+      "recent10_slope": 0.1291,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "GMB": {
+      "country": "GMB",
+      "slope_per_year": 0.0801,
+      "ci95": [
+        -0.7732,
+        0.9333
+      ],
+      "p_value": 0.85404,
+      "r2": 0.002,
+      "recent10_slope": -2.7921,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "GNB": {
+      "country": "GNB",
+      "slope_per_year": -5.1662,
+      "ci95": [
+        -7.2426,
+        -3.0898
+      ],
+      "p_value": 0.0,
+      "r2": 0.575,
+      "recent10_slope": -1.2897,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "GNQ": {
+      "country": "GNQ",
+      "slope_per_year": 1.264,
+      "ci95": [
+        0.5178,
+        2.0102
+      ],
+      "p_value": 0.0009,
+      "r2": 0.454,
+      "recent10_slope": -0.5303,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "GRC": {
+      "country": "GRC",
+      "slope_per_year": 1.8584,
+      "ci95": [
+        -0.1381,
+        3.8548
+      ],
+      "p_value": 0.06809,
+      "r2": 0.225,
+      "recent10_slope": -10.1558,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "GRD": {
+      "country": "GRD",
+      "slope_per_year": -0.2774,
+      "ci95": [
+        -1.3311,
+        0.7763
+      ],
+      "p_value": 0.60586,
+      "r2": 0.024,
+      "recent10_slope": -2.5321,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "GTM": {
+      "country": "GTM",
+      "slope_per_year": 0.4055,
+      "ci95": [
+        0.3278,
+        0.4832
+      ],
+      "p_value": 0.0,
+      "r2": 0.846,
+      "recent10_slope": -0.1679,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "GUY": {
+      "country": "GUY",
+      "slope_per_year": -2.6566,
+      "ci95": [
+        -3.4661,
+        -1.8471
+      ],
+      "p_value": 0.0,
+      "r2": 0.79,
+      "recent10_slope": -1.5255,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "HKG": {
+      "country": "HKG",
+      "slope_per_year": 0.6034,
+      "ci95": [
+        0.2649,
+        0.9419
+      ],
+      "p_value": 0.00048,
+      "r2": 0.582,
+      "recent10_slope": 2.1085,
+      "years": [
+        2004,
+        2029
+      ]
+    },
+    "HND": {
+      "country": "HND",
+      "slope_per_year": -0.3636,
+      "ci95": [
+        -1.1558,
+        0.4286
+      ],
+      "p_value": 0.36839,
+      "r2": 0.062,
+      "recent10_slope": -1.3673,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "HRV": {
+      "country": "HRV",
+      "slope_per_year": 1.063,
+      "ci95": [
+        0.2773,
+        1.8488
+      ],
+      "p_value": 0.00801,
+      "r2": 0.313,
+      "recent10_slope": -2.9588,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "HTI": {
+      "country": "HTI",
+      "slope_per_year": -0.6819,
+      "ci95": [
+        -0.9541,
+        -0.4097
+      ],
+      "p_value": 0.0,
+      "r2": 0.604,
+      "recent10_slope": -2.4418,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "HUN": {
+      "country": "HUN",
+      "slope_per_year": 0.7725,
+      "ci95": [
+        0.4568,
+        1.0882
+      ],
+      "p_value": 0.0,
+      "r2": 0.564,
+      "recent10_slope": 0.9848,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "IDN": {
+      "country": "IDN",
+      "slope_per_year": -0.621,
+      "ci95": [
+        -1.6219,
+        0.3798
+      ],
+      "p_value": 0.22392,
+      "r2": 0.136,
+      "recent10_slope": 0.1988,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "IND": {
+      "country": "IND",
+      "slope_per_year": 0.1552,
+      "ci95": [
+        -0.2001,
+        0.5105
+      ],
+      "p_value": 0.39192,
+      "r2": 0.039,
+      "recent10_slope": -1.0224,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "IRL": {
+      "country": "IRL",
+      "slope_per_year": -0.0713,
+      "ci95": [
+        -1.5326,
+        1.3899
+      ],
+      "p_value": 0.92376,
+      "r2": 0.0,
+      "recent10_slope": -3.1945,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "IRN": {
+      "country": "IRN",
+      "slope_per_year": 1.0462,
+      "ci95": [
+        0.6624,
+        1.43
+      ],
+      "p_value": 0.0,
+      "r2": 0.496,
+      "recent10_slope": 0.1158,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "IRQ": {
+      "country": "IRQ",
+      "slope_per_year": -4.7555,
+      "ci95": [
+        -10.0908,
+        0.5799
+      ],
+      "p_value": 0.08065,
+      "r2": 0.282,
+      "recent10_slope": 1.3152,
+      "years": [
+        2004,
+        2029
+      ]
+    },
+    "ISL": {
+      "country": "ISL",
+      "slope_per_year": -1.4061,
+      "ci95": [
+        -2.5675,
+        -0.2446
+      ],
+      "p_value": 0.01766,
+      "r2": 0.218,
+      "recent10_slope": -2.9164,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "ISR": {
+      "country": "ISR",
+      "slope_per_year": -0.6378,
+      "ci95": [
+        -1.0702,
+        -0.2053
+      ],
+      "p_value": 0.00385,
+      "r2": 0.421,
+      "recent10_slope": 0.4697,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "ITA": {
+      "country": "ITA",
+      "slope_per_year": 1.4588,
+      "ci95": [
+        1.0608,
+        1.8568
+      ],
+      "p_value": 0.0,
+      "r2": 0.754,
+      "recent10_slope": -1.303,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "JAM": {
+      "country": "JAM",
+      "slope_per_year": -2.2516,
+      "ci95": [
+        -3.3495,
+        -1.1537
+      ],
+      "p_value": 6e-05,
+      "r2": 0.534,
+      "recent10_slope": -3.3085,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "JOR": {
+      "country": "JOR",
+      "slope_per_year": 0.3603,
+      "ci95": [
+        -0.4081,
+        1.1286
+      ],
+      "p_value": 0.35807,
+      "r2": 0.08,
+      "recent10_slope": 0.0848,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "JPN": {
+      "country": "JPN",
+      "slope_per_year": 2.971,
+      "ci95": [
+        1.7066,
+        4.2353
+      ],
+      "p_value": 0.0,
+      "r2": 0.693,
+      "recent10_slope": -4.6436,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "KAZ": {
+      "country": "KAZ",
+      "slope_per_year": 0.7493,
+      "ci95": [
+        0.47,
+        1.0286
+      ],
+      "p_value": 0.0,
+      "r2": 0.732,
+      "recent10_slope": 0.2424,
+      "years": [
+        2002,
+        2029
+      ]
+    },
+    "KEN": {
+      "country": "KEN",
+      "slope_per_year": 1.5244,
+      "ci95": [
+        1.0866,
+        1.9623
+      ],
+      "p_value": 0.0,
+      "r2": 0.787,
+      "recent10_slope": 0.8091,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "KGZ": {
+      "country": "KGZ",
+      "slope_per_year": -2.4331,
+      "ci95": [
+        -3.245,
+        -1.6212
+      ],
+      "p_value": 0.0,
+      "r2": 0.731,
+      "recent10_slope": -3.4097,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "KHM": {
+      "country": "KHM",
+      "slope_per_year": -0.3301,
+      "ci95": [
+        -0.607,
+        -0.0531
+      ],
+      "p_value": 0.01949,
+      "r2": 0.336,
+      "recent10_slope": -0.0945,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "KIR": {
+      "country": "KIR",
+      "slope_per_year": 0.1785,
+      "ci95": [
+        -0.1068,
+        0.4638
+      ],
+      "p_value": 0.22019,
+      "r2": 0.094,
+      "recent10_slope": 0.4594,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "KNA": {
+      "country": "KNA",
+      "slope_per_year": -2.7569,
+      "ci95": [
+        -3.9193,
+        -1.5945
+      ],
+      "p_value": 0.0,
+      "r2": 0.581,
+      "recent10_slope": 0.3048,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "KOR": {
+      "country": "KOR",
+      "slope_per_year": 0.9419,
+      "ci95": [
+        0.6127,
+        1.2711
+      ],
+      "p_value": 0.0,
+      "r2": 0.727,
+      "recent10_slope": -0.0618,
+      "years": [
+        2012,
+        2029
+      ]
+    },
+    "KWT": {
+      "country": "KWT",
+      "slope_per_year": 0.2282,
+      "ci95": [
+        -0.4873,
+        0.9437
+      ],
+      "p_value": 0.53194,
+      "r2": 0.046,
+      "recent10_slope": 3.6509,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "LAO": {
+      "country": "LAO",
+      "slope_per_year": 0.4206,
+      "ci95": [
+        -0.9193,
+        1.7605
+      ],
+      "p_value": 0.53835,
+      "r2": 0.031,
+      "recent10_slope": -3.7497,
+      "years": [
+        2001,
+        2029
+      ]
+    },
+    "LBN": {
+      "country": "LBN",
+      "slope_per_year": 1.3707,
+      "ci95": [
+        -1.6284,
+        4.3697
+      ],
+      "p_value": 0.37037,
+      "r2": 0.051,
+      "recent10_slope": 3.0745,
+      "years": [
+        2000,
+        2025
+      ]
+    },
+    "LBR": {
+      "country": "LBR",
+      "slope_per_year": -17.479,
+      "ci95": [
+        -25.0403,
+        -9.9176
+      ],
+      "p_value": 1e-05,
+      "r2": 0.6,
+      "recent10_slope": -0.3515,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "LBY": {
+      "country": "LBY",
+      "slope_per_year": 5.5435,
+      "ci95": [
+        3.7746,
+        7.3124
+      ],
+      "p_value": 0.0,
+      "r2": 0.635,
+      "recent10_slope": 0.32,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "LCA": {
+      "country": "LCA",
+      "slope_per_year": 1.5403,
+      "ci95": [
+        1.3066,
+        1.774
+      ],
+      "p_value": 0.0,
+      "r2": 0.839,
+      "recent10_slope": -0.7933,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "LIE": {
+      "country": "LIE",
+      "slope_per_year": 0.0028,
+      "ci95": [
+        -0.0002,
+        0.0058
+      ],
+      "p_value": 0.06653,
+      "r2": 0.091,
+      "recent10_slope": 0.0,
+      "years": [
+        2011,
+        2029
+      ]
+    },
+    "LKA": {
+      "country": "LKA",
+      "slope_per_year": 0.7538,
+      "ci95": [
+        0.0773,
+        1.4303
+      ],
+      "p_value": 0.02898,
+      "r2": 0.249,
+      "recent10_slope": -2.0709,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "LSO": {
+      "country": "LSO",
+      "slope_per_year": -0.5051,
+      "ci95": [
+        -1.625,
+        0.6149
+      ],
+      "p_value": 0.37678,
+      "r2": 0.077,
+      "recent10_slope": -1.4703,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "LTU": {
+      "country": "LTU",
+      "slope_per_year": 1.0763,
+      "ci95": [
+        0.7953,
+        1.3574
+      ],
+      "p_value": 0.0,
+      "r2": 0.726,
+      "recent10_slope": 1.1315,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "LUX": {
+      "country": "LUX",
+      "slope_per_year": 0.9002,
+      "ci95": [
+        0.7946,
+        1.0058
+      ],
+      "p_value": 0.0,
+      "r2": 0.927,
+      "recent10_slope": 1.1248,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "LVA": {
+      "country": "LVA",
+      "slope_per_year": 1.367,
+      "ci95": [
+        1.0104,
+        1.7237
+      ],
+      "p_value": 0.0,
+      "r2": 0.703,
+      "recent10_slope": 0.7909,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "MAC": {
+      "country": "MAC",
+      "slope_per_year": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "p_value": null,
+      "r2": null,
+      "recent10_slope": 0.0,
+      "years": [
+        2001,
+        2029
+      ]
+    },
+    "MAE": {
+      "country": "MAE",
+      "slope_per_year": 2.1156,
+      "ci95": [
+        1.6354,
+        2.5957
+      ],
+      "p_value": 0.0,
+      "r2": 0.826,
+      "recent10_slope": -0.2945,
+      "years": [
+        2001,
+        2029
+      ]
+    },
+    "MAR": {
+      "country": "MAR",
+      "slope_per_year": 0.5785,
+      "ci95": [
+        0.1603,
+        0.9967
+      ],
+      "p_value": 0.00671,
+      "r2": 0.372,
+      "recent10_slope": -0.8194,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "MDA": {
+      "country": "MDA",
+      "slope_per_year": -0.8006,
+      "ci95": [
+        -2.0317,
+        0.4304
+      ],
+      "p_value": 0.2024,
+      "r2": 0.169,
+      "recent10_slope": 1.5242,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "MDG": {
+      "country": "MDG",
+      "slope_per_year": -0.7924,
+      "ci95": [
+        -1.9809,
+        0.3961
+      ],
+      "p_value": 0.1913,
+      "r2": 0.14,
+      "recent10_slope": -0.0758,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "MDV": {
+      "country": "MDV",
+      "slope_per_year": 4.0565,
+      "ci95": [
+        3.238,
+        4.875
+      ],
+      "p_value": 0.0,
+      "r2": 0.816,
+      "recent10_slope": -0.1242,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "MECA": {
+      "country": "MECA",
+      "slope_per_year": 0.3074,
+      "ci95": [
+        -0.3372,
+        0.952
+      ],
+      "p_value": 0.34993,
+      "r2": 0.064,
+      "recent10_slope": -0.2533,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "MEQ": {
+      "country": "MEQ",
+      "slope_per_year": 0.0917,
+      "ci95": [
+        -0.6127,
+        0.7962
+      ],
+      "p_value": 0.79852,
+      "r2": 0.005,
+      "recent10_slope": 0.657,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "MEX": {
+      "country": "MEX",
+      "slope_per_year": 1.0263,
+      "ci95": [
+        0.8491,
+        1.2035
+      ],
+      "p_value": 0.0,
+      "r2": 0.892,
+      "recent10_slope": 1.0473,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "MHL": {
+      "country": "MHL",
+      "slope_per_year": -1.1825,
+      "ci95": [
+        -1.6255,
+        -0.7395
+      ],
+      "p_value": 0.0,
+      "r2": 0.766,
+      "recent10_slope": -1.197,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "MKD": {
+      "country": "MKD",
+      "slope_per_year": 0.8311,
+      "ci95": [
+        0.2945,
+        1.3676
+      ],
+      "p_value": 0.0024,
+      "r2": 0.472,
+      "recent10_slope": 0.4715,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "MLI": {
+      "country": "MLI",
+      "slope_per_year": 0.0412,
+      "ci95": [
+        -0.9391,
+        1.0215
+      ],
+      "p_value": 0.93438,
+      "r2": 0.001,
+      "recent10_slope": -0.443,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "MLT": {
+      "country": "MLT",
+      "slope_per_year": -1.0085,
+      "ci95": [
+        -1.2011,
+        -0.8159
+      ],
+      "p_value": 0.0,
+      "r2": 0.76,
+      "recent10_slope": -0.4376,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "MMR": {
+      "country": "MMR",
+      "slope_per_year": -4.1437,
+      "ci95": [
+        -6.972,
+        -1.3154
+      ],
+      "p_value": 0.00409,
+      "r2": 0.466,
+      "recent10_slope": -0.0388,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "MNE": {
+      "country": "MNE",
+      "slope_per_year": 1.0471,
+      "ci95": [
+        0.0653,
+        2.0289
+      ],
+      "p_value": 0.03659,
+      "r2": 0.238,
+      "recent10_slope": -3.4315,
+      "years": [
+        2002,
+        2029
+      ]
+    },
+    "MNG": {
+      "country": "MNG",
+      "slope_per_year": 0.7777,
+      "ci95": [
+        -0.135,
+        1.6905
+      ],
+      "p_value": 0.09491,
+      "r2": 0.113,
+      "recent10_slope": -2.5812,
+      "years": [
+        2006,
+        2029
+      ]
+    },
+    "MOZ": {
+      "country": "MOZ",
+      "slope_per_year": 1.9434,
+      "ci95": [
+        0.5814,
+        3.3055
+      ],
+      "p_value": 0.00517,
+      "r2": 0.337,
+      "recent10_slope": -0.3745,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "MRT": {
+      "country": "MRT",
+      "slope_per_year": -0.2336,
+      "ci95": [
+        -0.7642,
+        0.297
+      ],
+      "p_value": 0.38823,
+      "r2": 0.031,
+      "recent10_slope": -2.2521,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "MUS": {
+      "country": "MUS",
+      "slope_per_year": 1.3634,
+      "ci95": [
+        0.9037,
+        1.8231
+      ],
+      "p_value": 0.0,
+      "r2": 0.685,
+      "recent10_slope": 0.2467,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "MWI": {
+      "country": "MWI",
+      "slope_per_year": 1.1416,
+      "ci95": [
+        -0.8814,
+        3.1646
+      ],
+      "p_value": 0.26871,
+      "r2": 0.124,
+      "recent10_slope": 1.003,
+      "years": [
+        2002,
+        2029
+      ]
+    },
+    "MYS": {
+      "country": "MYS",
+      "slope_per_year": 1.3075,
+      "ci95": [
+        1.1138,
+        1.5011
+      ],
+      "p_value": 0.0,
+      "r2": 0.915,
+      "recent10_slope": -0.023,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "NAM": {
+      "country": "NAM",
+      "slope_per_year": 2.1343,
+      "ci95": [
+        1.6557,
+        2.6129
+      ],
+      "p_value": 0.0,
+      "r2": 0.822,
+      "recent10_slope": 0.1503,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "NAQ": {
+      "country": "NAQ",
+      "slope_per_year": 1.1713,
+      "ci95": [
+        0.4747,
+        1.8678
+      ],
+      "p_value": 0.00098,
+      "r2": 0.463,
+      "recent10_slope": -0.4691,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "NER": {
+      "country": "NER",
+      "slope_per_year": -0.146,
+      "ci95": [
+        -1.4345,
+        1.1425
+      ],
+      "p_value": 0.82429,
+      "r2": 0.005,
+      "recent10_slope": -0.5885,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "NGA": {
+      "country": "NGA",
+      "slope_per_year": 0.4657,
+      "ci95": [
+        -0.324,
+        1.2555
+      ],
+      "p_value": 0.24772,
+      "r2": 0.129,
+      "recent10_slope": 0.6788,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "NIC": {
+      "country": "NIC",
+      "slope_per_year": -1.8101,
+      "ci95": [
+        -3.1222,
+        -0.4979
+      ],
+      "p_value": 0.00686,
+      "r2": 0.395,
+      "recent10_slope": -2.743,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "NLD": {
+      "country": "NLD",
+      "slope_per_year": -0.1972,
+      "ci95": [
+        -0.5259,
+        0.1314
+      ],
+      "p_value": 0.23944,
+      "r2": 0.056,
+      "recent10_slope": -0.6715,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "NMQ": {
+      "country": "NMQ",
+      "slope_per_year": 2.7616,
+      "ci95": [
+        2.4049,
+        3.1184
+      ],
+      "p_value": 0.0,
+      "r2": 0.926,
+      "recent10_slope": 0.7885,
+      "years": [
+        2001,
+        2029
+      ]
+    },
+    "NOR": {
+      "country": "NOR",
+      "slope_per_year": 0.1162,
+      "ci95": [
+        -0.3026,
+        0.535
+      ],
+      "p_value": 0.58644,
+      "r2": 0.019,
+      "recent10_slope": -0.6479,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "NPL": {
+      "country": "NPL",
+      "slope_per_year": 0.0031,
+      "ci95": [
+        -0.5578,
+        0.564
+      ],
+      "p_value": 0.99132,
+      "r2": 0.0,
+      "recent10_slope": 0.9667,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "NRU": {
+      "country": "NRU",
+      "slope_per_year": -14.1296,
+      "ci95": [
+        -18.5989,
+        -9.6603
+      ],
+      "p_value": 0.0,
+      "r2": 0.847,
+      "recent10_slope": -4.877,
+      "years": [
+        2009,
+        2029
+      ]
+    },
+    "NZL": {
+      "country": "NZL",
+      "slope_per_year": 1.3025,
+      "ci95": [
+        0.8953,
+        1.7098
+      ],
+      "p_value": 0.0,
+      "r2": 0.781,
+      "recent10_slope": 1.7255,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "OAE": {
+      "country": "OAE",
+      "slope_per_year": 0.8032,
+      "ci95": [
+        0.6159,
+        0.9905
+      ],
+      "p_value": 0.0,
+      "r2": 0.821,
+      "recent10_slope": 0.0812,
+      "years": [
+        2012,
+        2029
+      ]
+    },
+    "OEMDC": {
+      "country": "OEMDC",
+      "slope_per_year": 1.4419,
+      "ci95": [
+        0.8059,
+        2.0779
+      ],
+      "p_value": 1e-05,
+      "r2": 0.664,
+      "recent10_slope": 2.2685,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "OMN": {
+      "country": "OMN",
+      "slope_per_year": 1.2506,
+      "ci95": [
+        0.5103,
+        1.991
+      ],
+      "p_value": 0.00093,
+      "r2": 0.362,
+      "recent10_slope": -3.9073,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "PAK": {
+      "country": "PAK",
+      "slope_per_year": 0.7368,
+      "ci95": [
+        0.2336,
+        1.2401
+      ],
+      "p_value": 0.00411,
+      "r2": 0.428,
+      "recent10_slope": -1.9303,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "PAN": {
+      "country": "PAN",
+      "slope_per_year": -0.0155,
+      "ci95": [
+        -0.6382,
+        0.6071
+      ],
+      "p_value": 0.96101,
+      "r2": 0.0,
+      "recent10_slope": -0.597,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "PER": {
+      "country": "PER",
+      "slope_per_year": -0.4477,
+      "ci95": [
+        -0.8707,
+        -0.0248
+      ],
+      "p_value": 0.038,
+      "r2": 0.231,
+      "recent10_slope": -0.7218,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "PHL": {
+      "country": "PHL",
+      "slope_per_year": -0.1646,
+      "ci95": [
+        -0.7659,
+        0.4366
+      ],
+      "p_value": 0.5915,
+      "r2": 0.021,
+      "recent10_slope": 0.7679,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "PIQ": {
+      "country": "PIQ",
+      "slope_per_year": 0.5292,
+      "ci95": [
+        -0.0252,
+        1.0836
+      ],
+      "p_value": 0.06136,
+      "r2": 0.218,
+      "recent10_slope": -1.1079,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "PLW": {
+      "country": "PLW",
+      "slope_per_year": 1.1615,
+      "ci95": [
+        0.6085,
+        1.7145
+      ],
+      "p_value": 4e-05,
+      "r2": 0.468,
+      "recent10_slope": -1.9188,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "PNG": {
+      "country": "PNG",
+      "slope_per_year": 0.521,
+      "ci95": [
+        -0.1913,
+        1.2333
+      ],
+      "p_value": 0.15171,
+      "r2": 0.15,
+      "recent10_slope": -1.6576,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "POL": {
+      "country": "POL",
+      "slope_per_year": 0.8796,
+      "ci95": [
+        0.5041,
+        1.255
+      ],
+      "p_value": 0.0,
+      "r2": 0.648,
+      "recent10_slope": 2.9952,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "PRI": {
+      "country": "PRI",
+      "slope_per_year": -1.4395,
+      "ci95": [
+        -2.3804,
+        -0.4985
+      ],
+      "p_value": 0.00271,
+      "r2": 0.432,
+      "recent10_slope": -2.937,
+      "years": [
+        2006,
+        2029
+      ]
+    },
+    "PRT": {
+      "country": "PRT",
+      "slope_per_year": 1.1907,
+      "ci95": [
+        -0.3671,
+        2.7485
+      ],
+      "p_value": 0.13411,
+      "r2": 0.156,
+      "recent10_slope": -6.3115,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "PRY": {
+      "country": "PRY",
+      "slope_per_year": 0.3509,
+      "ci95": [
+        -0.3702,
+        1.0721
+      ],
+      "p_value": 0.3402,
+      "r2": 0.072,
+      "recent10_slope": -0.2339,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "QAT": {
+      "country": "QAT",
+      "slope_per_year": 0.493,
+      "ci95": [
+        -0.3831,
+        1.3691
+      ],
+      "p_value": 0.27007,
+      "r2": 0.086,
+      "recent10_slope": -2.857,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "ROU": {
+      "country": "ROU",
+      "slope_per_year": 1.7138,
+      "ci95": [
+        1.2105,
+        2.2171
+      ],
+      "p_value": 0.0,
+      "r2": 0.821,
+      "recent10_slope": 2.2145,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "RUS": {
+      "country": "RUS",
+      "slope_per_year": -0.3439,
+      "ci95": [
+        -1.186,
+        0.4982
+      ],
+      "p_value": 0.42341,
+      "r2": 0.077,
+      "recent10_slope": 1.0891,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "RWA": {
+      "country": "RWA",
+      "slope_per_year": 0.1022,
+      "ci95": [
+        -1.4826,
+        1.6871
+      ],
+      "p_value": 0.89938,
+      "r2": 0.002,
+      "recent10_slope": -0.2055,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "SAQ": {
+      "country": "SAQ",
+      "slope_per_year": 0.1813,
+      "ci95": [
+        -0.1615,
+        0.5241
+      ],
+      "p_value": 0.3,
+      "r2": 0.064,
+      "recent10_slope": -0.7933,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "SAU": {
+      "country": "SAU",
+      "slope_per_year": -1.2133,
+      "ci95": [
+        -3.0845,
+        0.6579
+      ],
+      "p_value": 0.20377,
+      "r2": 0.154,
+      "recent10_slope": 2.1006,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "SDN": {
+      "country": "SDN",
+      "slope_per_year": 7.2446,
+      "ci95": [
+        4.2747,
+        10.2145
+      ],
+      "p_value": 0.0,
+      "r2": 0.608,
+      "recent10_slope": 1.9218,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "SEN": {
+      "country": "SEN",
+      "slope_per_year": 3.4272,
+      "ci95": [
+        1.368,
+        5.4865
+      ],
+      "p_value": 0.00111,
+      "r2": 0.576,
+      "recent10_slope": 9.8964,
+      "years": [
+        2000,
+        2025
+      ]
+    },
+    "SEQ": {
+      "country": "SEQ",
+      "slope_per_year": 0.4566,
+      "ci95": [
+        -0.1444,
+        1.0576
+      ],
+      "p_value": 0.13645,
+      "r2": 0.179,
+      "recent10_slope": 0.7509,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "SGP": {
+      "country": "SGP",
+      "slope_per_year": 3.214,
+      "ci95": [
+        2.4808,
+        3.9472
+      ],
+      "p_value": 0.0,
+      "r2": 0.826,
+      "recent10_slope": 2.7,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "SLB": {
+      "country": "SLB",
+      "slope_per_year": -0.6222,
+      "ci95": [
+        -1.5315,
+        0.2871
+      ],
+      "p_value": 0.17986,
+      "r2": 0.147,
+      "recent10_slope": 2.7552,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "SLE": {
+      "country": "SLE",
+      "slope_per_year": -1.342,
+      "ci95": [
+        -2.9051,
+        0.2211
+      ],
+      "p_value": 0.09242,
+      "r2": 0.217,
+      "recent10_slope": -0.8648,
+      "years": [
+        2001,
+        2029
+      ]
+    },
+    "SLV": {
+      "country": "SLV",
+      "slope_per_year": 1.918,
+      "ci95": [
+        1.5525,
+        2.2835
+      ],
+      "p_value": 0.0,
+      "r2": 0.897,
+      "recent10_slope": -0.4109,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "SMQ": {
+      "country": "SMQ",
+      "slope_per_year": 1.1837,
+      "ci95": [
+        0.6874,
+        1.68
+      ],
+      "p_value": 0.0,
+      "r2": 0.593,
+      "recent10_slope": 0.1424,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "SMR": {
+      "country": "SMR",
+      "slope_per_year": 2.2483,
+      "ci95": [
+        1.5306,
+        2.966
+      ],
+      "p_value": 0.0,
+      "r2": 0.693,
+      "recent10_slope": -3.023,
+      "years": [
+        2001,
+        2029
+      ]
+    },
+    "SRB": {
+      "country": "SRB",
+      "slope_per_year": -1.4484,
+      "ci95": [
+        -3.3446,
+        0.4478
+      ],
+      "p_value": 0.13437,
+      "r2": 0.176,
+      "recent10_slope": -1.423,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "SSA": {
+      "country": "SSA",
+      "slope_per_year": 0.7197,
+      "ci95": [
+        -0.1134,
+        1.5528
+      ],
+      "p_value": 0.09044,
+      "r2": 0.227,
+      "recent10_slope": 0.2897,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "SSD": {
+      "country": "SSD",
+      "slope_per_year": 0.8761,
+      "ci95": [
+        -2.2352,
+        3.9875
+      ],
+      "p_value": 0.58101,
+      "r2": 0.031,
+      "recent10_slope": -0.8945,
+      "years": [
+        2011,
+        2029
+      ]
+    },
+    "SSQ": {
+      "country": "SSQ",
+      "slope_per_year": 0.7325,
+      "ci95": [
+        -0.1175,
+        1.5825
+      ],
+      "p_value": 0.09122,
+      "r2": 0.225,
+      "recent10_slope": 0.1267,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "STP": {
+      "country": "STP",
+      "slope_per_year": -9.9994,
+      "ci95": [
+        -15.3512,
+        -4.6476
+      ],
+      "p_value": 0.00025,
+      "r2": 0.56,
+      "recent10_slope": -5.0248,
+      "years": [
+        2001,
+        2029
+      ]
+    },
+    "SUR": {
+      "country": "SUR",
+      "slope_per_year": 2.5505,
+      "ci95": [
+        0.9055,
+        4.1954
+      ],
+      "p_value": 0.00237,
+      "r2": 0.384,
+      "recent10_slope": -10.3939,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "SVK": {
+      "country": "SVK",
+      "slope_per_year": 0.9384,
+      "ci95": [
+        0.472,
+        1.4049
+      ],
+      "p_value": 8e-05,
+      "r2": 0.601,
+      "recent10_slope": 1.043,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "SVN": {
+      "country": "SVN",
+      "slope_per_year": 1.9328,
+      "ci95": [
+        1.2572,
+        2.6085
+      ],
+      "p_value": 0.0,
+      "r2": 0.615,
+      "recent10_slope": -1.5606,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "SWE": {
+      "country": "SWE",
+      "slope_per_year": -0.5564,
+      "ci95": [
+        -0.7065,
+        -0.4062
+      ],
+      "p_value": 0.0,
+      "r2": 0.708,
+      "recent10_slope": -0.3885,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "SWZ": {
+      "country": "SWZ",
+      "slope_per_year": 1.4266,
+      "ci95": [
+        0.9192,
+        1.934
+      ],
+      "p_value": 0.0,
+      "r2": 0.743,
+      "recent10_slope": 2.3127,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "SYC": {
+      "country": "SYC",
+      "slope_per_year": -5.1903,
+      "ci95": [
+        -6.5183,
+        -3.8624
+      ],
+      "p_value": 0.0,
+      "r2": 0.77,
+      "recent10_slope": -2.7436,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "SYR": {
+      "country": "SYR",
+      "slope_per_year": -14.5309,
+      "ci95": [
+        -17.0623,
+        -11.9995
+      ],
+      "p_value": 0.0,
+      "r2": 0.889,
+      "recent10_slope": -14.7636,
+      "years": [
+        2000,
+        2010
+      ]
+    },
+    "TCD": {
+      "country": "TCD",
+      "slope_per_year": 0.0355,
+      "ci95": [
+        -0.546,
+        0.617
+      ],
+      "p_value": 0.90474,
+      "r2": 0.001,
+      "recent10_slope": -1.42,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "TGO": {
+      "country": "TGO",
+      "slope_per_year": 0.4069,
+      "ci95": [
+        -0.4545,
+        1.2684
+      ],
+      "p_value": 0.35454,
+      "r2": 0.079,
+      "recent10_slope": -0.137,
+      "years": [
+        2005,
+        2029
+      ]
+    },
+    "THA": {
+      "country": "THA",
+      "slope_per_year": 0.7407,
+      "ci95": [
+        0.0844,
+        1.3969
+      ],
+      "p_value": 0.02696,
+      "r2": 0.343,
+      "recent10_slope": 1.8891,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "TJK": {
+      "country": "TJK",
+      "slope_per_year": -1.9132,
+      "ci95": [
+        -3.1147,
+        -0.7118
+      ],
+      "p_value": 0.0018,
+      "r2": 0.508,
+      "recent10_slope": -3.2394,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "TKM": {
+      "country": "TKM",
+      "slope_per_year": -0.6525,
+      "ci95": [
+        -1.3154,
+        0.0104
+      ],
+      "p_value": 0.05369,
+      "r2": 0.244,
+      "recent10_slope": -1.2891,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "TLS": {
+      "country": "TLS",
+      "slope_per_year": 0.6254,
+      "ci95": [
+        0.5013,
+        0.7495
+      ],
+      "p_value": 0.0,
+      "r2": 0.864,
+      "recent10_slope": 0.7315,
+      "years": [
+        2001,
+        2029
+      ]
+    },
+    "TON": {
+      "country": "TON",
+      "slope_per_year": -0.621,
+      "ci95": [
+        -1.0201,
+        -0.2219
+      ],
+      "p_value": 0.00229,
+      "r2": 0.358,
+      "recent10_slope": -0.7945,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "TTO": {
+      "country": "TTO",
+      "slope_per_year": 1.75,
+      "ci95": [
+        0.8601,
+        2.6398
+      ],
+      "p_value": 0.00012,
+      "r2": 0.57,
+      "recent10_slope": 0.5267,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "TUN": {
+      "country": "TUN",
+      "slope_per_year": 1.7016,
+      "ci95": [
+        1.0849,
+        2.3183
+      ],
+      "p_value": 0.0,
+      "r2": 0.705,
+      "recent10_slope": 1.4103,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "TUR": {
+      "country": "TUR",
+      "slope_per_year": -1.3589,
+      "ci95": [
+        -1.8711,
+        -0.8467
+      ],
+      "p_value": 0.0,
+      "r2": 0.68,
+      "recent10_slope": -1.7515,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "TUV": {
+      "country": "TUV",
+      "slope_per_year": -1.3028,
+      "ci95": [
+        -1.6408,
+        -0.9649
+      ],
+      "p_value": 0.0,
+      "r2": 0.879,
+      "recent10_slope": -0.9964,
+      "years": [
+        2005,
+        2029
+      ]
+    },
+    "TWN": {
+      "country": "TWN",
+      "slope_per_year": -0.3718,
+      "ci95": [
+        -0.7221,
+        -0.0215
+      ],
+      "p_value": 0.03751,
+      "r2": 0.309,
+      "recent10_slope": -1.6442,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "TZA": {
+      "country": "TZA",
+      "slope_per_year": 0.3744,
+      "ci95": [
+        -0.2003,
+        0.9491
+      ],
+      "p_value": 0.2016,
+      "r2": 0.139,
+      "recent10_slope": 0.2739,
+      "years": [
+        2001,
+        2029
+      ]
+    },
+    "UGA": {
+      "country": "UGA",
+      "slope_per_year": 0.5921,
+      "ci95": [
+        -0.3653,
+        1.5495
+      ],
+      "p_value": 0.22544,
+      "r2": 0.123,
+      "recent10_slope": 0.9509,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "UKR": {
+      "country": "UKR",
+      "slope_per_year": 3.1654,
+      "ci95": [
+        2.1922,
+        4.1385
+      ],
+      "p_value": 0.0,
+      "r2": 0.767,
+      "recent10_slope": 6.7776,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "URY": {
+      "country": "URY",
+      "slope_per_year": 0.3713,
+      "ci95": [
+        -0.4838,
+        1.2265
+      ],
+      "p_value": 0.39473,
+      "r2": 0.057,
+      "recent10_slope": 0.68,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "USA": {
+      "country": "USA",
+      "slope_per_year": 2.947,
+      "ci95": [
+        2.5331,
+        3.361
+      ],
+      "p_value": 0.0,
+      "r2": 0.917,
+      "recent10_slope": 0.9412,
+      "years": [
+        2001,
+        2029
+      ]
+    },
+    "UVK": {
+      "country": "UVK",
+      "slope_per_year": 0.5426,
+      "ci95": [
+        0.2431,
+        0.8421
+      ],
+      "p_value": 0.00038,
+      "r2": 0.525,
+      "recent10_slope": -0.4309,
+      "years": [
+        2006,
+        2029
+      ]
+    },
+    "UZB": {
+      "country": "UZB",
+      "slope_per_year": 0.2413,
+      "ci95": [
+        -0.4701,
+        0.9528
+      ],
+      "p_value": 0.50616,
+      "r2": 0.036,
+      "recent10_slope": -0.7267,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "VCT": {
+      "country": "VCT",
+      "slope_per_year": 2.4844,
+      "ci95": [
+        1.8522,
+        3.1165
+      ],
+      "p_value": 0.0,
+      "r2": 0.86,
+      "recent10_slope": 5.0727,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "VNM": {
+      "country": "VNM",
+      "slope_per_year": 0.0919,
+      "ci95": [
+        -0.3649,
+        0.5488
+      ],
+      "p_value": 0.69331,
+      "r2": 0.013,
+      "recent10_slope": -1.8776,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "VUT": {
+      "country": "VUT",
+      "slope_per_year": 0.6098,
+      "ci95": [
+        0.1721,
+        1.0475
+      ],
+      "p_value": 0.00633,
+      "r2": 0.307,
+      "recent10_slope": -0.3624,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "WBG": {
+      "country": "WBG",
+      "slope_per_year": 1.3957,
+      "ci95": [
+        1.048,
+        1.7433
+      ],
+      "p_value": 0.0,
+      "r2": 0.847,
+      "recent10_slope": 3.043,
+      "years": [
+        2000,
+        2025
+      ]
+    },
+    "WE": {
+      "country": "WE",
+      "slope_per_year": 1.1257,
+      "ci95": [
+        0.8124,
+        1.439
+      ],
+      "p_value": 0.0,
+      "r2": 0.757,
+      "recent10_slope": 0.1727,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "WEOWORLD": {
+      "country": "WEOWORLD",
+      "slope_per_year": 1.3783,
+      "ci95": [
+        1.1762,
+        1.5804
+      ],
+      "p_value": 0.0,
+      "r2": 0.906,
+      "recent10_slope": 0.5558,
+      "years": [
+        2001,
+        2029
+      ]
+    },
+    "WEQ": {
+      "country": "WEQ",
+      "slope_per_year": 1.0819,
+      "ci95": [
+        0.7663,
+        1.3975
+      ],
+      "p_value": 0.0,
+      "r2": 0.705,
+      "recent10_slope": -0.48,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "WHQ": {
+      "country": "WHQ",
+      "slope_per_year": 2.5591,
+      "ci95": [
+        2.2824,
+        2.8358
+      ],
+      "p_value": 0.0,
+      "r2": 0.943,
+      "recent10_slope": 0.5679,
+      "years": [
+        2001,
+        2029
+      ]
+    },
+    "WSM": {
+      "country": "WSM",
+      "slope_per_year": -0.7251,
+      "ci95": [
+        -1.2863,
+        -0.1639
+      ],
+      "p_value": 0.01132,
+      "r2": 0.283,
+      "recent10_slope": -3.12,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "ZAF": {
+      "country": "ZAF",
+      "slope_per_year": 2.0791,
+      "ci95": [
+        1.5315,
+        2.6268
+      ],
+      "p_value": 0.0,
+      "r2": 0.846,
+      "recent10_slope": 1.3285,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "ZMB": {
+      "country": "ZMB",
+      "slope_per_year": -1.3967,
+      "ci95": [
+        -5.5905,
+        2.7971
+      ],
+      "p_value": 0.51391,
+      "r2": 0.04,
+      "recent10_slope": -7.4442,
+      "years": [
+        2000,
+        2029
+      ]
+    },
+    "ZWE": {
+      "country": "ZWE",
+      "slope_per_year": 0.7203,
+      "ci95": [
+        -0.3428,
+        1.7834
+      ],
+      "p_value": 0.18419,
+      "r2": 0.131,
+      "recent10_slope": -4.0448,
+      "years": [
+        2005,
+        2029
+      ]
+    }
+  },
+  "correlation": {
+    "method": "Pearson correlation of annual log-growth rates (first differences for % shares)",
+    "pooled": {
+      "debt": {
+        "debt": 1.0,
+        "growth": -0.187,
+        "inflation": 0.01
+      },
+      "growth": {
+        "debt": -0.187,
+        "growth": 1.0,
+        "inflation": -0.05
+      },
+      "inflation": {
+        "debt": 0.01,
+        "growth": -0.05,
+        "inflation": 1.0
+      }
+    },
+    "focus_with_target": {
+      "growth": -0.564,
+      "inflation": 0.105
+    },
+    "pooled_with_target": {
+      "growth": -0.187,
+      "inflation": 0.01
+    },
+    "spearman_pooled_with_target": {
+      "growth": -0.225,
+      "inflation": -0.087
+    },
+    "n_obs": 6542
+  },
+  "panel_regression": {
+    "model": "two-way fixed effects OLS: log debt on drivers, country and year effects; standard errors clustered by country",
+    "dependent": "log debt",
+    "coefficients": [
+      {
+        "term": "Real GDP growth (pp)",
+        "id": "growth",
+        "coef": -0.0104,
+        "se": 0.0024,
+        "p_value": 0.0,
+        "ci95": [
+          -0.0151,
+          -0.0057
+        ]
+      },
+      {
+        "term": "Inflation, average consumer prices (pp)",
+        "id": "inflation",
+        "coef": 0.0,
+        "se": 0.0,
+        "p_value": 0.0001,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "n_obs": 6479,
+    "n_countries": 224,
+    "years": [
+      2000,
+      2029
+    ],
+    "r2_within": 0.011,
+    "r2_overall": 0.73,
+    "note": "Few clusters: treat p-values as indicative."
+  },
+  "forecast": {
+    "model": "theta",
+    "model_family": "Theta method",
+    "selection": "mean MAPE over rolling-origin folds",
+    "cv": {
+      "horizon": 5,
+      "folds": 6,
+      "scheme": "expanding window, rolling origin"
+    },
+    "pi_method": "model-based",
+    "leaderboard": [
+      {
+        "model": "theta",
+        "family": "Theta method",
+        "folds": 6,
+        "mape": 4.503,
+        "rmse": 4.124,
+        "mase": 1.643,
+        "rank": 1
+      },
+      {
+        "model": "ridge_autoregression",
+        "family": "machine learning",
+        "folds": 6,
+        "mape": 5.011,
+        "rmse": 4.548,
+        "mase": 1.831,
+        "rank": 2
+      },
+      {
+        "model": "ensemble_top3",
+        "family": "ensemble (theta, ridge_autoregression, naive_drift)",
+        "folds": 6,
+        "mape": 5.165,
+        "rmse": 4.739,
+        "mase": 1.883,
+        "rank": 3
+      },
+      {
+        "model": "naive_drift",
+        "family": "benchmark",
+        "folds": 6,
+        "mape": 6.092,
+        "rmse": 5.612,
+        "mase": 2.214,
+        "rank": 4
+      },
+      {
+        "model": "damped_ets_AAdN",
+        "family": "exponential smoothing",
+        "folds": 6,
+        "mape": 10.492,
+        "rmse": 9.296,
+        "mase": 3.838,
+        "rank": 5
+      },
+      {
+        "model": "holt_ets_AAN",
+        "family": "exponential smoothing",
+        "folds": 6,
+        "mape": 10.692,
+        "rmse": 9.574,
+        "mase": 3.91,
+        "rank": 6
+      },
+      {
+        "model": "auto_arima",
+        "family": "ARIMA",
+        "folds": 6,
+        "mape": 12.538,
+        "rmse": 11.883,
+        "mase": 4.574,
+        "rank": 7
+      },
+      {
+        "model": "log_linear_trend",
+        "family": "regression",
+        "folds": 6,
+        "mape": 13.34,
+        "rmse": 11.442,
+        "mase": 4.892,
+        "rank": 8
+      },
+      {
+        "model": "gradient_boosting_autoregression",
+        "family": "machine learning",
+        "folds": 6,
+        "mape": 15.785,
+        "rmse": 14.651,
+        "mase": 5.751,
+        "rank": 9
+      }
+    ],
+    "best_cv_mape_pct": 4.503,
+    "candidates_tried": 9,
+    "arima_order": [
+      1,
+      1,
+      0
+    ],
+    "last_observed": {
+      "year": 2029,
+      "value": 78.4
+    },
+    "horizon_end": {
+      "year": 2039,
+      "mean": 79.19,
+      "lo95": 60.67,
+      "hi95": 103.36
+    },
+    "path": [
+      {
+        "year": 2030,
+        "mean": 78.48,
+        "lo95": 72.14,
+        "hi95": 85.38
+      },
+      {
+        "year": 2031,
+        "mean": 78.56,
+        "lo95": 69.73,
+        "hi95": 88.5
+      },
+      {
+        "year": 2032,
+        "mean": 78.64,
+        "lo95": 67.96,
+        "hi95": 90.99
+      },
+      {
+        "year": 2033,
+        "mean": 78.71,
+        "lo95": 66.51,
+        "hi95": 93.16
+      },
+      {
+        "year": 2034,
+        "mean": 78.79,
+        "lo95": 65.26,
+        "hi95": 95.12
+      },
+      {
+        "year": 2035,
+        "mean": 78.87,
+        "lo95": 64.17,
+        "hi95": 96.95
+      },
+      {
+        "year": 2036,
+        "mean": 78.95,
+        "lo95": 63.18,
+        "hi95": 98.66
+      },
+      {
+        "year": 2037,
+        "mean": 79.03,
+        "lo95": 62.27,
+        "hi95": 100.29
+      },
+      {
+        "year": 2038,
+        "mean": 79.11,
+        "lo95": 61.44,
+        "hi95": 101.85
+      },
+      {
+        "year": 2039,
+        "mean": 79.19,
+        "lo95": 60.67,
+        "hi95": 103.36
+      }
+    ]
+  },
+  "regression_models": {
+    "leaderboard": [
+      {
+        "model": "first_difference_ols",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.2542,
+        "mape": 17.23,
+        "rank": 1
+      },
+      {
+        "model": "random_forest",
+        "family": "machine learning",
+        "folds": 3,
+        "rmse_log": 0.4839,
+        "mape": 42.083,
+        "rank": 2
+      },
+      {
+        "model": "gradient_boosting",
+        "family": "machine learning",
+        "folds": 3,
+        "rmse_log": 0.5242,
+        "mape": 50.625,
+        "rank": 3
+      },
+      {
+        "model": "ridge_fe",
+        "family": "regularised linear",
+        "folds": 3,
+        "rmse_log": 0.5461,
+        "mape": 47.69,
+        "rank": 4
+      },
+      {
+        "model": "country_fe_with_trends",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.7851,
+        "mape": 137.362,
+        "rank": 5
+      },
+      {
+        "model": "pooled_ols",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.7853,
+        "mape": 137.301,
+        "rank": 6
+      },
+      {
+        "model": "country_fixed_effects",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.7853,
+        "mape": 137.301,
+        "rank": 7
+      }
+    ],
+    "best": "first_difference_ols",
+    "selection_metric": "RMSE of log outcome, blocked time-series CV",
+    "cv": {
+      "folds": 3,
+      "block_years": 4,
+      "scheme": "train on earlier years, test on next block"
+    },
+    "importance_model": "random_forest",
+    "permutation_importance": [
+      {
+        "driver": "growth",
+        "importance": 0.11645
+      },
+      {
+        "driver": "inflation",
+        "importance": 0.07431
+      }
+    ]
+  },
+  "accuracy": {
+    "definition": "Accuracy = 100% minus the mean absolute percentage error (MAPE) on held-out years in cross-validation",
+    "forecast": {
+      "model": "Theta",
+      "model_id": "theta",
+      "mape_pct": 4.503,
+      "accuracy_pct": 95.5
+    },
+    "forecast_benchmark": {
+      "model": "Naive drift",
+      "accuracy_pct": 93.91
+    },
+    "forecast_gain_over_benchmark_pp": 1.59,
+    "explanatory": {
+      "model": "First-difference OLS",
+      "model_id": "first_difference_ols",
+      "mape_pct": 17.23,
+      "accuracy_pct": 82.77
+    },
+    "explanatory_benchmark": {
+      "model": "Pooled OLS",
+      "accuracy_pct": -37.3
+    }
+  },
+  "model_selection_file": "analysis/model_selection.json"
+}

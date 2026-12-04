@@ -2,7 +2,15 @@
 
 Plain-language video explainers of every study in [research/](../research), for readers with no technical background. Each folder has the video (with captions), subtitles, the script and the paper.
 
-_3 explainers. Auto-updated after every run._
+_5 explainers. Auto-updated after every run._
+
+### [Debt in India](macroeconomics/public-debt-sustainability/2026-12-04_477d15/README.md)
+
+`macroeconomics` · 2026-12-04 · [Watch](macroeconomics/public-debt-sustainability/2026-12-04_477d15/explainer.mp4) · [Vertical](macroeconomics/public-debt-sustainability/2026-12-04_477d15/explainer_vertical.mp4) · [Captions](macroeconomics/public-debt-sustainability/2026-12-04_477d15/captions.srt) · [Script](macroeconomics/public-debt-sustainability/2026-12-04_477d15/script.md) · [Paper](macroeconomics/public-debt-sustainability/2026-12-04_477d15/paper.pdf)
+
+### [Child Stunting in India](food-security/child-stunting-food-security/2026-12-03_8a95dd/README.md)
+
+`food-security` · 2026-12-03 · [Watch](food-security/child-stunting-food-security/2026-12-03_8a95dd/explainer.mp4) · [Vertical](food-security/child-stunting-food-security/2026-12-03_8a95dd/explainer_vertical.mp4) · [Captions](food-security/child-stunting-food-security/2026-12-03_8a95dd/captions.srt) · [Script](food-security/child-stunting-food-security/2026-12-03_8a95dd/script.md) · [Paper](food-security/child-stunting-food-security/2026-12-03_8a95dd/paper.pdf)
 
 ### [Is India Running Short of Water?](water/water-stress-agriculture/2026-12-03_f431b1/README.md)
 

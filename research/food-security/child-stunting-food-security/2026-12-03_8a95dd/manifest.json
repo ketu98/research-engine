@@ -7,7 +7,7 @@
   "topic_input": null,
   "style": "ieee",
   "llm_provider": "gemini,groq,ollama,github",
-  "updated": "2026-12-03T15:26:14",
+  "updated": "2026-12-04T21:12:39",
   "working_title": "Sanitation, Income and Child Stunting in South Asia",
   "pdf": true,
   "llm": "ollama",
@@ -99,5 +99,6 @@
       "decoupling": null
     }
   },
-  "llm_label": "ollama (qwen2.5:7b)"
+  "llm_label": "ollama (qwen2.5:7b)",
+  "explainer": "explainers/food-security/child-stunting-food-security/2026-12-03_8a95dd"
 }

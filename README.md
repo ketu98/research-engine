@@ -27,11 +27,22 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_4 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_5 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Growth, Inflation and Public Debt Sustainability in Emerging Markets](research/macroeconomics/public-debt-sustainability/2026-12-04_477d15)
+
+`macroeconomics` · 2026-12-04 · [PDF](research/macroeconomics/public-debt-sustainability/2026-12-04_477d15/paper/paper.pdf) · [Word](research/macroeconomics/public-debt-sustainability/2026-12-04_477d15/paper/paper.docx) · [Notebook](research/macroeconomics/public-debt-sustainability/2026-12-04_477d15/notebook/reproduce.ipynb) · [Explainer video](explainers/macroeconomics/public-debt-sustainability/2026-12-04_477d15/README.md) · standards 24/32 · similarity 12.29%
+
+- **Problem:** Is the general government debt ratio on a sustainable path given growth and inflation dynamics?
+- **What it does:** Open data were analysed with trend, decomposition, regression and forecasting models selected by cross-validation.
+- **Answer:** General government gross debt in IND changed by +3.50 percentage points between 2000 and 2029.
+- **Proposed solutions:** (1) See the Discussion section of the paper.
+- **Models:** forecasting = Theta (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
+- **Accuracy:** forecasting 95.50%, explanatory 82.77%; first study of this topic
 
 ### [Sanitation Access and Income: Their Impact on Child Stunting in South Asia](research/food-security/child-stunting-food-security/2026-12-03_8a95dd)
 
-`food-security` · 2026-12-03 · [PDF](research/food-security/child-stunting-food-security/2026-12-03_8a95dd/paper/paper.pdf) · [Word](research/food-security/child-stunting-food-security/2026-12-03_8a95dd/paper/paper.docx) · [Notebook](research/food-security/child-stunting-food-security/2026-12-03_8a95dd/notebook/reproduce.ipynb) · standards 28/32 · similarity 15.22%
+`food-security` · 2026-12-03 · [PDF](research/food-security/child-stunting-food-security/2026-12-03_8a95dd/paper/paper.pdf) · [Word](research/food-security/child-stunting-food-security/2026-12-03_8a95dd/paper/paper.docx) · [Notebook](research/food-security/child-stunting-food-security/2026-12-03_8a95dd/notebook/reproduce.ipynb) · [Explainer video](explainers/food-security/child-stunting-food-security/2026-12-03_8a95dd/README.md) · standards 28/32 · similarity 15.22%
 
 - **Problem:** Child stunting remains a significant public health issue in South Asia, particularly in countries like India, where 32.8% of under-5 children are stunted. This study investigates the factors driving stunting, including sanitation, income, and undernourishment, to inform targeted interventions.
 - **What it does:** We analyzed data on stunting, undernourishment, sanitation, and GDP per capita from 2000 to 2023 across seven South Asian countries using panel regression and machine learning models.

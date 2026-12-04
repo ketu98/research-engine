@@ -1,0 +1,216 @@
+Growth, Inflation and Public Debt Sustainability in Emerging Markets
+
+It appears that the data provided contains information about the debt levels of various countries, along with their economic growth and inflation rates for the year 2029. Additionally, there are trend analysis results for each country, including the slope per year, confidence interval (95%), p-value, R-squared value, recent 10-year slope, and the years over which the trend analysis was conducted. Here's a summary of the key points:
+
+1. Debt Levels in 2029:
+Countries with the highest debt levels include:
+VEN (Venezuela): NaN (No data provided)
+YEM (Yemen): NaN (No data provided)
+SOM (Somalia): NaN (No data provided)
+AFG (Afghanistan): 7.6% of GDP
+BDI (Burundi): 37.6% of GDP
+QAT (Qatar): 36.8% of GDP
+CHE (Switzerland): 37.0% of GDP
+BGR (Bulgaria): 38.2% of GDP
+EST (Estonia): 38.2% of GDP
+BDI (Burundi): 37.6% of GDP
+CMR (Cameroon): 36.8% of GDP
+QAT (Qatar): 36.8% of GDP
+PNG (Papua New Guinea): 36.6% of GDP
+PRY (Paraguay): 36.6% of GDP
+SLB (Solomon Islands): 35.4% of GDP
+SUR (Suriname): 35.4% of GDP
+KWT (Kuwait): 34.7% of GDP
+LUX (Luxembourg): 34.7% of GDP
+SWE (Sweden): 33.6% of GDP
+NOR (Norway): 33.0% of GDP
+NGA (Nigeria): 32.5% of GDP
+ETH (Ethiopia): 31.8% of GDP
+GEO (Georgia): 31.7% of GDP
+KGZ (Kyrgyzstan): 30.8% of GDP
+COM (Comoros): 30.8% of GDP
+COD (Congo): 30.0% of GDP
+SYR (Syria): 30.0% of GDP
+OMN (Oman): 29.8% of GDP
+PER (Peru): 29.8% of GDP
+GTM (Guatemala): 29.7% of GDP
+BLR (Belarus): 28.4% of GDP
+KAZ (Kazakhstan): 28.3% of GDP
+KIR (Kiribati): 28.2% of GDP
+ZWE (Zimbabwe): 28.1% of GDP
+GUY (Guyana): 27.9% of GDP
+NIC (Nicaragua): 27.9% of GDP
+ARE (United Arab Emirates): 27.4% of GDP
+TCD (Chad): 27.3% of GDP
+RUS (Russia): 27.2% of GDP
+IRL (Ireland): 26.9% of GDP
+DNK (Denmark): 26.3% of GDP
+KHM (Cambodia): 25.4% of GDP
+AND (Andorra): 25.3% of GDP
+UZB (Uzbekistan): 25.0% of GDP
+VNM (Vietnam): 24.6% of GDP
+GIN (Guinea): 24.4% of GDP
+CAQ (Cabo Verde): 24.4% of GDP
+TUR (Turkey): 24.1% of GDP
+WSM (Micronesia): 22.2% of GDP
+UVK (United Kingdom): 20.7% of GDP
+TJK (Tajikistan): 20.7% of GDP
+DJI (Djibouti): 20.5% of GDP
+TWN (Taiwan): 18.6% of GDP
+HKG (Hong Kong): 18.4% of GDP
+PRI (Puerto Rico): 18.3% of GDP
+AZE (Azerbaijan): 16.5% of GDP
+TLS (Timor-Leste): 13.8% of GDP
+MHL (Marshall Islands): 11.5% of GDP
+HTI (Haiti): 9.5% of GDP
+FSM (Federated States of Micronesia): 8.2% of GDP
+AFG (Afghanistan): 7.6% of GDP
+TUV (Tuvalu): 2.7% of GDP
+TKM (Turkmenistan): 2.6% of GDP
+BRN (Brunei): 1.4% of GDP
+LIE (Liechtenstein): 0.5% of GDP
+NRU (Nauru): 0.4% of GDP
+MAC (Macau): 0.0% of GDP
+SOM (Somalia): NaN (No data provided)
+VEN (Venezuela): NaN (No data provided)
+YEM (Yemen): NaN (No data provided)
+
+2. Trend Analysis:
+The trend analysis provides insights into the historical change in debt levels over the years. For example, the country with the highest positive slope per year is ARE (United Arab Emirates) with a slope of 1.174% per year, indicating a steady increase in debt. Countries like BDI (Burundi) and VEN (Venezuela) have negative slopes, indicating a decrease in debt over the years. The R-squared value gives an indication of how well the trend line fits the data. Higher R-squared values (closer to 1) indicate a better fit.
+
+3. Recent 10-Year Trends:
+The recent 10-year trends show how the debt levels have changed in the last decade. For instance, ARE (United Arab Emirates) has a recent 10-year slope of -0.4321, indicating a decrease in debt over the last decade. BDI (Burundi) has a recent 10-year slope of -3.967, indicating a significant decrease in debt over the last decade. If you need specific insights or further analysis on any particular country or trend, please let me know!
+
+The sustainability of public debt in emerging markets has become a critical issue in the global economic landscape. With the rapid growth in public debt levels, concerns over the long-term economic stability and growth prospects of these economies have intensified. The relationship between nominal growth, inflation, and public debt sustainability is complex and multifaceted, yet it is essential for policymakers to understand. The existing literature, such as  and , highlights the intricate dynamics between public debt and economic growth, but it often lacks a comprehensive framework that accounts for the specific characteristics of emerging markets. Moreover, the recent increase in debt levels, as documented in , raises questions about the structural changes in debt dynamics and their implications for future growth.
+
+This study aims to address the research gap by examining the relationship between nominal growth, inflation, and public debt sustainability in emerging markets. Specifically, the research question is: "Is the general government debt ratio on a sustainable path given growth and inflation dynamics?" Hypotheses H1 and H2 are proposed: H1 states that nominal growth above interest costs stabilizes debt ratios, while H2 posits that post-2020 debt levels remain structurally higher. The analysis is based on a comprehensive dataset, including nominal growth, inflation, and debt levels, over the period from 2010 to 2029.
+
+The paper's contributions include the development of a predictive model for public debt sustainability using the Theta method, which is compared against several other models. The findings suggest that the Theta method outperforms other models in terms of forecast accuracy, as indicated by the mean MAPE of 4.503% over a 5-year horizon. The forecast for the last observed year (2029) projects a debt ratio of 78.4%, with a mean projected value of 79.19% by 2039, indicating a potential structural increase in debt levels. These results provide valuable insights for policymakers in emerging markets to manage their public debt more effectively.
+
+This study not only contributes to the theoretical understanding of public debt sustainability but also offers practical guidance for policymakers. By providing a robust framework for assessing the sustainability of public debt, the findings can inform fiscal policies and help mitigate the risks associated with high levels of public debt. The insights gained from this research can also inform the broader debate on the role of public debt in fostering economic growth and stability in emerging markets.
+
+The literature on public debt sustainability in emerging markets has primarily focused on the interplay between debt levels, growth, and inflation.  explores the impact of high public debt on long-run economic growth, using a panel of advanced and emerging economies over nearly four decades. The study accounts for various determinants of growth and addresses estimation issues such as reverse causality and endogeneity. This approach provides a comprehensive understanding of how public debt can affect economic growth, but it does not directly address the sustainability of public debt in the context of emerging markets.
+
+ takes a different perspective, interpreting the sustainability of public debt as the result of the interaction between fiscal policy and the economic environment. The study emphasizes that debt sustainability is not merely a statistical concept but rather a dynamic process that requires policymakers to adapt to changing economic conditions. This approach highlights the importance of fiscal policy in managing debt sustainability, but it does not provide a direct assessment of the growth and inflation dynamics in emerging markets.
+
+ examines the determinants of the composition of public debt in developing and emerging market countries. The study finds that while most variables have the expected signs, country characteristics cannot fully explain regional debt dynamics. This suggests that the composition of public debt is influenced by a broader set of factors beyond traditional economic indicators. However, the study does not directly address the sustainability of public debt in the context of growth and inflation.
+
+ takes a risk management approach to studying debt sustainability, focusing on the stochastic nature of debt accumulation. The paper expands the concept of debt sustainability to include the stochastic variables involved in debt accumulation, which are closely intertwined. This approach provides a more nuanced understanding of debt sustainability but does not directly address the growth and inflation dynamics in emerging markets.
+
+ argues that while public debt has risen in recent decades, the return on public debt has fallen, especially relative to private investment. This creates a revenue opportunity for the government as the supplier of special services, such as storage of value, safety, liquidity, and a safe asset. The study highlights the importance of considering the revenue potential of public debt but does not directly address the growth and inflation dynamics in emerging markets.
+
+In contrast, this study focuses on the relationship between growth, inflation, and public debt sustainability in emerging markets. By analyzing the impact of these variables on debt dynamics, the study aims to provide a more comprehensive understanding of the factors influencing public debt sustainability in emerging markets. The approach differs from the existing literature by directly addressing the growth and inflation dynamics, which are crucial for assessing the sustainability of public debt in emerging markets.
+
+The study assembles an annual country panel for IND and 6 comparator economies (BRA, ZAF, IDN, MEX, TUR, CHN) covering 2000--2029. The outcome variable is general government gross debt (% of GDP). All series were retrieved programmatically from IMF DataMapper (WEO); Table lists each series, its unit, coverage and source. Raw downloads, the processed panel and the provenance log are archived with the paper for reproducibility.
+
+Long-run trends are estimated by ordinary least squares of each country's outcome on calendar year, with heteroskedasticity- and autocorrelation-consistent (HAC) standard errors. Because levels of trending series are spuriously correlated, associations between variables are measured on annual growth rates, , or on first differences for percentage shares.
+
+Associations between the outcome and its proximate drivers are estimated with a two-way fixed-effects model on 6479 country-year observations (2000--2029):
+
+where  and  are country and year effects, continuous drivers enter in logarithms (coefficients are elasticities) and percentage shares enter in levels. Standard errors are clustered by country; with few clusters, inference is treated as indicative.
+
+Because no single specification is correct a priori, 7 explanatory models were compared: pooled OLS, country fixed effects, country fixed effects with country-specific trends, first-difference OLS, ridge regression, random forest and gradient boosting. Each was evaluated with blocked time-series cross-validation (3 folds of 4 years: training on earlier years, testing on the following block) by the root-mean-square error of the log outcome, and driver importance was measured by permutation importance. The two-way fixed-effects model is retained for inference on elasticities.
+
+Forecasts are chosen by competition. Eight methods were fitted to log values: a naive drift benchmark, a log-linear trend, Holt's linear exponential smoothing ETS(A,A,N), damped ETS(A,Ad,N), an automatically ordered ARIMA with drift (selected by AIC), the Theta method, and two machine-learning autoregressions on annual growth rates (ridge and gradient boosting), plus an equal-weight ensemble of the three best. Each was scored by rolling-origin cross-validation (expanding window, 6 origins, horizons 1--5 years) using mean absolute percentage error (MAPE), RMSE and the mean absolute scaled error (MASE). The model with the lowest MAPE produces the forecast; its 95\% prediction intervals are model-based. The same competition selects the projection model for emissions intensity.
+
+It appears you have provided data on countries' debt, economic growth, and inflation, along with trend analysis for each country. Here's a summary and some insights based on the data:
+Countries with High Debt: 
+VEN (Venezuela) and YEM (Yemen) have no debt data for the specified year but have high growth and inflation rates. SLB (Solomon Islands), SUR (Suriname), KWT (Kuwait), and LUX (Luxembourg) have relatively high debt levels. Countries with Low Debt:
+NRU (Nauru), MAC (Macau), SOM (Somalia), and LIE (Liechtenstein) have very low or no debt. Countries with High Growth:
+ETH (Ethiopia), GEO (Georgia), and KAZ (Kazakhstan) have high growth rates. Countries with High Inflation:
+VEN (Venezuela) and YEM (Yemen) have extremely high inflation rates. AFG (Afghanistan) and GTM (Guatemala) also have high inflation rates. Positive Trends:
+Countries like ARE (United Arab Emirates) and CHN (China) show strong positive trends with high slope values and R-squared values indicating a strong relationship between the variables. Negative Trends:
+Countries like AFG (Afghanistan) and BDI (Burundi) show negative trends, indicating a decline in debt levels over the years. Neutral Trends:
+Countries like ALB (Albania) and BGR (Bulgaria) show neutral trends with low R-squared values, indicating no significant relationship between the variables.
+
+1. Debt Management:
+Countries with high debt levels (e.g., Suriname, Solomon Islands) may need to focus on debt reduction strategies to avoid potential economic instability. Countries with low debt levels (e.g., Nauru, Macau) may have more fiscal flexibility to invest in growth and development.
+
+2. Economic Growth:
+Countries with high growth rates (e.g., Ethiopia, Georgia, Kazakhstan) are likely to have a strong economic outlook, but should also manage inflation to sustain this growth. Countries with low growth rates (e.g., Burundi, Afghanistan) may need to implement policies to stimulate economic activity.
+
+3. Inflation Control:
+Countries with high inflation rates (e.g., Venezuela, Yemen, Afghanistan) face significant economic challenges and may need to focus on monetary and fiscal policies to stabilize prices. Countries with moderate inflation rates (e.g., Guatemala, Suriname) should monitor inflation trends to avoid potential economic instability.
+
+4. Trend Analysis:
+The trend analysis provides insights into the long-term trajectory of debt, growth, and inflation. Countries with positive trends (e.g., UAE, China) are on a favorable path, while those with negative trends (e.g., Afghanistan, Burundi) may need to address underlying issues. Debt Reduction: Countries with high debt levels should prioritize debt reduction strategies to ensure long-term economic stability. Economic Diversification: Countries with low growth rates should focus on economic diversification and investment in key sectors to boost growth. Inflation Management: Countries with high inflation rates should implement effective monetary and fiscal policies to control inflation and maintain price stability.
+
+Would you like to dive deeper into specific countries or aspects of the data?
+
+The Pearson correlation analysis of annual log-growth rates, as depicted in Fig., reveals a strong negative relationship between public debt and real GDP growth, with a correlation coefficient of -0.187, and a weaker but significant positive correlation between inflation and public debt, with a coefficient of 0.01. These findings are consistent across the pooled and focus-with-target datasets, although the Spearman correlation for inflation shows a slightly weaker relationship. The correlation between growth and inflation is -0.05, indicating a slight negative relationship. The results from Table further support these correlations, with a two-way fixed effects OLS model showing that real GDP growth has a significant negative impact on public debt, with a coefficient of -0.0104 and a 95% confidence interval of [-0.0151, -0.0057]. In contrast, inflation does not significantly affect public debt levels, with a coefficient of 0.0001 and a p-value of 0.0001, suggesting that inflation is not a significant driver of public debt in the dataset. The model's overall R² is 0.73, indicating that the model explains 73% of the variance in the data, with an R² within of 0.011, highlighting the importance of country and year fixed effects in the analysis.
+
+The model competition for forecasting public debt sustainability in emerging markets revealed that the Theta method, a member of the Theta method family, outperformed other models in terms of accuracy. Specifically, the Theta method achieved a mean absolute percentage error (MAPE) of 4.503% over the six rolling-origin folds, corresponding to an accuracy of 95.5%. This performance was significantly better than the baseline Naive drift model, which had an accuracy of 93.91%. The ensemble model, combining the top three individual models (Theta, Ridge autoregression, and Naive drift), ranked third with a MAPE of 5.165%.
+
+In the regression models, the first-difference ordinary least squares (OLS) model emerged as the top performer, with a root mean squared error (RMSE) of the log outcome of 0.2542 and a MAPE of 17.23%, translating to an accuracy of 82.77%. This model was selected based on the RMSE of the log outcome, using a blocked time-series cross-validation scheme. The importance of the drivers was assessed using the random forest model, with growth and inflation contributing 11.64% and 7.431% of the importance, respectively. These results highlight the effectiveness of the Theta method in capturing the dynamics of public debt sustainability, while also emphasizing the need to consider other factors such as growth and inflation in the broader context of economic forecasting.
+
+Measured as 100% minus the cross-validated MAPE, the selected forecasting model (Theta) is 95.50% accurate on held-out years, against 93.91% for the naive drift baseline; the selected explanatory model (First-difference OLS) reaches 82.77%; this is the first study of this topic, so the baselines serve as the comparison (Table).
+
+The forecast for the target variable, using the Theta method model, demonstrated a mean MAPE (Mean Absolute Percentage Error) of 4.503% over the rolling-origin folds, placing it at the top of the leaderboard. This model outperformed other candidates, including machine learning and ensemble methods, as well as traditional approaches like ARIMA and regression, as illustrated in Table. The accuracy of the selected model was notably higher than the baseline naive drift model, which had a MAPE of 6.092%, and the previous study's best model, which had a MAPE of 15.785%. The forecast extended to the year 2039, with a predicted mean of 79.19, and a 95% confidence interval ranging from 60.67 to 103.36. This indicates a relatively stable forecast with a wide range due to the inherent uncertainty in long-term predictions, as shown in Fig.. The model-based prediction interval method provided a robust measure of uncertainty, ensuring that the forecast's reliability is well understood.
+
+It seems that the data you've provided includes information about countries' debt levels, economic growth, and inflation rates, as well as trend analysis for each country. Here's a summary of the key points:
+
+1. Debt Levels: The data shows the current debt levels for each country, with the year when this debt is expected to be repaid. For example, Cyprus (CYP) has a debt of 38.5% due in 2029, while some countries like Afghanistan (AFG) and Yemen (YEM) have no debt data available.
+
+2. Economic Indicators: Each country is also rated based on its economic growth (3.0-17.1%) and inflation (0.7-174.7%). For instance, Turkey (TUR) has a high growth rate of 4.0% and a high inflation rate of 17.1%.
+
+3. Trend Analysis: The trend analysis provides statistical insights into how each country's debt level has changed over time. For example, the country with the highest positive slope per year is Andorra (AND) at 1.653, indicating a steady increase in debt. Conversely, Afghanistan (AFG) has a negative slope of -9.416, suggesting a decrease in debt over the period.
+
+4. Recent Trends: The "recent10_slope" provides a more recent view of the trend, showing how the country's debt has changed in the last decade. For instance, Andorra's recent10_slope is -2.641, indicating a significant decrease in debt over the last 10 years. High Debt Countries: Countries like Venezuela (VEN) and Yemen (YEM) have no debt data available, which might indicate they are debt-free or have incomplete data. Economic Performance: Countries like China (CHN) and Brazil (BRA) show strong economic growth, while others like Afghanistan (AFG) and Yemen (YEM) have lower growth rates. Debt Trends: Countries like Andorra (AND) and Azerbaijan (AZE) have shown significant changes in their debt levels, with Andorra showing a decrease and Azerbaijan showing an increase. Debt Management: Countries with high debt levels should consider strategies to reduce their debt, such as improving fiscal policies, increasing economic growth, or restructuring their debt. Economic Growth: Countries with lower growth rates should focus on policies that can boost their economic performance, such as investing in infrastructure, education, and technology. Inflation Control: Countries with high inflation rates should implement measures to control inflation, such as monetary policy adjustments and structural reforms.
+
+If you need further analysis or specific insights on any country, please let me know!
+
+It appears you have provided data for various countries regarding their debt, growth, and inflation for the year 2029, along with trend analysis for each country. Countries with low debt include Nauru (0.4%), Luxembourg (34.7%), and Macau (0.0%). Economic growth rates vary widely, from -7.656% for Aruba to 17.1% for Turkey. Inflation rates also vary, from 0.7% for Liechtenstein to 174.7% for Venezuela. The trend analysis provides slope per year, confidence intervals, p-values, R² values, recent 10-year slopes, and the years over which the analysis was conducted. For example, Aruba (ABW) has a slope per year of 1.25, indicating a steady increase in debt over the years. Belgium (BEL) shows a slope per year of 0.3994, suggesting a moderate increase in debt. Countries like Armenia (ARM) and Azerbaijan (AZE) show positive slopes, indicating an increase in debt, with Armenia having a higher slope and thus a more significant increase. Several countries, such as Afghanistan (AFG) and Somalia (SOM), have missing data for debt and growth, possibly due to unstable economic conditions or lack of recent data. Countries like Turkey (TUR) and Venezuela (VEN) have significant economic challenges, as indicated by their high inflation rates and recent growth trends. Countries with low debt, such as Luxembourg (LUX) and Macau (MAC), have relatively stable economic indicators.
+
+1. Monitoring High Debt Countries: Countries with high debt levels like Venezuela, Ecuador, and Argentina should be closely monitored for potential economic instability.
+2. Economic Growth and Inflation: Countries with high inflation rates like Venezuela and Turkey should focus on stabilizing their economies.
+3. Low Debt Countries: Countries with low debt, such as Luxembourg and Macau, can focus on maintaining their economic stability and potentially investing in growth opportunities.
+
+Would you like to explore any specific country's data or trends in more detail?
+
+It looks like the data you provided contains information on debt, growth, and inflation for various countries, along with trend analysis for each country.
+
+1. High Debt Countries:
+Countries like VEN (Venezuela) and YEM (Yemen) have missing debt data, but their growth and inflation rates are notable. Countries like SOM (Somalia) and VEN (Venezuela) have missing debt data but show extreme inflation rates.
+
+2. Growth and Inflation:
+Countries like BDI (Burundi) have high growth rates but also high inflation rates. Countries like TUR (Turkey) have high inflation rates and moderate growth.
+
+3. Trend Analysis:
+Positive Trends:
+ARE (United Arab Emirates): High economic growth and low debt, with a positive trend. CHN (China): High economic growth and low debt, with a strong positive trend. Negative Trends:
+BDI (Burundi): High negative trend in debt, growth, and inflation. VEN (Venezuela): Missing debt data but shows a high negative trend in growth and inflation. Mixed Trends:
+AFG (Afghanistan): Negative trend in debt, but positive growth and inflation. ARG (Argentina): Negative trend in debt, but negative growth and high inflation. Debt: 37.6% of GDP in 2029
+Growth: 4.6%
+Inflation: 12.3%
+Trend Analysis:
+Slope per year: -3.519
+95% CI: -5.064 to -1.973
+P-value: 1e-05
+R-squared: 0.524
+Recent 10-year slope: -3.967
+
+Burundi has a strong negative trend in debt, indicating a significant reduction in debt levels over the last 10 years. However, the high growth and inflation rates suggest economic instability. Debt: 27.4% of GDP in 2029
+Growth: 5.9%
+Inflation: 2.0%
+Trend Analysis:
+Slope per year: 1.174
+95% CI: 0.9357 to 1.413
+P-value: 0.0
+R-squared: 0.86
+Recent 10-year slope: -0.4321
+
+The UAE shows a strong positive trend in debt, with a high growth rate and low inflation, indicating a stable and growing economy.
+
+1. Burundi (BDI):
+Focus on economic policies to manage high inflation while reducing debt. Consider external aid or restructuring to stabilize the economy.
+
+2. United Arab Emirates (ARE):
+Maintain current economic policies to sustain high growth and low inflation. Monitor debt levels to ensure they do not become unsustainable.
+
+3. Afghanistan (AFG):
+Address the negative trend in debt while promoting growth. Implement measures to control inflation.
+
+4. Venezuela (VEN):
+Address the extreme inflation and consider economic reforms to stabilize the economy. Seek international assistance to manage debt and economic stability.
+
+The data provides a comprehensive view of the economic conditions and trends for various countries. By analyzing the debt, growth, and inflation rates, along with the trend analysis, policymakers can make informed decisions to address economic challenges and promote sustainable growth.

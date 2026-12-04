@@ -1,0 +1,46 @@
+2026-12-04 18:55:41,154 INFO research_engine.llm: LLM provider 'gemini' not available
+2026-12-04 18:55:41,154 INFO research_engine.llm: LLM provider 'groq' not available
+2026-12-04 18:55:41,195 WARNING research_engine.llm: GitHub Models probe failed: GitHub Models returned non-JSON (text/plain): 'OK\r\n'
+2026-12-04 18:55:41,195 INFO research_engine.llm: LLM provider 'github' not available
+2026-12-04 18:55:41,195 INFO research_engine.llm: LLM provider: ollama (qwen2.5:7b) -> fallbacks template
+2026-12-04 18:55:41,195 INFO research_engine: Study: Growth, Inflation and Public Debt Sustainability in Emerging Markets
+2026-12-04 18:55:41,565 INFO research_engine.sources: Fetched debt              6586 rows from IMF DataMapper (WEO)
+2026-12-04 18:55:41,943 INFO research_engine.sources: Fetched growth            6764 rows from IMF DataMapper (WEO)
+2026-12-04 18:55:42,272 INFO research_engine.sources: Fetched inflation         6707 rows from IMF DataMapper (WEO)
+2026-12-04 18:55:43,750 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-04 18:55:58,921 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-04 18:56:29,049 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-04 18:57:29,392 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'public debt sustainability emerging markets growth interest differential' (HTTPError)
+2026-12-04 18:57:30,076 INFO research_engine: References: 22 (0 curated)
+2026-12-04 19:27:08,364 INFO research_engine: Figures: 4
+2026-12-04 20:39:58,581 WARNING research_engine: Removed 3 sentence(s) with unsupported numbers
+2026-12-04 20:55:09,767 ERROR traitlets: Timeout waiting for execute reply (900s).
+2026-12-04 20:55:11,083 WARNING research_engine.notebook: Notebook execution failed (saved unexecuted): A cell timed out while it was being executed, after 900 seconds.
+The message was: Cell execution timed out.
+Here is a preview of the cell contents:
+-------------------
+scratch = RUN / 'notebook' / '_rerun'
+for sub in ['analysis/tables', 'figures', 'data/processed']:
+    (scratch / sub).mkdir(parents
+2026-12-04 20:56:38,731 INFO research_engine.explainer.voice: Downloading the narration voice model kokoro-v1.0.onnx (one time)
+2026-12-04 20:56:39,683 INFO research_engine.explainer.voice: Downloading the narration voice model voices-v1.0.bin (one time)
+2026-12-04 20:56:40,333 INFO phonemizer: initializing backend espeak-1.52.0
+2026-12-04 20:56:42,551 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-04 20:56:45,523 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-04 20:56:47,300 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-04 20:56:49,800 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-04 20:56:57,342 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-04 20:57:12,619 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-04 20:57:16,225 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-04 20:57:19,753 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-04 20:57:22,710 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-04 20:57:27,110 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-04 20:57:36,334 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-04 20:57:40,723 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-04 20:57:45,125 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-04 20:57:46,941 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-04 20:57:49,675 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-04 20:57:58,705 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-04 20:58:00,677 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-04 21:03:37,205 INFO research_engine.explainer: Explainer videos: explainers/macroeconomics/public-debt-sustainability/2026-12-04_477d15 (236 s, landscape, portrait)
+2026-12-04 21:03:37,237 INFO research_engine: Done: research/macroeconomics/public-debt-sustainability/2026-12-04_477d15

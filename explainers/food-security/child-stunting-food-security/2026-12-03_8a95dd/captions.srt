@@ -1,0 +1,207 @@
+1
+00:00:00,650 --> 00:00:02,335
+Child Stunting in India.
+
+2
+00:00:02,685 --> 00:00:05,800
+Here is the research, explained in plain language.
+
+3
+00:00:07,150 --> 00:00:09,177
+Some kids are much shorter than others.
+
+4
+00:00:09,527 --> 00:00:10,892
+We need to know why.
+
+5
+00:00:11,242 --> 00:00:16,874
+In 2023, child stunting in India stood at 32.8%.
+
+6
+00:00:17,224 --> 00:00:22,088
+And prevalence of undernourishment is 11.5% of population.
+
+7
+00:00:23,450 --> 00:00:26,138
+Understanding this helps make kids healthier.
+
+8
+00:00:26,488 --> 00:00:28,387
+It affects how well they grow up.
+
+9
+00:00:29,750 --> 00:00:32,694
+Many Indian kids are shorter than they should be.
+
+10
+00:00:33,044 --> 00:00:34,559
+Why? Let's find out.
+
+11
+00:00:35,917 --> 00:00:39,095
+Here is what the study actually did, step by step.
+
+12
+00:00:39,445 --> 00:00:43,243
+It collected 24 years of official data from the World Bank.
+
+13
+00:00:43,593 --> 00:00:46,686
+It put India side by side with 6 other countries.
+
+14
+00:00:47,036 --> 00:00:52,028
+It measured how fast things changed, and whether the change is real or just noise.
+
+15
+00:00:52,378 --> 00:00:55,621
+It tested which factors move child stunting up or down.
+
+16
+00:00:55,971 --> 00:01:01,304
+And it made 9 forecasting models compete, then used the most accurate one to look ahead.
+
+17
+00:01:02,683 --> 00:01:05,030
+First, a quick guide to what was measured.
+
+18
+00:01:05,380 --> 00:01:08,751
+Kids not growing properly, like a plant without water.
+
+19
+00:01:09,101 --> 00:01:13,325
+Prevalence of undernourishment is measured in % of population.
+
+20
+00:01:13,675 --> 00:01:18,091
+Basic sanitation services is measured in % of population.
+
+21
+00:01:18,441 --> 00:01:24,883
+GDP per capita (constant 2015 US$) is measured in US$.
+
+22
+00:01:26,250 --> 00:01:28,106
+The first finding is the trend.
+
+23
+00:01:28,456 --> 00:01:36,136
+In 2000, child stunting was 50%. By 2023 it was 32.8%.
+
+24
+00:01:36,486 --> 00:01:41,094
+So over 23 years, it fell by 17.2 percentage points.
+
+25
+00:01:42,450 --> 00:01:45,458
+Next, the study compared India with other countries.
+
+26
+00:01:45,808 --> 00:01:50,757
+In 2023, India was the 4th-highest of the 7 countries.
+
+27
+00:01:51,107 --> 00:01:58,638
+Ethiopia was highest at 35.6%, and Indonesia was lowest at 23.1%.
+
+28
+00:02:00,017 --> 00:02:04,454
+The study then tested what goes with child stunting rising or falling.
+
+29
+00:02:04,804 --> 00:02:12,377
+It compared changes inside each country over time, so fixed differences between countries do not distort the picture.
+
+30
+00:02:12,727 --> 00:02:20,151
+For prevalence of undernourishment, the study found no clear link once each country's own differences were taken into account.
+
+31
+00:02:20,501 --> 00:02:28,096
+For basic sanitation services, the study found no clear link once each country's own differences were taken into account.
+
+32
+00:02:28,446 --> 00:02:35,742
+For GDP per capita, the study found no clear link once each country's own differences were taken into account.
+
+33
+00:02:37,117 --> 00:02:39,165
+Finally, the study looked ahead.
+
+34
+00:02:39,515 --> 00:02:49,456
+Its best model expects about 28.7% by 2033, lower than the 32.8% of 2023.
+
+35
+00:02:49,806 --> 00:02:55,182
+The likely range is between 27.2% and 30.2%.
+
+36
+00:02:56,550 --> 00:03:01,755
+How reliable is that forecast? The study made 9 forecasting methods compete.
+
+37
+00:03:02,105 --> 00:03:06,116
+Each had to predict years it had not seen, like a practice exam.
+
+38
+00:03:06,466 --> 00:03:13,869
+The winner, a machine-learning model (gradient boosting), was off by about 0.73% on average.
+
+39
+00:03:14,219 --> 00:03:18,699
+Simply extending the past trend was off by about 2.4%.
+
+40
+00:03:20,050 --> 00:03:22,162
+Sanitation helps, but not much.
+
+41
+00:03:22,512 --> 00:03:24,155
+More money doesn't fix it.
+
+42
+00:03:25,517 --> 00:03:28,951
+Based on these findings, the study proposes solutions.
+
+43
+00:03:29,301 --> 00:03:32,885
+Sanitation helps a little. More toilets mean better health.
+
+44
+00:03:33,235 --> 00:03:37,225
+Undernourishment linked to stunting. Good food helps kids grow.
+
+45
+00:03:37,575 --> 00:03:41,991
+Richer countries have fewer stunted kids. More jobs mean better health.
+
+46
+00:03:43,350 --> 00:03:44,801
+A few honest limits.
+
+47
+00:03:45,151 --> 00:03:49,759
+The study finds patterns in the data; it does not prove what causes what.
+
+48
+00:03:50,109 --> 00:03:54,098
+It compares only 7 countries, so some results are uncertain.
+
+49
+00:03:54,448 --> 00:03:59,973
+And forecasts assume the past pattern continues, so new policies can change the outcome.
+
+50
+00:04:01,350 --> 00:04:05,787
+Build toilets, feed kids, grow the economy to help kids grow better.
+
+51
+00:04:06,137 --> 00:04:09,913
+The full paper, with all the data and methods, is in this folder.
+
+52
+00:04:10,263 --> 00:04:13,378
+Research by Aniket Ghosh. Thanks for watching.
