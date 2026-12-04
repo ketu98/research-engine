@@ -116,7 +116,13 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add research explainers README.md
           if git diff --cached --quiet; then echo "Nothing new to commit"; exit 0; fi
-          TITLE=$(python -c "import json,glob,os; f=max(glob.glob('research/*/*/*/manifest.json'), key=os.path.getmtime); print(json.load(open(f)).get('title','study')[:90])")
+          # Title of the study added in this run (not whichever manifest the explainer catch-up touched last)
+          NEW=$(git diff --cached --name-only --diff-filter=A -- 'research/*/*/*/manifest.json' | head -1)
+          if [ -n "$NEW" ]; then
+            TITLE=$(python -c "import json,sys; print(json.load(open(sys.argv[1])).get('title','study')[:90])" "$NEW")
+          else
+            TITLE="explainer videos for existing studies"
+          fi
           git commit -m "research: ${TITLE}"
           for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 10; done
 
