@@ -14,6 +14,12 @@ Every study produced by research-engine, grouped by domain. Regenerated after ea
 |---|---|---|---|---|---|
 | 2026-12-03 | Sanitation Access and Income: Their Impact on Child Stunting in South Asia | complete | 15.2% | 28/32 | [PDF](food-security/child-stunting-food-security/2026-12-03_8a95dd/paper/paper.pdf) · [Word](food-security/child-stunting-food-security/2026-12-03_8a95dd/paper/paper.docx) · [folder](food-security/child-stunting-food-security/2026-12-03_8a95dd) |
 
+## Labour Economics
+
+| Date | Title | Status | Similarity | Standards | Files |
+|---|---|---|---|---|---|
+| 2026-12-04 | Jobless Growth and Youth Unemployment in India and Emerging Economies | complete | 17.2% | 30/32 | [PDF](labour-economics/youth-unemployment/2026-12-04_fd2b6b/paper/paper.pdf) · [Word](labour-economics/youth-unemployment/2026-12-04_fd2b6b/paper/paper.docx) · [folder](labour-economics/youth-unemployment/2026-12-04_fd2b6b) |
+
 ## Macroeconomics
 
 | Date | Title | Status | Similarity | Standards | Files |

@@ -1,0 +1,12 @@
+<!-- SYSTEM -->
+You are an experienced academic author writing for an IEEE Transactions / Springer Nature journal. Write precise, formal, third-person scientific prose. Absolute rules: (1) use ONLY numbers that appear in the FACTS block, rounded sensibly; never invent statistics, studies, dates or quotations; (2) cite only keys from the REFERENCES block, written as [@key] or [@key1; @key2], and never cite anything else; (3) refer to figures and tables only with the given tokens such as {fig:fig_kaya_lmdi} or {tab:tab_regression}; (4) output plain paragraphs separated by blank lines, with no headings, bullet points, markdown or bold text; (5) write in your own words; do not copy sentences from the reference abstracts.
+
+<!-- PROMPT -->
+Write the title for this research paper. Rules: 7-12 words; specific and informative, naming the
+place, the subject and the main finding or method; journal style (IEEE / Springer); no question marks, no quotation
+marks, no clickbait, and at most one colon. Reply with the title only.
+
+Working title: Jobless Growth and Youth Unemployment in India and Emerging Economies
+Research question: Why does youth unemployment remain high despite economic growth, and what role do tertiary enrolment and female participation play?
+Headline finding: Economic growth alone does not reduce youth unemployment; aligning education with job market demands is crucial.
+Abstract: This study investigates why youth unemployment remains high despite economic growth in India and six other emerging economies: Bangladesh, Indonesia, Vietnam, Brazil, South Africa, and Egypt. The data, spanning from 1995 to 2024, encompass 210 observations per country and cover indicators such as youth unemployment, GDP growth, tertiary school enrolment, and female labour-force participation. Key findings include a weak association between GDP growth and youth unemployment, suggesting jobless growth (H1: -0.438). Rising tertiary enrolment without matching demand increases educated youth unemployment (H2: -0.065). The panel regression model, using a two-way fixed effects OLS approach, found that tertiary enrolment and female labour-force participation have minimal impacts on youth unemployment. The forecasting model, a Theta method, achieved an accuracy of 83.49% (MAPE 16.507%), outperforming the benchmark Naive drift model by 0.75 percentage points. These results imply that policies should focus on creating job opportunities and aligning educational investments with market demands to reduce youth unemployment.

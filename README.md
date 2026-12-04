@@ -27,7 +27,18 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_5 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_6 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Jobless Growth and Youth Unemployment in India and Emerging Economies](research/labour-economics/youth-unemployment/2026-12-04_fd2b6b)
+
+`labour-economics` · 2026-12-04 · [PDF](research/labour-economics/youth-unemployment/2026-12-04_fd2b6b/paper/paper.pdf) · [Word](research/labour-economics/youth-unemployment/2026-12-04_fd2b6b/paper/paper.docx) · [Notebook](research/labour-economics/youth-unemployment/2026-12-04_fd2b6b/notebook/reproduce.ipynb) · [Explainer video](explainers/labour-economics/youth-unemployment/2026-12-04_fd2b6b/README.md) · standards 30/32 · similarity 17.22%
+
+- **Problem:** Youth unemployment remains high in India and other emerging economies despite economic growth, a phenomenon known as jobless growth. This issue is critical as it affects young people's economic prospects and social stability, especially in countries like India.
+- **What it does:** We analyzed data from 1995 to 2024, focusing on India and six other emerging economies, using World Bank WDI data. We employed statistical methods, including panel regression and machine learning models, to explore the relationship between GDP growth, tertiary school enrolment, and female labour-force participation with youth unemployment.
+- **Answer:** Economic growth alone does not reduce youth unemployment; aligning education with job market demands is crucial.
+- **Proposed solutions:** (1) Implement policies that align educational programs with job market demands to reduce educated youth unemployment. (2) Increase job creation and training programs to match the growing number of tertiary school graduates. (3) Promote gender equality in the labour market to enhance female participation and reduce gender disparities in employment. (4) Focus on inclusive economic growth strategies that directly address the needs of the youth job market. (5) Develop targeted interventions to improve the employability of tertiary graduates and bridge the skills gap.
+- **Models:** forecasting = Theta (best of 9); explanation = Gradient boosting (best of 7); writer = ollama (qwen2.5:7b)
+- **Accuracy:** forecasting 83.49%, explanatory 83.25%; first study of this topic
 
 ### [Growth, Inflation and Public Debt Sustainability in Emerging Markets](research/macroeconomics/public-debt-sustainability/2026-12-04_477d15)
 

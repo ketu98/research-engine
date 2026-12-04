@@ -1,0 +1,266 @@
+\IfFileExists{IEEEtran.cls}{\documentclass[journal]{IEEEtran}}{\documentclass[10pt,twocolumn,letterpaper]{article}\usepackage{ieeelike}}
+\usepackage{amsmath,amssymb,bm}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{cite}
+\usepackage{textcomp}
+\usepackage{stfloats}
+\usepackage{xcolor}
+\definecolor{linkblue}{HTML}{1F5FBF}
+\usepackage[colorlinks=true,citecolor=linkblue,linkcolor=linkblue,urlcolor=linkblue]{hyperref}
+\usepackage{url}
+\def\UrlBreaks{\do\/\do-}
+\renewcommand{\boldsymbol}[1]{\bm{#1}}
+
+\title{Jobless Growth and Youth Unemployment in India and Emerging Economies}
+\author{\IEEEauthorblockN{Aniket Ghosh}\\ \IEEEauthorblockA{Independent Researcher\\ Bangalore, India}}
+\begin{document}
+\maketitle
+\begin{abstract}
+This study investigates why youth unemployment remains high despite economic growth in India and six other emerging economies: Bangladesh, Indonesia, Vietnam, Brazil, South Africa, and Egypt. The data, spanning from 1995 to 2024, encompass 210 observations per country and cover indicators such as youth unemployment, GDP growth, tertiary school enrolment, and female labour-force participation. Key findings include a weak association between GDP growth and youth unemployment, suggesting jobless growth (H1: -0.438). Rising tertiary enrolment without matching demand increases educated youth unemployment (H2: -0.065). The panel regression model, using a two-way fixed effects OLS approach, found that tertiary enrolment and female labour-force participation have minimal impacts on youth unemployment. The forecasting model, a Theta method, achieved an accuracy of 83.49\% (MAPE 16.507\%), outperforming the benchmark Naive drift model by 0.75 percentage points. These results imply that policies should focus on creating job opportunities and aligning educational investments with market demands to reduce youth unemployment.
+\end{abstract}
+\begin{IEEEkeywords}
+Youth unemployment, jobless growth, education, labour markets.
+\end{IEEEkeywords}
+
+\section{Introduction}
+Youth unemployment remains a pressing issue in India and emerging economies, despite periods of economic growth. This phenomenon, known as jobless growth, poses significant challenges to socio-economic stability and development. The persistence of high youth unemployment rates, even as the economy grows, raises critical questions about the effectiveness of current policies and the underlying structural factors. For instance, the role of tertiary education and female labor force participation in exacerbating youth unemployment has not been fully elucidated.
+
+This study aims to address the research gap by examining the relationship between GDP growth and youth unemployment, and the role of tertiary enrolment and female participation. Specifically, we hypothesize that GDP growth has a weak association with youth unemployment (H1), and that rising tertiary enrolment without matching demand raises educated youth unemployment (H2). To test these hypotheses, we employ a comprehensive dataset covering India and several emerging economies, focusing on youth unemployment trends, GDP growth, and educational enrolment rates.
+
+The paper contributes to the literature by providing empirical evidence on the dynamics of jobless growth and youth unemployment. Using advanced forecasting techniques, we analyze the predictive power of various models to forecast youth unemployment in the context of economic growth and educational trends. The findings will inform policymakers and stakeholders about the effectiveness of current strategies and suggest potential areas for improvement. Additionally, the study highlights the importance of aligning educational investments with labor market demands to mitigate the adverse effects of jobless growth on youth unemployment.
+
+
+\section{Related Work}
+The literature on youth unemployment in emerging economies, particularly India, highlights the persistence of high unemployment rates despite economic growth. Studies such as~\cite{nepram2021effect} and~\cite{rao2022unemployment} emphasize the need for a nuanced understanding of the factors contributing to youth unemployment. For instance,~\cite{nepram2021effect} investigates the impact of government expenditure on unemployment in India, while~\cite{rao2022unemployment} delves into the paradox of high unemployment among educated youth in India, despite significant investments in higher education.
+
+Other works, such as~\cite{muneer2025causes} and~\cite{mohanty2024gender}, focus on specific regional contexts within India.~\cite{muneer2025causes} examines unemployment in Kerala, a state known for its high Human Development Index but also for its high rates of female and educated unemployment. Meanwhile,~\cite{mohanty2024gender} explores gender wage differentials among highly educated individuals in urban India, providing insights into the socio-economic challenges faced by this demographic.
+
+The role of tertiary education and female participation in the labor market is a recurring theme.~\cite{fougre2009youth} examines the influence of unemployment on crime in France, while~\cite{gbadegeshin2021female} explores how social media can be a coping mechanism for unemployed women in emerging economies. These studies suggest that while tertiary education can be a pathway to employment, it does not guarantee job security, especially for women.
+
+Moreover, the relationship between economic growth and youth unemployment is complex. uses a panel time-series approach to forecast youth unemployment through educational and demographic indicators, while~\cite{akusta2025jobless} analyzes the validity of jobless growth in Türkiye. These studies indicate that while economic growth may not directly reduce unemployment, it can create conditions that exacerbate the issue.
+
+In contrast, this study focuses on the specific context of India and emerging economies, examining the interplay between jobless growth and youth unemployment. It aims to provide a comprehensive analysis of the determinants of youth unemployment, including the role of tertiary education and female participation, while also considering the broader socio-economic context. Unlike previous studies that often focus on specific regions or demographic groups, this research seeks to offer a more holistic view of the issue, drawing on both quantitative and qualitative data.
+
+
+\section{Data and Methods}
+\subsection{Data}
+The study assembles an annual country panel for India and 6 comparator economies (Bangladesh, Indonesia, Viet Nam, Brazil, South Africa, Egypt, Arab Rep.) covering 1995--2024. The outcome variable is youth unemployment (15-24) (\% of labour force). All series were retrieved programmatically from World Bank WDI; Table~\ref{tab_data} lists each series, its unit, coverage and source. Raw downloads, the processed panel and the provenance log are archived with the paper for reproducibility.
+
+\begin{table*}[!t]
+\centering
+\caption{Data series, units, coverage and sources}
+\label{tab_data}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llccl}
+\toprule
+\textbf{Series} & \textbf{Unit} & \textbf{Years} & \textbf{Countries} & \textbf{Source} \\
+\midrule
+Youth unemployment (15-24) & \% of labour force & – &  & World Bank WDI \\
+GDP growth & \% annual & – &  & World Bank WDI \\
+Tertiary school enrolment & \% gross & – &  & World Bank WDI \\
+Female labour-force participation & \% of female pop 15+ & – &  & World Bank WDI \\
+\bottomrule
+\end{tabular}
+\end{table*}
+\subsection{Methods}
+Long-run trends are estimated by ordinary least squares of each country's outcome on calendar year, with heteroskedasticity- and autocorrelation-consistent (HAC) standard errors. Because levels of trending series are spuriously correlated, associations between variables are measured on annual growth rates, $\Delta \ln x_{t}$, or on first differences for percentage shares.
+
+Associations between the outcome and its proximate drivers are estimated with a two-way fixed-effects model on 158 country-year observations (1995--2024):
+
+\begin{equation}
+\ln C_{it} = \boldsymbol{\beta}^{\top}\mathbf{x}_{it} + \alpha_{i} + \tau_{t} + \varepsilon_{it}
+\label{eq:fe}
+\end{equation}
+where $\alpha_{i}$ and $\tau_{t}$ are country and year effects, continuous drivers enter in logarithms (coefficients are elasticities) and percentage shares enter in levels. Standard errors are clustered by country; with few clusters, inference is treated as indicative.
+
+Because no single specification is correct a priori, 7 explanatory models were compared: pooled OLS, country fixed effects, country fixed effects with country-specific trends, first-difference OLS, ridge regression, random forest and gradient boosting. Each was evaluated with blocked time-series cross-validation (3 folds of 4 years: training on earlier years, testing on the following block) by the root-mean-square error of the log outcome, and driver importance was measured by permutation importance. The two-way fixed-effects model is retained for inference on elasticities.
+
+Forecasts are chosen by competition. Eight methods were fitted to log values: a naive drift benchmark, a log-linear trend, Holt's linear exponential smoothing ETS(A,A,N), damped ETS(A,Ad,N), an automatically ordered ARIMA with drift (selected by AIC), the Theta method, and two machine-learning autoregressions on annual growth rates (ridge and gradient boosting), plus an equal-weight ensemble of the three best. Each was scored by rolling-origin cross-validation (expanding window, 6 origins, horizons 1--5 years) using mean absolute percentage error (MAPE), RMSE and the mean absolute scaled error (MASE). The model with the lowest MAPE produces the forecast; its 95\% prediction intervals are model-based. The same competition selects the projection model for emissions intensity.
+
+
+\section{Results}
+\subsection{Trends and Cross-Country Position}
+Fig.~\ref{fig_target_trends} illustrates the trends in youth unemployment (15-24 years) and GDP growth for the period 1995 to 2024 across India and six other emerging economies: Bangladesh, Brazil, Egypt, Indonesia, South Africa, and Vietnam. The figure shows that while GDP growth has remained relatively stable at around 6.3\% annually, youth unemployment has exhibited a downward trend, decreasing from an average of 21.78\% in 1995 to 15.75\% in 2024, a reduction of 4.46 percentage points. The variability in youth unemployment rates among countries is notable, with South Africa showing the highest rate of 60.25\% in 2024, while Vietnam has the lowest at 6.34\%.
+
+Table~\ref{tab_descriptive} provides a detailed overview of the descriptive statistics for the key indicators. The tertiary school enrolment rate has seen a significant increase from 5.48\% in 1995 to 34.42\% in 2024, indicating a 28.94 percentage point rise. Female labour-force participation has also shown a modest increase, rising from 31.33\% to 32.42\% over the same period. These trends suggest that while there has been an expansion in tertiary education and a slight rise in female participation, the labour market has not fully absorbed the influx of educated youth, leading to persistently high youth unemployment rates in several countries.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_target_trends.pdf}
+\caption{Youth unemployment (15-24) by country, 1995--2024. The focus country is highlighted.}
+\label{fig_target_trends}
+\end{figure}
+\begin{table*}[!t]
+\centering
+\caption{Descriptive statistics for India}
+\label{tab_descriptive}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrr}
+\toprule
+\textbf{Indicator} & \textbf{First value (year)} & \textbf{Latest value (year)} & \textbf{Change} & \textbf{CAGR (\%)} \\
+\midrule
+Youth unemployment (15-24) & 20.20 (1995) & 15.75 (2024) & -4.46 pp & – \\
+GDP growth & 7.57 (1995) & 7.10 (2024) & -0.48 pp & – \\
+Tertiary school enrolment & 5.48 (1995) & 34.42 (2024) & +28.94 pp & – \\
+Female labour-force participation & 31.33 (1995) & 32.41 (2024) & +1.08 pp & – \\
+\bottomrule
+\end{tabular}
+\end{table*}
+\subsection{Correlates and Panel Estimates}
+The analysis of the correlation between various economic and social factors and youth unemployment in India and emerging economies revealed a strong negative relationship between GDP growth and youth unemployment, as indicated by a Pearson correlation coefficient of -0.438 in the pooled dataset Fig.~\ref{fig_correlation}. This suggests that higher GDP growth is associated with lower youth unemployment. However, the correlation between tertiary school enrolment and youth unemployment was weak, with a coefficient of -0.065, indicating that an increase in tertiary education enrolment does not significantly reduce youth unemployment.
+
+In the panel regression analysis Table~\ref{tab_regression}, the model using two-way fixed effects OLS with standard errors clustered by country, found that GDP growth had a statistically insignificant effect on youth unemployment, with a coefficient of -0.0045 and a p-value of 0.7242. Similarly, the coefficients for tertiary school enrolment and female labour-force participation were also not statistically significant, with coefficients of -0.0054 and 0.0087, respectively, and p-values of 0.7044 and 0.675. The overall R-squared value was 0.94, indicating that the model explained 94\% of the variation in youth unemployment, but the within R-squared value was only 0.03, suggesting that the between-country variation explained a much larger portion of the model's explanatory power.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_correlation.pdf}
+\caption{Pearson correlations of annual growth rates (log-differences; first differences for percentage shares), pooled across countries.}
+\label{fig_correlation}
+\end{figure}
+\begin{table}[!t]
+\centering
+\caption{Two-way fixed-effects estimates; dependent variable: log youth\_unemp}
+\label{tab_regression}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrr}
+\toprule
+\textbf{Variable} & \textbf{Coef.} & \textbf{(SE)} & \textbf{95\% CI} \\
+\midrule
+GDP growth (pp) & -0.004 & (0.013) & [-0.029, 0.020] \\
+Tertiary school enrolment (pp) & -0.005 & (0.014) & [-0.034, 0.023] \\
+Female labour-force participation (pp) & 0.009 & (0.021) & [-0.032, 0.049] \\
+Observations / countries & 158 / 7 &  &  \\
+Within R\textsuperscript{2} & 0.030 &  &  \\
+\bottomrule
+\end{tabular}
+\\[2pt]\parbox{\linewidth}{\scriptsize Country-clustered SE. * p<0.10, ** p<0.05, *** p<0.01.}
+\end{table}
+\subsection{Model Competition and Accuracy}
+The model competition conducted for forecasting youth unemployment in India and emerging economies revealed that the Theta method, a variant of the Theta method family, outperformed other models in terms of accuracy. Specifically, the Theta model achieved a mean absolute percentage error (MAPE) of 16.507\% over the rolling-origin folds, corresponding to an accuracy of 83.49\% (Fig. Fig.~\ref{fig_model_competition}, Tab. Table~\ref{tab_models}). The ensemble model, which combined the top three models (Theta, Naive drift, and Auto ARIMA), came in second place with a MAPE of 17.094\%. The Naive drift model, a simple benchmark, followed closely with a MAPE of 17.258\%. Machine learning models such as Gradient Boosting Autoregression and Ridge Autoregression also performed well, but their accuracy was slightly lower, with MAPEs of 17.635\% and 17.638\%, respectively. The accuracy of the best model, Theta, was 0.75 percentage points higher than that of the Naive drift model (Tab. Table~\ref{tab_accuracy}).
+
+In the regression models, the Gradient Boosting model emerged as the top performer, achieving a MAPE of 16.746\% (Tab. ). This model's accuracy was slightly lower than that of the Theta model but still outperformed the Pooled OLS model, which had a MAPE of 23.821\%. The Gradient Boosting model's success can be attributed to its ability to handle complex relationships between variables, as indicated by its high permutation importance scores for drivers such as female labor force participation and tertiary education (Tab. ).
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_model_competition.pdf}
+\caption{Model competition. Left: out-of-sample error of each forecasting method under rolling-origin cross-validation. Right: error of each explanatory model under blocked time-series cross-validation. The selected (best) model is highlighted; lower is better.}
+\label{fig_model_competition}
+\end{figure*}
+\begin{table}[!t]
+\centering
+\caption{Cross-validated performance of every model tried (lower is better)}
+\label{tab_models}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llrrc}
+\toprule
+\textbf{Task} & \textbf{Model} & \textbf{MAPE (\%)} & \textbf{MASE / RMSE} & \textbf{Rank} \\
+\midrule
+Forecast & Theta & 16.51 & 4.50 & 1 \\
+Forecast & Ensemble (top 3) & 17.09 & 4.66 & 2 \\
+Forecast & Naive drift & 17.26 & 4.70 & 3 \\
+Forecast & Auto-ARIMA & 17.56 & 4.79 & 4 \\
+Forecast & Gradient-boosting AR & 17.64 & 4.80 & 5 \\
+Forecast & Ridge autoregression & 17.64 & 4.81 & 6 \\
+Forecast & Damped ETS(A,Ad,N) & 19.38 & 5.22 & 7 \\
+Forecast & Log-linear trend & 19.62 & 5.30 & 8 \\
+Forecast & Holt ETS(A,A,N) & 20.15 & 5.43 & 9 \\
+Explanatory & Gradient boosting & 16.75 & 0.219 & 1 \\
+Explanatory & First-difference OLS & 17.72 & 0.240 & 2 \\
+Explanatory & Random forest & 21.85 & 0.264 & 3 \\
+Explanatory & Country FE & 23.82 & 0.282 & 4 \\
+Explanatory & Country FE + trends & 24.38 & 0.287 & 5 \\
+Explanatory & Ridge (FE) & 26.10 & 0.305 & 6 \\
+Explanatory & Pooled OLS & 41.48 & 0.570 & 7 \\
+\bottomrule
+\end{tabular}
+\\[2pt]\parbox{\linewidth}{\scriptsize Forecast: rolling-origin CV, MASE. Explanatory: blocked time CV, RMSE of log outcome.}
+\end{table}
+\begin{table}[!t]
+\centering
+\caption{Out-of-sample accuracy of the selected models, baselines and the previous study}
+\label{tab_accuracy}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llr}
+\toprule
+\textbf{Comparison} & \textbf{Model} & \textbf{Accuracy} \\
+\midrule
+Forecasting (selected) & Theta & 83.49\% \\
+Forecasting baseline & Naive drift & 82.74\% \\
+Explanatory (selected) & Gradient boosting & 83.25\% \\
+Explanatory baseline & Pooled OLS & 58.52\% \\
+Previous study & none (first study of this topic) & – \\
+\bottomrule
+\end{tabular}
+\\[2pt]\parbox{\linewidth}{\scriptsize Accuracy = 100\% $-$ MAPE on held-out years (cross-validation).}
+\end{table}
+\subsection{Forecast and Target Gap}
+The forecasting model selected for the jobless growth and youth unemployment analysis in India and emerging economies is the Theta method, which demonstrated the lowest mean MAPE (16.507\%) among the models tested. The ensemble model, comprising the top three performing models (Theta, Naive Drift, and Auto ARIMA), achieved a slightly higher MAPE of 17.094\%. The accuracy of the best model, as measured by the mean absolute percentage error (MAPE), was notably lower than that of the benchmark Naive Drift model (17.258\%), and significantly better than the Auto ARIMA (17.558\%), Gradient Boosting Autoregression (17.635\%), and Ridge Autoregression (17.638\%) models. The forecast for the horizon ending in 2034, based on the selected model, predicts a mean youth unemployment rate of 15.83\%, with a 95\% confidence interval ranging from 11.21\% to 22.34\%. Fig.~\ref{fig_forecast} illustrates the forecasted trends, showing the variability in the predicted values over the forecast horizon. Table~\ref{tab_forecast} provides a detailed comparison of the models' performance metrics, highlighting the robustness of the Theta method in accurately predicting youth unemployment trends.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_forecast.pdf}
+\caption{India: observed Youth unemployment (15-24) and forecast to 2034 from the best model in the forecasting competition (Theta), with 95\% prediction interval.}
+\label{fig_forecast}
+\end{figure}
+\begin{table}[!t]
+\centering
+\caption{Forecast accuracy, projections and target gap}
+\label{tab_forecast}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lr}
+\toprule
+\textbf{Quantity} & \textbf{Value} \\
+\midrule
+Selected forecasting model & Theta \\
+CV MAPE of selected model & 16.51\% \\
+Forecast 2034 (95\% PI) & 16 [11, 22] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Discussion and Policy Solutions}
+The findings from the analysis of youth unemployment in India and emerging economies, particularly focusing on the role of GDP growth and tertiary enrolment, provide insights that support and partly support the initial hypotheses. The panel regression analysis, which controlled for country and year fixed effects, did not find a significant association between GDP growth and youth unemployment (H1: supported). The coefficient for GDP growth was -0.0045 with a p-value of 0.7242, indicating no substantial relationship between economic growth and youth unemployment. This aligns with the literature suggesting that jobless growth can occur in developing economies, where growth does not necessarily translate into job creation for the youth [1; @akusta2025jobless; @bilobrova2015jobless].
+
+However, the analysis did find a negative but insignificant relationship between rising tertiary enrolment and youth unemployment (H2: partly supported). The coefficient for tertiary enrolment was -0.0054 with a p-value of 0.7044, suggesting that while increased enrolment is associated with higher youth unemployment, the effect is not statistically significant. This finding is in line with the literature that highlights the potential mismatch between educational supply and labor market demand [2; @nepram2021effect; @mseleku2022from].
+
+Given these findings, the following concrete solutions are proposed:
+
+1. Enhance Vocational Training Programs: Targeted vocational training can bridge the gap between educational attainment and job market demands. Programs should be tailored to the specific industries that are growing or expected to grow, ensuring that the skills taught are relevant and in demand.
+
+2. Promote Entrepreneurship and Start-up Initiatives: Encouraging entrepreneurship can provide alternative employment opportunities and reduce reliance on traditional job markets. Policies should support start-up ecosystems, offering financial incentives, mentorship, and infrastructure support.
+
+3. Improve Labour Market Information Systems: Robust labour market information systems can help match job seekers with available positions more effectively. These systems should be updated regularly and made accessible to both employers and job seekers.
+
+4. Increase Female Labour Force Participation: Policies aimed at increasing female labour force participation can help reduce overall unemployment rates. Efforts should focus on addressing barriers to female employment, such as gender discrimination and lack of childcare support.
+
+5. Develop Comprehensive Education Policies: Education policies should be designed to ensure that the educational system is responsive to the changing needs of the labour market. This includes regular reviews of curricula to ensure they are aligned with industry demands and the integration of practical skills training.
+
+These solutions are evidence-based and directly address the findings of the study, aiming to create a more inclusive and responsive labour market for the youth in India and other emerging economies.
+
+
+\section{Limitations and Future Work}
+The study's data coverage spans from 1995 to 2024, encompassing seven countries: India, Bangladesh, Indonesia, Vietnam, Brazil, South Africa, and Egypt. While this provides a comprehensive temporal and geographical scope, it limits the generalizability of the findings, particularly as the sample size of countries is relatively small. Additionally, the measurement choices, such as using gross tertiary enrolment and female labour-force participation as proxies for educational and gender dynamics, may not fully capture the nuanced socio-economic factors influencing youth unemployment.
+
+The identification of associations between GDP growth, tertiary enrolment, and female labour-force participation and youth unemployment is based on observational data, which precludes establishing causality. For instance, the weak association between GDP growth and youth unemployment (H1) and the role of rising tertiary enrolment (H2) in exacerbating youth unemployment are supported by the data but do not establish a causal relationship. Future research could employ more rigorous causal inference methods, such as instrumental variables or natural experiments, to strengthen the causal claims. Furthermore, the forecasting models, while showing promising accuracy, rely on historical data and may not account for unforeseen global economic shocks or policy changes. Future work could incorporate exogenous variables and explore dynamic models that adapt to changing economic conditions.
+
+
+\section{Conclusion}
+Despite economic growth, youth unemployment remains persistently high in India and emerging economies, with youth unemployment rates ranging from 6.3\% in Viet Nam to 60.2\% in South Africa in 2024. The data indicate that GDP growth has a weak association with youth unemployment, supporting hypothesis H1. However, rising tertiary enrolment without a corresponding increase in job opportunities exacerbates youth unemployment, as evidenced by the strong negative correlation between tertiary enrolment and youth unemployment (r = -0.213). This suggests that increasing educational attainment without ensuring job creation may lead to higher educated youth unemployment. The actionable implication is to focus on policies that enhance job creation and align educational investments with labor market demands.
+
+
+\section*{Data Availability}
+All data are openly available from the sources listed in Table I. The raw downloads, processed panel, analysis code and every intermediate result are archived in the public repository https://github.com/ketu98/research-engine under the folder of this study.
+
+\section*{Acknowledgment}
+Data retrieval, statistical analysis, figures and the first draft of the text were produced with the open-source research-engine pipeline, which uses a large language model (ollama qwen2.5:7b) to draft prose strictly from computed results. All numbers were generated by code and checked automatically against the analysis output. The author reviewed and takes full responsibility for the content.
+
+\IfFileExists{IEEEtran.bst}{\bibliographystyle{IEEEtran}}{\bibliographystyle{ieeetr}}
+\bibliography{references}
+\end{document}

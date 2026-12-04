@@ -1,0 +1,620 @@
+{
+ "title": "Youth Unemployment in India",
+ "paper_title": "Jobless Growth and Youth Unemployment in India and Emerging Economies",
+ "domain": "labour-economics",
+ "country": "India",
+ "author": "Aniket Ghosh",
+ "framing_by_ai": true,
+ "findings": {
+  "target": "youth_unemp",
+  "label": "Youth unemployment (15-24)",
+  "label_l": "youth unemployment",
+  "unit": "% of labour force",
+  "country": "India",
+  "trend": {
+   "indicator": "youth_unemp",
+   "label": "Youth unemployment (15-24)",
+   "unit": "% of labour force",
+   "first_year": 1995,
+   "first_value": 20.202,
+   "last_year": 2024,
+   "last_value": 15.746,
+   "change_pct": null,
+   "change_pp": -4.46,
+   "cagr_pct": null,
+   "mean": 21.7808,
+   "sd": 2.6581,
+   "n": 30,
+   "first": "20.2%",
+   "last": "15.7%",
+   "change": "fell by 4.5 percentage points"
+  },
+  "compare": {
+   "rows": [
+    [
+     "South Africa",
+     60.248,
+     false
+    ],
+    [
+     "Egypt",
+     17.291,
+     false
+    ],
+    [
+     "India",
+     15.746,
+     true
+    ],
+    [
+     "Brazil",
+     15.674,
+     false
+    ],
+    [
+     "Indonesia",
+     13.075,
+     false
+    ],
+    [
+     "Bangladesh",
+     9.097,
+     false
+    ],
+    [
+     "Vietnam",
+     6.338,
+     false
+    ]
+   ],
+   "year": 2024,
+   "rank": 3,
+   "n": 7,
+   "top": [
+    "South Africa",
+    "60.2%"
+   ],
+   "bottom": [
+    "Vietnam",
+    "6.3%"
+   ]
+  },
+  "drivers": {
+   "items": [
+    {
+     "name": "GDP growth",
+     "clear": false,
+     "say": "For GDP growth, the study found no clear link once each country's own differences were taken into account."
+    },
+    {
+     "name": "Tertiary school enrolment",
+     "clear": false,
+     "say": "For tertiary school enrolment, the study found no clear link once each country's own differences were taken into account."
+    },
+    {
+     "name": "Female labour-force participation",
+     "clear": false,
+     "say": "For female labour-force participation, the study found no clear link once each country's own differences were taken into account."
+    }
+   ],
+   "n_countries": 7
+  },
+  "forecast": {
+   "year": 2034,
+   "mean": "15.8%",
+   "lo": "11.2%",
+   "vs_now": "about the same as",
+   "now": "15.7%",
+   "now_year": 2024,
+   "hi": "22.3%",
+   "path": [
+    {
+     "year": 2025,
+     "mean": 15.75,
+     "lo95": 14.13,
+     "hi95": 17.57
+    },
+    {
+     "year": 2026,
+     "mean": 15.76,
+     "lo95": 13.51,
+     "hi95": 18.39
+    },
+    {
+     "year": 2027,
+     "mean": 15.77,
+     "lo95": 13.06,
+     "hi95": 19.05
+    },
+    {
+     "year": 2028,
+     "mean": 15.78,
+     "lo95": 12.69,
+     "hi95": 19.62
+    },
+    {
+     "year": 2029,
+     "mean": 15.79,
+     "lo95": 12.37,
+     "hi95": 20.15
+    },
+    {
+     "year": 2030,
+     "mean": 15.79,
+     "lo95": 12.09,
+     "hi95": 20.63
+    },
+    {
+     "year": 2031,
+     "mean": 15.8,
+     "lo95": 11.84,
+     "hi95": 21.09
+    },
+    {
+     "year": 2032,
+     "mean": 15.81,
+     "lo95": 11.61,
+     "hi95": 21.52
+    },
+    {
+     "year": 2033,
+     "mean": 15.82,
+     "lo95": 11.4,
+     "hi95": 21.94
+    },
+    {
+     "year": 2034,
+     "mean": 15.83,
+     "lo95": 11.21,
+     "hi95": 22.34
+    }
+   ],
+   "last": {
+    "year": 2024,
+    "value": 15.746
+   },
+   "n_models": 9
+  },
+  "accuracy": {
+   "model": "the Theta method, a classic trend model",
+   "mape": 16.507,
+   "bench": 82.74,
+   "board": [
+    [
+     "Theta",
+     16.507
+    ],
+    [
+     "Top-3 average",
+     17.094
+    ],
+    [
+     "Simple trend",
+     17.258
+    ],
+    [
+     "ARIMA",
+     17.558
+    ],
+    [
+     "Gradient boosting",
+     17.635
+    ],
+    [
+     "Ridge regression",
+     17.638
+    ],
+    [
+     "Damped smoothing",
+     19.376
+    ],
+    [
+     "Growth line",
+     19.617
+    ],
+    [
+     "Holt smoothing",
+     20.152
+    ]
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "heading": "Youth Unemployment in India",
+   "sub": "Why does youth unemployment stay high even when the economy grows?",
+   "say": [
+    "Youth Unemployment in India.",
+    "Here is the research, explained in plain language."
+   ],
+   "id": "s01"
+  },
+  {
+   "kind": "stats",
+   "kicker": "The problem",
+   "heading": "The problem",
+   "stats": [
+    {
+     "value": 15.746,
+     "unit": "% of labour force",
+     "label": "Youth unemployment in India, 2024",
+     "icon": null,
+     "say": "In 2024, youth unemployment in India stood at 15.7%."
+    },
+    {
+     "value": 7.0993,
+     "unit": "%",
+     "label": "GDP growth (annual), 2024",
+     "icon": null,
+     "say": "And gDP growth is 7.1% annual."
+    }
+   ],
+   "say": [
+    "Youth unemployment is high in India.",
+    "It hasn’t dropped much since 1995.",
+    "In 2024, youth unemployment in India stood at 15.7%.",
+    "And gDP growth is 7.1% annual."
+   ],
+   "id": "s02"
+  },
+  {
+   "kind": "points",
+   "kicker": "Why it matters",
+   "heading": "Why should you care?",
+   "points": [
+    "future",
+    "purchasing power"
+   ],
+   "say": [
+    "It affects young people’s future.",
+    "It stops them from buying things they need."
+   ],
+   "reveal": [
+    1,
+    2
+   ],
+   "id": "s03"
+  },
+  {
+   "kind": "statement",
+   "kicker": "The research question",
+   "heading": "Why does youth unemployment stay high even when the economy grows?",
+   "say": [
+    "Many young people in India still can't find jobs.",
+    "What’s the reason behind this? "
+   ],
+   "id": "s04"
+  },
+  {
+   "kind": "flow",
+   "kicker": "How the study worked",
+   "heading": "What the study did",
+   "steps": [
+    {
+     "icon": "database",
+     "label": "30 years of official data",
+     "say": "It collected 30 years of official data from the World Bank."
+    },
+    {
+     "icon": "globe",
+     "label": "India + 6 countries",
+     "say": "It put India side by side with 6 other countries."
+    },
+    {
+     "icon": "chart-line",
+     "label": "Measured the trend",
+     "say": "It measured how fast things changed, and whether the change is real or just noise."
+    },
+    {
+     "icon": "search",
+     "label": "Tested what moves it",
+     "say": "It tested which factors move youth unemployment up or down."
+    },
+    {
+     "icon": "trophy",
+     "label": "9 models competed to forecast",
+     "say": "And it made 9 forecasting models compete, then used the most accurate one to look ahead."
+    }
+   ],
+   "say": [
+    "Here is what the study actually did, step by step.",
+    "It collected 30 years of official data from the World Bank.",
+    "It put India side by side with 6 other countries.",
+    "It measured how fast things changed, and whether the change is real or just noise.",
+    "It tested which factors move youth unemployment up or down.",
+    "And it made 9 forecasting models compete, then used the most accurate one to look ahead."
+   ],
+   "id": "s05"
+  },
+  {
+   "kind": "points",
+   "kicker": "Key terms",
+   "heading": "What the numbers mean",
+   "points": [
+    "Youth unemployment",
+    "GDP growth",
+    "Tertiary school enrolment",
+    "Female labour-force participation"
+   ],
+   "say": [
+    "First, a quick guide to what was measured.",
+    "Percentage of young people without jobs.",
+    "Increase in money made by the country each year.",
+    "People going to college or university.",
+    "Women working or looking for work."
+   ],
+   "reveal": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "id": "s06"
+  },
+  {
+   "kind": "chart",
+   "chart": "trend",
+   "kicker": "Finding 1: the trend",
+   "heading": "Youth unemployment in India",
+   "say": [
+    "The first finding is the trend.",
+    "In 1995, youth unemployment was 20.2%. By 2024 it was 15.7%.",
+    "So over 29 years, it fell by 4.5 percentage points."
+   ],
+   "id": "s07"
+  },
+  {
+   "kind": "chart",
+   "chart": "compare",
+   "kicker": "Finding 2: compared with others",
+   "heading": "Where India stands (2024)",
+   "say": [
+    "Next, the study compared India with other countries.",
+    "In 2024, India was the third-highest of the 7 countries.",
+    "South Africa was highest at 60.2%, and Vietnam was lowest at 6.3%."
+   ],
+   "id": "s08"
+  },
+  {
+   "kind": "drivers",
+   "kicker": "Finding 3: what is linked to it",
+   "heading": "What moves youth unemployment?",
+   "items": [
+    {
+     "name": "GDP growth",
+     "clear": false,
+     "say": "For GDP growth, the study found no clear link once each country's own differences were taken into account."
+    },
+    {
+     "name": "Tertiary school enrolment",
+     "clear": false,
+     "say": "For tertiary school enrolment, the study found no clear link once each country's own differences were taken into account."
+    },
+    {
+     "name": "Female labour-force participation",
+     "clear": false,
+     "say": "For female labour-force participation, the study found no clear link once each country's own differences were taken into account."
+    }
+   ],
+   "say": [
+    "The study then tested what goes with youth unemployment rising or falling.",
+    "It compared changes inside each country over time, so fixed differences between countries do not distort the picture.",
+    "For GDP growth, the study found no clear link once each country's own differences were taken into account.",
+    "For tertiary school enrolment, the study found no clear link once each country's own differences were taken into account.",
+    "For female labour-force participation, the study found no clear link once each country's own differences were taken into account."
+   ],
+   "id": "s09"
+  },
+  {
+   "kind": "chart",
+   "chart": "forecast",
+   "kicker": "Finding 4: the outlook",
+   "heading": "What comes next for youth unemployment",
+   "say": [
+    "Finally, the study looked ahead.",
+    "Its best model expects about 15.8% by 2034, about the same as the 15.7% of 2024.",
+    "The likely range is between 11.2% and 22.3%."
+   ],
+   "id": "s10"
+  },
+  {
+   "kind": "race",
+   "kicker": "How sure are we?",
+   "heading": "The forecasting contest",
+   "board": [
+    [
+     "Theta",
+     16.507
+    ],
+    [
+     "Top-3 average",
+     17.094
+    ],
+    [
+     "Simple trend",
+     17.258
+    ],
+    [
+     "ARIMA",
+     17.558
+    ],
+    [
+     "Gradient boosting",
+     17.635
+    ],
+    [
+     "Ridge regression",
+     17.638
+    ],
+    [
+     "Damped smoothing",
+     19.376
+    ],
+    [
+     "Growth line",
+     19.617
+    ],
+    [
+     "Holt smoothing",
+     20.152
+    ]
+   ],
+   "say": [
+    "How reliable is that forecast? The study made 9 forecasting methods compete.",
+    "Each had to predict years it had not seen, like a practice exam.",
+    "The winner, the Theta method, a classic trend model, was off by about 16.5% on average.",
+    "Simply extending the past trend was off by about 17.3%."
+   ],
+   "id": "s11"
+  },
+  {
+   "kind": "points",
+   "kicker": "What it means",
+   "heading": "So what does this tell us?",
+   "points": [
+    "no clear link",
+    "gender equality"
+   ],
+   "say": [
+    "Economic growth doesn’t help young people find jobs.",
+    "Other factors are more important."
+   ],
+   "reveal": [
+    1,
+    2
+   ],
+   "id": "s12"
+  },
+  {
+   "kind": "solutions",
+   "kicker": "The solutions",
+   "heading": "How the study suggests fixing it",
+   "items": [
+    {
+     "short": "Align education with job market",
+     "because": "No clear link between education and jobs",
+     "say": "Teach skills needed by employers."
+    },
+    {
+     "short": "Create more jobs",
+     "because": "No clear link between growth and jobs",
+     "say": "Make more jobs for young people."
+    },
+    {
+     "short": "Promote women’s work",
+     "because": "No clear link between women’s work and jobs",
+     "say": "Help women find jobs too."
+    }
+   ],
+   "say": [
+    "Based on these findings, the study proposes solutions.",
+    "No clear link between education and jobs. Teach skills needed by employers.",
+    "No clear link between growth and jobs. Make more jobs for young people.",
+    "No clear link between women’s work and jobs. Help women find jobs too."
+   ],
+   "id": "s13"
+  },
+  {
+   "kind": "points",
+   "kicker": "Keep in mind",
+   "heading": "The limits of this study",
+   "points": [
+    "Links, not proof of cause",
+    "Only 7 countries compared",
+    "Forecasts assume the past continues"
+   ],
+   "say": [
+    "A few honest limits.",
+    "The study finds patterns in the data; it does not prove what causes what.",
+    "It compares only 7 countries, so some results are uncertain.",
+    "And forecasts assume the past pattern continues, so new policies can change the outcome."
+   ],
+   "reveal": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "id": "s14"
+  },
+  {
+   "kind": "end",
+   "kicker": "The takeaway",
+   "heading": "Focus on creating jobs and teaching skills young people need.",
+   "say": [
+    "Focus on creating jobs and teaching skills young people need.",
+    "The full paper, with all the data and methods, is in this folder.",
+    "Research by Aniket Ghosh. Thanks for watching."
+   ],
+   "id": "s15"
+  }
+ ],
+ "series": {
+  "years": [
+   1995,
+   1996,
+   1997,
+   1998,
+   1999,
+   2000,
+   2001,
+   2002,
+   2003,
+   2004,
+   2005,
+   2006,
+   2007,
+   2008,
+   2009,
+   2010,
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024
+  ],
+  "values": [
+   20.202,
+   20.118,
+   20.185,
+   20.224,
+   20.19,
+   20.198,
+   20.422,
+   20.761,
+   20.855,
+   20.988,
+   21.117,
+   21.472,
+   21.863,
+   22.417,
+   22.862,
+   23.299,
+   23.641,
+   24.135,
+   24.473,
+   24.709,
+   24.959,
+   25.23,
+   25.591,
+   26.003,
+   22.947,
+   24.666,
+   20.824,
+   17.732,
+   15.595,
+   15.746
+  ]
+ }
+}

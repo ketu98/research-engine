@@ -1,0 +1,184 @@
+{
+  "forecasting": {
+    "model": "theta",
+    "selection": "mean MAPE over rolling-origin folds",
+    "cv": {
+      "horizon": 5,
+      "folds": 6,
+      "scheme": "expanding window, rolling origin"
+    },
+    "pi_method": "model-based",
+    "leaderboard": [
+      {
+        "model": "theta",
+        "family": "Theta method",
+        "folds": 6,
+        "mape": 16.507,
+        "rmse": 3.794,
+        "mase": 4.496,
+        "rank": 1
+      },
+      {
+        "model": "ensemble_top3",
+        "family": "ensemble (theta, naive_drift, auto_arima)",
+        "folds": 6,
+        "mape": 17.094,
+        "rmse": 3.979,
+        "mase": 4.66,
+        "rank": 2
+      },
+      {
+        "model": "naive_drift",
+        "family": "benchmark",
+        "folds": 6,
+        "mape": 17.258,
+        "rmse": 4.06,
+        "mase": 4.703,
+        "rank": 3
+      },
+      {
+        "model": "auto_arima",
+        "family": "ARIMA",
+        "folds": 6,
+        "mape": 17.558,
+        "rmse": 4.094,
+        "mase": 4.795,
+        "rank": 4
+      },
+      {
+        "model": "gradient_boosting_autoregression",
+        "family": "machine learning",
+        "folds": 6,
+        "mape": 17.635,
+        "rmse": 4.129,
+        "mase": 4.804,
+        "rank": 5
+      },
+      {
+        "model": "ridge_autoregression",
+        "family": "machine learning",
+        "folds": 6,
+        "mape": 17.638,
+        "rmse": 4.177,
+        "mase": 4.811,
+        "rank": 6
+      },
+      {
+        "model": "damped_ets_AAdN",
+        "family": "exponential smoothing",
+        "folds": 6,
+        "mape": 19.376,
+        "rmse": 4.422,
+        "mase": 5.222,
+        "rank": 7
+      },
+      {
+        "model": "log_linear_trend",
+        "family": "regression",
+        "folds": 6,
+        "mape": 19.617,
+        "rmse": 4.413,
+        "mase": 5.303,
+        "rank": 8
+      },
+      {
+        "model": "holt_ets_AAN",
+        "family": "exponential smoothing",
+        "folds": 6,
+        "mape": 20.152,
+        "rmse": 4.618,
+        "mase": 5.427,
+        "rank": 9
+      }
+    ],
+    "arima_order": [
+      0,
+      1,
+      2
+    ]
+  },
+  "regression": {
+    "leaderboard": [
+      {
+        "model": "gradient_boosting",
+        "family": "machine learning",
+        "folds": 3,
+        "rmse_log": 0.2187,
+        "mape": 16.746,
+        "rank": 1
+      },
+      {
+        "model": "first_difference_ols",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.2396,
+        "mape": 17.716,
+        "rank": 2
+      },
+      {
+        "model": "random_forest",
+        "family": "machine learning",
+        "folds": 3,
+        "rmse_log": 0.2641,
+        "mape": 21.848,
+        "rank": 3
+      },
+      {
+        "model": "country_fixed_effects",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.2824,
+        "mape": 23.821,
+        "rank": 4
+      },
+      {
+        "model": "country_fe_with_trends",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.2874,
+        "mape": 24.382,
+        "rank": 5
+      },
+      {
+        "model": "ridge_fe",
+        "family": "regularised linear",
+        "folds": 3,
+        "rmse_log": 0.3054,
+        "mape": 26.104,
+        "rank": 6
+      },
+      {
+        "model": "pooled_ols",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.5702,
+        "mape": 41.485,
+        "rank": 7
+      }
+    ],
+    "best": "gradient_boosting",
+    "selection_metric": "RMSE of log outcome, blocked time-series CV",
+    "cv": {
+      "folds": 3,
+      "block_years": 4,
+      "scheme": "train on earlier years, test on next block"
+    },
+    "importance_model": "gradient_boosting",
+    "permutation_importance": [
+      {
+        "driver": "female_lfp",
+        "importance": 0.1188
+      },
+      {
+        "driver": "tertiary",
+        "importance": 0.0209
+      },
+      {
+        "driver": "gdp_growth",
+        "importance": 0.00659
+      }
+    ]
+  },
+  "inference_model": "two-way fixed effects OLS: log youth_unemp on drivers, country and year effects; standard errors clustered by country",
+  "goal_projection": []
+}

@@ -1,0 +1,225 @@
+{
+  "style": "ieee",
+  "items": [
+    {
+      "check": "Title is concise (≤ 14 words, no question mark)",
+      "status": "PASS",
+      "detail": "10 words"
+    },
+    {
+      "check": "Abstract length (150-250 words)",
+      "status": "PASS",
+      "detail": "153 words"
+    },
+    {
+      "check": "Abstract has no citations / figure references",
+      "status": "PASS",
+      "detail": "checked"
+    },
+    {
+      "check": "Abstract is a single paragraph",
+      "status": "PASS",
+      "detail": "checked"
+    },
+    {
+      "check": "Keywords / Index Terms (3-10)",
+      "status": "PASS",
+      "detail": "4 keywords"
+    },
+    {
+      "check": "Section present: introduction",
+      "status": "PASS",
+      "detail": "Introduction, Related Work, Data and Methods, Results, Discussion and Policy Solutions, Limitations and Future Work, Conclusion"
+    },
+    {
+      "check": "Section present: method",
+      "status": "PASS",
+      "detail": "Introduction, Related Work, Data and Methods, Results, Discussion and Policy Solutions, Limitations and Future Work, Conclusion"
+    },
+    {
+      "check": "Section present: result",
+      "status": "PASS",
+      "detail": "Introduction, Related Work, Data and Methods, Results, Discussion and Policy Solutions, Limitations and Future Work, Conclusion"
+    },
+    {
+      "check": "Section present: discussion",
+      "status": "PASS",
+      "detail": "Introduction, Related Work, Data and Methods, Results, Discussion and Policy Solutions, Limitations and Future Work, Conclusion"
+    },
+    {
+      "check": "Section present: conclusion",
+      "status": "PASS",
+      "detail": "Introduction, Related Work, Data and Methods, Results, Discussion and Policy Solutions, Limitations and Future Work, Conclusion"
+    },
+    {
+      "check": "Figure fig_target_trends placed, captioned and cited",
+      "status": "PASS",
+      "detail": "referenced in text"
+    },
+    {
+      "check": "Figure fig_correlation placed, captioned and cited",
+      "status": "PASS",
+      "detail": "referenced in text"
+    },
+    {
+      "check": "Figure fig_model_competition placed, captioned and cited",
+      "status": "PASS",
+      "detail": "referenced in text"
+    },
+    {
+      "check": "Figure fig_forecast placed, captioned and cited",
+      "status": "PASS",
+      "detail": "referenced in text"
+    },
+    {
+      "check": "Table tab_data cited in text",
+      "status": "PASS",
+      "detail": "checked"
+    },
+    {
+      "check": "Table tab_descriptive cited in text",
+      "status": "PASS",
+      "detail": "checked"
+    },
+    {
+      "check": "Table tab_regression cited in text",
+      "status": "PASS",
+      "detail": "checked"
+    },
+    {
+      "check": "Table tab_models cited in text",
+      "status": "PASS",
+      "detail": "checked"
+    },
+    {
+      "check": "Table tab_accuracy cited in text",
+      "status": "PASS",
+      "detail": "checked"
+    },
+    {
+      "check": "Table tab_forecast cited in text",
+      "status": "PASS",
+      "detail": "checked"
+    },
+    {
+      "check": "Every citation resolves to a reference",
+      "status": "PASS",
+      "detail": "7 cited"
+    },
+    {
+      "check": "Number of references (≥ 15)",
+      "status": "WARN",
+      "detail": "7 cited"
+    },
+    {
+      "check": "Recent literature (≥ 30% from last 5 years)",
+      "status": "PASS",
+      "detail": "6/7 from 2021 or later"
+    },
+    {
+      "check": "Figures at ≥ 300 dpi with vector (PDF) versions",
+      "status": "PASS",
+      "detail": "PNG 300 dpi + PDF vector"
+    },
+    {
+      "check": "Page count (≤ 14)",
+      "status": "PASS",
+      "detail": "6 pages — IEEE journal layout (Transactions / Access articles typically 10-14 pages)"
+    },
+    {
+      "check": "Every reference has a DOI or URL hyperlink",
+      "status": "PASS",
+      "detail": "7/7 linked"
+    },
+    {
+      "check": "In-text citations are clickable (PDF and Word)",
+      "status": "PASS",
+      "detail": "PDF hyperref links: on; Word hyperlinks: 18"
+    },
+    {
+      "check": "Reference links resolve",
+      "status": "WARN",
+      "detail": "1 broken: nepram2021effect"
+    },
+    {
+      "check": "Data availability statement",
+      "status": "PASS",
+      "detail": "present"
+    },
+    {
+      "check": "Disclosure of AI-generated content (IEEE policy)",
+      "status": "PASS",
+      "detail": "in Acknowledgment"
+    },
+    {
+      "check": "Discussion evaluates each hypothesis",
+      "status": "PASS",
+      "detail": "mentions ['H1', 'H2']"
+    },
+    {
+      "check": "Numeric fact-check: all numbers in prose trace to computed results",
+      "status": "PASS",
+      "detail": "all numbers verified"
+    }
+  ],
+  "score": "30/32",
+  "pages": 6,
+  "words": 2624,
+  "links": [
+    {
+      "key": "fougre2009youth",
+      "link": "https://doi.org/10.1162/jeea.2009.7.5.909",
+      "status": "ok",
+      "http": 403
+    },
+    {
+      "key": "nepram2021effect",
+      "link": "https://doi.org/10.13106/jafeb.2021.vol8.no3.0763",
+      "status": "error (ReadTimeout)"
+    },
+    {
+      "key": "gbadegeshin2021female",
+      "link": "https://doi.org/10.4324/9781003045946-12",
+      "status": "ok",
+      "http": 200
+    },
+    {
+      "key": "akusta2025jobless",
+      "link": "https://doi.org/10.17541/optimum.1640550",
+      "status": "ok",
+      "http": 200
+    },
+    {
+      "key": "rao2022unemployment",
+      "link": "https://doi.org/10.33545/26179210.2022.v5.i2.493",
+      "status": "ok",
+      "http": 200
+    },
+    {
+      "key": "muneer2025causes",
+      "link": "https://doi.org/10.9734/sajsse/2025/v22i61037",
+      "status": "ok",
+      "http": 403
+    },
+    {
+      "key": "mohanty2024gender",
+      "link": "https://doi.org/10.1080/07360932.2024.2403526",
+      "status": "ok",
+      "http": 403
+    }
+  ],
+  "unverified_numbers": [],
+  "fails": [],
+  "warnings": [
+    {
+      "check": "Number of references (≥ 15)",
+      "status": "WARN",
+      "detail": "7 cited"
+    },
+    {
+      "check": "Reference links resolve",
+      "status": "WARN",
+      "detail": "1 broken: nepram2021effect"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+indicator,label,unit,first_year,first_value,last_year,last_value,change_pct,change_pp,cagr_pct,mean,sd,n
+youth_unemp,Youth unemployment (15-24),% of labour force,1995,20.202,2024,15.746,,-4.46,,21.7808,2.6581,30
+gdp_growth,GDP growth,% annual,1995,7.5745,2024,7.0993,,-0.48,,6.3082,2.8523,30
+tertiary,Tertiary school enrolment,% gross,1995,5.478,2024,34.4185,,28.94,,20.0291,9.55,28
+female_lfp,Female labour-force participation,% of female pop 15+,1995,31.331,2024,32.415,,1.08,,30.4008,3.2492,30
