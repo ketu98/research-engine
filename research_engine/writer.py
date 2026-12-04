@@ -582,12 +582,23 @@ def summarise(plan, res, facts, llm, ask_raw) -> dict | None:
     return js
 
 
+def _change_phrase(d: dict) -> str | None:
+    """Change over the window: percent for levels, percentage points for shares (e.g. % of GDP)."""
+    if d.get("change_pct") is not None:
+        return f"{d['change_pct']:+.1f}%"
+    if d.get("change_pp") is not None:
+        return f"{d['change_pp']:+.2f} percentage points"
+    return None
+
+
 def _template_summary(plan, res) -> dict:
     d = next((x for x in (res.get("descriptive") or {}).get("focus", []) if x["indicator"] == res["target"]), None)
     findings = []
     if d:
-        findings.append(f"{d['label']} in {res['focus_name']} changed by {d['change_pct']:+.1f}% between "
-                        f"{d['first_year']} and {d['last_year']}.")
+        chg = _change_phrase(d)
+        if chg:
+            findings.append(f"{d['label']} in {res['focus_name']} changed by {chg} between "
+                            f"{d['first_year']} and {d['last_year']}.")
     if res.get("forecast"):
         e = res["forecast"]["horizon_end"]
         findings.append(f"The best forecasting model projects about {e['mean']:,.0f} by {e['year']}.")
@@ -609,8 +620,11 @@ def _t_abstract(plan, res, facts, *_):
              f"fixed-effects regression and damped-trend forecasting."]
     d = next((x for x in res.get("descriptive", {}).get("focus", []) if x["indicator"] == res["target"]), None)
     if d:
-        parts.append(f"{t} in {res['focus_name']} changed by {d['change_pct']:+.1f}% between {d['first_year']} and "
-                     f"{d['last_year']}, a compound annual rate of {d['cagr_pct']:.2f}%.")
+        chg = _change_phrase(d)
+        if chg:
+            cagr = f", a compound annual rate of {d['cagr_pct']:.2f}%" if d.get("cagr_pct") is not None else ""
+            parts.append(f"{t} in {res['focus_name']} changed by {chg} between {d['first_year']} and "
+                         f"{d['last_year']}{cagr}.")
     if res.get("kaya_lmdi"):
         f = next(r for r in res["kaya_lmdi"]["by_country"] if r["iso3"] == plan["focus_country"])
         parts.append(f"An LMDI decomposition attributes {f['affluence']:,.0f} units of the {f['total_change']:,.0f} "
