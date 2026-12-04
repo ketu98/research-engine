@@ -99,6 +99,7 @@ All scores: [`analysis/model_selection.json`](analysis/model_selection.json).
 
 - `paper/paper.pdf`: the paper (PDF)
 - `paper/paper.docx`: editable Word version
+- [Plain-language explainer video](../../../../explainers/public-health/out-of-pocket-health-spending/2026-12-02_d2b935/README.md): a narrated video for non-specialists, with captions
 - `paper/main.tex` + `paper/overleaf_upload.zip`: LaTeX source (upload the zip to Overleaf)
 - `figures/`: all figures (PNG 300 dpi + vector PDF)
 - `analysis/results.json`, `analysis/tables/`: every number

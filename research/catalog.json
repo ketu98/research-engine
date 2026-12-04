@@ -8,7 +8,7 @@
     "topic_input": "india-growth-emissions-decoupling",
     "style": "ieee",
     "llm_provider": "manual",
-    "updated": "2026-12-02T16:47:08",
+    "updated": "2026-12-03T22:19:19",
     "pdf": true,
     "llm": "manual",
     "llm_model": "qwen2.5:7b",
@@ -126,6 +126,7 @@
         "improvement_vs_reported_pp": 4.99
       }
     },
+    "explainer": "explainers/climate-energy/india-growth-emissions-decoupling/2026-12-02_e793bd",
     "_path": "climate-energy/india-growth-emissions-decoupling/2026-12-02_e793bd"
   },
   {
@@ -241,7 +242,7 @@
     "topic_input": null,
     "style": "ieee",
     "llm_provider": "gemini,groq,ollama,github",
-    "updated": "2026-12-02T16:47:39",
+    "updated": "2026-12-03T21:49:32",
     "pdf": true,
     "llm": "manual",
     "llm_model": "qwen2.5:7b",
@@ -334,6 +335,7 @@
         "accuracy_pct": 57.35
       }
     },
+    "explainer": "explainers/public-health/out-of-pocket-health-spending/2026-12-02_d2b935",
     "_path": "public-health/out-of-pocket-health-spending/2026-12-02_d2b935"
   },
   {
@@ -345,7 +347,7 @@
     "topic_input": null,
     "style": "ieee",
     "llm_provider": "gemini,groq,ollama,github",
-    "updated": "2026-12-03T15:31:49",
+    "updated": "2026-12-03T22:02:16",
     "working_title": "Agricultural Water Withdrawal and Rising Freshwater Stress in India",
     "pdf": true,
     "llm": "manual",
@@ -438,6 +440,7 @@
       }
     },
     "llm_label": "ollama (qwen2.5:7b)",
+    "explainer": "explainers/water/water-stress-agriculture/2026-12-03_f431b1",
     "_path": "water/water-stress-agriculture/2026-12-03_f431b1"
   }
 ]

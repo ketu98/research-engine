@@ -15,6 +15,11 @@ DEFAULTS: dict = {
     "paper": {"style": "ieee", "max_references": 25, "forecast_horizon": 10},
     "keys": {"data_gov_in": "DATA_GOV_IN_API_KEY", "semantic_scholar": "S2_API_KEY"},
     "output_root": "research",
+    # plain-language explainer video per study, written to explainers/<domain>/<topic>/<run>/
+    # voice: "tara" (Kokoro af_heart), "reginald" (Kokoro bm_george), any "kokoro:<id>" or a Piper voice name;
+    # speed: length scale (>1 is slower and calmer)
+    "explainer": {"enabled": True, "voice": "tara", "speaker": None, "speed": 1.12,
+                  "formats": ["landscape", "portrait"]},
 }
 
 

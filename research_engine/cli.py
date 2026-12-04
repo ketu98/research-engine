@@ -29,6 +29,11 @@ def main(argv=None):
     rs.add_argument("folder")
     rs.add_argument("--provider")
 
+    ex = sub.add_parser("explain", help="make plain-language explainer videos for finished studies")
+    ex.add_argument("folders", nargs="*", help="study folders (default: every completed study without a video)")
+    ex.add_argument("--force", action="store_true", help="re-make videos that already exist")
+    ex.add_argument("--provider", help="override llm.provider for the plain-language framing")
+
     sub.add_parser("topics", help="list the urgent-issues catalog")
     sub.add_parser("index", help="rebuild research/INDEX.md")
     sub.add_parser("list", help="list completed studies")
@@ -59,6 +64,24 @@ def main(argv=None):
         cfg["output_root"] = str(folder.parents[2])
         out = run_research(cfg, run=folder)
         print(f"\nStudy folder: {out}")
+    elif a.cmd == "explain":
+        from . import explainer
+        from .llm import get_llm
+        from .pipeline import update_root_readme
+        root = Path(cfg["output_root"])
+        runs = [Path(f).resolve() for f in a.folders] or [
+            (root / r["_path"]).resolve() for r in storage.all_runs(root) if r.get("status") == "complete"]
+        failed = 0
+        for run in runs:
+            try:
+                out = explainer.make(run, cfg, get_llm(cfg, run), force=a.force)
+                print(f"{run.name}: {out}")
+            except Exception as e:  # noqa: BLE001 - keep going with the other studies
+                failed += 1
+                logging.getLogger("research_engine").error("Explainer failed for %s: %s", run, e)
+        update_root_readme(root)
+        storage.rebuild_index(root)
+        return 1 if failed else 0
     elif a.cmd == "topics":
         done = storage.done_slugs(Path(cfg["output_root"]))
         for e in sorted(load_catalog(), key=lambda e: -e.get("urgency", 0)):

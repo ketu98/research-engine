@@ -14,6 +14,8 @@ An autonomous research assistant that turns a topic into a journal-style paper. 
    **Jupyter notebook** that reproduces every number.
 8. **Checks it**: a plagiarism/similarity scan, a 36-point IEEE/Springer compliance checklist and a link check.
 9. **Files everything** in a topic-wise folder and updates a browsable [research index](research/INDEX.md).
+10. **Explains it to everyone**: an animated, narrated explainer video in landscape and vertical formats for readers
+    with no technical background, saved with a copy of the paper in [explainers/](explainers/README.md).
 
 It also **runs by itself twice a day** on GitHub Actions (06:47 and 18:47 IST), completely free. Each run picks the most urgent
 unsolved problem, publishes a new study into `research/`, and updates the list below.
@@ -40,7 +42,7 @@ _4 completed studies. Auto-updated after every run; full list in [research/INDEX
 
 ### [Evolution of Water Stress in India: Role of Agricultural Withdrawal and Productivity Improvement](research/water/water-stress-agriculture/2026-12-03_f431b1)
 
-`water` · 2026-12-03 · [PDF](research/water/water-stress-agriculture/2026-12-03_f431b1/paper/paper.pdf) · [Word](research/water/water-stress-agriculture/2026-12-03_f431b1/paper/paper.docx) · [Notebook](research/water/water-stress-agriculture/2026-12-03_f431b1/notebook/reproduce.ipynb) · standards 32/32 · similarity 3.1%
+`water` · 2026-12-03 · [PDF](research/water/water-stress-agriculture/2026-12-03_f431b1/paper/paper.pdf) · [Word](research/water/water-stress-agriculture/2026-12-03_f431b1/paper/paper.docx) · [Notebook](research/water/water-stress-agriculture/2026-12-03_f431b1/notebook/reproduce.ipynb) · [Explainer video](explainers/water/water-stress-agriculture/2026-12-03_f431b1/README.md) · standards 32/32 · similarity 3.1%
 
 - **Problem:** India faces increasing freshwater stress, with agricultural water withdrawal contributing significantly. Understanding this trend is crucial for sustainable water management and policy-making.
 - **What it does:** The study analyzed agricultural water withdrawal and its impact on water stress in India and compared it with other countries over 28 years, using World Bank WDI data.
@@ -51,7 +53,7 @@ _4 completed studies. Auto-updated after every run; full list in [research/INDEX
 
 ### [India's Growth and CO2 Emissions: Relative Decoupling and the Coal Gap](research/climate-energy/india-growth-emissions-decoupling/2026-12-02_e793bd)
 
-`climate-energy` · 2026-12-02 · [PDF](research/climate-energy/india-growth-emissions-decoupling/2026-12-02_e793bd/paper/paper.pdf) · [Word](research/climate-energy/india-growth-emissions-decoupling/2026-12-02_e793bd/paper/paper.docx) · [Notebook](research/climate-energy/india-growth-emissions-decoupling/2026-12-02_e793bd/notebook/reproduce.ipynb) · standards 35/37 · similarity 8.03%
+`climate-energy` · 2026-12-02 · [PDF](research/climate-energy/india-growth-emissions-decoupling/2026-12-02_e793bd/paper/paper.pdf) · [Word](research/climate-energy/india-growth-emissions-decoupling/2026-12-02_e793bd/paper/paper.docx) · [Notebook](research/climate-energy/india-growth-emissions-decoupling/2026-12-02_e793bd/notebook/reproduce.ipynb) · [Explainer video](explainers/climate-energy/india-growth-emissions-decoupling/2026-12-02_e793bd/README.md) · standards 35/37 · similarity 8.03%
 
 - **Problem:** India is the world's third-largest emitter of fossil CO2 and one of its fastest-growing major economies. Whether it can keep raising living standards while bending its emissions curve, and whether its emissions-intensity targets (45% by 2030, 47% by 2035, from 2005) are on track, matters for India and for the world's climate goals.
 - **What it does:** We built an annual panel of India and six comparator economies (1990-2025) from Our World in Data, measured decoupling, split emissions growth into population, income, energy-efficiency and fuel-mix effects (Kaya-LMDI), and compared nine forecasting and seven explanatory models by cross-validation before projecting emissions and intensity against the targets.
@@ -62,7 +64,7 @@ _4 completed studies. Auto-updated after every run; full list in [research/INDEX
 
 ### [Out-of-Pocket Health Spending in India and Peer Economies](research/public-health/out-of-pocket-health-spending/2026-12-02_d2b935)
 
-`public-health` · 2026-12-02 · [PDF](research/public-health/out-of-pocket-health-spending/2026-12-02_d2b935/paper/paper.pdf) · [Word](research/public-health/out-of-pocket-health-spending/2026-12-02_d2b935/paper/paper.docx) · [Notebook](research/public-health/out-of-pocket-health-spending/2026-12-02_d2b935/notebook/reproduce.ipynb) · standards 30/32 · similarity 11.34%
+`public-health` · 2026-12-02 · [PDF](research/public-health/out-of-pocket-health-spending/2026-12-02_d2b935/paper/paper.pdf) · [Word](research/public-health/out-of-pocket-health-spending/2026-12-02_d2b935/paper/paper.docx) · [Notebook](research/public-health/out-of-pocket-health-spending/2026-12-02_d2b935/notebook/reproduce.ipynb) · [Explainer video](explainers/public-health/out-of-pocket-health-spending/2026-12-02_d2b935/README.md) · standards 30/32 · similarity 11.34%
 
 - **Problem:** In India, a large share of health care is financed out of pocket, despite global trends showing a decline. This study examines the drivers of out-of-pocket health spending and its trajectory in India and peer economies, to inform policy interventions.
 - **What it does:** We analyzed data on out-of-pocket health spending, current health expenditure as a share of GDP, GDP per capita, urban population, and life expectancy from 2000 to 2023 across India and six peer economies using statistical methods and machine learning models.
@@ -101,6 +103,33 @@ draws every candidate model's forecast, redraws all figures, and ends with a che
 ```bash
 pip install -e ".[notebook]"
 jupyter lab research/<domain>/<topic>/<run>/notebook/reproduce.ipynb
+```
+
+## Explainer videos
+
+Every study also gets an animated, narrated explainer for people with no technical background, in
+`explainers/<domain>/<topic>/<run>/` (browse them in [explainers/README.md](explainers/README.md)):
+
+- `explainer.mp4`: landscape 1920x1080 for YouTube; `explainer_vertical.mp4`: portrait 1080x1920 for phones, Shorts and Reels
+- `captions.srt` (subtitles), `script.md` (the narration as text), thumbnails and a copy of `paper.pdf`
+
+The video tells the research as a story: **the problem** (with its headline numbers), why it matters, **the research
+question**, **what the study did** step by step, plain definitions, **the findings** (charts that draw themselves in step
+with the narration: the trend, the country comparison, the causes, the official target, the forecast and the contest
+between forecasting models), **what it means**, **the solutions, each tied to the finding it answers**, the limits and the
+takeaway. Captions light up word by word; soft music and sound effects are synthesised in code (no copyright issues).
+
+- **Every number, ranking and direction comes straight from `analysis/results.json`**, so the video cannot contradict the
+  data. The AI model only writes the framing; any sentence it writes with a number not found in the results is dropped.
+- Narration: [Kokoro](https://github.com/hexgrad/kokoro) (open-source, Apache-2.0), voice **TARA** (`af_heart`) at a calm
+  pace by default; set `explainer.voice: reginald` for REGINALD (`bm_george`). The model downloads once (~350 MB).
+  Drawing uses Skia; `ffmpeg` is needed on the PATH.
+
+```bash
+pip install -e ".[video]"                          # plus ffmpeg on the PATH
+research explain                                   # every completed study that has no video yet
+research explain research/<domain>/<topic>/<run>   # one study
+research explain --force                           # re-make all
 ```
 
 ## Automation (GitHub Actions)
@@ -171,6 +200,7 @@ research run youth-unemployment --provider manual # use free ChatGPT web chat as
 research resume research/<domain>/<topic>/<run>   # continue a run
 research list                                     # all studies
 research index                                    # rebuild research/INDEX.md
+research explain                                  # explainer videos for studies that have none
 ```
 
 ## Where everything is stored
@@ -194,6 +224,10 @@ research/
         notebook/reproduce.ipynb   ← reproduces everything
         llm/                       ← every prompt and reply (audit trail)
         logs/run.log
+explainers/
+  README.md                        ← every explainer video, newest first
+  <domain>/<topic>/<run>/          ← same layout as research/
+    explainer.mp4, explainer_vertical.mp4, captions.srt, script.md, thumbnails, paper.pdf
 ```
 
 ## How the quality checks work, and their limits

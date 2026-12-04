@@ -46,11 +46,11 @@ jobs:
           sudo apt-get update -q
           sudo apt-get install -y -q --no-install-recommends \
             texlive-latex-base texlive-latex-recommended texlive-latex-extra \
-            texlive-fonts-recommended texlive-publishers lmodern fonts-liberation
+            texlive-fonts-recommended texlive-publishers lmodern fonts-liberation ffmpeg
 
       - name: Install research-engine
         run: |
-          pip install -e ".[dev,notebook]"
+          pip install -e ".[dev,notebook,video]"
           python -m ipykernel install --user
 
       - name: Self-test (offline)
@@ -72,6 +72,12 @@ jobs:
           for i in $(seq 1 30); do curl -s http://localhost:11434/api/tags >/dev/null && break; sleep 2; done
           OLLAMA_MODELS="$HOME/.ollama/models" ollama pull qwen2.5:7b
           ollama list
+
+      - name: Cache the narration voice (Kokoro, ~350 MB)
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/research-engine/voices
+          key: voices-kokoro-v1.0
 
       - name: Cache downloaded data (7 days)
         uses: actions/cache@v4
@@ -96,11 +102,19 @@ jobs:
             research --config .github/research-config.yaml run --auto --style "$STYLE"
           fi
 
+      # The study run already makes its explainer video; this catches up any study still without one.
+      - name: Explainer videos (catch-up)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+        run: research --config .github/research-config.yaml explain || echo "Some explainer videos failed"
+
       - name: Commit the new study
         run: |
           git config user.name "research-engine bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add research README.md
+          git add research explainers README.md
           if git diff --cached --quiet; then echo "Nothing new to commit"; exit 0; fi
           TITLE=$(python -c "import json,glob,os; f=max(glob.glob('research/*/*/*/manifest.json'), key=os.path.getmtime); print(json.load(open(f)).get('title','study')[:90])")
           git commit -m "research: ${TITLE}"
@@ -117,5 +131,7 @@ jobs:
             research/**/paper/paper.pdf
             research/**/paper/paper.docx
             research/**/logs/run.log
+            explainers/**/explainer.mp4
+            explainers/**/explainer_vertical.mp4
           if-no-files-found: ignore
           retention-days: 14

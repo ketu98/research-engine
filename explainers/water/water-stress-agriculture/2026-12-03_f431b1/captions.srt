@@ -1,0 +1,211 @@
+1
+00:00:00,650 --> 00:00:02,677
+Is India Running Short of Water?
+
+2
+00:00:03,027 --> 00:00:06,141
+Here is the research, explained in plain language.
+
+3
+00:00:07,517 --> 00:00:15,794
+India takes more and more fresh water from its rivers, lakes and underground stores, faster than nature can easily refill them.
+
+4
+00:00:16,144 --> 00:00:23,248
+Most of that water goes to farms, so how India grows its food decides how much water is left for everyone else.
+
+5
+00:00:23,598 --> 00:00:29,315
+In 2022, water stress in India stood at 66.5%.
+
+6
+00:00:29,665 --> 00:00:34,316
+And agricultural freshwater withdrawal is 90.4% of total.
+
+7
+00:00:35,683 --> 00:00:40,377
+When a country takes too much of its fresh water, wells run dry and rivers shrink.
+
+8
+00:00:40,727 --> 00:00:45,740
+Farmers feel it first, then everyone else, through food prices and drinking water.
+
+9
+00:00:46,090 --> 00:00:49,269
+Knowing the trend tells us where action is needed most.
+
+10
+00:00:50,650 --> 00:00:57,669
+Every year, India's farms, cities and factories draw water from its rivers, lakes and underground stores.
+
+11
+00:00:58,019 --> 00:01:05,208
+This study asks: how close is India to using up the fresh water nature gives it, and what is pushing that number?
+
+12
+00:01:06,583 --> 00:01:09,762
+Here is what the study actually did, step by step.
+
+13
+00:01:10,112 --> 00:01:13,867
+It collected 28 years of official data from the World Bank.
+
+14
+00:01:14,217 --> 00:01:17,310
+It put India side by side with 6 other countries.
+
+15
+00:01:17,660 --> 00:01:22,652
+It measured how fast things changed, and whether the change is real or just noise.
+
+16
+00:01:23,002 --> 00:01:26,330
+It tested which factors move water stress up or down.
+
+17
+00:01:26,680 --> 00:01:32,013
+And it made 9 forecasting models compete, then used the most accurate one to look ahead.
+
+18
+00:01:33,383 --> 00:01:35,730
+First, a quick guide to what was measured.
+
+19
+00:01:36,080 --> 00:01:43,504
+Water stress compares the fresh water taken out with what is available, a bit like how much of your salary you spend each month.
+
+20
+00:01:43,854 --> 00:01:50,574
+Agricultural withdrawal is the share of all water taken out that goes to farming, mostly for irrigation.
+
+21
+00:01:50,924 --> 00:01:58,753
+Water productivity is the economic value produced from each cubic metre of water. More value per drop is better.
+
+22
+00:02:00,117 --> 00:02:01,973
+The first finding is the trend.
+
+23
+00:02:02,323 --> 00:02:11,027
+In 1995, water stress was 57%. By 2022 it was 66.5%.
+
+24
+00:02:11,377 --> 00:02:16,134
+So over 27 years, it rose by 9.5 percentage points.
+
+25
+00:02:17,517 --> 00:02:20,525
+Next, the study compared India with other countries.
+
+26
+00:02:20,875 --> 00:02:25,781
+In 2022, India was the third-highest of the 7 countries.
+
+27
+00:02:26,131 --> 00:02:32,851
+Egypt was highest at 141%, and Australia was lowest at 4.7%.
+
+28
+00:02:34,217 --> 00:02:38,505
+The study then tested what goes with water stress rising or falling.
+
+29
+00:02:38,855 --> 00:02:46,428
+It compared changes inside each country over time, so fixed differences between countries do not distort the picture.
+
+30
+00:02:46,778 --> 00:02:54,650
+For agricultural freshwater withdrawal, the study found no clear link once each country's own differences were taken into account.
+
+31
+00:02:55,000 --> 00:03:01,997
+For water productivity, the study found no clear link once each country's own differences were taken into account.
+
+32
+00:03:03,350 --> 00:03:05,398
+Finally, the study looked ahead.
+
+33
+00:03:05,748 --> 00:03:16,777
+Its best model expects about 66.5% by 2032, about the same as the 66.5% of 2022.
+
+34
+00:03:17,127 --> 00:03:22,951
+The likely range is between 66.4% and 66.7%.
+
+35
+00:03:24,317 --> 00:03:29,522
+How reliable is that forecast? The study made 9 forecasting methods compete.
+
+36
+00:03:29,872 --> 00:03:33,883
+Each had to predict years it had not seen, like a practice exam.
+
+37
+00:03:34,233 --> 00:03:41,827
+The winner, a machine-learning model (gradient boosting), was off by about 0.05% on average.
+
+38
+00:03:42,177 --> 00:03:46,657
+Simply extending the past trend was off by about 2.4%.
+
+39
+00:03:48,017 --> 00:03:54,843
+India's water pressure is high and has not come down, even though each drop now produces far more value.
+
+40
+00:03:55,193 --> 00:03:59,759
+So using water more efficiently has not, by itself, brought the pressure down.
+
+41
+00:04:00,109 --> 00:04:05,399
+And no single factor explained the changes on its own, so there is no one easy lever.
+
+42
+00:04:06,750 --> 00:04:10,185
+Based on these findings, the study proposes solutions.
+
+43
+00:04:10,535 --> 00:04:19,132
+Farms use about 90% of India's water. Drip and sprinkler irrigation can grow the same crops with far less water.
+
+44
+00:04:19,482 --> 00:04:27,205
+Efficiency rose but the pressure did not fall. Keep raising water productivity, and pair it with limits on total use.
+
+45
+00:04:27,555 --> 00:04:35,704
+No single factor explains the rise. Clear rules on how much can be pumped protect rivers and wells from being overdrawn.
+
+46
+00:04:36,054 --> 00:04:46,507
+India already uses two-thirds of its available water. Investing in storage and distribution means less water is lost before it reaches people and fields.
+
+47
+00:04:47,883 --> 00:04:49,334
+A few honest limits.
+
+48
+00:04:49,684 --> 00:04:54,292
+The study finds patterns in the data; it does not prove what causes what.
+
+49
+00:04:54,642 --> 00:04:58,631
+It compares only 7 countries, so some results are uncertain.
+
+50
+00:04:58,981 --> 00:05:04,507
+And forecasts assume the past pattern continues, so new policies can change the outcome.
+
+51
+00:05:05,883 --> 00:05:16,742
+India already uses about two-thirds of its available fresh water, and the data shows no sign of this easing on its own: saving water has to be a deliberate choice.
+
+52
+00:05:17,092 --> 00:05:20,868
+The full paper, with all the data and methods, is in this folder.
+
+53
+00:05:21,218 --> 00:05:24,333
+Research by Aniket Ghosh. Thanks for watching.

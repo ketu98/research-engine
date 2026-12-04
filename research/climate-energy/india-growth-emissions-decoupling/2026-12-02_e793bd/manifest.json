@@ -7,7 +7,7 @@
   "topic_input": "india-growth-emissions-decoupling",
   "style": "ieee",
   "llm_provider": "manual",
-  "updated": "2026-12-02T16:47:08",
+  "updated": "2026-12-03T22:19:19",
   "pdf": true,
   "llm": "manual",
   "llm_model": "qwen2.5:7b",
@@ -124,5 +124,6 @@
       "improvement_same_test_pp": 1.47,
       "improvement_vs_reported_pp": 4.99
     }
-  }
+  },
+  "explainer": "explainers/climate-energy/india-growth-emissions-decoupling/2026-12-02_e793bd"
 }

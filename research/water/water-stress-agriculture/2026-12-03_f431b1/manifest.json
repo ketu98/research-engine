@@ -7,7 +7,7 @@
   "topic_input": null,
   "style": "ieee",
   "llm_provider": "gemini,groq,ollama,github",
-  "updated": "2026-12-03T15:31:49",
+  "updated": "2026-12-03T22:02:16",
   "working_title": "Agricultural Water Withdrawal and Rising Freshwater Stress in India",
   "pdf": true,
   "llm": "manual",
@@ -99,5 +99,6 @@
       "decoupling": null
     }
   },
-  "llm_label": "ollama (qwen2.5:7b)"
+  "llm_label": "ollama (qwen2.5:7b)",
+  "explainer": "explainers/water/water-stress-agriculture/2026-12-03_f431b1"
 }

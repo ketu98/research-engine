@@ -1,0 +1,875 @@
+{
+ "title": "Can India Grow Without More CO2?",
+ "paper_title": "India's Growth and CO2 Emissions: Relative Decoupling and the Coal Gap",
+ "domain": "climate-energy",
+ "country": "India",
+ "author": "Aniket Ghosh",
+ "framing_by_ai": true,
+ "findings": {
+  "target": "co2",
+  "label": "CO2 emissions",
+  "label_l": "CO2 emissions",
+  "unit": "Mt CO2",
+  "country": "India",
+  "trend": {
+   "indicator": "co2",
+   "label": "CO2 emissions",
+   "unit": "Mt CO2",
+   "first_year": 1990,
+   "first_value": 584.082,
+   "last_year": 2025,
+   "last_value": 3203.406,
+   "change_pct": 448.5,
+   "change_pp": null,
+   "cagr_pct": 4.98,
+   "mean": 1628.4386,
+   "sd": 828.5181,
+   "n": 36,
+   "first": "584 million tonnes",
+   "last": "3,203 million tonnes",
+   "change": "grew to about 5.5 times its starting level"
+  },
+  "compare": {
+   "rows": [
+    [
+     "China",
+     12417.493,
+     false
+    ],
+    [
+     "the United States",
+     5035.562,
+     false
+    ],
+    [
+     "India",
+     3203.406,
+     true
+    ],
+    [
+     "Indonesia",
+     821.803,
+     false
+    ],
+    [
+     "Germany",
+     573.466,
+     false
+    ],
+    [
+     "Brazil",
+     496.686,
+     false
+    ],
+    [
+     "the United Kingdom",
+     319.884,
+     false
+    ]
+   ],
+   "year": 2025,
+   "rank": 3,
+   "n": 7,
+   "top": [
+    "China",
+    "12,417 million tonnes"
+   ],
+   "bottom": [
+    "the United Kingdom",
+    "320 million tonnes"
+   ]
+  },
+  "drivers": {
+   "items": [
+    {
+     "name": "GDP",
+     "clear": true,
+     "up": true,
+     "say": "When GDP rose within a country, CO2 emissions tended to go up."
+    },
+    {
+     "name": "Population",
+     "clear": false,
+     "say": "For population, the study found no clear link once each country's own differences were taken into account."
+    },
+    {
+     "name": "Primary energy consumption",
+     "clear": true,
+     "up": true,
+     "say": "When primary energy consumption rose within a country, CO2 emissions tended to go up."
+    },
+    {
+     "name": "Renewables share of primary energy",
+     "clear": true,
+     "up": false,
+     "say": "When renewables share of primary energy rose within a country, CO2 emissions tended to go down."
+    },
+    {
+     "name": "Coal share of primary energy",
+     "clear": true,
+     "up": true,
+     "say": "When coal share of primary energy rose within a country, CO2 emissions tended to go up."
+    }
+   ],
+   "n_countries": 7
+  },
+  "kaya": {
+   "iso3": "IND",
+   "country": "India",
+   "start": 1990,
+   "end": 2022,
+   "target_start": 584.08,
+   "target_end": 2821.41,
+   "total_change": 2237.33,
+   "population": 709.61,
+   "affluence": 1831.68,
+   "energy_intensity": -445.53,
+   "carbon_intensity": 141.56,
+   "residual": -0.0
+  },
+  "goal": {
+   "description": "Updated first NDC (2022): reduce the emissions intensity of GDP by 45% by 2030 from the 2005 level",
+   "unit": "kg CO2 per int-$ (PPP)",
+   "base_year": 2005,
+   "base_value": 0.3149,
+   "goal_year": 2030,
+   "goal_value": 0.1732,
+   "last_year": 2022,
+   "last_value": 0.2693,
+   "reduction_achieved_pct": 14.5,
+   "historical_annual_change_pct": -0.92,
+   "required_annual_change_pct": -5.37,
+   "projected_goal_year": {
+    "mean": 0.2503,
+    "lo95": 0.2189,
+    "hi95": 0.2861
+   },
+   "projected_reduction_pct": 20.5,
+   "projection_model": "ridge_autoregression",
+   "projection_leaderboard": [
+    {
+     "model": "ridge_autoregression",
+     "mape": 4.355,
+     "rank": 1
+    },
+    {
+     "model": "ensemble_top3",
+     "mape": 4.973,
+     "rank": 2
+    },
+    {
+     "model": "naive_drift",
+     "mape": 5.256,
+     "rank": 3
+    },
+    {
+     "model": "auto_arima",
+     "mape": 5.311,
+     "rank": 4
+    },
+    {
+     "model": "holt_ets_AAN",
+     "mape": 5.385,
+     "rank": 5
+    },
+    {
+     "model": "log_linear_trend",
+     "mape": 5.386,
+     "rank": 6
+    },
+    {
+     "model": "theta",
+     "mape": 5.441,
+     "rank": 7
+    },
+    {
+     "model": "gradient_boosting_autoregression",
+     "mape": 5.984,
+     "rank": 8
+    },
+    {
+     "model": "damped_ets_AAdN",
+     "mape": 6.478,
+     "rank": 9
+    }
+   ],
+   "on_track": false,
+   "gdp_cagr_recent10_pct": 5.64,
+   "target_in_goal_year_if_goal_met": 2814.0,
+   "target_in_goal_year_projected": 4066.6,
+   "target_last_year": 2821.4
+  },
+  "forecast": {
+   "year": 2035,
+   "mean": "4,663 million tonnes",
+   "lo": "3,768 million tonnes",
+   "vs_now": "higher than",
+   "now": "3,203 million tonnes",
+   "now_year": 2025,
+   "hi": "5,769 million tonnes",
+   "path": [
+    {
+     "year": 2026,
+     "mean": 3402.94,
+     "lo95": 3035.05,
+     "hi95": 3815.42
+    },
+    {
+     "year": 2027,
+     "mean": 3526.96,
+     "lo95": 3010.43,
+     "hi95": 4132.13
+    },
+    {
+     "year": 2028,
+     "mean": 3654.74,
+     "lo95": 3135.4,
+     "hi95": 4260.1
+    },
+    {
+     "year": 2029,
+     "mean": 3786.36,
+     "lo95": 3245.55,
+     "hi95": 4417.28
+    },
+    {
+     "year": 2030,
+     "mean": 3921.92,
+     "lo95": 3373.69,
+     "hi95": 4559.25
+    },
+    {
+     "year": 2031,
+     "mean": 4061.54,
+     "lo95": 3443.93,
+     "hi95": 4789.9
+    },
+    {
+     "year": 2032,
+     "mean": 4205.3,
+     "lo95": 3519.02,
+     "hi95": 5025.43
+    },
+    {
+     "year": 2033,
+     "mean": 4353.32,
+     "lo95": 3598.34,
+     "hi95": 5266.71
+    },
+    {
+     "year": 2034,
+     "mean": 4505.72,
+     "lo95": 3681.52,
+     "hi95": 5514.42
+    },
+    {
+     "year": 2035,
+     "mean": 4662.59,
+     "lo95": 3768.3,
+     "hi95": 5769.11
+    }
+   ],
+   "last": {
+    "year": 2025,
+    "value": 3203.406
+   },
+   "n_models": 9
+  },
+  "accuracy": {
+   "model": "an average of the three best methods",
+   "mape": 5.254,
+   "bench": 91.48,
+   "board": [
+    [
+     "Top-3 average",
+     5.254
+    ],
+    [
+     "Theta",
+     5.546
+    ],
+    [
+     "Damped smoothing",
+     6.722
+    ],
+    [
+     "Growth line",
+     8.491
+    ],
+    [
+     "Holt smoothing",
+     8.508
+    ],
+    [
+     "Simple trend",
+     8.523
+    ],
+    [
+     "Ridge regression",
+     8.595
+    ],
+    [
+     "ARIMA",
+     10.027
+    ],
+    [
+     "Gradient boosting",
+     13.111
+    ]
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "heading": "Can India Grow Without More CO2?",
+   "sub": "Is India's economy growing faster than its carbon pollution, and is it on track for its climate target?",
+   "say": [
+    "Can India Grow Without More CO2?",
+    "Here is the research, explained in plain language."
+   ],
+   "id": "s01"
+  },
+  {
+   "kind": "stats",
+   "kicker": "The problem",
+   "heading": "The problem",
+   "stats": [
+    {
+     "value": 3203.406,
+     "unit": "Mt CO2",
+     "label": "CO2 emissions in India, 2025",
+     "icon": null,
+     "say": "In 2025, CO2 emissions in India stood at 3,203 million tonnes."
+    },
+    {
+     "value": 9.146,
+     "unit": "%",
+     "label": "Renewables share of primary energy, 2024",
+     "icon": null,
+     "say": "And renewables share of primary energy is 9.1%."
+    }
+   ],
+   "say": [
+    "India's economy is booming, and so is the carbon dioxide it releases by burning coal, oil and gas.",
+    "Most of India's energy still comes from coal, which makes it hard to grow without polluting more.",
+    "In 2025, CO2 emissions in India stood at 3,203 million tonnes.",
+    "And renewables share of primary energy is 9.1%."
+   ],
+   "id": "s02"
+  },
+  {
+   "kind": "points",
+   "kicker": "Why it matters",
+   "heading": "Why should you care?",
+   "points": [
+    "A warming planet",
+    "Heatwaves and floods at home",
+    "Cleaner air in cities"
+   ],
+   "say": [
+    "Carbon dioxide from burning coal, oil and gas is warming the planet.",
+    "India is one of the world's biggest emitters, so its path matters for everyone, including for heatwaves and floods at home.",
+    "Cleaner energy can also mean cleaner air in Indian cities."
+   ],
+   "reveal": [
+    1,
+    2,
+    3
+   ],
+   "id": "s03"
+  },
+  {
+   "kind": "statement",
+   "kicker": "The research question",
+   "heading": "Is India's economy growing faster than its carbon pollution, and is it on track for its climate target?",
+   "say": [
+    "India's economy has grown fast for three decades, lifting millions of people out of poverty.",
+    "But most of its energy still comes from coal. So this study asks: can India keep growing while its CO2 emissions slow down?"
+   ],
+   "id": "s04"
+  },
+  {
+   "kind": "flow",
+   "kicker": "How the study worked",
+   "heading": "What the study did",
+   "steps": [
+    {
+     "icon": "database",
+     "label": "36 years of official data",
+     "say": "It collected 36 years of official data from Our World in Data."
+    },
+    {
+     "icon": "globe",
+     "label": "India + 6 countries",
+     "say": "It put India side by side with 6 other countries."
+    },
+    {
+     "icon": "chart-line",
+     "label": "Measured the trend",
+     "say": "It measured how fast things changed, and whether the change is real or just noise."
+    },
+    {
+     "icon": "chart-pie",
+     "label": "Split the change into causes",
+     "say": "It split the change into its causes, like separating a bill into its items."
+    },
+    {
+     "icon": "search",
+     "label": "Tested what moves it",
+     "say": "It tested which factors move CO2 emissions up or down."
+    },
+    {
+     "icon": "target",
+     "label": "Checked the official target",
+     "say": "It checked progress against the official target."
+    }
+   ],
+   "say": [
+    "Here is what the study actually did, step by step.",
+    "It collected 36 years of official data from Our World in Data.",
+    "It put India side by side with 6 other countries.",
+    "It measured how fast things changed, and whether the change is real or just noise.",
+    "It split the change into its causes, like separating a bill into its items.",
+    "It tested which factors move CO2 emissions up or down.",
+    "It checked progress against the official target."
+   ],
+   "id": "s05"
+  },
+  {
+   "kind": "points",
+   "kicker": "Key terms",
+   "heading": "What the numbers mean",
+   "points": [
+    "CO2 emissions",
+    "GDP",
+    "Population",
+    "Primary energy consumption"
+   ],
+   "say": [
+    "First, a quick guide to what was measured.",
+    "CO2 emissions are the carbon dioxide released when coal, oil and gas are burned, counted in millions of tonnes.",
+    "GDP is the total value of everything the economy produces in a year.",
+    "Population is simply the number of people living in the country.",
+    "Primary energy is all the energy a country uses, from coal, oil and gas to sun, wind and water."
+   ],
+   "reveal": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "id": "s06"
+  },
+  {
+   "kind": "chart",
+   "chart": "trend",
+   "kicker": "Finding 1: the trend",
+   "heading": "CO2 emissions in India",
+   "say": [
+    "The first finding is the trend.",
+    "In 1990, CO2 emissions was 584 million tonnes. By 2025 it was 3,203 million tonnes.",
+    "So over 35 years, it grew to about 5.5 times its starting level."
+   ],
+   "id": "s07"
+  },
+  {
+   "kind": "chart",
+   "chart": "compare",
+   "kicker": "Finding 2: compared with others",
+   "heading": "Where India stands (2025)",
+   "say": [
+    "Next, the study compared India with other countries.",
+    "In 2025, India was the third-highest of the 7 countries.",
+    "China was highest at 12,417 million tonnes, and the United Kingdom was lowest at 320 million tonnes."
+   ],
+   "id": "s08"
+  },
+  {
+   "kind": "chart",
+   "chart": "kaya",
+   "kicker": "Finding 3: what drove it",
+   "heading": "Four forces behind the change",
+   "say": [
+    "Then it asked what drove the change. Between 1990 and 2022, CO2 emissions in India changed by 2,237 million tonnes, and the study split that into four causes.",
+    "More people: added 710 million tonnes.",
+    "Higher incomes: added 1,832 million tonnes.",
+    "Energy used per unit of output: removed 446 million tonnes.",
+    "Carbon in the energy mix: added 142 million tonnes."
+   ],
+   "parts": [
+    [
+     "More people",
+     709.61
+    ],
+    [
+     "Higher incomes",
+     1831.68
+    ],
+    [
+     "Energy used per unit of output",
+     -445.53
+    ],
+    [
+     "Carbon in the energy mix",
+     141.56
+    ]
+   ],
+   "id": "s09"
+  },
+  {
+   "kind": "drivers",
+   "kicker": "Finding 4: what is linked to it",
+   "heading": "What moves CO2 emissions?",
+   "items": [
+    {
+     "name": "GDP",
+     "clear": true,
+     "up": true,
+     "say": "When GDP rose within a country, CO2 emissions tended to go up."
+    },
+    {
+     "name": "Population",
+     "clear": false,
+     "say": "For population, the study found no clear link once each country's own differences were taken into account."
+    },
+    {
+     "name": "Primary energy consumption",
+     "clear": true,
+     "up": true,
+     "say": "When primary energy consumption rose within a country, CO2 emissions tended to go up."
+    },
+    {
+     "name": "Renewables share of primary energy",
+     "clear": true,
+     "up": false,
+     "say": "When renewables share of primary energy rose within a country, CO2 emissions tended to go down."
+    }
+   ],
+   "say": [
+    "The study then tested what goes with CO2 emissions rising or falling.",
+    "It compared changes inside each country over time, so fixed differences between countries do not distort the picture.",
+    "When GDP rose within a country, CO2 emissions tended to go up.",
+    "For population, the study found no clear link once each country's own differences were taken into account.",
+    "When primary energy consumption rose within a country, CO2 emissions tended to go up.",
+    "When renewables share of primary energy rose within a country, CO2 emissions tended to go down."
+   ],
+   "id": "s10"
+  },
+  {
+   "kind": "goal",
+   "kicker": "Finding 5: the official target",
+   "heading": "Are we on track?",
+   "goal": {
+    "description": "Updated first NDC (2022): reduce the emissions intensity of GDP by 45% by 2030 from the 2005 level",
+    "unit": "kg CO2 per int-$ (PPP)",
+    "base_year": 2005,
+    "base_value": 0.3149,
+    "goal_year": 2030,
+    "goal_value": 0.1732,
+    "last_year": 2022,
+    "last_value": 0.2693,
+    "reduction_achieved_pct": 14.5,
+    "historical_annual_change_pct": -0.92,
+    "required_annual_change_pct": -5.37,
+    "projected_goal_year": {
+     "mean": 0.2503,
+     "lo95": 0.2189,
+     "hi95": 0.2861
+    },
+    "projected_reduction_pct": 20.5,
+    "projection_model": "ridge_autoregression",
+    "projection_leaderboard": [
+     {
+      "model": "ridge_autoregression",
+      "mape": 4.355,
+      "rank": 1
+     },
+     {
+      "model": "ensemble_top3",
+      "mape": 4.973,
+      "rank": 2
+     },
+     {
+      "model": "naive_drift",
+      "mape": 5.256,
+      "rank": 3
+     },
+     {
+      "model": "auto_arima",
+      "mape": 5.311,
+      "rank": 4
+     },
+     {
+      "model": "holt_ets_AAN",
+      "mape": 5.385,
+      "rank": 5
+     },
+     {
+      "model": "log_linear_trend",
+      "mape": 5.386,
+      "rank": 6
+     },
+     {
+      "model": "theta",
+      "mape": 5.441,
+      "rank": 7
+     },
+     {
+      "model": "gradient_boosting_autoregression",
+      "mape": 5.984,
+      "rank": 8
+     },
+     {
+      "model": "damped_ets_AAdN",
+      "mape": 6.478,
+      "rank": 9
+     }
+    ],
+    "on_track": false,
+    "gdp_cagr_recent10_pct": 5.64,
+    "target_in_goal_year_if_goal_met": 2814.0,
+    "target_in_goal_year_projected": 4066.6,
+    "target_last_year": 2821.4
+   },
+   "say": [
+    "The study also checked the official target: reduce the emissions intensity of GDP by 45% by 2030 from the 2005 level.",
+    "By 2022, the cut achieved was 14.5%.",
+    "At the current pace, it reaches about 20.5% by 2030.",
+    "So on this measure, the target is not on track."
+   ],
+   "id": "s11"
+  },
+  {
+   "kind": "chart",
+   "chart": "forecast",
+   "kicker": "Finding 6: the outlook",
+   "heading": "What comes next for CO2 emissions",
+   "say": [
+    "Finally, the study looked ahead.",
+    "Its best model expects about 4,663 million tonnes by 2035, higher than the 3,203 million tonnes of 2025.",
+    "The likely range is between 3,768 million tonnes and 5,769 million tonnes."
+   ],
+   "id": "s12"
+  },
+  {
+   "kind": "race",
+   "kicker": "How sure are we?",
+   "heading": "The forecasting contest",
+   "board": [
+    [
+     "Top-3 average",
+     5.254
+    ],
+    [
+     "Theta",
+     5.546
+    ],
+    [
+     "Damped smoothing",
+     6.722
+    ],
+    [
+     "Growth line",
+     8.491
+    ],
+    [
+     "Holt smoothing",
+     8.508
+    ],
+    [
+     "Simple trend",
+     8.523
+    ],
+    [
+     "Ridge regression",
+     8.595
+    ],
+    [
+     "ARIMA",
+     10.027
+    ],
+    [
+     "Gradient boosting",
+     13.111
+    ]
+   ],
+   "say": [
+    "How reliable is that forecast? The study made 9 forecasting methods compete.",
+    "Each had to predict years it had not seen, like a practice exam.",
+    "The winner, an average of the three best methods, was off by about 5.3% on average.",
+    "Simply extending the past trend was off by about 8.5%."
+   ],
+   "id": "s13"
+  },
+  {
+   "kind": "points",
+   "kicker": "What it means",
+   "heading": "So what does this tell us?",
+   "points": [
+    "Growth outpaced emissions",
+    "Emissions still rising",
+    "The fuel mix must change"
+   ],
+   "say": [
+    "India's economy grew faster than its emissions, which is real progress.",
+    "But emissions still rose in every period, and the fuel mix actually got slightly dirtier.",
+    "So using energy more efficiently is not enough; the energy itself has to get cleaner."
+   ],
+   "reveal": [
+    1,
+    2,
+    3
+   ],
+   "id": "s14"
+  },
+  {
+   "kind": "solutions",
+   "kicker": "The solutions",
+   "heading": "How the study suggests fixing it",
+   "items": [
+    {
+     "short": "Clean up electricity first",
+     "because": "The fuel mix was the one force that got dirtier",
+     "say": "Replacing coal power with solar, wind and storage is the biggest lever."
+    },
+    {
+     "short": "Keep using energy more efficiently",
+     "because": "Efficiency already removed 446 million tonnes",
+     "say": "Better factories, appliances and electric transport can cut even more."
+    },
+    {
+     "short": "Add a peak year, not just a ratio",
+     "because": "The intensity target can be met while emissions rise",
+     "say": "Pair the target with a year by which total emissions stop growing."
+    },
+    {
+     "short": "Track progress in the open",
+     "because": "Progress looks different on different measures",
+     "say": "Publish progress on several measures and update it automatically when new data arrive."
+    }
+   ],
+   "say": [
+    "Based on these findings, the study proposes solutions.",
+    "The fuel mix was the one force that got dirtier. Replacing coal power with solar, wind and storage is the biggest lever.",
+    "Efficiency already removed 446 million tonnes. Better factories, appliances and electric transport can cut even more.",
+    "The intensity target can be met while emissions rise. Pair the target with a year by which total emissions stop growing.",
+    "Progress looks different on different measures. Publish progress on several measures and update it automatically when new data arrive."
+   ],
+   "id": "s15"
+  },
+  {
+   "kind": "points",
+   "kicker": "Keep in mind",
+   "heading": "The limits of this study",
+   "points": [
+    "Links, not proof of cause",
+    "Only 7 countries compared",
+    "Forecasts assume the past continues"
+   ],
+   "say": [
+    "A few honest limits.",
+    "The study finds patterns in the data; it does not prove what causes what.",
+    "It compares only 7 countries, so some results are uncertain.",
+    "And forecasts assume the past pattern continues, so new policies can change the outcome."
+   ],
+   "reveal": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "id": "s16"
+  },
+  {
+   "kind": "end",
+   "kicker": "The takeaway",
+   "heading": "India's emissions are rising more slowly than its economy, but they are still rising; cleaning up coal-heavy power is the missing piece.",
+   "say": [
+    "India's emissions are rising more slowly than its economy, but they are still rising; cleaning up coal-heavy power is the missing piece.",
+    "The full paper, with all the data and methods, is in this folder.",
+    "Research by Aniket Ghosh. Thanks for watching."
+   ],
+   "id": "s17"
+  }
+ ],
+ "series": {
+  "years": [
+   1990,
+   1991,
+   1992,
+   1993,
+   1994,
+   1995,
+   1996,
+   1997,
+   1998,
+   1999,
+   2000,
+   2001,
+   2002,
+   2003,
+   2004,
+   2005,
+   2006,
+   2007,
+   2008,
+   2009,
+   2010,
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025
+  ],
+  "values": [
+   584.082,
+   621.429,
+   661.692,
+   683.138,
+   719.629,
+   766.627,
+   829.892,
+   864.863,
+   883.59,
+   942.445,
+   959.812,
+   969.666,
+   992.897,
+   1023.973,
+   1085.419,
+   1181.595,
+   1293.976,
+   1394.152,
+   1491.02,
+   1614.03,
+   1679.223,
+   1765.92,
+   1926.721,
+   1996.681,
+   2147.307,
+   2230.039,
+   2349.954,
+   2424.845,
+   2592.668,
+   2607.452,
+   2418.975,
+   2670.357,
+   2821.41,
+   3049.351,
+   3175.552,
+   3203.406
+  ]
+ }
+}
