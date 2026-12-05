@@ -1,0 +1,36 @@
+2026-12-05 09:17:56,584 INFO research_engine.llm: LLM provider 'gemini' not available
+2026-12-05 09:17:56,584 INFO research_engine.llm: LLM provider 'groq' not available
+2026-12-05 09:17:56,740 WARNING research_engine.llm: GitHub Models probe failed: GitHub Models returned non-JSON (text/plain): 'OK\r\n'
+2026-12-05 09:17:56,741 INFO research_engine.llm: LLM provider 'github' not available
+2026-12-05 09:17:56,741 INFO research_engine.llm: LLM provider: ollama (qwen2.5:7b) -> fallbacks template
+2026-12-05 09:17:56,741 INFO research_engine: Study: Impact of Digital Access on Economic Growth and Poverty in India and Similar Economies
+2026-12-05 09:17:57,111 INFO research_engine.sources: Fetched gdp_growth         168 rows from World Bank WDI
+2026-12-05 09:17:57,378 INFO research_engine.sources: Fetched internet_access    168 rows from World Bank WDI
+2026-12-05 09:17:57,757 INFO research_engine.sources: Fetched mobile_subscriptions   168 rows from World Bank WDI
+2026-12-05 09:17:58,052 INFO research_engine.sources: Fetched poverty_rate       104 rows from World Bank WDI
+2026-12-05 09:17:58,426 INFO research_engine.sources: Fetched gdp_per_capita     168 rows from World Bank WDI
+2026-12-05 09:17:59,716 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-05 09:18:14,969 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-05 09:18:45,188 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-05 09:19:47,936 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-05 09:20:03,106 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-05 09:20:33,382 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-05 09:21:33,557 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'Internet access and poverty reduction in low-income countries' (HTTPError)
+2026-12-05 09:21:34,917 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-05 09:21:50,213 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-05 09:22:20,490 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-05 09:23:20,799 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'mobile subscriptions and economic development' (HTTPError)
+2026-12-05 09:23:21,289 INFO research_engine: References: 25 (0 curated)
+2026-12-05 09:23:22,713 INFO research_engine: Figures: 2
+2026-12-05 09:50:59,911 INFO phonemizer: initializing backend espeak-1.52.0
+2026-12-05 09:51:02,186 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-05 09:51:03,419 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-05 09:51:13,243 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-05 09:51:14,990 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-05 09:51:16,594 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-05 09:51:18,201 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-05 09:51:19,151 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-05 09:51:21,378 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-05 09:51:32,391 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-05 09:55:16,526 INFO research_engine.explainer: Explainer videos: explainers/economic-development/digital-access-economic-growth-poverty/2026-12-05_1e56c0 (206 s, landscape, portrait)
+2026-12-05 09:55:16,568 INFO research_engine: Done: research/economic-development/digital-access-economic-growth-poverty/2026-12-05_1e56c0

@@ -1,0 +1,90 @@
+{
+  "forecasting": {
+    "model": null,
+    "selection": null,
+    "cv": null,
+    "pi_method": null,
+    "leaderboard": null,
+    "arima_order": null
+  },
+  "regression": {
+    "leaderboard": [
+      {
+        "model": "ridge_fe",
+        "family": "regularised linear",
+        "folds": 3,
+        "rmse_log": 0.4647,
+        "mape": 43.637,
+        "rank": 1
+      },
+      {
+        "model": "country_fixed_effects",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.4656,
+        "mape": 43.771,
+        "rank": 2
+      },
+      {
+        "model": "random_forest",
+        "family": "machine learning",
+        "folds": 3,
+        "rmse_log": 0.5154,
+        "mape": 47.432,
+        "rank": 3
+      },
+      {
+        "model": "pooled_ols",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.5458,
+        "mape": 53.674,
+        "rank": 4
+      },
+      {
+        "model": "country_fe_with_trends",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.5782,
+        "mape": 53.92,
+        "rank": 5
+      },
+      {
+        "model": "first_difference_ols",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.6209,
+        "mape": 43.919,
+        "rank": 6
+      },
+      {
+        "model": "gradient_boosting",
+        "family": "machine learning",
+        "folds": 3,
+        "rmse_log": 0.6298,
+        "mape": 48.414,
+        "rank": 7
+      }
+    ],
+    "best": "ridge_fe",
+    "selection_metric": "RMSE of log outcome, blocked time-series CV",
+    "cv": {
+      "folds": 3,
+      "block_years": 4,
+      "scheme": "train on earlier years, test on next block"
+    },
+    "importance_model": "ridge_fe",
+    "permutation_importance": [
+      {
+        "driver": "internet_access",
+        "importance": 0.06901
+      },
+      {
+        "driver": "mobile_subscriptions",
+        "importance": 0.02092
+      }
+    ]
+  },
+  "inference_model": "two-way fixed effects OLS: log gdp_growth on drivers, country and year effects; standard errors clustered by country",
+  "goal_projection": []
+}

@@ -1,0 +1,76 @@
+{
+  "slug": "digital-access-economic-growth-poverty",
+  "domain": "economic-development",
+  "title": "Impact of Digital Access on Economic Growth and Poverty in India and Similar Economies",
+  "created": "2026-12-05T09:17:56",
+  "status": "complete",
+  "topic_input": null,
+  "style": "ieee",
+  "llm_provider": "gemini,groq,ollama,github",
+  "updated": "2026-12-05T09:55:16",
+  "working_title": "Impact of Digital Access on Economic Growth and Poverty in India and Similar Economies",
+  "pdf": true,
+  "llm": "ollama",
+  "llm_model": "qwen2.5:7b",
+  "llm_failed_calls": [],
+  "similarity_index": 19.09,
+  "similarity_verdict": "REVIEW",
+  "compliance_score": "27/29",
+  "pages": 5,
+  "words": 2793,
+  "headline": {},
+  "accuracy": {
+    "definition": "Accuracy = 100% minus the mean absolute percentage error (MAPE) on held-out years in cross-validation",
+    "explanatory": {
+      "model": "Ridge (FE)",
+      "model_id": "ridge_fe",
+      "mape_pct": 43.637,
+      "accuracy_pct": 56.36
+    },
+    "explanatory_benchmark": {
+      "model": "Pooled OLS",
+      "accuracy_pct": 46.33
+    }
+  },
+  "notebook": "notebook/reproduce.ipynb",
+  "notebook_executed": true,
+  "summary": {
+    "problem_statement": "The study examines how digital access, such as mobile subscriptions and internet usage, impacts economic growth and poverty in India and similar economies, addressing the relevance of digital infrastructure in development.",
+    "what_we_did": "The research analyzed data on digital access and economic indicators from 2000 to 2023 across India and six comparator countries, using statistical models to assess the relationship between digital access and economic growth and poverty reduction.",
+    "key_findings": [
+      "Higher mobile subscriptions correlate with a 13.62% increase in GDP growth (per 100 people)",
+      "An increase in internet access by 1% of the population is associated with a 0.77% decrease in GDP growth",
+      "GDP per capita increased by 194.7% over the study period",
+      "Poverty rates in India fell from 46.4% in 2004 to 2.6% in 2023",
+      "India's GDP growth rate was 7.21% in 2023, the highest among the comparator countries"
+    ],
+    "proposed_solutions": [
+      "Increase investment in mobile infrastructure to boost GDP growth",
+      "Implement policies to enhance internet access, particularly in rural areas, to mitigate its negative impact on GDP growth",
+      "Promote digital literacy programs to maximize the benefits of increased digital access",
+      "Target poverty reduction strategies towards regions with lower internet penetration",
+      "Encourage innovation and entrepreneurship through improved digital connectivity"
+    ],
+    "one_line": "Digital access significantly impacts economic growth and poverty reduction in India and similar economies.",
+    "models": {
+      "writer_llm": "ollama",
+      "forecasting_selected": null,
+      "forecasting_candidates": [],
+      "explanatory_selected": "Ridge (FE)",
+      "explanatory_candidates": [
+        "Ridge (FE)",
+        "Country FE",
+        "Random forest",
+        "Pooled OLS",
+        "Country FE + trends",
+        "First-difference OLS",
+        "Gradient boosting"
+      ],
+      "inference": "Two-way fixed effects (country-clustered SE)",
+      "decomposition": null,
+      "decoupling": null
+    }
+  },
+  "llm_label": "ollama (qwen2.5:7b)",
+  "explainer": "explainers/economic-development/digital-access-economic-growth-poverty/2026-12-05_1e56c0"
+}

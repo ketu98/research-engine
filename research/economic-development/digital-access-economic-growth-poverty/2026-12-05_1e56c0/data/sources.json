@@ -1,0 +1,77 @@
+[
+  {
+    "indicator": "NY.GDP.MKTP.KD.ZG",
+    "label": "GDP growth (annual %)",
+    "unit": "%",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/NY.GDP.MKTP.KD.ZG",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-05T09:17:57"
+  },
+  {
+    "indicator": "IT.NET.USER.ZS",
+    "label": "Individuals using the Internet",
+    "unit": "% of population",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/IT.NET.USER.ZS",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-05T09:17:57"
+  },
+  {
+    "indicator": "IT.CEL.SETS.P2",
+    "label": "Mobile cellular subscriptions",
+    "unit": "per 100 people",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/IT.CEL.SETS.P2",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-05T09:17:57"
+  },
+  {
+    "indicator": "SI.POV.DDAY",
+    "label": "Poverty headcount ratio at $2.15 a day",
+    "unit": "% of population",
+    "status": "ok",
+    "rows": 104,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/SI.POV.DDAY",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-05T09:17:58"
+  },
+  {
+    "indicator": "NY.GDP.PCAP.KD",
+    "label": "GDP per capita (constant 2015 US$)",
+    "unit": "US$",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/NY.GDP.PCAP.KD",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-05T09:17:58"
+  }
+]

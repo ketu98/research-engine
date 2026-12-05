@@ -1,0 +1,419 @@
+{
+ "title": "Digital Access and Growth",
+ "paper_title": "Impact of Digital Access on Economic Growth and Poverty in India and Similar Economies",
+ "domain": "economic-development",
+ "country": "India",
+ "author": "Aniket Ghosh",
+ "framing_by_ai": true,
+ "findings": {
+  "target": "gdp_growth",
+  "label": "GDP growth (annual %)",
+  "label_l": "gdp growth",
+  "unit": "%",
+  "country": "India",
+  "trend": {
+   "indicator": "gdp_growth",
+   "label": "GDP growth (annual %)",
+   "unit": "%",
+   "first_year": 2000,
+   "first_value": 3.841,
+   "last_year": 2023,
+   "last_value": 7.2102,
+   "change_pct": null,
+   "change_pp": 3.37,
+   "cagr_pct": null,
+   "mean": 6.1643,
+   "sd": 3.0936,
+   "n": 24,
+   "first": "3.8%",
+   "last": "7.2%",
+   "change": "rose by 3.4 percentage points"
+  },
+  "compare": {
+   "rows": [
+    [
+     "India",
+     7.2102,
+     true
+    ],
+    [
+     "Bangladesh",
+     5.7751,
+     false
+    ],
+    [
+     "China",
+     5.416,
+     false
+    ],
+    [
+     "Indonesia",
+     5.0488,
+     false
+    ],
+    [
+     "Vietnam",
+     4.9787,
+     false
+    ],
+    [
+     "Brazil",
+     3.2417,
+     false
+    ],
+    [
+     "Thailand",
+     2.2488,
+     false
+    ]
+   ],
+   "year": 2023,
+   "rank": 1,
+   "n": 7,
+   "top": [
+    "India",
+    "7.2%"
+   ],
+   "bottom": [
+    "Thailand",
+    "2.2%"
+   ]
+  },
+  "drivers": {
+   "items": [
+    {
+     "name": "Individuals using the Internet",
+     "clear": true,
+     "up": false,
+     "say": "When individuals using the Internet rose within a country, gdp growth tended to go down."
+    },
+    {
+     "name": "Mobile cellular subscriptions",
+     "clear": false,
+     "say": "For mobile cellular subscriptions, the study found no clear link once each country's own differences were taken into account."
+    }
+   ],
+   "n_countries": 7
+  }
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "heading": "Digital Access and Growth",
+   "sub": "How does digital access affect India’s economy and poverty?",
+   "say": [
+    "Digital Access and Growth.",
+    "Here is the research, explained in plain language."
+   ],
+   "id": "s01"
+  },
+  {
+   "kind": "stats",
+   "kicker": "The problem",
+   "heading": "The problem",
+   "stats": [
+    {
+     "value": 7.2102,
+     "unit": "%",
+     "label": "Gdp growth in India, 2023",
+     "icon": null,
+     "say": "In 2023, gdp growth in India stood at 7.2%."
+    },
+    {
+     "value": 60.2523,
+     "unit": "%",
+     "label": "Individuals using the Internet (of population), 2023",
+     "icon": null,
+     "say": "And individuals using the Internet is 60.3% of population."
+    }
+   ],
+   "say": [
+    "Not everyone in India has internet access",
+    "Some areas are left behind",
+    "In 2023, gdp growth in India stood at 7.2%.",
+    "And individuals using the Internet is 60.3% of population."
+   ],
+   "id": "s02"
+  },
+  {
+   "kind": "points",
+   "kicker": "Why it matters",
+   "heading": "Why should you care?",
+   "points": [
+    "more jobs",
+    "fewer poor"
+   ],
+   "say": [
+    "Better jobs and less poor people",
+    "More people can work and earn"
+   ],
+   "reveal": [
+    1,
+    2
+   ],
+   "id": "s03"
+  },
+  {
+   "kind": "statement",
+   "kicker": "The research question",
+   "heading": "How does digital access affect India’s economy and poverty?",
+   "say": [
+    "More people online in India means faster money growth, but why?",
+    "Is it good or bad for everyone?"
+   ],
+   "id": "s04"
+  },
+  {
+   "kind": "flow",
+   "kicker": "How the study worked",
+   "heading": "What the study did",
+   "steps": [
+    {
+     "icon": "database",
+     "label": "24 years of official data",
+     "say": "It collected 24 years of official data from the World Bank."
+    },
+    {
+     "icon": "globe",
+     "label": "India + 6 countries",
+     "say": "It put India side by side with 6 other countries."
+    },
+    {
+     "icon": "chart-line",
+     "label": "Measured the trend",
+     "say": "It measured how fast things changed, and whether the change is real or just noise."
+    },
+    {
+     "icon": "search",
+     "label": "Tested what moves it",
+     "say": "It tested which factors move gdp growth up or down."
+    }
+   ],
+   "say": [
+    "Here is what the study actually did, step by step.",
+    "It collected 24 years of official data from the World Bank.",
+    "It put India side by side with 6 other countries.",
+    "It measured how fast things changed, and whether the change is real or just noise.",
+    "It tested which factors move gdp growth up or down."
+   ],
+   "id": "s05"
+  },
+  {
+   "kind": "points",
+   "kicker": "Key terms",
+   "heading": "What the numbers mean",
+   "points": [
+    "GDP growth",
+    "Individuals using the Internet",
+    "Mobile cellular subscriptions",
+    "Poverty headcount ratio at $2.15 a day"
+   ],
+   "say": [
+    "First, a quick guide to what was measured.",
+    "How much money a country makes each year",
+    "People using the internet in a country",
+    "Mobile cellular subscriptions is measured in per 100 people.",
+    "Poverty headcount ratio at $2.15 a day is measured in % of population."
+   ],
+   "reveal": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "id": "s06"
+  },
+  {
+   "kind": "chart",
+   "chart": "trend",
+   "kicker": "Finding 1: the trend",
+   "heading": "Gdp growth in India",
+   "say": [
+    "The first finding is the trend.",
+    "In 2000, gdp growth was 3.8%. By 2023 it was 7.2%.",
+    "So over 23 years, it rose by 3.4 percentage points."
+   ],
+   "id": "s07"
+  },
+  {
+   "kind": "chart",
+   "chart": "compare",
+   "kicker": "Finding 2: compared with others",
+   "heading": "Where India stands (2023)",
+   "say": [
+    "Next, the study compared India with other countries.",
+    "In 2023, India was the highest of the 7 countries.",
+    "India was highest at 7.2%, and Thailand was lowest at 2.2%."
+   ],
+   "id": "s08"
+  },
+  {
+   "kind": "drivers",
+   "kicker": "Finding 3: what is linked to it",
+   "heading": "What moves gdp growth?",
+   "items": [
+    {
+     "name": "Individuals using the Internet",
+     "clear": true,
+     "up": false,
+     "say": "When individuals using the Internet rose within a country, gdp growth tended to go down."
+    },
+    {
+     "name": "Mobile cellular subscriptions",
+     "clear": false,
+     "say": "For mobile cellular subscriptions, the study found no clear link once each country's own differences were taken into account."
+    }
+   ],
+   "say": [
+    "The study then tested what goes with gdp growth rising or falling.",
+    "It compared changes inside each country over time, so fixed differences between countries do not distort the picture.",
+    "When individuals using the Internet rose within a country, gdp growth tended to go down.",
+    "For mobile cellular subscriptions, the study found no clear link once each country's own differences were taken into account."
+   ],
+   "id": "s09"
+  },
+  {
+   "kind": "points",
+   "kicker": "What it means",
+   "heading": "So what does this tell us?",
+   "points": [
+    "internet helps growth",
+    "too much internet slows growth",
+    "mobiles don’t help much"
+   ],
+   "say": [
+    "Internet helps growth, but too much can slow it down",
+    "Mobile phones don’t help as much as expected"
+   ],
+   "reveal": [
+    1,
+    3
+   ],
+   "id": "s10"
+  },
+  {
+   "kind": "solutions",
+   "kicker": "The solutions",
+   "heading": "How the study suggests fixing it",
+   "items": [
+    {
+     "short": "Build more mobile towers",
+     "because": "To boost GDP growth",
+     "say": "More towers mean more people online, faster growth"
+    },
+    {
+     "short": "Put internet in rural areas",
+     "because": "To stop slowing down GDP growth",
+     "say": "More people online means faster growth, not slower"
+    },
+    {
+     "short": "Teach digital skills",
+     "because": "To make internet use better",
+     "say": "More people know how to use internet, better growth"
+    },
+    {
+     "short": "Help poor areas",
+     "because": "To reduce poverty",
+     "say": "More people online means fewer poor people"
+    }
+   ],
+   "say": [
+    "Based on these findings, the study proposes solutions.",
+    "To boost GDP growth. More towers mean more people online, faster growth",
+    "To stop slowing down GDP growth. More people online means faster growth, not slower",
+    "To make internet use better. More people know how to use internet, better growth",
+    "To reduce poverty. More people online means fewer poor people"
+   ],
+   "id": "s11"
+  },
+  {
+   "kind": "points",
+   "kicker": "Keep in mind",
+   "heading": "The limits of this study",
+   "points": [
+    "Links, not proof of cause",
+    "Only 7 countries compared",
+    "Forecasts assume the past continues"
+   ],
+   "say": [
+    "A few honest limits.",
+    "The study finds patterns in the data; it does not prove what causes what.",
+    "It compares only 7 countries, so some results are uncertain.",
+    "And forecasts assume the past pattern continues, so new policies can change the outcome."
+   ],
+   "reveal": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "id": "s12"
+  },
+  {
+   "kind": "end",
+   "kicker": "The takeaway",
+   "heading": "More internet access helps India grow and reduce poverty, but use it wisely.",
+   "say": [
+    "More internet access helps India grow and reduce poverty, but use it wisely.",
+    "The full paper, with all the data and methods, is in this folder.",
+    "Research by Aniket Ghosh. Thanks for watching."
+   ],
+   "id": "s13"
+  }
+ ],
+ "series": {
+  "years": [
+   2000,
+   2001,
+   2002,
+   2003,
+   2004,
+   2005,
+   2006,
+   2007,
+   2008,
+   2009,
+   2010,
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023
+  ],
+  "values": [
+   3.84099115686554,
+   4.82396626397303,
+   3.80397532120038,
+   7.86038147545045,
+   7.92293661307978,
+   7.92343062131789,
+   8.06073257305057,
+   7.66081506510766,
+   3.08669805950082,
+   7.8618888330338,
+   8.49758470165625,
+   5.24131620024293,
+   5.45638755164772,
+   6.38610640091713,
+   7.41022760516977,
+   7.99625378567987,
+   8.25630550176662,
+   6.79538341902422,
+   6.45385134495295,
+   3.87143694070524,
+   -5.77772470687303,
+   9.68959249191741,
+   7.6093649776932,
+   7.210224629335
+  ]
+ }
+}

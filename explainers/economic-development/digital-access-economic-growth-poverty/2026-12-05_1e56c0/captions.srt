@@ -1,0 +1,175 @@
+1
+00:00:00,650 --> 00:00:02,442
+Digital Access and Growth.
+
+2
+00:00:02,792 --> 00:00:05,907
+Here is the research, explained in plain language.
+
+3
+00:00:07,283 --> 00:00:10,142
+Not everyone in India has internet access
+
+4
+00:00:10,492 --> 00:00:12,284
+Some areas are left behind
+
+5
+00:00:12,634 --> 00:00:18,266
+In 2023, gdp growth in India stood at 7.2%.
+
+6
+00:00:18,616 --> 00:00:23,587
+And individuals using the Internet is 60.3% of population.
+
+7
+00:00:24,950 --> 00:00:27,019
+Better jobs and less poor people
+
+8
+00:00:27,369 --> 00:00:29,140
+More people can work and earn
+
+9
+00:00:30,517 --> 00:00:34,655
+More people online in India means faster money growth, but why?
+
+10
+00:00:35,005 --> 00:00:37,160
+Is it good or bad for everyone?
+
+11
+00:00:38,517 --> 00:00:41,695
+Here is what the study actually did, step by step.
+
+12
+00:00:42,045 --> 00:00:45,843
+It collected 24 years of official data from the World Bank.
+
+13
+00:00:46,193 --> 00:00:49,286
+It put India side by side with 6 other countries.
+
+14
+00:00:49,636 --> 00:00:54,628
+It measured how fast things changed, and whether the change is real or just noise.
+
+15
+00:00:54,978 --> 00:00:58,605
+It tested which factors move gdp growth up or down.
+
+16
+00:00:59,983 --> 00:01:02,330
+First, a quick guide to what was measured.
+
+17
+00:01:02,680 --> 00:01:04,771
+How much money a country makes each year
+
+18
+00:01:05,121 --> 00:01:07,403
+People using the internet in a country
+
+19
+00:01:07,753 --> 00:01:12,084
+Mobile cellular subscriptions is measured in per 100 people.
+
+20
+00:01:12,434 --> 00:01:18,962
+Poverty headcount ratio at $2.15 a day is measured in % of population.
+
+21
+00:01:20,317 --> 00:01:22,173
+The first finding is the trend.
+
+22
+00:01:22,523 --> 00:01:30,587
+In 2000, gdp growth was 3.8%. By 2023 it was 7.2%.
+
+23
+00:01:30,937 --> 00:01:35,481
+So over 23 years, it rose by 3.4 percentage points.
+
+24
+00:01:36,850 --> 00:01:39,858
+Next, the study compared India with other countries.
+
+25
+00:01:40,208 --> 00:01:44,752
+In 2023, India was the highest of the 7 countries.
+
+26
+00:01:45,102 --> 00:01:51,097
+India was highest at 7.2%, and Thailand was lowest at 2.2%.
+
+27
+00:01:52,450 --> 00:01:57,165
+The study then tested what goes with gdp growth rising or falling.
+
+28
+00:01:57,515 --> 00:02:05,088
+It compared changes inside each country over time, so fixed differences between countries do not distort the picture.
+
+29
+00:02:05,438 --> 00:02:11,347
+When individuals using the Internet rose within a country, gdp growth tended to go down.
+
+30
+00:02:11,697 --> 00:02:19,399
+For mobile cellular subscriptions, the study found no clear link once each country's own differences were taken into account.
+
+31
+00:02:20,750 --> 00:02:23,843
+Internet helps growth, but too much can slow it down
+
+32
+00:02:24,193 --> 00:02:27,201
+Mobile phones don’t help as much as expected
+
+33
+00:02:28,583 --> 00:02:32,018
+Based on these findings, the study proposes solutions.
+
+34
+00:02:32,368 --> 00:02:37,637
+To boost GDP growth. More towers mean more people online, faster growth
+
+35
+00:02:37,987 --> 00:02:43,961
+To stop slowing down GDP growth. More people online means faster growth, not slower
+
+36
+00:02:44,311 --> 00:02:49,175
+To make internet use better. More people know how to use internet, better growth
+
+37
+00:02:49,525 --> 00:02:53,493
+To reduce poverty. More people online means fewer poor people
+
+38
+00:02:54,850 --> 00:02:56,301
+A few honest limits.
+
+39
+00:02:56,651 --> 00:03:01,259
+The study finds patterns in the data; it does not prove what causes what.
+
+40
+00:03:01,609 --> 00:03:05,598
+It compares only 7 countries, so some results are uncertain.
+
+41
+00:03:05,948 --> 00:03:11,473
+And forecasts assume the past pattern continues, so new policies can change the outcome.
+
+42
+00:03:12,850 --> 00:03:17,949
+More internet access helps India grow and reduce poverty, but use it wisely.
+
+43
+00:03:18,299 --> 00:03:22,075
+The full paper, with all the data and methods, is in this folder.
+
+44
+00:03:22,425 --> 00:03:25,539
+Research by Aniket Ghosh. Thanks for watching.

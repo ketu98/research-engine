@@ -12,6 +12,7 @@ Every study produced by research-engine, grouped by domain. Regenerated after ea
 
 | Date | Title | Status | Similarity | Standards | Files |
 |---|---|---|---|---|---|
+| 2026-12-05 | Impact of Digital Access on Economic Growth and Poverty in India and Similar Economies | complete | 19.1% | 27/29 | [PDF](economic-development/digital-access-economic-growth-poverty/2026-12-05_1e56c0/paper/paper.pdf) · [Word](economic-development/digital-access-economic-growth-poverty/2026-12-05_1e56c0/paper/paper.docx) · [folder](economic-development/digital-access-economic-growth-poverty/2026-12-05_1e56c0) |
 | 2026-12-05 | Impact of Renewable Energy on Economic Growth and Poverty in India and Similar Economies | complete | 8.8% | 27/29 | [PDF](economic-development/renewable-energy-economic-growth-poverty-india/2026-12-05_2cf02a/paper/paper.pdf) · [Word](economic-development/renewable-energy-economic-growth-poverty-india/2026-12-05_2cf02a/paper/paper.docx) · [folder](economic-development/renewable-energy-economic-growth-poverty-india/2026-12-05_2cf02a) |
 
 ## Food Security

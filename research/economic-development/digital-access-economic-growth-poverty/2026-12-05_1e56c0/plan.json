@@ -1,0 +1,85 @@
+{
+  "slug": "digital-access-economic-growth-poverty",
+  "domain": "economic-development",
+  "title": "Impact of Digital Access on Economic Growth and Poverty in India and Similar Economies",
+  "question": "How does digital access affect economic growth and poverty in India and similar economies?",
+  "hypotheses": [
+    "H1: Higher digital access, measured by mobile cellular subscriptions, is associated with higher GDP growth.",
+    "H2: Increased access to the Internet is linked to a reduction in poverty rates."
+  ],
+  "focus_country": "IND",
+  "comparators": [
+    "BGD",
+    "IDN",
+    "VNM",
+    "THA",
+    "BRA",
+    "CHN"
+  ],
+  "years": [
+    2000,
+    2023
+  ],
+  "indicators": [
+    {
+      "id": "gdp_growth",
+      "label": "GDP growth (annual %)",
+      "unit": "%",
+      "source": "worldbank",
+      "code": "NY.GDP.MKTP.KD.ZG",
+      "role": "target"
+    },
+    {
+      "id": "internet_access",
+      "label": "Individuals using the Internet",
+      "unit": "% of population",
+      "source": "worldbank",
+      "code": "IT.NET.USER.ZS",
+      "role": "driver"
+    },
+    {
+      "id": "mobile_subscriptions",
+      "label": "Mobile cellular subscriptions",
+      "unit": "per 100 people",
+      "source": "worldbank",
+      "code": "IT.CEL.SETS.P2",
+      "role": "driver"
+    },
+    {
+      "id": "poverty_rate",
+      "label": "Poverty headcount ratio at $2.15 a day",
+      "unit": "% of population",
+      "source": "worldbank",
+      "code": "SI.POV.DDAY",
+      "role": "target"
+    },
+    {
+      "id": "gdp_per_capita",
+      "label": "GDP per capita (constant 2015 US$)",
+      "unit": "US$",
+      "source": "worldbank",
+      "code": "NY.GDP.PCAP.KD",
+      "role": "context"
+    }
+  ],
+  "analyses": [
+    "descriptive",
+    "trend",
+    "correlation",
+    "panel_regression"
+  ],
+  "keywords": [
+    "digital access",
+    "economic growth",
+    "poverty reduction",
+    "India",
+    "similar economies"
+  ],
+  "literature_queries": [
+    "digital access impact on economic growth India",
+    "Internet access and poverty reduction in low-income countries",
+    "mobile subscriptions and economic development"
+  ],
+  "seed_references": [],
+  "topic_input": "Impact of Digital Access on Economic Growth and Poverty in India and Similar Economies"
+}

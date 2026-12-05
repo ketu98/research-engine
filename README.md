@@ -27,7 +27,17 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_7 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_8 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Impact of Digital Access on Economic Growth and Poverty in India and Similar Economies](research/economic-development/digital-access-economic-growth-poverty/2026-12-05_1e56c0)
+
+`economic-development` · 2026-12-05 · [PDF](research/economic-development/digital-access-economic-growth-poverty/2026-12-05_1e56c0/paper/paper.pdf) · [Word](research/economic-development/digital-access-economic-growth-poverty/2026-12-05_1e56c0/paper/paper.docx) · [Notebook](research/economic-development/digital-access-economic-growth-poverty/2026-12-05_1e56c0/notebook/reproduce.ipynb) · [Explainer video](explainers/economic-development/digital-access-economic-growth-poverty/2026-12-05_1e56c0/README.md) · standards 27/29 · similarity 19.09%
+
+- **Problem:** The study examines how digital access, such as mobile subscriptions and internet usage, impacts economic growth and poverty in India and similar economies, addressing the relevance of digital infrastructure in development.
+- **What it does:** The research analyzed data on digital access and economic indicators from 2000 to 2023 across India and six comparator countries, using statistical models to assess the relationship between digital access and economic growth and poverty reduction.
+- **Answer:** Digital access significantly impacts economic growth and poverty reduction in India and similar economies.
+- **Proposed solutions:** (1) Increase investment in mobile infrastructure to boost GDP growth (2) Implement policies to enhance internet access, particularly in rural areas, to mitigate its negative impact on GDP growth (3) Promote digital literacy programs to maximize the benefits of increased digital access (4) Target poverty reduction strategies towards regions with lower internet penetration (5) Encourage innovation and entrepreneurship through improved digital connectivity
+- **Models:** forecasting = None (best of 0); explanation = Ridge (FE) (best of 7); writer = ollama (qwen2.5:7b)
 
 ### [Impact of Renewable Energy on Economic Growth and Poverty in India and Similar Economies](research/economic-development/renewable-energy-economic-growth-poverty-india/2026-12-05_2cf02a)
 

@@ -1,0 +1,1 @@
+Impact of Digital Access on Economic Growth and Poverty in India and Similar Economies: Evidence from OLS and Ridge Regression Models [@key1]
