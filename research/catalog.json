@@ -285,6 +285,79 @@
     "_path": "economic-development/digital-access-manufacturing-growth-poverty/2026-12-05_d00230"
   },
   {
+    "slug": "digital-access-manufacturing-poverty",
+    "domain": "economic-development",
+    "title": "Impact of Digital Access on Manufacturing Growth and Poverty in India and Similar Economies",
+    "created": "2026-12-05T21:26:29",
+    "status": "complete",
+    "topic_input": null,
+    "style": "ieee",
+    "llm_provider": "gemini,groq,ollama,github",
+    "updated": "2026-12-05T21:59:12",
+    "working_title": "Impact of Digital Access on Manufacturing Growth and Poverty in India and Similar Economies",
+    "pdf": true,
+    "llm": "ollama",
+    "llm_model": "qwen2.5:7b",
+    "llm_failed_calls": [],
+    "similarity_index": 30.38,
+    "similarity_verdict": "FAIL",
+    "compliance_score": "27/29",
+    "pages": 5,
+    "words": 2649,
+    "headline": {},
+    "accuracy": {
+      "definition": "Accuracy = 100% minus the mean absolute percentage error (MAPE) on held-out years in cross-validation",
+      "explanatory": {
+        "model": "Random forest",
+        "model_id": "random_forest",
+        "mape_pct": 44.047,
+        "accuracy_pct": 55.95
+      },
+      "explanatory_benchmark": {
+        "model": "Pooled OLS",
+        "accuracy_pct": 40.6
+      }
+    },
+    "notebook": "notebook/reproduce.ipynb",
+    "notebook_executed": true,
+    "summary": {
+      "problem_statement": "This study examines how digital access impacts manufacturing growth and poverty levels in India and similar economies, addressing the relevance of digital infrastructure in economic development.",
+      "what_we_did": "We analyzed data from 2000 to 2023 on digital access, manufacturing growth, and poverty rates across India and six comparator countries, using panel regression and machine learning models.",
+      "key_findings": [
+        "Increased digital access is associated with a 21.2% increase in GDP growth (p-value < 0.05).",
+        "Manufacturing growth has a weak positive correlation with GDP growth (r2 = 0.115).",
+        "Digital access is linked to a 2.64% reduction in poverty rates (p-value < 0.05)."
+      ],
+      "proposed_solutions": [
+        "Enhance digital infrastructure to boost GDP growth by 21.2%.",
+        "Implement policies to increase digital access to reduce poverty by 2.64%.",
+        "Promote manufacturing growth to support GDP growth, though the effect is weak."
+      ],
+      "one_line": "Digital access significantly boosts GDP growth and reduces poverty in India and similar economies.",
+      "models": {
+        "writer_llm": "ollama",
+        "forecasting_selected": null,
+        "forecasting_candidates": [],
+        "explanatory_selected": "Random forest",
+        "explanatory_candidates": [
+          "Random forest",
+          "Ridge (FE)",
+          "Country FE",
+          "Gradient boosting",
+          "Country FE + trends",
+          "Pooled OLS",
+          "First-difference OLS"
+        ],
+        "inference": "Two-way fixed effects (country-clustered SE)",
+        "decomposition": null,
+        "decoupling": null
+      }
+    },
+    "llm_label": "ollama (qwen2.5:7b)",
+    "explainer": "explainers/economic-development/digital-access-manufacturing-poverty/2026-12-05_a25b5d",
+    "_path": "economic-development/digital-access-manufacturing-poverty/2026-12-05_a25b5d"
+  },
+  {
     "slug": "renewable-energy-economic-growth-poverty-india",
     "domain": "economic-development",
     "title": "Impact of Renewable Energy on Economic Growth and Poverty in India and Similar Economies",

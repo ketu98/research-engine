@@ -1,0 +1,155 @@
+1
+00:00:00,650 --> 00:00:02,442
+Digital Access and Growth.
+
+2
+00:00:02,792 --> 00:00:05,907
+Here is the research, explained in plain language.
+
+3
+00:00:07,283 --> 00:00:11,955
+Not all countries have equal digital access. Some grow faster than others.
+
+4
+00:00:12,305 --> 00:00:17,937
+In 2023, gdp growth in India stood at 7.2%.
+
+5
+00:00:18,287 --> 00:00:22,746
+And manufacturing growth is 13.3% of GDP.
+
+6
+00:00:24,117 --> 00:00:27,317
+Helps businesses and people. More jobs, less poor.
+
+7
+00:00:28,683 --> 00:00:32,971
+India’s economy grew faster with more digital tools. But why?
+
+8
+00:00:34,350 --> 00:00:37,529
+Here is what the study actually did, step by step.
+
+9
+00:00:37,879 --> 00:00:41,676
+It collected 24 years of official data from the World Bank.
+
+10
+00:00:42,026 --> 00:00:45,119
+It put India side by side with 6 other countries.
+
+11
+00:00:45,469 --> 00:00:50,461
+It measured how fast things changed, and whether the change is real or just noise.
+
+12
+00:00:50,811 --> 00:00:54,438
+It tested which factors move gdp growth up or down.
+
+13
+00:00:55,817 --> 00:00:58,163
+First, a quick guide to what was measured.
+
+14
+00:00:58,513 --> 00:01:02,332
+How much money a country makes in a year, like a big piggy bank.
+
+15
+00:01:02,682 --> 00:01:06,991
+Digital access is measured in subscriptions per 100 people.
+
+16
+00:01:07,341 --> 00:01:11,075
+Manufacturing growth is measured in % of GDP.
+
+17
+00:01:11,425 --> 00:01:14,731
+Poverty rate is measured in % of population.
+
+18
+00:01:16,083 --> 00:01:17,939
+The first finding is the trend.
+
+19
+00:01:18,289 --> 00:01:26,353
+In 2000, gdp growth was 3.8%. By 2023 it was 7.2%.
+
+20
+00:01:26,703 --> 00:01:31,247
+So over 23 years, it rose by 3.4 percentage points.
+
+21
+00:01:32,617 --> 00:01:35,625
+Next, the study compared India with other countries.
+
+22
+00:01:35,975 --> 00:01:40,519
+In 2023, India was the highest of the 7 countries.
+
+23
+00:01:40,869 --> 00:01:46,863
+India was highest at 7.2%, and Thailand was lowest at 2.2%.
+
+24
+00:01:48,217 --> 00:01:52,931
+The study then tested what goes with gdp growth rising or falling.
+
+25
+00:01:53,281 --> 00:02:00,855
+It compared changes inside each country over time, so fixed differences between countries do not distort the picture.
+
+26
+00:02:01,205 --> 00:02:06,133
+When digital access rose within a country, gdp growth tended to go up.
+
+27
+00:02:06,483 --> 00:02:13,523
+For manufacturing growth, the study found no clear link once each country's own differences were taken into account.
+
+28
+00:02:14,883 --> 00:02:19,769
+Digital tools help grow the economy. More access means fewer poor people.
+
+29
+00:02:21,150 --> 00:02:24,585
+Based on these findings, the study proposes solutions.
+
+30
+00:02:24,935 --> 00:02:29,116
+Boosts economy growth. More internet means more jobs and money.
+
+31
+00:02:29,466 --> 00:02:32,922
+Reduces poverty. More people can work and buy things.
+
+32
+00:02:33,272 --> 00:02:37,432
+Grows the economy. Help factories make more stuff, more money.
+
+33
+00:02:38,783 --> 00:02:40,234
+A few honest limits.
+
+34
+00:02:40,584 --> 00:02:45,192
+The study finds patterns in the data; it does not prove what causes what.
+
+35
+00:02:45,542 --> 00:02:49,531
+It compares only 7 countries, so some results are uncertain.
+
+36
+00:02:49,881 --> 00:02:55,407
+And forecasts assume the past pattern continues, so new policies can change the outcome.
+
+37
+00:02:56,783 --> 00:03:02,394
+More digital tools mean more jobs and less poor people in India and similar places.
+
+38
+00:03:02,744 --> 00:03:06,520
+The full paper, with all the data and methods, is in this folder.
+
+39
+00:03:06,870 --> 00:03:09,985
+Research by Aniket Ghosh. Thanks for watching.

@@ -2,7 +2,11 @@
 
 Plain-language video explainers of every study in [research/](../research), for readers with no technical background. Each folder has the video (with captions), subtitles, the script and the paper.
 
-_9 explainers. Auto-updated after every run._
+_10 explainers. Auto-updated after every run._
+
+### [Digital Access and Growth](economic-development/digital-access-manufacturing-poverty/2026-12-05_a25b5d/README.md)
+
+`economic-development` · 2026-12-05 · [Watch](economic-development/digital-access-manufacturing-poverty/2026-12-05_a25b5d/explainer.mp4) · [Vertical](economic-development/digital-access-manufacturing-poverty/2026-12-05_a25b5d/explainer_vertical.mp4) · [Captions](economic-development/digital-access-manufacturing-poverty/2026-12-05_a25b5d/captions.srt) · [Script](economic-development/digital-access-manufacturing-poverty/2026-12-05_a25b5d/script.md) · [Paper](economic-development/digital-access-manufacturing-poverty/2026-12-05_a25b5d/paper.pdf)
 
 ### [Digital Access and Growth](economic-development/digital-access-manufacturing-growth-poverty/2026-12-05_d00230/README.md)
 

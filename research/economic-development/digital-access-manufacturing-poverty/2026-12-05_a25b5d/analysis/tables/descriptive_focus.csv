@@ -1,0 +1,6 @@
+indicator,label,unit,first_year,first_value,last_year,last_value,change_pct,change_pp,cagr_pct,mean,sd,n
+gdp_growth,GDP growth,%,2000,3.841,2023,7.2102,,3.37,,6.1643,3.0936,24
+digital_access,Digital access,subscriptions per 100 people,2000,0.5275,2023,60.2523,11321.5,,22.88,16.1468,18.1868,24
+manufacturing_growth,Manufacturing growth,% of GDP,2000,15.927,2023,13.3128,,-2.61,,15.4642,1.1714,24
+poverty_rate,Poverty rate,% of population,2004,46.4,2023,2.6,,-43.8,,23.2,18.8956,5
+gdp_per_capita,GDP per capita (PPP),US$,2000,3010.4216,2023,8870.5503,194.7,,4.81,5478.4053,1828.1136,24

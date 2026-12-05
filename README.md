@@ -27,7 +27,17 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_9 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_10 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Impact of Digital Access on Manufacturing Growth and Poverty in India and Similar Economies](research/economic-development/digital-access-manufacturing-poverty/2026-12-05_a25b5d)
+
+`economic-development` · 2026-12-05 · [PDF](research/economic-development/digital-access-manufacturing-poverty/2026-12-05_a25b5d/paper/paper.pdf) · [Word](research/economic-development/digital-access-manufacturing-poverty/2026-12-05_a25b5d/paper/paper.docx) · [Notebook](research/economic-development/digital-access-manufacturing-poverty/2026-12-05_a25b5d/notebook/reproduce.ipynb) · [Explainer video](explainers/economic-development/digital-access-manufacturing-poverty/2026-12-05_a25b5d/README.md) · standards 27/29 · similarity 30.38%
+
+- **Problem:** This study examines how digital access impacts manufacturing growth and poverty levels in India and similar economies, addressing the relevance of digital infrastructure in economic development.
+- **What it does:** We analyzed data from 2000 to 2023 on digital access, manufacturing growth, and poverty rates across India and six comparator countries, using panel regression and machine learning models.
+- **Answer:** Digital access significantly boosts GDP growth and reduces poverty in India and similar economies.
+- **Proposed solutions:** (1) Enhance digital infrastructure to boost GDP growth by 21.2%. (2) Implement policies to increase digital access to reduce poverty by 2.64%. (3) Promote manufacturing growth to support GDP growth, though the effect is weak.
+- **Models:** forecasting = None (best of 0); explanation = Random forest (best of 7); writer = ollama (qwen2.5:7b)
 
 ### [Impact of Digital Access on Manufacturing Growth and Poverty in India and Similar Economies](research/economic-development/digital-access-manufacturing-growth-poverty/2026-12-05_d00230)
 

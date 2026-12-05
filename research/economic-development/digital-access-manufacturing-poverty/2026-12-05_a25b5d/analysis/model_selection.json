@@ -1,0 +1,90 @@
+{
+  "forecasting": {
+    "model": null,
+    "selection": null,
+    "cv": null,
+    "pi_method": null,
+    "leaderboard": null,
+    "arima_order": null
+  },
+  "regression": {
+    "leaderboard": [
+      {
+        "model": "random_forest",
+        "family": "machine learning",
+        "folds": 3,
+        "rmse_log": 0.4502,
+        "mape": 44.047,
+        "rank": 1
+      },
+      {
+        "model": "ridge_fe",
+        "family": "regularised linear",
+        "folds": 3,
+        "rmse_log": 0.4682,
+        "mape": 48.723,
+        "rank": 2
+      },
+      {
+        "model": "country_fixed_effects",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.474,
+        "mape": 50.293,
+        "rank": 3
+      },
+      {
+        "model": "gradient_boosting",
+        "family": "machine learning",
+        "folds": 3,
+        "rmse_log": 0.4948,
+        "mape": 43.579,
+        "rank": 4
+      },
+      {
+        "model": "country_fe_with_trends",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.5128,
+        "mape": 47.922,
+        "rank": 5
+      },
+      {
+        "model": "pooled_ols",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.5561,
+        "mape": 59.399,
+        "rank": 6
+      },
+      {
+        "model": "first_difference_ols",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.5955,
+        "mape": 39.374,
+        "rank": 7
+      }
+    ],
+    "best": "random_forest",
+    "selection_metric": "RMSE of log outcome, blocked time-series CV",
+    "cv": {
+      "folds": 3,
+      "block_years": 4,
+      "scheme": "train on earlier years, test on next block"
+    },
+    "importance_model": "random_forest",
+    "permutation_importance": [
+      {
+        "driver": "manufacturing_growth",
+        "importance": 0.13418
+      },
+      {
+        "driver": "digital_access",
+        "importance": 0.0437
+      }
+    ]
+  },
+  "inference_model": "two-way fixed effects OLS: log gdp_growth on drivers, country and year effects; standard errors clustered by country",
+  "goal_projection": []
+}

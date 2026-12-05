@@ -1,0 +1,424 @@
+[
+  {
+    "title": "Digital twin for smart manufacturing, A review",
+    "authors": [
+      "Mohsen Soori",
+      "Behrooz Arezoo",
+      "Roza Dastres"
+    ],
+    "year": 2023,
+    "venue": "Sustainable Manufacturing and Service Economics",
+    "doi": "10.1016/j.smse.2023.100017",
+    "url": "https://doi.org/10.1016/j.smse.2023.100017",
+    "abstract": "A virtual representation of a physical procedure or product is called digital twin which can enhance efficiency and reduce costs in manufacturing process. Utilizing the digital twin, production teams can examine various data sources and reduce the number of defective items to enhance production efficiency and decrease industrial downtime. Digital Twin can be utilized to visualize the asset, track changes, understand and optimize asset performance throughout the analysis of the product lifecycle. Also, the collected data from digital twin can provide the complete lifecycle of products and processes to optimize workflows of part production, manage supply chain, and manage product quality. The application of digital twin in smart manufacturing can reduce time to market by designing and evaluating the manufacturing processes in virtual environments before manufacture. Comprehensive simulation platforms can be presented using digital twins to simulate and evaluate product performances in terms of analysis and modification of produced parts. Commissioning time of a factory can also be significantly reduced by developing and optimizing the factory layout using the digital twin. Also, the productivity of part manufacturing can be enhanced by providing the predictive maintenance and data-driven root-cause analysis during part production process. In this paper, application of digital twin in smart manufacturing systems is reviewed to analyze and discuss the advantages and challenges of part production modification using the digital twin. So, the research field can advance by reading and evaluating previous papers in order to propose fresh concepts and approaches by using digital twins in smart manufacturing systems.",
+    "cited_by": 610,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "soori2023digital"
+  },
+  {
+    "title": "Environmental Sustainability of Digitalization in Manufacturing: A Review",
+    "authors": [
+      "Xiaoxia Chen",
+      "Mélanie Despeisse",
+      "Björn Johansson"
+    ],
+    "year": 2020,
+    "venue": "Sustainability",
+    "doi": "10.3390/su122410298",
+    "url": "https://doi.org/10.3390/su122410298",
+    "abstract": "The rapid development and implementation of digitalization in manufacturing has enormous impact on the environment. It is still unclear whether digitalization has positive or negative environmental impact from applications in manufacturing. Therefore, this study aims to discuss the overall implications of digitalization on environmental sustainability through a literature study, within the scope of manufacturing (product design, production, transportation, and customer service). The analysis and categorization of selected articles resulted in two main findings: (1) Digitalization in manufacturing contributes positively to environmental sustainability by increasing resource and information efficiency as a result of applying Industry 4.0 technologies throughout the product lifecycle; (2) the negative environmental burden of digitalization is primarily due to increased resource and energy use, as well as waste and emissions from manufacturing, use, and disposal of the hardware (the technology lifecycle). Based on these findings, a lifecycle perspective is proposed, considering the environmental impacts from both the product and technology lifecycles. This study identified key implications of digitalization on environmental sustainability in manufacturing to increase awareness of both the positive and negative impacts of digitalization and thereby support decision making to invest in new digital technologies.",
+    "cited_by": 366,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "chen2020environmental"
+  },
+  {
+    "title": "Digital Financial Inclusion and Farmers’ Vulnerability to Poverty: Evidence from Rural China",
+    "authors": [
+      "Xue Wang",
+      "Guangwen He"
+    ],
+    "year": 2020,
+    "venue": "Sustainability",
+    "doi": "10.3390/su12041668",
+    "url": "https://doi.org/10.3390/su12041668",
+    "abstract": "Access to finance is often cited as a key factor for sustainable poverty alleviation, but expanding access to the poor remains an important challenge for financial institutions. Much hope has, therefore, been placed in the transformative power of digital financial inclusion. However, evidence on the relationship between digital financial inclusion and poverty is limited. This paper is one of the first attempts to study the effects of digital financial inclusion on farmers’ vulnerability to poverty in China, using survey data on 1900 rural households. Vulnerability to poverty, here defined as the likelihood of poverty in the future, is measured by the Asset-Based Vulnerability model. In our survey, the proportion of farmers using digital financial services is 35.63%. Our estimations show that farmers’ use of digital financial services have positive effects on reduction in their vulnerability. We also find that such effects rely mainly on improvement in farmers’ ability to cope with risk, that is, alleviating their vulnerability induced by risk. Further investigation reveals that digital financial services provided by ICT companies have a larger impact on farmers’ vulnerability than that provided by traditional banks. The lessons learned from China’s digital financial inclusion is valuable for other developing countries where financial exclusion looms large.",
+    "cited_by": 268,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "wang2020digital"
+  },
+  {
+    "title": "Contextual Impacts on Industrial Processes Brought by the Digital Transformation of Manufacturing: A Systematic Review",
+    "authors": [
+      "Marco Savastano",
+      "Carlo Amendola",
+      "Francesco Bellini",
+      "Fabrizio D’Ascenzo"
+    ],
+    "year": 2019,
+    "venue": "Sustainability",
+    "doi": "10.3390/su11030891",
+    "url": "https://doi.org/10.3390/su11030891",
+    "abstract": "The digital transformation of manufacturing (a phenomenon also known as “Industry 4.0” or “Smart Manufacturing”) is finding a growing interest both at practitioner and academic levels, but is still in its infancy and needs deeper investigation. Even though current and potential advantages of digital manufacturing are remarkable, in terms of improved efficiency, sustainability, customization, and flexibility, only a limited number of companies has already developed ad hoc strategies necessary to achieve a superior performance. Through a systematic review, this study aims at assessing the current state of the art of the academic literature regarding the paradigm shift occurring in the manufacturing settings, in order to provide definitions as well as point out recurring patterns and gaps to be addressed by future research. For the literature search, the most representative keywords, strict criteria, and classification schemes based on authoritative reference studies were used. The final sample of 156 primary publications was analyzed through a systematic coding process to identify theoretical and methodological approaches, together with other significant elements. This analysis allowed a mapping of the literature based on clusters of critical themes to synthesize the developments of different research streams and provide the most representative picture of its current state. Research areas, insights, and gaps resulting from this analysis contributed to create a schematic research agenda, which clearly indicates the space for future evolutions of the state of knowledge in this field.",
+    "cited_by": 261,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "savastano2019contextual"
+  },
+  {
+    "title": "The digitalization of manufacturing: investigating the impact of production environment and company size",
+    "authors": [
+      "Sven-Vegard Buer",
+      "Jo Wessel Strandhagen",
+      "Marco G. Semini",
+      "Jan Ola Strandhagen"
+    ],
+    "year": 2020,
+    "venue": "Journal of Manufacturing Technology Management",
+    "doi": "10.1108/jmtm-05-2019-0174",
+    "url": "https://doi.org/10.1108/jmtm-05-2019-0174",
+    "abstract": "Purpose While manufacturing digitalization is currently considered an important enabler of competitive advantage, its applicability across the industrial spectrum is unclear. This paper aims to investigate the relationship between the use of digital technologies and different production environments and company sizes. The focus is on three aspects of digitalization: shop floor digitalization, technologies for vertical and horizontal integration and organizational IT competence. Design/methodology/approach This study is based on data gathered from a survey questionnaire sent to 212 Norwegian manufacturing companies. To test the formulated hypotheses, the two-way analysis of variance (ANOVA) method was used. Findings This study confirmed that large enterprises (LEs) have a significantly higher level of shop floor digitalization and organizational IT competence than small and medium-sized enterprises (SMEs). Regarding the difference between production environments, no statistically significant difference in the implementation level of the investigated digitalization aspects could be found. Originality/value To the best of the authors' knowledge, this is one of the first studies to investigate differences in the adoption of digital technologies between different groups of production environments. This study also provides updated findings related to the relationship between digitalization and company size. The findings presented in this paper provide important insights into directing future research efforts to assist environments that are currently lagging behind in their digital transformation.",
+    "cited_by": 230,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "buer2020digitalization"
+  },
+  {
+    "title": "Guiding manufacturing companies towards digitalization a methodology for supporting manufacturing companies in defining their digitalization roadmap",
+    "authors": [
+      "Anna De Carolis",
+      "Marco Macchi",
+      "Elisa Negri",
+      "Sergio Terzi"
+    ],
+    "year": 2017,
+    "venue": "IEEE International Conference on Engineering, Technology and Innovation (ICE/ITMC)",
+    "doi": "10.1109/ice.2017.8279925",
+    "url": "https://doi.org/10.1109/ice.2017.8279925",
+    "abstract": "Within the era of Industry 4.0, digital technologies are seen as the main drivers for manufacturing industry transformation. If on one hand manufacturing companies have to be able to “ride” this wave of transformation in order to remain competitive, on the other hand, before investing in digital technologies, they have to understand what their current situation is and what their needs are with respect to both digital technologies and organizational processes in different functions. Indeed, the success of the transformation process mainly depends on the company ability to be ready to apply the technological change that some of these digital technologies envision. From these considerations, after having figured out their current readiness level for starting the digital transformation fostered by the Industry 4.0, it is possible to state that the next step manufacturing companies have to undertake is to define their transformation roadmap. With the aim to guide them towards this transformation process, a maturity model, called DREAMY (Digital REadiness Assessment MaturitY model) and based on the inspiring principles of the CMMI (Capability Maturity Model Integration) framework, has been developed and utilized. The objectives of this model are twofold. Firstly, it allows the assessment of the current digital readiness of manufacturing companies and the identification of their strengths and weaknesses with respect to implemented technologies and organizational processes. Secondly, it enables the identification of a set of opportunities offered to companies by the digital transformation, considering their strengths and aiming to overcome their weaknesses. Through the application of this methodology into case studies, it has been possible to reach two main results. On one hand, the analyzed manufacturing companies have been aware of their digital readiness level, of their strengths and weaknesses and of the main opportunities they can exploit from the digitalization process starting from their current situation. On the other hand, empirical evidences were gathered on the current level of manufacturing companies' digital readiness and on the possible common traits among the identified opportunities.",
+    "cited_by": 185,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "carolis2017guiding"
+  },
+  {
+    "title": "THE IMPACT OF THE DIGITAL ECONOMY ON ECONOMIC GROWTH",
+    "authors": [
+      "Mullabayev Baxtiyarjon Bulturbayevich",
+      "Mahmudov Baxriddin Jurayevich"
+    ],
+    "year": 2021,
+    "venue": "International Journal of Business Law and Education",
+    "doi": "10.56442/ijble.v1i1.2",
+    "url": "https://doi.org/10.56442/ijble.v1i1.2",
+    "abstract": "The article outlines the importance of the digital economy in the economic growth of the Republic of Uzbekistan, its benefits, reforms and recommendations made by the government for its development.",
+    "cited_by": 167,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "bulturbayevich2021impact"
+  },
+  {
+    "title": "The Impact of Digital Capability on Manufacturing Company Performance",
+    "authors": [
+      "Xiaoli Wang",
+      "Ying Gu",
+      "Mahmood Ahmad",
+      "Chaokai Xue"
+    ],
+    "year": 2022,
+    "venue": "Sustainability",
+    "doi": "10.3390/su14106214",
+    "url": "https://doi.org/10.3390/su14106214",
+    "abstract": "Digital capability is an advanced capability that manufacturing companies need for their digital and intelligent development. At present, the influence mechanism behind the impact of digital capability on manufacturing companies’ performance is still unclear and lacks quantitative analysis. Based on the dynamic capability view, we propose a research model to investigate digital capability, digital innovation, value co-creation, and company performance and conduct an empirical study based on questionnaire data from 209 digital manufacturing companies. The empirical results show that digital capability has a significant positive impact on company performance. The results further show that digital innovation mediates the effect of digital capability on performance within a company, while outside the company, value co-creation mediates the impact of digital capability on company performance. This research provides empirical support in favor of companies developing digital capabilities in the context of digital transformation and offers theoretical insight into the contradiction between the potential value of digital capability and companies’ practice.",
+    "cited_by": 121,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "wang2022impact"
+  },
+  {
+    "title": "Digitalization and its impact on economic growth",
+    "authors": [
+      "Ariadna Aleksandrova",
+      "Yuri Vladimirovich Truntsevsky",
+      "Marina Polutova"
+    ],
+    "year": 2022,
+    "venue": "Brazilian Journal of Political Economy",
+    "doi": "10.1590/0101-31572022-3306",
+    "url": "https://doi.org/10.1590/0101-31572022-3306",
+    "abstract": "Digitalization transforms the traditional concepts of economic growth and competitiveness. This article studies the effect of digitalization on Russia’s economic growth. As indicators measuring the impact of digitalization processes on economic growth, the study used the Gross Domestic Product per capita, the Global Competitiveness Index, the Index of Digital Life, the Digital Adoption Index, and the Resilience Index. Their in-depth examination based on a three-pronged model showed that the state of the macroenvironment and the readiness of the population for digital transformation do not allow digital technologies to affect the economic growth rate seriously.",
+    "cited_by": 97,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "aleksandrova2022digitalization"
+  },
+  {
+    "title": "Poverty reduction in rural China: Does the digital finance matter?",
+    "authors": [
+      "Boou Chen",
+      "Chunkai Zhao"
+    ],
+    "year": 2021,
+    "venue": "PLoS ONE",
+    "doi": "10.1371/journal.pone.0261214",
+    "url": "https://doi.org/10.1371/journal.pone.0261214",
+    "abstract": "As digital finance is widely spread and applied in China, this new format of financial technology could become a new way to reduce poverty in rural areas. By matching digital financial indexes of the prefectural-level cities with microdata on rural households from the China Household Finance Survey (CHFS) in 2017, we find that digital finance significantly suppresses absolute poverty and relative poverty among rural households in China, which is supported by a series of robustness tests, such as the instrumental variable approach, using alternative specifications, and excluding extreme observations. Additionally, we provide evidence that the poverty reduction effect of digital finance is likely to be explained by alleviating credit constraints and information constraints, broadening social networks, and promoting entrepreneurship. Our findings further complement the research field on financial poverty reduction and offer insights for the development of public financial policies of poverty reduction in other countries, especially in some developing countries.",
+    "cited_by": 92,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "chen2021poverty"
+  },
+  {
+    "title": "The impact of financial inclusion on poverty reduction and economic growth in Sub-Saharan Africa: A comparative study of digital financial services",
+    "authors": [
+      "Godswill Osuma"
+    ],
+    "year": 2024,
+    "venue": "Social Sciences & Humanities Open",
+    "doi": "10.1016/j.ssaho.2024.101263",
+    "url": "https://doi.org/10.1016/j.ssaho.2024.101263",
+    "abstract": "Financial inclusion in Africa faces significant challenges, including inadequate infrastructure, regulatory obstacles, and socioeconomic barriers, which limit access to financial services for underserved populations. In response to these challenges, this study examines how financial inclusion influences economic growth and poverty reduction across three Sub-Saharan Africa regions, namely East, West, and Southern Africa, spanning 28 countries from 2016 to 2023. Financial inclusion is measured through the availability of Automated Teller Machines and digital financial services, using a system Generalised Method of Moments and Quantile regression approach. The findings emphasise the pivotal role of digital financial services in expanding access to financial resources, particularly in East and Southern Africa, while highlighting ongoing disparities in West Africa . The quantile regression analysis reveals that inflation adversely affects GDP growth across all quantiles, whereas foreign direct investment consistently supports economic growth. Furthermore, the findings showed that digital financial services are more effective than automated teller machines in promoting financial inclusion, and infrastructure and digital literacy improvements are recommended to accelerate progress. In conclusion, enhancing digital financial services in Sub-Saharan Africa has the potential to significantly improve financial inclusion, drive economic growth, and reduce poverty levels. The study suggests that Sub-Saharan African countries should prioritise digital financial services, invest in infrastructure, promote financial literacy, and implement inclusive policies to ensure broader access to financial resources. This is because promoting digital financial services can offer Sub-Saharan African countries a path toward economic empowerment and alignment with Sustainable Development Goals , helping to bridge the financial inclusion gap.",
+    "cited_by": 75,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "osuma2024impact"
+  },
+  {
+    "title": "Digital financial inclusion, international remittances, and poverty reduction",
+    "authors": [
+      "Takeshi Inoue"
+    ],
+    "year": 2024,
+    "venue": "Journal of Economic Structures",
+    "doi": "10.1186/s40008-024-00328-z",
+    "url": "https://doi.org/10.1186/s40008-024-00328-z",
+    "abstract": "Ensuring access to and usage of formal financial services through digital devices can be referred to as “digital financial inclusion” (DFI). In recent years, there has been a growing trend in the use of financial services, including money transfers through mobile phones. This study applies mobile phone subscriptions as a proxy to measure the degree of DFI and explores the individual effects of DFI and remittances and their interaction effects on poverty conditions in developing countries. Using panel data from 2000 to 2020 for 123 countries and employing the dynamic generalized method of moments estimation, the results reveal that DFI and remittance inflows help ameliorate poverty in developing countries. Furthermore, we find that the coefficient of the interaction term between DFI and remittances is statistically significant and positive, suggesting that the impact of DFI on poverty alleviation could weaken as remittance inflows increase in the remittance-receiving country and vice versa.",
+    "cited_by": 74,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "inoue2024digital"
+  },
+  {
+    "title": "Role of gender-based digital financial inclusion and women empowerment in poverty reduction: evidence from Asian countries",
+    "authors": [
+      "Diksha Kumari",
+      "Arun Kumar Giri",
+      "Chitra Saruparia"
+    ],
+    "year": 2025,
+    "venue": "Discover Sustainability",
+    "doi": "10.1007/s43621-025-01095-y",
+    "url": "https://doi.org/10.1007/s43621-025-01095-y",
+    "abstract": "The main aim of this study is to explore the role of gender-based digital financial inclusion (GDFI) and women empowerment in poverty reduction in Asian countries using a panel data set from 2011 to 2023. For this purpose, the GDFI index, consisting of various indicators, was constructed employing principal component analysis (PCA). It also uses econometric techniques like the cross-sectional dependence (CSD) test, second-generation unit root tests such as CADF and CIPS, and traditional cointegration tests such as Pedroni and Kao. Further, CS-ARDL, Feasible Generalized Least Square (FGLS) Driscoll–Kraay (DK) standard errors, and Pairwise Dumitrescu and Hurlin panel causality test were applied. It was found that gender-based DFI and women's empowerment have a significant role in poverty reduction. They both influence positively in increasing household consumption. Moreover, inflation in the economy negatively influences poverty reduction. Access to financial independence among women can enable them to improve their bargaining power in households. Access to banks can increase their access to capital and lead to entrepreneurial activities. Hence, it is creating a more inclusive and sustainable development society. Further, the causality test findings suggested a bi-directional causal relationship between GDFI and poverty reduction, female labour force participation (FLP) and poverty reduction, and a unidirectional relationship between inflation and poverty reduction. The findings imply that enhancing gender-based digital financial inclusion (GDFI) and women's empowerment can significantly contribute to poverty reduction by increasing household consumption and financial independence.",
+    "cited_by": 53,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "kumari2025role"
+  },
+  {
+    "title": "The Impact of Digital Talent Inflow on the Co-Agglomeration of the Digital Economy Industry and Manufacturing",
+    "authors": [
+      "Xiumin Li",
+      "Z.M. Chen",
+      "Yaqi Chen"
+    ],
+    "year": 2024,
+    "venue": "Systems",
+    "doi": "10.3390/systems12080317",
+    "url": "https://doi.org/10.3390/systems12080317",
+    "abstract": "The co-agglomeration of the digital economy industry and manufacturing is significant for addressing issues such as being “large but not strong” and “comprehensive but not refined” in China’s manufacturing sector. This study uses 269 cities in China from 2006 to 2022 as the research sample, innovatively employing data from digital economy enterprises and manufacturing enterprises to measure industrial co-agglomeration, and comprehensively analyzes the mechanism of how the inflow of digital talents influences the co-agglomeration of the digital economy industry and manufacturing. The findings are as follows: (1) From 2006 to 2022, the inflow of digital talents and the level of co-agglomeration between the digital economy industry and manufacturing in Chinese cities have consistently risen, generally moving towards higher inflow and higher levels of co-agglomeration. However, the inflow of digital talent in the central and western regions is relatively low, with most cities still facing difficulties due to inadequate policy support and resource investment. Industrial co-agglomeration exhibits characteristics of “core–periphery”, “multi-core agglomeration”, and “gradient diffusion” coexisting. (2) The flow of digital talents can significantly promote the co-agglomeration of the digital economy industry and manufacturing, and this conclusion remains valid after robustness testing. The flow of digital talents drives the co-agglomeration of the digital economy industry and manufacturing by enhancing the level of digital technology innovation, promoting the spillover and flow of digital knowledge, increasing the entrepreneurial activity of urban digital economy enterprises, and upgrading industrial structures. Furthermore, digital economy policies play a regulatory role in this process. (3) The promotion effect of digital talent inflow is more pronounced in low- and mid-end manufacturing, high-grade cities, well-developed digital infrastructure, and non-resource-based cities. By contrast, this effect is relatively weaker in high-end manufacturing and low-grade cities. In cities with weak digital infrastructure and resource-based cities, this effect is not significant. (4) The inflow of digital talents and the co-agglomeration of digital economy industry and manufacturing have a significant promotion effect on cities with similar economic development levels and adjacent geographical locations, demonstrating a positive diffusion effect.",
+    "cited_by": 48,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "li2024impact"
+  },
+  {
+    "title": "Digitalization as a Factor in Reducing Poverty and Its Implications in the Context of the COVID-19 Pandemic",
+    "authors": [
+      "Cristi Marcel Spulbar",
+      "Lucian Claudiu Anghel",
+      "Ramona Birău",
+      "Simona Ioana Ermiș",
+      "Laurențiu-Mihai Treapăt",
+      "Adrian T. Mitroi"
+    ],
+    "year": 2022,
+    "venue": "Sustainability",
+    "doi": "10.3390/su141710667",
+    "url": "https://doi.org/10.3390/su141710667",
+    "abstract": "In the present economic context, one of the most important topics of discussion is that regarding sustainable development. According to the agenda developed by the United Nations, one of the most important objectives for the present decade is represented by the list of the Sustainable Development Goals. The Sustainable Development Goals can be divided into five pillars: people, planet, prosperity, partnership and peace. One of the first stipulated goals of the UN agenda is the eradication of poverty and famine. We consider that a significant influence on the eradication of poverty is represented by the development of technology. In this paper, the authors aim to establish a connection between the rate of technological development and the poverty headcount rate. To measure the digital development of the analyzed countries, we decided to compose an index of digital development by taking into account indicators made available by the International Telecommunication Union and the poverty headcount ratio, as was calculated by the World Bank database. This empirical study is of interest for the implications that it has in shaping governmental policies regarding easing the access to digital technology. The method used to quantify the influence of digital development on poverty was the panel data GMM vector autoregressive model for a dataset composed of 35 countries for the period between 2005 and 2018. The results indicate that an increase in digital development will lead to a reduction in the poverty headcount rate. These results imply that by increasing access to technology, countries could help reduce their level of poverty. In this paper, we will also analyze the way in which adopting digital development leads to better economic performance when faced with the COVID-19 pandemic. The results of the present study are of great interest to the scientific community and the public due to the implications of digital development in the field of economics and the combined effect of this phenomenon and the COVID-19 pandemic. We thus conclude that by encouraging digital development and through adopting new technologies, the government can lead to the eradication of poverty. This seems counterintuitive due to the fact that investment in shelter and primary goods can be seen as one of the primary ways of developing the economy. We conclude that better and more consistent results regarding the reduction of poverty can be obtained by increasing the digital development of a country.",
+    "cited_by": 32,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "spulbar2022digitalization"
+  },
+  {
+    "title": "Political economy and information capitalism in India : digital divide, development and equity",
+    "authors": [
+      "Govindan Parayil"
+    ],
+    "year": 2006,
+    "venue": "Palgrave Macmillan eBooks",
+    "doi": "",
+    "url": "https://openalex.org/W602915300",
+    "abstract": "Introduction: Information Capitalism G.Parayil ICTs and Decoupled Development: Theories, Trajectories and Transitions A.P.D'Costa The Political Economy of IT-Driven Outsourcing C.P.Chandrasekhar ICTs for the Rural Poor: Civil Society and Cyber-Libertarian Developmentalism in India T.T.Sreekumar The Perils of Excessive Export Orientation K.J.Joseph Informational Development in Rural Areas: Some Evidence from Andhra Pradesh and Kerala J.J.Thomas Building a 'Soft Region' on Hard Legacies: The Informational Economy in Andhra Pradesh, India K.Eischen The Political Economy of the Indian Software Industry B.Parthasarathy Working With Uncertainty in the IT Industry B.Xiang The Political Economy of Informational Development: A Normative Appraisal G.Parayil",
+    "cited_by": 16,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "parayil2006political"
+  },
+  {
+    "title": "Artificial Intelligence and Sustainable Aviation Manufacturing: A Perspective from Green Innovation in China",
+    "authors": [
+      "Guang-Fan Sun",
+      "Yue Song",
+      "Jian-Qiang Xiao",
+      "Dao-Sheng Xu"
+    ],
+    "year": 2026,
+    "venue": "Sustainability",
+    "doi": "10.3390/su18094298",
+    "url": "https://www.semanticscholar.org/paper/e1152d3cd55dbfdea74bdb16d8a523f01821426c",
+    "abstract": "In the pursuit of global industrial sustainable development and carbon neutrality goals, the aviation manufacturing sector serves as a strategic pillar for advancing global economic growth, driving technological innovation and enhancing national competitiveness. Its green innovation has thus become a critical pathway to achieving carbon neutrality targets and spearheading the sustainable transformation of the industrial sector. This study investigates the enabling effect of artificial intelligence (AI) on green innovation within aviation manufacturing enterprises. The findings indicate that AI exerts a promotional impact on green innovation via three primary channels: technological empowerment, labor structure optimization and resource access improvement. Specifically, AI drives the digital transformation of operational processes in aviation manufacturing, rationalizes the human resource framework of the sector, and eases the financing pressures confronted by aviation manufacturing enterprises. A heterogeneity analysis reveals that regional resource endowments, enterprise production attribute characteristics and external market attention can form synergistic interactions with AI technology. What is more prominent is that the positive influence of AI on green innovation is especially distinct in three scenarios: in economically developed urban areas, among enterprises with traditional production attributes, and for enterprises that garner high levels of analyst attention.",
+    "cited_by": 10,
+    "type": "article",
+    "via": "Semantic Scholar",
+    "key": "sun2026artificial"
+  },
+  {
+    "title": "The impact of digitalization on the manufacturing industry",
+    "authors": [
+      "М.В. Куприянова",
+      "E.N. Evdokimova",
+      "Irina Soloviova",
+      "И.П. Симикова"
+    ],
+    "year": 2023,
+    "venue": "E3S Web of Conferences",
+    "doi": "10.1051/e3sconf/202343105030",
+    "url": "https://doi.org/10.1051/e3sconf/202343105030",
+    "abstract": "The article provides a summary of a study that was conducted to measure the effects of digitalization on the manufacturing sector of the economy. The study utilized statistical data on output and production factors from various regional manufacturers in Russia to create mathematical and computer models. These models were used to evaluate and forecast the benefits of digitalization. Through dynamic simulation modeling, it became possible to not only monitor the current state of digitalization in the industrial sector, but also to test various transformation scenarios and support strategic decisions by regional and federal authorities. The study's findings suggest that digitalization has a positive impact on the manufacturing sector, particularly in terms of productivity and efficiency. The models developed in the study can be used to identify areas where digitalization can be implemented to achieve the greatest benefits. This information can be used to guide policies and investments aimed at promoting digitalization in the manufacturing sector.",
+    "cited_by": 10,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "anon2023impact"
+  },
+  {
+    "title": "Impacts of Digital Transformation on Manufacture in Vietnam",
+    "authors": [
+      "Nguyen Minh Trang"
+    ],
+    "year": 2023,
+    "venue": "VNU Journal of Science Policy and Management Studies",
+    "doi": "10.25073/2588-1116/vnupam.4375",
+    "url": "https://doi.org/10.25073/2588-1116/vnupam.4375",
+    "abstract": "Digital Transformation is becoming a common term in all economic and social sector, which is often understood as the process of changing from a traditional business model to a digital one by applying new technology such as Big Data, Internet of Things (IoT), Cloud computing (Cloud),... aiming to change the operating method, leadership, working process and company culture. Besides, market trends and consumer behavior are changing rapidly, all industrial sectors have to face enormous challenges and fierce competition, in which the manufacturing sector is not an exception. In the complicated context of the COVID-19 epidemic, the role of digital technology in production and business activities, become more significant than ever before due to limitation in transportation and logistics. In the brutal context of the epidemic, digital transformation is regarded as a \"vaccine\" for the economy. It is necessary to have a deep understand about the impacts of digital transformation on manufacture to suggest some solutions to promote socio-economic development, contributing to the fight against the epidemic and economic recovery.",
+    "cited_by": 10,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "trang2023impacts"
+  },
+  {
+    "title": "DIGITAL INNOVATION AND POVERTY REDUCTION IN NIGERIA",
+    "authors": [
+      "Obiageli Gloria Akamobi"
+    ],
+    "year": 2025,
+    "venue": "FULafia International Journal of Business and Allied Studies",
+    "doi": "",
+    "url": "https://openalex.org/W7215531726",
+    "abstract": "Digital innovation has emerged as a transformative force in addressing socio-economic challenges globally, particularly in developing nations like Nigeria. The integration of advanced technologies such as Artificial Intelligence (AI), big data, blockchain, and the Internet of Things (IoT) has rede-fined traditional approaches to poverty alleviation. In Nigeria, where poverty remains a critical issue, digital innovation offers opportunities to enhance access to essential services, create jobs, and empower marginalized communities. By leveraging digital tools, sectors such as healthcare, education, agriculture, and financial services can become more efficient and inclusive, thereby contributing to sustainable poverty reduction. This study examined the intersection of digital innovation and poverty reduction in Nigeria from 2012 to 2023, highlighting the potential of technology to address pressing developmental challenges. The poverty rate (poverty line of $1.90 per day) is used as the dependent variable while, digital innovation proixy by Artificial Intelligence (AI), is used as independent variable. Finally, inflation rate and interest rate are control variables. This analysis utilized secondary time series data from the World Development Indicator (WDI) and the Central Bank of Nigeria (CBN) Statistical Bulletin and Statista Market Insights. The selected analytical methodology was the Auto-Regressive Distributed Lag (ARDL) model, which is an enhanced version of the conventional least square estimate method. Prior to utilising the ARDL mod-el, the stationary properties of all relevant variables were assessed using the Argument Dickey Fuller (ADF) and Philip-Perron unit root tests. The research findings revealed that digital innova-tion has positive but insignificant impact on poverty reduction in Nigeria. The findings further indicate that inflation and interest rates have a negative but insignificant impact on poverty reduction in Nigeria. Policymakers should focus on creating an enabling environment for digital innovation to have a more significant impact on poverty reduction by improving access to digital infrastructure, promoting financial inclusion through technology-driven solutions, and implementing policies that stabilize inflation and interest rates to support economic growth and poverty alleviation.",
+    "cited_by": 8,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "akamobi2025digital"
+  },
+  {
+    "title": "The Digital Economy of India: Challenges and Prospects",
+    "authors": [
+      "G. Manoj"
+    ],
+    "year": 2021,
+    "venue": "Emperor Journal of Economics and Social Science Research",
+    "doi": "10.35338/ejessr.2021.3519",
+    "url": "https://doi.org/10.35338/ejessr.2021.3519",
+    "abstract": "India has started transitioning to a digital economy, where credit/debit cards, digital wallets, e-payments, and digital transactions are becoming more common. The idea has gotten a boost from the ambition of a digital India. Virtual shopping, e-cash, e-commerce, exchanging electronic monies, and other terms have become part of India's new lexicon. Digital technology which is being widely used by individuals, companies, organisations, communities and government every day to make decisions, make products and provide services faster and more efficiently. The digital economy applies both to digital goods and services access and to the use of new technology to help companies. Digital economy is a concept often used to describe this operation but it is difficult to define. The GDP estimates do not take into account the digital economy's economic benefits, such as time saved, increased option and lower product costs. Technology would revolutionize industries, transforming nearly every aspect of society and economy. The digital economy is the latest innovation tool which some analysts consider as the third industrial revolution. Digital transformation, also known as opening opportunities for new development in the market. Social activities supported by the correspondence and IT.Activities such as browsing, buying and selling, and access to the Internet and wired instructional or entertainment apps. The digital economy is not independent of government, by any way. This affects both markets and business types and reflects the reality that their economic structures are shifting as businesses are data driven, company lines become blurred, and the nature of competitiveness shifts. Rise to a new India, and achieve a better development climate. This paper discusses the viability of our society's digital economy means of business transactions, and the resulting difficulties and issues. Although the digital economy has been shown to provide for open, efficient, and quick transactions, there are numerous",
+    "cited_by": 8,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "manoj2021digital"
+  },
+  {
+    "title": "Impact of Digitalization on Firm Performance in the Manufacturing Sector: A Case Study of Nigeria",
+    "authors": [
+      "Nkem Chukwudi"
+    ],
+    "year": 2024,
+    "venue": "International Journal of Strategic Management",
+    "doi": "10.47604/ijsm.2480",
+    "url": "https://doi.org/10.47604/ijsm.2480",
+    "abstract": "Purpose: The aim of the study was to investigate the impact of digitalization on firm performance in the manufacturing sector: a case study of Nigeria. Methodology: This study adopted a desk methodology. A desk study research design is commonly known as secondary data collection. This is basically collecting data from existing resources preferably because of its low cost advantage as compared to a field research. Our current study looked into already published studies and reports as the data was easily accessed through online journals and libraries. Findings: Digitalization has significantly impacted firm performance in Nigeria's manufacturing sector. It has enhanced operational efficiency, improved decision-making processes, and spurred innovation within firms. By embracing digital transformation, Nigerian manufacturing companies have bolstered their competitiveness and market positioning. Ongoing investment in digital capabilities is crucial for sustaining growth and success in the sector. Unique Contribution to Theory, Practice and Policy: Resource-based view (RBV) theory, technology acceptance model (TAM) & institutional theory may be used to anchor future studies on the impact of digitalization on firm performance in the manufacturing sector: a case study of Nigeria. Nigerian manufacturing firms should prioritize investment in digital infrastructure, talent development, and organizational culture conducive to digital innovation. Policymakers should enact supportive regulatory frameworks and incentives to encourage digitalization adoption among manufacturing firms in Nigeria.",
+    "cited_by": 7,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "chukwudi2024impact"
+  },
+  {
+    "title": "Integration of digital manufacturing skills in industrial design education and its impact on small and medium enterprises",
+    "authors": [
+      "Yaone Rapitsenyane",
+      "R. Moalosi",
+      "O. J. Sealetsa",
+      "Victor Ruele",
+      "Thatayaone Mosepedi",
+      "Botumile Matake"
+    ],
+    "year": 2023,
+    "venue": "Frontiers of Mechanical Engineering",
+    "doi": "10.3389/fmech.2023.1254866",
+    "url": "https://www.semanticscholar.org/paper/1585014b5784a38376ccae0d976b0e8429ec2100",
+    "abstract": "Manufacturing has provided growth and employment opportunities to many developed countries. Digital technologies have further enhanced these opportunities and diversified manufacturing activities. However, it has not been as successful in developing countries, such as Botswana, due to the low absorptive capacity, lagging digital infrastructure, and the slow development of people who need upskilling or an entirely new skill set. The increase in access to the Internet and the extensive adoption of information and communication technologies by manufacturing companies are driving competition and disrupting the present circumstances. This study aims to assess the digital skills students acquire when studying an industrial design programme and compare them with the skills needed by digital manufacturing small and medium enterprises. A case study was adopted for this study because it can capture the relationship among the phenomena, context, and people in the lived realities of the participants. The findings indicate an alignment of the skills students acquire during their studies with those needed by digital manufacturing small and medium enterprises. However, the level at which students are exposed to these digital manufacturing skills is skewed towards basic awareness, with very few students reporting competency in digital manufacturing skills, such as using a laser cutter, plasma cutter, 3D printing, and a router machine. The emphasis could be shifted to developing digital manufacturing skills, as this is the future of manufacturing in the fourth and fifth industrial revolutions.",
+    "cited_by": 5,
+    "type": "article",
+    "via": "Semantic Scholar",
+    "key": "rapitsenyane2023integration"
+  },
+  {
+    "title": "ACCESS TO FINANCIAL SERVICES AND MANUFACTURING SECTOR GROWTH IN NIGERIA: 2012Q1-2023Q4",
+    "authors": [
+      "Cyril Chukwuemeka UGWUOKE",
+      "Jonathan Ojarikre Oniore",
+      "Obumneke Ezie"
+    ],
+    "year": 2025,
+    "venue": "FULafia International Journal of Business and Allied Studies",
+    "doi": "",
+    "url": "https://openalex.org/W7215357930",
+    "abstract": "The main objective of the study was to analyse the effects of financial accessibility—measured by private sector credit, Automated Teller Machine (ATM) transactions, and Point-of-Sale (POS) transactions—on the manufacturing sector's contribution to GDP. The study employed an ex post facto research design, utilizing secondary data from the Central Bank of Nigeria (CBN), and the Nigeria Inter-Bank Settlement System (NIBSS) for the period 2012Q1 to 2023Q4. The Auto Regressive Distributed Lag (ARDL) model was applied to analyse both short-term and long-term dynamics. Findings revealed that private sector credit had a positive and significant impact on manufacturing sector growth, indicating that increased credit availability enabled manufacturers to finance investments and boost productivity. ATM transactions also exhibited a significant positive effect, highlighting the role of financial infrastructure in improving liquidity and business operations. POS transactions had a similarly significant positive impact, signifying the growing importance of digital payment systems in enhancing operational efficiency for manufacturers. Based on these findings, the study recommended that the CBN and Bank of Industry (BOI) strengthen access to long-term, low-interest loans for manufacturers to support capital-intensive investments. The NIBSS and the Federal Ministry of Communications and Digital Economy were urged to expand ATM and digital infrastructure, particularly in underserved areas. Additionally, the CBN and NIBSS were advised to incentivize POS adoption by reducing transaction fees and improving network reliability through partnerships with the National Information Technology Development Agency (NITDA). These measures are critical to promotion of sustainable manufacturing sector growth and economic transformation in Nigeria.",
+    "cited_by": 4,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "ugwuoke2025access"
+  },
+  {
+    "title": "Digital Accessibility and Poverty Reduction: Global Perspectives",
+    "authors": [
+      "Alex Opoku Acheampong",
+      "Donghyun Park",
+      "Asian Development Bank",
+      "Shu Tian",
+      "Asian Development Bank"
+    ],
+    "year": 2025,
+    "venue": "",
+    "doi": "10.22617/wps250308-2",
+    "url": "https://doi.org/10.22617/wps250308-2",
+    "abstract": "This paper analyzes data from 115 countries (2000–2022) to examine how digital technology access reduces poverty. Econometric results show mobile usage significantly aids poverty reduction, while other technologies do not align with the critical mass hypothesis. Mediation analysis reveals digital access reduces poverty by boosting gross domestic product per capita, finance, education, employment, and equity. Positive effects are seen across regions, especially during the coronavirus disease (COVID-19) pandemic. Policymakers are urged to invest in digital infrastructure, focusing on vulnerable populations to maximize impact",
+    "cited_by": 4,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "acheampong2025digital"
+  }
+]

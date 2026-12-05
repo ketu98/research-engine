@@ -1,0 +1,168 @@
+{
+  "similarity_index_pct": 30.38,
+  "largest_single_source_pct": 23.33,
+  "words_checked": 2752,
+  "sources_checked": 35,
+  "per_source": [
+    {
+      "source": "own-paper:economic-development/digital-access-manufacturing-growth-poverty/2026-12-05_d00230",
+      "matched_words": 642,
+      "pct": 23.33
+    },
+    {
+      "source": "own-paper:economic-development/digital-access-economic-growth-poverty/2026-12-05_1e56c0",
+      "matched_words": 498,
+      "pct": 18.1
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-02_d2b935",
+      "matched_words": 287,
+      "pct": 10.43
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "matched_words": 282,
+      "pct": 10.25
+    },
+    {
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-04_fd2b6b",
+      "matched_words": 277,
+      "pct": 10.07
+    },
+    {
+      "source": "own-paper:macroeconomics/public-debt-sustainability/2026-12-04_477d15",
+      "matched_words": 233,
+      "pct": 8.47
+    },
+    {
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-02_e793bd",
+      "matched_words": 223,
+      "pct": 8.1
+    },
+    {
+      "source": "own-paper:economic-development/renewable-energy-economic-growth-poverty-india/2026-12-05_2cf02a",
+      "matched_words": 132,
+      "pct": 4.8
+    },
+    {
+      "source": "own-paper:water/water-stress-agriculture/2026-12-03_f431b1",
+      "matched_words": 37,
+      "pct": 1.34
+    },
+    {
+      "source": "ref:buer2020digitalization — The digitalization of manufacturing: investigating the impact of production envi",
+      "matched_words": 9,
+      "pct": 0.33
+    },
+    {
+      "source": "ref:wang2022impact — The Impact of Digital Capability on Manufacturing Company Performance",
+      "matched_words": 9,
+      "pct": 0.33
+    },
+    {
+      "source": "ref:spulbar2022digitalization — Digitalization as a Factor in Reducing Poverty and Its Implications in the Conte",
+      "matched_words": 8,
+      "pct": 0.29
+    }
+  ],
+  "paraphrase_flags": [
+    {
+      "sentence": "Impact of Digital Access on Manufacturing Growth and Poverty in India and Similar Economies\n\nThis study investigates the impact of digital access on manufacturing growth and poverty levels in India and similar economies, including Bangladesh, Indonesia, Vietnam, Thailand, Brazil, and China.",
+      "source": "own-paper:economic-development/digital-access-manufacturing-growth-poverty/2026-12-05_d00230",
+      "match": "Impact of Digital Access on Manufacturing Growth and Poverty in India and Similar Economies\n\nThis study investigates the impact of digital access on manufacturing growth and poverty levels in India and similar economies, including Bangladesh, Indonesia, Vietnam, Thailand, Brazil, and China.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "This study contributes to the existing literature by providing empirical evidence on the impact of digital access on manufacturing growth and poverty reduction in India and similar economies.",
+      "source": "own-paper:economic-development/digital-access-manufacturing-growth-poverty/2026-12-05_d00230",
+      "match": "The paper contributes to the existing literature by providing empirical evidence on the impact of digital access on manufacturing growth and poverty levels in India and similar economies.",
+      "cosine": 0.824
+    },
+    {
+      "sentence": "In contrast, this study aims to bridge the gap by examining the specific impact of digital access on manufacturing growth and poverty levels in India and similar economies.",
+      "source": "own-paper:economic-development/digital-access-economic-growth-poverty/2026-12-05_1e56c0",
+      "match": "In contrast, this study aims to bridge this gap by examining the specific impact of digital access on poverty and economic growth in India and similar economies.",
+      "cosine": 0.814
+    },
+    {
+      "sentence": "The study assembles an annual country panel for India and 6 comparator economies (Bangladesh, Indonesia, Viet Nam, Thailand, Brazil, China) covering 2000--2023.",
+      "source": "own-paper:economic-development/digital-access-manufacturing-growth-poverty/2026-12-05_d00230",
+      "match": "The study assembles an annual country panel for India and 6 comparator economies (Bangladesh, Indonesia, Viet Nam, Thailand, Brazil, China) covering 2000--2023.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "All series were retrieved programmatically from World Bank WDI; Table lists each series, its unit, coverage and source.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "All series were retrieved programmatically from World Bank WDI; Table lists each series, its unit, coverage and source.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Raw downloads, the processed panel and the provenance log are archived with the paper for reproducibility.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "Raw downloads, the processed panel and the provenance log are archived with the paper for reproducibility.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Long-run trends are estimated by ordinary least squares of each country's outcome on calendar year, with heteroskedasticity- and autocorrelation-consistent (HAC) standard errors.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "Long-run trends are estimated by ordinary least squares of each country's outcome on calendar year, with heteroskedasticity- and autocorrelation-consistent (HAC) standard errors.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Because levels of trending series are spuriously correlated, associations between variables are measured on annual growth rates, , or on first differences for percentage shares.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "Because levels of trending series are spuriously correlated, associations between variables are measured on annual growth rates, , or on first differences for percentage shares.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Associations between the outcome and its proximate drivers are estimated with a two-way fixed-effects model on 151 country-year observations (2000--2023):\n\nwhere  and  are country and year effects, continuous drivers enter in logarithms (coefficients are elasticities) and percentage shares enter in levels.",
+      "source": "own-paper:economic-development/digital-access-manufacturing-growth-poverty/2026-12-05_d00230",
+      "match": "Associations between the outcome and its proximate drivers are estimated with a two-way fixed-effects model on 151 country-year observations (2000--2023):\n\nwhere  and  are country and year effects, continuous drivers enter in logarithms (coefficients are elasticities) and percentage shares enter in levels.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Standard errors are clustered by country; with few clusters, inference is treated as indicative.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "Standard errors are clustered by country; with few clusters, inference is treated as indicative.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Because no single specification is correct a priori, 7 explanatory models were compared: pooled OLS, country fixed effects, country fixed effects with country-specific trends, first-difference OLS, ridge regression, random forest and gradient boosting.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "Because no single specification is correct a priori, 7 explanatory models were compared: pooled OLS, country fixed effects, country fixed effects with country-specific trends, first-difference OLS, ridge regression, random forest and gradient boosting.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Each was evaluated with blocked time-series cross-validation (3 folds of 4 years: training on earlier years, testing on the following block) by the root-mean-square error of the log outcome, and driver importance was measured by permutation importance.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "Each was evaluated with blocked time-series cross-validation (3 folds of 4 years: training on earlier years, testing on the following block) by the root-mean-square error of the log outcome, and driver importance was measured by permutation importance.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The two-way fixed-effects model is retained for inference on elasticities.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "The two-way fixed-effects model is retained for inference on elasticities.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Based on these findings, several concrete policy solutions can be proposed:\n\n1.",
+      "source": "own-paper:economic-development/digital-access-economic-growth-poverty/2026-12-05_1e56c0",
+      "match": "Based on these findings, several concrete policy solutions can be proposed:\n\n1.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "This can be achieved through public-private partnerships and targeted government subsidies.",
+      "source": "own-paper:economic-development/digital-access-manufacturing-growth-poverty/2026-12-05_d00230",
+      "match": "This can be achieved through public-private partnerships and targeted government subsidies.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The study's data coverage spans from 2000 to 2023, encompassing seven countries including India, Bangladesh, Indonesia, Vietnam, Thailand, Brazil, and China.",
+      "source": "own-paper:economic-development/digital-access-economic-growth-poverty/2026-12-05_1e56c0",
+      "match": "The study's data coverage spans from 2000 to 2023, encompassing seven countries including India, Bangladesh, Indonesia, Vietnam, Thailand, Brazil, and China.",
+      "cosine": 1.0
+    }
+  ],
+  "verdict": "FAIL",
+  "thresholds": "PASS if overall < 15%, no single source >= 5%, and at most 2 near-identical sentences (common editorial screening levels; each journal sets its own)."
+}

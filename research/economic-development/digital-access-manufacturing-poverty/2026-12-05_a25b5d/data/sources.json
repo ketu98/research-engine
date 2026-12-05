@@ -1,0 +1,77 @@
+[
+  {
+    "indicator": "NY.GDP.MKTP.KD.ZG",
+    "label": "GDP growth",
+    "unit": "%",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/NY.GDP.MKTP.KD.ZG",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-05T21:26:29"
+  },
+  {
+    "indicator": "IT.NET.USER.ZS",
+    "label": "Digital access",
+    "unit": "subscriptions per 100 people",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/IT.NET.USER.ZS",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-05T21:26:29"
+  },
+  {
+    "indicator": "NV.IND.MANF.ZS",
+    "label": "Manufacturing growth",
+    "unit": "% of GDP",
+    "status": "ok",
+    "rows": 159,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/NV.IND.MANF.ZS",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-05T21:26:29"
+  },
+  {
+    "indicator": "SI.POV.DDAY",
+    "label": "Poverty rate",
+    "unit": "% of population",
+    "status": "ok",
+    "rows": 104,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/SI.POV.DDAY",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-05T21:26:29"
+  },
+  {
+    "indicator": "NY.GDP.PCAP.PP.KD",
+    "label": "GDP per capita (PPP)",
+    "unit": "US$",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/NY.GDP.PCAP.PP.KD",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-05T21:26:30"
+  }
+]

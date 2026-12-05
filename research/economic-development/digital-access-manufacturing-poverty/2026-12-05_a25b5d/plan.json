@@ -1,0 +1,85 @@
+{
+  "slug": "digital-access-manufacturing-poverty",
+  "domain": "economic-development",
+  "title": "Impact of Digital Access on Manufacturing Growth and Poverty in India and Similar Economies",
+  "question": "How does digital access affect manufacturing growth and poverty levels in India and similar economies?",
+  "hypotheses": [
+    "H1: Increased digital access is positively associated with higher manufacturing growth rates.",
+    "H2: Higher digital access is associated with a reduction in poverty levels."
+  ],
+  "focus_country": "IND",
+  "comparators": [
+    "BGD",
+    "IDN",
+    "VNM",
+    "THA",
+    "BRA",
+    "CHN"
+  ],
+  "years": [
+    2000,
+    2023
+  ],
+  "indicators": [
+    {
+      "id": "gdp_growth",
+      "label": "GDP growth",
+      "unit": "%",
+      "source": "worldbank",
+      "code": "NY.GDP.MKTP.KD.ZG",
+      "role": "target"
+    },
+    {
+      "id": "digital_access",
+      "label": "Digital access",
+      "unit": "subscriptions per 100 people",
+      "source": "worldbank",
+      "code": "IT.NET.USER.ZS",
+      "role": "driver"
+    },
+    {
+      "id": "manufacturing_growth",
+      "label": "Manufacturing growth",
+      "unit": "% of GDP",
+      "source": "worldbank",
+      "code": "NV.IND.MANF.ZS",
+      "role": "driver"
+    },
+    {
+      "id": "poverty_rate",
+      "label": "Poverty rate",
+      "unit": "% of population",
+      "source": "worldbank",
+      "code": "SI.POV.DDAY",
+      "role": "target"
+    },
+    {
+      "id": "gdp_per_capita",
+      "label": "GDP per capita (PPP)",
+      "unit": "US$",
+      "source": "worldbank",
+      "code": "NY.GDP.PCAP.PP.KD",
+      "role": "context"
+    }
+  ],
+  "analyses": [
+    "descriptive",
+    "trend",
+    "correlation",
+    "panel_regression"
+  ],
+  "keywords": [
+    "digital access",
+    "manufacturing growth",
+    "poverty",
+    "India",
+    "similar economies"
+  ],
+  "literature_queries": [
+    "digital access impact on manufacturing growth",
+    "digital access and poverty reduction",
+    "India digital economy development"
+  ],
+  "seed_references": [],
+  "topic_input": "Impact of Digital Access on Manufacturing Growth and Poverty in India and Similar Economies"
+}
