@@ -34,6 +34,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          # Latest commit of the branch, not the one from when the run was queued, so a queued run
+          # sees studies committed by the run before it and does not repeat the same topic.
+          ref: ${{ github.ref_name }}
           fetch-depth: 1
 
       - uses: actions/setup-python@v5
@@ -124,7 +127,12 @@ jobs:
             TITLE="explainer videos for existing studies"
           fi
           git commit -m "research: ${TITLE}"
-          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 10; done
+          for i in 1 2 3; do
+            if git pull --rebase -q && git push -q; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            sleep 10
+          done
+          echo "::error::Could not push the study after 3 attempts"; exit 1
 
       - name: Upload the study as a workflow artifact
         if: always()
