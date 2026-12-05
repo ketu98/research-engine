@@ -1,0 +1,94 @@
+{
+  "forecasting": {
+    "model": null,
+    "selection": null,
+    "cv": null,
+    "pi_method": null,
+    "leaderboard": null,
+    "arima_order": null
+  },
+  "regression": {
+    "leaderboard": [
+      {
+        "model": "random_forest",
+        "family": "machine learning",
+        "folds": 3,
+        "rmse_log": 0.4542,
+        "mape": 44.197,
+        "rank": 1
+      },
+      {
+        "model": "ridge_fe",
+        "family": "regularised linear",
+        "folds": 3,
+        "rmse_log": 0.4566,
+        "mape": 46.89,
+        "rank": 2
+      },
+      {
+        "model": "country_fixed_effects",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.4617,
+        "mape": 48.015,
+        "rank": 3
+      },
+      {
+        "model": "gradient_boosting",
+        "family": "machine learning",
+        "folds": 3,
+        "rmse_log": 0.4728,
+        "mape": 44.559,
+        "rank": 4
+      },
+      {
+        "model": "pooled_ols",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.5523,
+        "mape": 57.915,
+        "rank": 5
+      },
+      {
+        "model": "country_fe_with_trends",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.5651,
+        "mape": 52.54,
+        "rank": 6
+      },
+      {
+        "model": "first_difference_ols",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.6647,
+        "mape": 42.255,
+        "rank": 7
+      }
+    ],
+    "best": "random_forest",
+    "selection_metric": "RMSE of log outcome, blocked time-series CV",
+    "cv": {
+      "folds": 3,
+      "block_years": 4,
+      "scheme": "train on earlier years, test on next block"
+    },
+    "importance_model": "random_forest",
+    "permutation_importance": [
+      {
+        "driver": "manufacturing_growth",
+        "importance": 0.12702
+      },
+      {
+        "driver": "digital_access",
+        "importance": 0.03129
+      },
+      {
+        "driver": "mobile_subscriptions",
+        "importance": 0.02647
+      }
+    ]
+  },
+  "inference_model": "two-way fixed effects OLS: log gdp_growth on drivers, country and year effects; standard errors clustered by country",
+  "goal_projection": []
+}

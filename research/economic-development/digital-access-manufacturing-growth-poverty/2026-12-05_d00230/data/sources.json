@@ -1,0 +1,92 @@
+[
+  {
+    "indicator": "NY.GDP.MKTP.KD.ZG",
+    "label": "GDP growth",
+    "unit": "%",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/NY.GDP.MKTP.KD.ZG",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-05T14:07:11"
+  },
+  {
+    "indicator": "IT.NET.USER.ZS",
+    "label": "Digital access",
+    "unit": " subscriptions per 100 people",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/IT.NET.USER.ZS",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-05T14:07:11"
+  },
+  {
+    "indicator": "IT.CEL.SETS.P2",
+    "label": "Mobile subscriptions",
+    "unit": " subscriptions per 100 people",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/IT.CEL.SETS.P2",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-05T14:07:11"
+  },
+  {
+    "indicator": "NV.IND.MANF.ZS",
+    "label": "Manufacturing growth",
+    "unit": "% of GDP",
+    "status": "ok",
+    "rows": 159,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/NV.IND.MANF.ZS",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-05T14:07:11"
+  },
+  {
+    "indicator": "SI.POV.DDAY",
+    "label": "Poverty rate",
+    "unit": "% of population",
+    "status": "ok",
+    "rows": 104,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/SI.POV.DDAY",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-05T14:07:11"
+  },
+  {
+    "indicator": "SP.URB.TOTL.IN.ZS",
+    "label": "Urban population",
+    "unit": "% of total population",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/SP.URB.TOTL.IN.ZS",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-05T14:07:11"
+  }
+]

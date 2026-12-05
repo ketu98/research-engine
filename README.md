@@ -27,7 +27,17 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_8 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_9 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Impact of Digital Access on Manufacturing Growth and Poverty in India and Similar Economies](research/economic-development/digital-access-manufacturing-growth-poverty/2026-12-05_d00230)
+
+`economic-development` · 2026-12-05 · [PDF](research/economic-development/digital-access-manufacturing-growth-poverty/2026-12-05_d00230/paper/paper.pdf) · [Word](research/economic-development/digital-access-manufacturing-growth-poverty/2026-12-05_d00230/paper/paper.docx) · [Notebook](research/economic-development/digital-access-manufacturing-growth-poverty/2026-12-05_d00230/notebook/reproduce.ipynb) · [Explainer video](explainers/economic-development/digital-access-manufacturing-growth-poverty/2026-12-05_d00230/README.md) · standards 27/29 · similarity 23.87%
+
+- **Problem:** The study examines how digital access influences manufacturing growth and poverty levels in India and similar economies, addressing the relevance of digital infrastructure in economic development.
+- **What it does:** The research analyzed data on digital access, manufacturing growth, and poverty rates from 2000 to 2023 across India and six comparator countries, using panel regression and machine learning models.
+- **Answer:** Higher digital access correlates with increased manufacturing growth and reduced poverty in India and similar economies.
+- **Proposed solutions:** (1) Increase digital infrastructure to boost manufacturing growth and poverty reduction. (2) Implement targeted policies to enhance mobile subscriptions in rural areas. (3) Monitor and adjust policies based on the performance of machine learning models. (4) Focus on improving manufacturing growth through other means, as digital access does not significantly impact it. (5) Use random forest models for more accurate predictions of economic growth.
+- **Models:** forecasting = None (best of 0); explanation = Random forest (best of 7); writer = ollama (qwen2.5:7b)
 
 ### [Impact of Digital Access on Economic Growth and Poverty in India and Similar Economies](research/economic-development/digital-access-economic-growth-poverty/2026-12-05_1e56c0)
 

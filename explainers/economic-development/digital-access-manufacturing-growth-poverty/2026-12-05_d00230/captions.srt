@@ -1,0 +1,175 @@
+1
+00:00:00,650 --> 00:00:02,442
+Digital Access and Growth.
+
+2
+00:00:02,792 --> 00:00:05,907
+Here is the research, explained in plain language.
+
+3
+00:00:07,283 --> 00:00:10,078
+Not all countries have equal digital access.
+
+4
+00:00:10,428 --> 00:00:13,180
+Some areas lack the tools needed for growth.
+
+5
+00:00:13,530 --> 00:00:19,055
+In 2023, Economic Growth in India stood at 7.2%.
+
+6
+00:00:19,405 --> 00:00:23,864
+And manufacturing growth is 13.3% of GDP.
+
+7
+00:00:25,217 --> 00:00:28,523
+Helps businesses grow and gives people better jobs.
+
+8
+00:00:28,873 --> 00:00:31,220
+Shows how technology can change lives.
+
+9
+00:00:32,583 --> 00:00:36,061
+More digital tools mean better jobs and less poverty.
+
+10
+00:00:36,411 --> 00:00:38,480
+What does the study find about India?
+
+11
+00:00:39,850 --> 00:00:43,029
+Here is what the study actually did, step by step.
+
+12
+00:00:43,379 --> 00:00:47,176
+It collected 24 years of official data from the World Bank.
+
+13
+00:00:47,526 --> 00:00:50,619
+It put India side by side with 6 other countries.
+
+14
+00:00:50,969 --> 00:00:55,961
+It measured how fast things changed, and whether the change is real or just noise.
+
+15
+00:00:56,311 --> 00:00:59,981
+It tested which factors move Economic Growth up or down.
+
+16
+00:01:01,350 --> 00:01:03,697
+First, a quick guide to what was measured.
+
+17
+00:01:04,047 --> 00:01:06,521
+How much money a country makes each year.
+
+18
+00:01:06,871 --> 00:01:09,175
+How many people have internet and phones.
+
+19
+00:01:09,525 --> 00:01:14,261
+Mobile subscriptions is measured in  subscriptions per 100 people.
+
+20
+00:01:14,611 --> 00:01:18,345
+Manufacturing growth is measured in % of GDP.
+
+21
+00:01:19,717 --> 00:01:21,573
+The first finding is the trend.
+
+22
+00:01:21,923 --> 00:01:30,008
+In 2000, Economic Growth was 3.8%. By 2023 it was 7.2%.
+
+23
+00:01:30,358 --> 00:01:34,902
+So over 23 years, it rose by 3.4 percentage points.
+
+24
+00:01:36,283 --> 00:01:39,291
+Next, the study compared India with other countries.
+
+25
+00:01:39,641 --> 00:01:44,185
+In 2023, India was the highest of the 7 countries.
+
+26
+00:01:44,535 --> 00:01:50,530
+India was highest at 7.2%, and Thailand was lowest at 2.2%.
+
+27
+00:01:51,883 --> 00:01:56,619
+The study then tested what goes with Economic Growth rising or falling.
+
+28
+00:01:56,969 --> 00:02:04,543
+It compared changes inside each country over time, so fixed differences between countries do not distort the picture.
+
+29
+00:02:04,893 --> 00:02:09,757
+When digital access rose within a country, Economic Growth tended to go up.
+
+30
+00:02:10,107 --> 00:02:17,104
+For mobile subscriptions, the study found no clear link once each country's own differences were taken into account.
+
+31
+00:02:17,454 --> 00:02:24,494
+For manufacturing growth, the study found no clear link once each country's own differences were taken into account.
+
+32
+00:02:25,850 --> 00:02:28,730
+Digital access helps GDP grow more.
+
+33
+00:02:29,080 --> 00:02:31,917
+But mobile phones don't always help as much.
+
+34
+00:02:33,283 --> 00:02:36,718
+Based on these findings, the study proposes solutions.
+
+35
+00:02:37,068 --> 00:02:42,935
+GDP growth increases with digital access. Create more internet and phone services.
+
+36
+00:02:43,285 --> 00:02:48,746
+Mobile subscriptions don't clearly help. Improve phones in farmland and villages.
+
+37
+00:02:49,096 --> 00:02:53,000
+Use machine learning models. Check progress and change plans.
+
+38
+00:02:54,350 --> 00:02:55,801
+A few honest limits.
+
+39
+00:02:56,151 --> 00:03:00,759
+The study finds patterns in the data; it does not prove what causes what.
+
+40
+00:03:01,109 --> 00:03:05,098
+It compares only 7 countries, so some results are uncertain.
+
+41
+00:03:05,448 --> 00:03:10,973
+And forecasts assume the past pattern continues, so new policies can change the outcome.
+
+42
+00:03:12,350 --> 00:03:16,190
+Increase digital access to boost growth and reduce poverty.
+
+43
+00:03:16,540 --> 00:03:20,316
+The full paper, with all the data and methods, is in this folder.
+
+44
+00:03:20,666 --> 00:03:23,781
+Research by Aniket Ghosh. Thanks for watching.

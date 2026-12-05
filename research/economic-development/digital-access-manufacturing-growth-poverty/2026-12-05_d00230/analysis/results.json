@@ -1,0 +1,608 @@
+{
+  "focus_country": "IND",
+  "focus_name": "India",
+  "countries": {
+    "BGD": "Bangladesh",
+    "BRA": "Brazil",
+    "CHN": "China",
+    "IDN": "Indonesia",
+    "IND": "India",
+    "THA": "Thailand",
+    "VNM": "Viet Nam"
+  },
+  "target": "gdp_growth",
+  "indicators": {
+    "gdp_growth": {
+      "label": "GDP growth",
+      "unit": "%"
+    },
+    "digital_access": {
+      "label": "Digital access",
+      "unit": " subscriptions per 100 people"
+    },
+    "mobile_subscriptions": {
+      "label": "Mobile subscriptions",
+      "unit": " subscriptions per 100 people"
+    },
+    "manufacturing_growth": {
+      "label": "Manufacturing growth",
+      "unit": "% of GDP"
+    },
+    "poverty_rate": {
+      "label": "Poverty rate",
+      "unit": "% of population"
+    },
+    "urban_population": {
+      "label": "Urban population",
+      "unit": "% of total population"
+    }
+  },
+  "coverage": {
+    "digital_access": {
+      "countries": 7,
+      "years": [
+        2000,
+        2023
+      ],
+      "obs": 168
+    },
+    "gdp_growth": {
+      "countries": 7,
+      "years": [
+        2000,
+        2023
+      ],
+      "obs": 168
+    },
+    "manufacturing_growth": {
+      "countries": 7,
+      "years": [
+        2000,
+        2023
+      ],
+      "obs": 159
+    },
+    "mobile_subscriptions": {
+      "countries": 7,
+      "years": [
+        2000,
+        2023
+      ],
+      "obs": 168
+    },
+    "poverty_rate": {
+      "countries": 7,
+      "years": [
+        2000,
+        2023
+      ],
+      "obs": 104
+    },
+    "urban_population": {
+      "countries": 7,
+      "years": [
+        2000,
+        2023
+      ],
+      "obs": 168
+    }
+  },
+  "descriptive": {
+    "focus": [
+      {
+        "indicator": "gdp_growth",
+        "label": "GDP growth",
+        "unit": "%",
+        "first_year": 2000,
+        "first_value": 3.841,
+        "last_year": 2023,
+        "last_value": 7.2102,
+        "change_pct": null,
+        "change_pp": 3.37,
+        "cagr_pct": null,
+        "mean": 6.1643,
+        "sd": 3.0936,
+        "n": 24
+      },
+      {
+        "indicator": "digital_access",
+        "label": "Digital access",
+        "unit": " subscriptions per 100 people",
+        "first_year": 2000,
+        "first_value": 0.5275,
+        "last_year": 2023,
+        "last_value": 60.2523,
+        "change_pct": 11321.5,
+        "change_pp": null,
+        "cagr_pct": 22.88,
+        "mean": 16.1468,
+        "sd": 18.1868,
+        "n": 24
+      },
+      {
+        "indicator": "mobile_subscriptions",
+        "label": "Mobile subscriptions",
+        "unit": " subscriptions per 100 people",
+        "first_year": 2000,
+        "first_value": 0.3381,
+        "last_year": 2023,
+        "last_value": 80.5632,
+        "change_pct": 23726.5,
+        "change_pp": null,
+        "cagr_pct": 26.87,
+        "mean": 50.0222,
+        "sd": 34.2907,
+        "n": 24
+      },
+      {
+        "indicator": "manufacturing_growth",
+        "label": "Manufacturing growth",
+        "unit": "% of GDP",
+        "first_year": 2000,
+        "first_value": 15.927,
+        "last_year": 2023,
+        "last_value": 13.3128,
+        "change_pct": null,
+        "change_pp": -2.61,
+        "cagr_pct": null,
+        "mean": 15.4642,
+        "sd": 1.1714,
+        "n": 24
+      },
+      {
+        "indicator": "poverty_rate",
+        "label": "Poverty rate",
+        "unit": "% of population",
+        "first_year": 2004,
+        "first_value": 46.4,
+        "last_year": 2023,
+        "last_value": 2.6,
+        "change_pct": null,
+        "change_pp": -43.8,
+        "cagr_pct": null,
+        "mean": 23.2,
+        "sd": 18.8956,
+        "n": 5
+      },
+      {
+        "indicator": "urban_population",
+        "label": "Urban population",
+        "unit": "% of total population",
+        "first_year": 2000,
+        "first_value": 27.647,
+        "last_year": 2023,
+        "last_value": 35.0677,
+        "change_pct": null,
+        "change_pp": 7.42,
+        "cagr_pct": null,
+        "mean": 31.3392,
+        "sd": 2.339,
+        "n": 24
+      }
+    ],
+    "latest_by_country": [
+      {
+        "iso3": "IND",
+        "country": "India",
+        "gdp_growth": 7.2102,
+        "gdp_growth_year": 2023,
+        "digital_access": 60.2523,
+        "digital_access_year": 2023,
+        "mobile_subscriptions": 80.5632,
+        "mobile_subscriptions_year": 2023,
+        "manufacturing_growth": 13.3128,
+        "manufacturing_growth_year": 2023,
+        "poverty_rate": 2.6,
+        "poverty_rate_year": 2023,
+        "urban_population": 35.0677,
+        "urban_population_year": 2023
+      },
+      {
+        "iso3": "BGD",
+        "country": "Bangladesh",
+        "gdp_growth": 5.7751,
+        "gdp_growth_year": 2023,
+        "digital_access": 44.5027,
+        "digital_access_year": 2023,
+        "mobile_subscriptions": 111.2809,
+        "mobile_subscriptions_year": 2023,
+        "manufacturing_growth": 22.342,
+        "manufacturing_growth_year": 2023,
+        "poverty_rate": 5.9,
+        "poverty_rate_year": 2022,
+        "urban_population": 32.1578,
+        "urban_population_year": 2023
+      },
+      {
+        "iso3": "CHN",
+        "country": "China",
+        "gdp_growth": 5.416,
+        "gdp_growth_year": 2023,
+        "digital_access": 90.6,
+        "digital_access_year": 2023,
+        "mobile_subscriptions": 128.247,
+        "mobile_subscriptions_year": 2023,
+        "manufacturing_growth": 25.0144,
+        "manufacturing_growth_year": 2023,
+        "poverty_rate": 0.0,
+        "poverty_rate_year": 2022,
+        "urban_population": 65.5301,
+        "urban_population_year": 2023
+      },
+      {
+        "iso3": "IDN",
+        "country": "Indonesia",
+        "gdp_growth": 5.0488,
+        "gdp_growth_year": 2023,
+        "digital_access": 69.2084,
+        "digital_access_year": 2023,
+        "mobile_subscriptions": 125.2382,
+        "mobile_subscriptions_year": 2023,
+        "manufacturing_growth": 18.6674,
+        "manufacturing_growth_year": 2023,
+        "poverty_rate": 6.7,
+        "poverty_rate_year": 2023,
+        "urban_population": 58.1179,
+        "urban_population_year": 2023
+      },
+      {
+        "iso3": "VNM",
+        "country": "Viet Nam",
+        "gdp_growth": 4.9787,
+        "gdp_growth_year": 2023,
+        "digital_access": 78.08,
+        "digital_access_year": 2023,
+        "mobile_subscriptions": 130.9914,
+        "mobile_subscriptions_year": 2023,
+        "manufacturing_growth": 24.1128,
+        "manufacturing_growth_year": 2023,
+        "poverty_rate": 1.6,
+        "poverty_rate_year": 2022,
+        "urban_population": 38.1299,
+        "urban_population_year": 2023
+      },
+      {
+        "iso3": "BRA",
+        "country": "Brazil",
+        "gdp_growth": 3.2417,
+        "gdp_growth_year": 2023,
+        "digital_access": 84.1506,
+        "digital_access_year": 2023,
+        "mobile_subscriptions": 101.0203,
+        "mobile_subscriptions_year": 2023,
+        "manufacturing_growth": 13.2532,
+        "manufacturing_growth_year": 2023,
+        "poverty_rate": 3.8,
+        "poverty_rate_year": 2023,
+        "urban_population": 87.616,
+        "urban_population_year": 2023
+      },
+      {
+        "iso3": "THA",
+        "country": "Thailand",
+        "gdp_growth": 2.2488,
+        "gdp_growth_year": 2023,
+        "digital_access": 89.5353,
+        "digital_access_year": 2023,
+        "mobile_subscriptions": 168.6428,
+        "mobile_subscriptions_year": 2023,
+        "manufacturing_growth": 24.9848,
+        "manufacturing_growth_year": 2023,
+        "poverty_rate": 0.0,
+        "poverty_rate_year": 2023,
+        "urban_population": 60.9342,
+        "urban_population_year": 2023
+      }
+    ]
+  },
+  "trend": {
+    "BGD": {
+      "country": "Bangladesh",
+      "slope_per_year": 0.0653,
+      "ci95": [
+        0.0079,
+        0.1228
+      ],
+      "p_value": 0.02585,
+      "r2": 0.179,
+      "recent10_slope": -0.0514,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "BRA": {
+      "country": "Brazil",
+      "slope_per_year": -0.1337,
+      "ci95": [
+        -0.2815,
+        0.0142
+      ],
+      "p_value": 0.07643,
+      "r2": 0.108,
+      "recent10_slope": 0.5843,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "CHN": {
+      "country": "China",
+      "slope_per_year": -0.2683,
+      "ci95": [
+        -0.4113,
+        -0.1254
+      ],
+      "p_value": 0.00023,
+      "r2": 0.499,
+      "recent10_slope": -0.3073,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "IDN": {
+      "country": "Indonesia",
+      "slope_per_year": -0.0545,
+      "ci95": [
+        -0.1643,
+        0.0554
+      ],
+      "p_value": 0.33119,
+      "r2": 0.055,
+      "recent10_slope": -0.1504,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "IND": {
+      "country": "India",
+      "slope_per_year": -0.0202,
+      "ci95": [
+        -0.2181,
+        0.1777
+      ],
+      "p_value": 0.84135,
+      "r2": 0.002,
+      "recent10_slope": -0.2281,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "THA": {
+      "country": "Thailand",
+      "slope_per_year": -0.1997,
+      "ci95": [
+        -0.3296,
+        -0.0699
+      ],
+      "p_value": 0.00256,
+      "r2": 0.228,
+      "recent10_slope": -0.2085,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "VNM": {
+      "country": "Viet Nam",
+      "slope_per_year": -0.0564,
+      "ci95": [
+        -0.1288,
+        0.0159
+      ],
+      "p_value": 0.12653,
+      "r2": 0.084,
+      "recent10_slope": -0.213,
+      "years": [
+        2000,
+        2023
+      ]
+    }
+  },
+  "correlation": {
+    "method": "Pearson correlation of annual log-growth rates (first differences for % shares)",
+    "pooled": {
+      "gdp_growth": {
+        "gdp_growth": 1.0,
+        "digital_access": -0.027,
+        "mobile_subscriptions": 0.076,
+        "manufacturing_growth": 0.115,
+        "poverty_rate": 0.06
+      },
+      "digital_access": {
+        "gdp_growth": -0.027,
+        "digital_access": 1.0,
+        "mobile_subscriptions": 0.46,
+        "manufacturing_growth": 0.214,
+        "poverty_rate": -0.16
+      },
+      "mobile_subscriptions": {
+        "gdp_growth": 0.076,
+        "digital_access": 0.46,
+        "mobile_subscriptions": 1.0,
+        "manufacturing_growth": 0.125,
+        "poverty_rate": -0.378
+      },
+      "manufacturing_growth": {
+        "gdp_growth": 0.115,
+        "digital_access": 0.214,
+        "mobile_subscriptions": 0.125,
+        "manufacturing_growth": 1.0,
+        "poverty_rate": -0.055
+      },
+      "poverty_rate": {
+        "gdp_growth": 0.06,
+        "digital_access": -0.16,
+        "mobile_subscriptions": -0.378,
+        "manufacturing_growth": -0.055,
+        "poverty_rate": 1.0
+      }
+    },
+    "focus_with_target": {
+      "digital_access": -0.264,
+      "mobile_subscriptions": 0.106,
+      "manufacturing_growth": 0.089,
+      "poverty_rate": null
+    },
+    "pooled_with_target": {
+      "digital_access": -0.027,
+      "mobile_subscriptions": 0.076,
+      "manufacturing_growth": 0.115,
+      "poverty_rate": 0.06
+    },
+    "spearman_pooled_with_target": {
+      "digital_access": 0.072,
+      "mobile_subscriptions": 0.128,
+      "manufacturing_growth": 0.177,
+      "poverty_rate": -0.014
+    },
+    "n_obs": 161
+  },
+  "panel_regression": {
+    "model": "two-way fixed effects OLS: log gdp_growth on drivers, country and year effects; standard errors clustered by country",
+    "dependent": "log gdp_growth",
+    "coefficients": [
+      {
+        "term": "log Digital access",
+        "id": "digital_access",
+        "coef": 0.1328,
+        "se": 0.046,
+        "p_value": 0.0039,
+        "ci95": [
+          0.0426,
+          0.223
+        ]
+      },
+      {
+        "term": "log Mobile subscriptions",
+        "id": "mobile_subscriptions",
+        "coef": 0.113,
+        "se": 0.1104,
+        "p_value": 0.3061,
+        "ci95": [
+          -0.1034,
+          0.3294
+        ]
+      },
+      {
+        "term": "Manufacturing growth (pp)",
+        "id": "manufacturing_growth",
+        "coef": 0.0146,
+        "se": 0.0192,
+        "p_value": 0.4488,
+        "ci95": [
+          -0.0231,
+          0.0523
+        ]
+      }
+    ],
+    "n_obs": 151,
+    "n_countries": 7,
+    "years": [
+      2000,
+      2023
+    ],
+    "r2_within": 0.113,
+    "r2_overall": 0.6167,
+    "note": "Few clusters: treat p-values as indicative."
+  },
+  "regression_models": {
+    "leaderboard": [
+      {
+        "model": "random_forest",
+        "family": "machine learning",
+        "folds": 3,
+        "rmse_log": 0.4542,
+        "mape": 44.197,
+        "rank": 1
+      },
+      {
+        "model": "ridge_fe",
+        "family": "regularised linear",
+        "folds": 3,
+        "rmse_log": 0.4566,
+        "mape": 46.89,
+        "rank": 2
+      },
+      {
+        "model": "country_fixed_effects",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.4617,
+        "mape": 48.015,
+        "rank": 3
+      },
+      {
+        "model": "gradient_boosting",
+        "family": "machine learning",
+        "folds": 3,
+        "rmse_log": 0.4728,
+        "mape": 44.559,
+        "rank": 4
+      },
+      {
+        "model": "pooled_ols",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.5523,
+        "mape": 57.915,
+        "rank": 5
+      },
+      {
+        "model": "country_fe_with_trends",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.5651,
+        "mape": 52.54,
+        "rank": 6
+      },
+      {
+        "model": "first_difference_ols",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.6647,
+        "mape": 42.255,
+        "rank": 7
+      }
+    ],
+    "best": "random_forest",
+    "selection_metric": "RMSE of log outcome, blocked time-series CV",
+    "cv": {
+      "folds": 3,
+      "block_years": 4,
+      "scheme": "train on earlier years, test on next block"
+    },
+    "importance_model": "random_forest",
+    "permutation_importance": [
+      {
+        "driver": "manufacturing_growth",
+        "importance": 0.12702
+      },
+      {
+        "driver": "digital_access",
+        "importance": 0.03129
+      },
+      {
+        "driver": "mobile_subscriptions",
+        "importance": 0.02647
+      }
+    ]
+  },
+  "accuracy": {
+    "definition": "Accuracy = 100% minus the mean absolute percentage error (MAPE) on held-out years in cross-validation",
+    "explanatory": {
+      "model": "Random forest",
+      "model_id": "random_forest",
+      "mape_pct": 44.197,
+      "accuracy_pct": 55.8
+    },
+    "explanatory_benchmark": {
+      "model": "Pooled OLS",
+      "accuracy_pct": 42.09
+    }
+  },
+  "model_selection_file": "analysis/model_selection.json"
+}

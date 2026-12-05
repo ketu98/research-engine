@@ -1,0 +1,423 @@
+{
+ "title": "Digital Access and Growth",
+ "paper_title": "Impact of Digital Access on Manufacturing Growth and Poverty in India and Similar Economies",
+ "domain": "economic-development",
+ "country": "India",
+ "author": "Aniket Ghosh",
+ "framing_by_ai": true,
+ "findings": {
+  "target": "gdp_growth",
+  "label": "GDP growth",
+  "label_l": "Economic Growth",
+  "unit": "%",
+  "country": "India",
+  "trend": {
+   "indicator": "gdp_growth",
+   "label": "GDP growth",
+   "unit": "%",
+   "first_year": 2000,
+   "first_value": 3.841,
+   "last_year": 2023,
+   "last_value": 7.2102,
+   "change_pct": null,
+   "change_pp": 3.37,
+   "cagr_pct": null,
+   "mean": 6.1643,
+   "sd": 3.0936,
+   "n": 24,
+   "first": "3.8%",
+   "last": "7.2%",
+   "change": "rose by 3.4 percentage points"
+  },
+  "compare": {
+   "rows": [
+    [
+     "India",
+     7.2102,
+     true
+    ],
+    [
+     "Bangladesh",
+     5.7751,
+     false
+    ],
+    [
+     "China",
+     5.416,
+     false
+    ],
+    [
+     "Indonesia",
+     5.0488,
+     false
+    ],
+    [
+     "Vietnam",
+     4.9787,
+     false
+    ],
+    [
+     "Brazil",
+     3.2417,
+     false
+    ],
+    [
+     "Thailand",
+     2.2488,
+     false
+    ]
+   ],
+   "year": 2023,
+   "rank": 1,
+   "n": 7,
+   "top": [
+    "India",
+    "7.2%"
+   ],
+   "bottom": [
+    "Thailand",
+    "2.2%"
+   ]
+  },
+  "drivers": {
+   "items": [
+    {
+     "name": "Digital access",
+     "clear": true,
+     "up": true,
+     "say": "When digital access rose within a country, Economic Growth tended to go up."
+    },
+    {
+     "name": "Mobile subscriptions",
+     "clear": false,
+     "say": "For mobile subscriptions, the study found no clear link once each country's own differences were taken into account."
+    },
+    {
+     "name": "Manufacturing growth",
+     "clear": false,
+     "say": "For manufacturing growth, the study found no clear link once each country's own differences were taken into account."
+    }
+   ],
+   "n_countries": 7
+  }
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "heading": "Digital Access and Growth",
+   "sub": "How does digital access affect growth and poverty?",
+   "say": [
+    "Digital Access and Growth.",
+    "Here is the research, explained in plain language."
+   ],
+   "id": "s01"
+  },
+  {
+   "kind": "stats",
+   "kicker": "The problem",
+   "heading": "The problem",
+   "stats": [
+    {
+     "value": 7.2102,
+     "unit": "%",
+     "label": "Economic Growth in India, 2023",
+     "icon": null,
+     "say": "In 2023, Economic Growth in India stood at 7.2%."
+    },
+    {
+     "value": 13.3128,
+     "unit": "%",
+     "label": "Manufacturing growth (of GDP), 2023",
+     "icon": null,
+     "say": "And manufacturing growth is 13.3% of GDP."
+    }
+   ],
+   "say": [
+    "Not all countries have equal digital access.",
+    "Some areas lack the tools needed for growth.",
+    "In 2023, Economic Growth in India stood at 7.2%.",
+    "And manufacturing growth is 13.3% of GDP."
+   ],
+   "id": "s02"
+  },
+  {
+   "kind": "points",
+   "kicker": "Why it matters",
+   "heading": "Why should you care?",
+   "points": [
+    "Boosts economy",
+    "Reduces poverty"
+   ],
+   "say": [
+    "Helps businesses grow and gives people better jobs.",
+    "Shows how technology can change lives."
+   ],
+   "reveal": [
+    1,
+    2
+   ],
+   "id": "s03"
+  },
+  {
+   "kind": "statement",
+   "kicker": "The research question",
+   "heading": "How does digital access affect growth and poverty?",
+   "say": [
+    "More digital tools mean better jobs and less poverty.",
+    "What does the study find about India?"
+   ],
+   "id": "s04"
+  },
+  {
+   "kind": "flow",
+   "kicker": "How the study worked",
+   "heading": "What the study did",
+   "steps": [
+    {
+     "icon": "database",
+     "label": "24 years of official data",
+     "say": "It collected 24 years of official data from the World Bank."
+    },
+    {
+     "icon": "globe",
+     "label": "India + 6 countries",
+     "say": "It put India side by side with 6 other countries."
+    },
+    {
+     "icon": "chart-line",
+     "label": "Measured the trend",
+     "say": "It measured how fast things changed, and whether the change is real or just noise."
+    },
+    {
+     "icon": "search",
+     "label": "Tested what moves it",
+     "say": "It tested which factors move Economic Growth up or down."
+    }
+   ],
+   "say": [
+    "Here is what the study actually did, step by step.",
+    "It collected 24 years of official data from the World Bank.",
+    "It put India side by side with 6 other countries.",
+    "It measured how fast things changed, and whether the change is real or just noise.",
+    "It tested which factors move Economic Growth up or down."
+   ],
+   "id": "s05"
+  },
+  {
+   "kind": "points",
+   "kicker": "Key terms",
+   "heading": "What the numbers mean",
+   "points": [
+    "GDP growth",
+    "Digital access",
+    "Mobile subscriptions",
+    "Manufacturing growth"
+   ],
+   "say": [
+    "First, a quick guide to what was measured.",
+    "How much money a country makes each year.",
+    "How many people have internet and phones.",
+    "Mobile subscriptions is measured in  subscriptions per 100 people.",
+    "Manufacturing growth is measured in % of GDP."
+   ],
+   "reveal": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "id": "s06"
+  },
+  {
+   "kind": "chart",
+   "chart": "trend",
+   "kicker": "Finding 1: the trend",
+   "heading": "Economic Growth in India",
+   "say": [
+    "The first finding is the trend.",
+    "In 2000, Economic Growth was 3.8%. By 2023 it was 7.2%.",
+    "So over 23 years, it rose by 3.4 percentage points."
+   ],
+   "id": "s07"
+  },
+  {
+   "kind": "chart",
+   "chart": "compare",
+   "kicker": "Finding 2: compared with others",
+   "heading": "Where India stands (2023)",
+   "say": [
+    "Next, the study compared India with other countries.",
+    "In 2023, India was the highest of the 7 countries.",
+    "India was highest at 7.2%, and Thailand was lowest at 2.2%."
+   ],
+   "id": "s08"
+  },
+  {
+   "kind": "drivers",
+   "kicker": "Finding 3: what is linked to it",
+   "heading": "What moves Economic Growth?",
+   "items": [
+    {
+     "name": "Digital access",
+     "clear": true,
+     "up": true,
+     "say": "When digital access rose within a country, Economic Growth tended to go up."
+    },
+    {
+     "name": "Mobile subscriptions",
+     "clear": false,
+     "say": "For mobile subscriptions, the study found no clear link once each country's own differences were taken into account."
+    },
+    {
+     "name": "Manufacturing growth",
+     "clear": false,
+     "say": "For manufacturing growth, the study found no clear link once each country's own differences were taken into account."
+    }
+   ],
+   "say": [
+    "The study then tested what goes with Economic Growth rising or falling.",
+    "It compared changes inside each country over time, so fixed differences between countries do not distort the picture.",
+    "When digital access rose within a country, Economic Growth tended to go up.",
+    "For mobile subscriptions, the study found no clear link once each country's own differences were taken into account.",
+    "For manufacturing growth, the study found no clear link once each country's own differences were taken into account."
+   ],
+   "id": "s09"
+  },
+  {
+   "kind": "points",
+   "kicker": "What it means",
+   "heading": "So what does this tell us?",
+   "points": [
+    "GDP growth increases",
+    "No clear link for mobiles"
+   ],
+   "say": [
+    "Digital access helps GDP grow more.",
+    "But mobile phones don't always help as much."
+   ],
+   "reveal": [
+    1,
+    2
+   ],
+   "id": "s10"
+  },
+  {
+   "kind": "solutions",
+   "kicker": "The solutions",
+   "heading": "How the study suggests fixing it",
+   "items": [
+    {
+     "short": "Build more digital infrastructure",
+     "because": "GDP growth increases with digital access",
+     "say": "Create more internet and phone services."
+    },
+    {
+     "short": "Focus on rural areas",
+     "because": "Mobile subscriptions don't clearly help",
+     "say": "Improve phones in farmland and villages."
+    },
+    {
+     "short": "Monitor and adjust",
+     "because": "Use machine learning models",
+     "say": "Check progress and change plans."
+    }
+   ],
+   "say": [
+    "Based on these findings, the study proposes solutions.",
+    "GDP growth increases with digital access. Create more internet and phone services.",
+    "Mobile subscriptions don't clearly help. Improve phones in farmland and villages.",
+    "Use machine learning models. Check progress and change plans."
+   ],
+   "id": "s11"
+  },
+  {
+   "kind": "points",
+   "kicker": "Keep in mind",
+   "heading": "The limits of this study",
+   "points": [
+    "Links, not proof of cause",
+    "Only 7 countries compared",
+    "Forecasts assume the past continues"
+   ],
+   "say": [
+    "A few honest limits.",
+    "The study finds patterns in the data; it does not prove what causes what.",
+    "It compares only 7 countries, so some results are uncertain.",
+    "And forecasts assume the past pattern continues, so new policies can change the outcome."
+   ],
+   "reveal": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "id": "s12"
+  },
+  {
+   "kind": "end",
+   "kicker": "The takeaway",
+   "heading": "Increase digital access to boost growth and reduce poverty.",
+   "say": [
+    "Increase digital access to boost growth and reduce poverty.",
+    "The full paper, with all the data and methods, is in this folder.",
+    "Research by Aniket Ghosh. Thanks for watching."
+   ],
+   "id": "s13"
+  }
+ ],
+ "series": {
+  "years": [
+   2000,
+   2001,
+   2002,
+   2003,
+   2004,
+   2005,
+   2006,
+   2007,
+   2008,
+   2009,
+   2010,
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023
+  ],
+  "values": [
+   3.84099115686554,
+   4.82396626397303,
+   3.80397532120038,
+   7.86038147545045,
+   7.92293661307978,
+   7.92343062131789,
+   8.06073257305057,
+   7.66081506510766,
+   3.08669805950082,
+   7.8618888330338,
+   8.49758470165625,
+   5.24131620024293,
+   5.45638755164772,
+   6.38610640091713,
+   7.41022760516977,
+   7.99625378567987,
+   8.25630550176662,
+   6.79538341902422,
+   6.45385134495295,
+   3.87143694070524,
+   -5.77772470687303,
+   9.68959249191741,
+   7.6093649776932,
+   7.210224629335
+  ]
+ }
+}

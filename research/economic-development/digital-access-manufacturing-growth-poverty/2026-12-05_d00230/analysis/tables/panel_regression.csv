@@ -1,0 +1,4 @@
+term,id,coef,se,p_value,ci95
+log Digital access,digital_access,0.1328,0.046,0.0039,"[0.0426, 0.223]"
+log Mobile subscriptions,mobile_subscriptions,0.113,0.1104,0.3061,"[-0.1034, 0.3294]"
+Manufacturing growth (pp),manufacturing_growth,0.0146,0.0192,0.4488,"[-0.0231, 0.0523]"

@@ -1,0 +1,160 @@
+iso3,country,year,value,indicator
+BGD,Bangladesh,2023,22.3420188692022,manufacturing_growth
+BGD,Bangladesh,2022,21.7648193612213,manufacturing_growth
+BGD,Bangladesh,2021,21.2356729879977,manufacturing_growth
+BGD,Bangladesh,2020,20.5983315908994,manufacturing_growth
+BGD,Bangladesh,2019,21.2079438820896,manufacturing_growth
+BGD,Bangladesh,2018,20.8022959266315,manufacturing_growth
+BGD,Bangladesh,2017,20.0750615064997,manufacturing_growth
+BGD,Bangladesh,2016,20.3479480962979,manufacturing_growth
+BGD,Bangladesh,2015,16.7886735625088,manufacturing_growth
+BGD,Bangladesh,2014,16.6127076619157,manufacturing_growth
+BGD,Bangladesh,2013,16.4420194729911,manufacturing_growth
+BGD,Bangladesh,2012,15.9142206710142,manufacturing_growth
+BGD,Bangladesh,2011,15.9967342498947,manufacturing_growth
+BGD,Bangladesh,2010,16.1212283592006,manufacturing_growth
+BGD,Bangladesh,2009,16.4801860604835,manufacturing_growth
+BGD,Bangladesh,2008,16.124366972693,manufacturing_growth
+BGD,Bangladesh,2007,15.9340729924007,manufacturing_growth
+BGD,Bangladesh,2006,15.3075621798679,manufacturing_growth
+BGD,Bangladesh,2005,14.743998758061,manufacturing_growth
+BGD,Bangladesh,2004,14.44207318664,manufacturing_growth
+BGD,Bangladesh,2003,14.1454615609431,manufacturing_growth
+BGD,Bangladesh,2002,14.3174375493986,manufacturing_growth
+BGD,Bangladesh,2001,14.1783570229665,manufacturing_growth
+BGD,Bangladesh,2000,14.035315753916,manufacturing_growth
+BRA,Brazil,2023,13.2531636224002,manufacturing_growth
+BRA,Brazil,2022,13.0740816282273,manufacturing_growth
+BRA,Brazil,2021,11.9043730112478,manufacturing_growth
+BRA,Brazil,2020,10.692931568332,manufacturing_growth
+BRA,Brazil,2019,10.3325005328998,manufacturing_growth
+BRA,Brazil,2018,10.5284573770078,manufacturing_growth
+BRA,Brazil,2017,10.7214980093214,manufacturing_growth
+BRA,Brazil,2016,10.7864511144495,manufacturing_growth
+BRA,Brazil,2015,10.5209374571105,manufacturing_growth
+BRA,Brazil,2014,10.3370973963623,manufacturing_growth
+BRA,Brazil,2013,10.4796122911618,manufacturing_growth
+BRA,Brazil,2012,10.6759423074609,manufacturing_growth
+BRA,Brazil,2011,11.7837976692113,manufacturing_growth
+BRA,Brazil,2010,12.7218596106703,manufacturing_growth
+BRA,Brazil,2009,13.0594621488915,manufacturing_growth
+BRA,Brazil,2008,13.9551769000753,manufacturing_growth
+BRA,Brazil,2007,14.1542648057288,manufacturing_growth
+BRA,Brazil,2006,14.1089458704485,manufacturing_growth
+BRA,Brazil,2005,14.7382811396728,manufacturing_growth
+BRA,Brazil,2004,15.0995301566951,manufacturing_growth
+BRA,Brazil,2003,14.4507645634139,manufacturing_growth
+BRA,Brazil,2002,12.3569626659174,manufacturing_growth
+BRA,Brazil,2001,13.0895379357967,manufacturing_growth
+BRA,Brazil,2000,13.1346595913847,manufacturing_growth
+CHN,China,2023,25.0144267929987,manufacturing_growth
+CHN,China,2022,25.9806695043084,manufacturing_growth
+CHN,China,2021,26.621932558827,manufacturing_growth
+CHN,China,2020,25.5809804288007,manufacturing_growth
+CHN,China,2019,26.2594662949297,manufacturing_growth
+CHN,China,2018,27.34341880328,manufacturing_growth
+CHN,China,2017,27.5998559245177,manufacturing_growth
+CHN,China,2016,27.5237594259275,manufacturing_growth
+CHN,China,2015,28.3889960582852,manufacturing_growth
+CHN,China,2014,29.8300397890826,manufacturing_growth
+CHN,China,2013,30.1275021518721,manufacturing_growth
+CHN,China,2012,31.0143036500115,manufacturing_growth
+CHN,China,2011,31.5623565182378,manufacturing_growth
+CHN,China,2010,31.0748956423241,manufacturing_growth
+CHN,China,2009,31.0611528606438,manufacturing_growth
+CHN,China,2008,31.6169791482305,manufacturing_growth
+CHN,China,2007,31.9005932714931,manufacturing_growth
+CHN,China,2006,31.9945213596647,manufacturing_growth
+CHN,China,2005,31.6564574964127,manufacturing_growth
+CHN,China,2004,31.5101594673259,manufacturing_growth
+IDN,Indonesia,2023,18.6674487916783,manufacturing_growth
+IDN,Indonesia,2022,18.3361771080329,manufacturing_growth
+IDN,Indonesia,2021,19.2434077817738,manufacturing_growth
+IDN,Indonesia,2020,19.8664218856304,manufacturing_growth
+IDN,Indonesia,2019,19.7035390875513,manufacturing_growth
+IDN,Indonesia,2018,19.8631933835963,manufacturing_growth
+IDN,Indonesia,2017,20.1600223614347,manufacturing_growth
+IDN,Indonesia,2016,20.5229746805052,manufacturing_growth
+IDN,Indonesia,2015,20.9857874310206,manufacturing_growth
+IDN,Indonesia,2014,21.0751760505565,manufacturing_growth
+IDN,Indonesia,2013,21.0286886817218,manufacturing_growth
+IDN,Indonesia,2012,21.4509550553875,manufacturing_growth
+IDN,Indonesia,2011,21.7608545038476,manufacturing_growth
+IDN,Indonesia,2010,22.0386285924438,manufacturing_growth
+IDN,Indonesia,2009,26.3554745271064,manufacturing_growth
+IDN,Indonesia,2008,27.8142729854303,manufacturing_growth
+IDN,Indonesia,2007,27.0484127487931,manufacturing_growth
+IDN,Indonesia,2006,27.5375740802454,manufacturing_growth
+IDN,Indonesia,2005,27.4075074800459,manufacturing_growth
+IDN,Indonesia,2004,28.0658265856536,manufacturing_growth
+IDN,Indonesia,2003,28.2528418444569,manufacturing_growth
+IDN,Indonesia,2002,31.9532784940709,manufacturing_growth
+IDN,Indonesia,2001,30.7545972173123,manufacturing_growth
+IDN,Indonesia,2000,22.6597512078726,manufacturing_growth
+IND,India,2023,13.312843875072,manufacturing_growth
+IND,India,2022,13.3327202623974,manufacturing_growth
+IND,India,2021,14.3770288531286,manufacturing_growth
+IND,India,2020,14.1204853576923,manufacturing_growth
+IND,India,2019,13.4558075633394,manufacturing_growth
+IND,India,2018,14.8815306673017,manufacturing_growth
+IND,India,2017,15.0182387501718,manufacturing_growth
+IND,India,2016,15.1622371332529,manufacturing_growth
+IND,India,2015,15.5838545863713,manufacturing_growth
+IND,India,2014,15.0655701107589,manufacturing_growth
+IND,India,2013,15.253022692586,manufacturing_growth
+IND,India,2012,15.8169230071066,manufacturing_growth
+IND,India,2011,16.1393374446289,manufacturing_growth
+IND,India,2010,17.0299342498624,manufacturing_growth
+IND,India,2009,17.1435776672846,manufacturing_growth
+IND,India,2008,17.0986741489578,manufacturing_growth
+IND,India,2007,16.8645677754068,manufacturing_growth
+IND,India,2006,17.3036533311925,manufacturing_growth
+IND,India,2005,15.9730170446131,manufacturing_growth
+IND,India,2004,15.8272457405027,manufacturing_growth
+IND,India,2003,15.587386648646,manufacturing_growth
+IND,India,2002,15.5587017262956,manufacturing_growth
+IND,India,2001,15.3070212831531,manufacturing_growth
+IND,India,2000,15.9270230184323,manufacturing_growth
+THA,Thailand,2023,24.9848484402188,manufacturing_growth
+THA,Thailand,2022,27.0303300560283,manufacturing_growth
+THA,Thailand,2021,27.1593914745154,manufacturing_growth
+THA,Thailand,2020,25.5648835165284,manufacturing_growth
+THA,Thailand,2019,25.6215964143658,manufacturing_growth
+THA,Thailand,2018,26.7128343918527,manufacturing_growth
+THA,Thailand,2017,27.0148154805347,manufacturing_growth
+THA,Thailand,2016,27.1442393688371,manufacturing_growth
+THA,Thailand,2015,27.3740711959416,manufacturing_growth
+THA,Thailand,2014,27.5735009565918,manufacturing_growth
+THA,Thailand,2013,27.5886907461759,manufacturing_growth
+THA,Thailand,2012,27.9727873518431,manufacturing_growth
+THA,Thailand,2011,28.9958809244545,manufacturing_growth
+THA,Thailand,2010,30.9304788194459,manufacturing_growth
+THA,Thailand,2009,29.4621400654976,manufacturing_growth
+THA,Thailand,2008,30.5547305435118,manufacturing_growth
+THA,Thailand,2007,30.5874496669954,manufacturing_growth
+THA,Thailand,2006,30.1680799710117,manufacturing_growth
+THA,Thailand,2005,29.6150680597619,manufacturing_growth
+THA,Thailand,2004,29.4189680545022,manufacturing_growth
+THA,Thailand,2003,29.5805029456399,manufacturing_growth
+THA,Thailand,2002,28.5150317752876,manufacturing_growth
+THA,Thailand,2001,27.8267674786216,manufacturing_growth
+THA,Thailand,2000,28.375445282081,manufacturing_growth
+VNM,Viet Nam,2023,24.1127941421439,manufacturing_growth
+VNM,Viet Nam,2022,24.6563821395791,manufacturing_growth
+VNM,Viet Nam,2021,24.4593726835115,manufacturing_growth
+VNM,Viet Nam,2020,23.9472430412931,manufacturing_growth
+VNM,Viet Nam,2019,23.7867165015145,manufacturing_growth
+VNM,Viet Nam,2018,23.3671679233065,manufacturing_growth
+VNM,Viet Nam,2017,22.6271239749306,manufacturing_growth
+VNM,Viet Nam,2016,21.4882532002034,manufacturing_growth
+VNM,Viet Nam,2015,20.9600916821922,manufacturing_growth
+VNM,Viet Nam,2014,20.371229229791,manufacturing_growth
+VNM,Viet Nam,2013,20.6874536915425,manufacturing_growth
+VNM,Viet Nam,2012,20.2740924828827,manufacturing_growth
+VNM,Viet Nam,2011,18.694145538196,manufacturing_growth
+VNM,Viet Nam,2010,17.1305705708367,manufacturing_growth
+VNM,Viet Nam,2009,18.3010354592131,manufacturing_growth
+VNM,Viet Nam,2008,18.5796576460957,manufacturing_growth
+VNM,Viet Nam,2007,19.3804144953877,manufacturing_growth
+VNM,Viet Nam,2006,19.3807256267869,manufacturing_growth
+VNM,Viet Nam,2005,18.8232835631471,manufacturing_growth
