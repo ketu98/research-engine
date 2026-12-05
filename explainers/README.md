@@ -2,7 +2,11 @@
 
 Plain-language video explainers of every study in [research/](../research), for readers with no technical background. Each folder has the video (with captions), subtitles, the script and the paper.
 
-_6 explainers. Auto-updated after every run._
+_7 explainers. Auto-updated after every run._
+
+### [Renewable Energy in India](economic-development/renewable-energy-economic-growth-poverty-india/2026-12-05_2cf02a/README.md)
+
+`economic-development` · 2026-12-05 · [Watch](economic-development/renewable-energy-economic-growth-poverty-india/2026-12-05_2cf02a/explainer.mp4) · [Vertical](economic-development/renewable-energy-economic-growth-poverty-india/2026-12-05_2cf02a/explainer_vertical.mp4) · [Captions](economic-development/renewable-energy-economic-growth-poverty-india/2026-12-05_2cf02a/captions.srt) · [Script](economic-development/renewable-energy-economic-growth-poverty-india/2026-12-05_2cf02a/script.md) · [Paper](economic-development/renewable-energy-economic-growth-poverty-india/2026-12-05_2cf02a/paper.pdf)
 
 ### [Youth Unemployment in India](labour-economics/youth-unemployment/2026-12-04_fd2b6b/README.md)
 

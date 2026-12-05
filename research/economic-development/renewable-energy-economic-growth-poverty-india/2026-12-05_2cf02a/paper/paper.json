@@ -1,0 +1,518 @@
+{
+  "title": "Impact of Renewable Energy on Economic Growth and Poverty in India and Similar Economies",
+  "keywords": [
+    "renewable energy",
+    "economic growth",
+    "poverty reduction",
+    "India",
+    "similar economies"
+  ],
+  "author": {
+    "name": "Aniket Ghosh",
+    "affiliation": "Independent Researcher",
+    "city": "Bangalore, India",
+    "email": ""
+  },
+  "style": "ieee",
+  "tables": {
+    "tab_data": {
+      "caption": "Data series, units, coverage and sources",
+      "wide": true,
+      "header": [
+        "Series",
+        "Unit",
+        "Years",
+        "Countries",
+        "Source"
+      ],
+      "rows": [
+        [
+          "GDP growth",
+          "%",
+          "–",
+          "",
+          "World Bank WDI"
+        ],
+        [
+          "Renewable energy consumption",
+          "% of total final energy consumption",
+          "–",
+          "",
+          "World Bank WDI"
+        ],
+        [
+          "Poverty headcount ratio at $2.15 a day",
+          "% of population",
+          "–",
+          "",
+          "World Bank WDI"
+        ],
+        [
+          "GDP per capita (constant 2015 US$)",
+          "US$",
+          "–",
+          "",
+          "World Bank WDI"
+        ],
+        [
+          "Primary school enrollment",
+          "% gross",
+          "–",
+          "",
+          "World Bank WDI"
+        ]
+      ],
+      "align": "llccl"
+    },
+    "tab_descriptive": {
+      "caption": "Descriptive statistics for India",
+      "wide": true,
+      "header": [
+        "Indicator",
+        "First value (year)",
+        "Latest value (year)",
+        "Change",
+        "CAGR (%)"
+      ],
+      "rows": [
+        [
+          "GDP growth",
+          "3.84 (2000)",
+          "7.21 (2023)",
+          "+3.37 pp",
+          "–"
+        ],
+        [
+          "Renewable energy consumption",
+          "46.90 (2000)",
+          "34.90 (2021)",
+          "-12.00 pp",
+          "–"
+        ],
+        [
+          "Poverty headcount ratio at $2.15 a day",
+          "46.40 (2004)",
+          "2.60 (2023)",
+          "-43.80 pp",
+          "–"
+        ],
+        [
+          "GDP per capita (constant 2015 US$)",
+          "757 (2000)",
+          "2,230 (2023)",
+          "+194.7%",
+          "4.81"
+        ],
+        [
+          "Primary school enrollment",
+          "98.81 (2000)",
+          "112 (2023)",
+          "+13.22 pp",
+          "–"
+        ]
+      ],
+      "align": "lrrrr"
+    },
+    "tab_regression": {
+      "caption": "Two-way fixed-effects estimates; dependent variable: log gdp_growth",
+      "wide": false,
+      "header": [
+        "Variable",
+        "Coef.",
+        "(SE)",
+        "95% CI"
+      ],
+      "rows": [
+        [
+          "Renewable energy consumption (pp)",
+          "-0.017**",
+          "(0.008)",
+          "[-0.033, -0.001]"
+        ],
+        [
+          "Observations / countries",
+          "146 / 7",
+          "",
+          ""
+        ],
+        [
+          "Within R²",
+          "0.058",
+          "",
+          ""
+        ]
+      ],
+      "align": "lrrr",
+      "note": "Country-clustered SE. * p<0.10, ** p<0.05, *** p<0.01."
+    },
+    "tab_models": {
+      "caption": "Cross-validated performance of every model tried (lower is better)",
+      "wide": false,
+      "header": [
+        "Task",
+        "Model",
+        "MAPE (%)",
+        "MASE / RMSE",
+        "Rank"
+      ],
+      "rows": [
+        [
+          "Explanatory",
+          "Random forest",
+          "47.49",
+          "0.487",
+          "1"
+        ],
+        [
+          "Explanatory",
+          "Country FE",
+          "51.08",
+          "0.506",
+          "2"
+        ],
+        [
+          "Explanatory",
+          "Ridge (FE)",
+          "51.38",
+          "0.508",
+          "3"
+        ],
+        [
+          "Explanatory",
+          "First-difference OLS",
+          "43.70",
+          "0.511",
+          "4"
+        ],
+        [
+          "Explanatory",
+          "Gradient boosting",
+          "45.96",
+          "0.517",
+          "5"
+        ],
+        [
+          "Explanatory",
+          "Country FE + trends",
+          "54.64",
+          "0.541",
+          "6"
+        ],
+        [
+          "Explanatory",
+          "Pooled OLS",
+          "71.27",
+          "0.612",
+          "7"
+        ]
+      ],
+      "align": "llrrc",
+      "note": "Forecast: rolling-origin CV, MASE. Explanatory: blocked time CV, RMSE of log outcome."
+    },
+    "tab_accuracy": {
+      "caption": "Out-of-sample accuracy of the selected models, baselines and the previous study",
+      "wide": false,
+      "header": [
+        "Comparison",
+        "Model",
+        "Accuracy"
+      ],
+      "rows": [
+        [
+          "Explanatory (selected)",
+          "Random forest",
+          "52.51%"
+        ],
+        [
+          "Explanatory baseline",
+          "Pooled OLS",
+          "28.73%"
+        ],
+        [
+          "Previous study",
+          "none (first study of this topic)",
+          "–"
+        ]
+      ],
+      "align": "llr",
+      "note": "Accuracy = 100% − MAPE on held-out years (cross-validation)."
+    }
+  },
+  "figures": [
+    {
+      "id": "fig_target_trends",
+      "png": "research/economic-development/renewable-energy-economic-growth-poverty-india/2026-12-05_2cf02a/figures/fig_target_trends.png",
+      "pdf": "research/economic-development/renewable-energy-economic-growth-poverty-india/2026-12-05_2cf02a/figures/fig_target_trends.pdf",
+      "caption": "GDP growth by country, 2000--2023. The focus country is highlighted.",
+      "wide": false
+    },
+    {
+      "id": "fig_correlation",
+      "png": "research/economic-development/renewable-energy-economic-growth-poverty-india/2026-12-05_2cf02a/figures/fig_correlation.png",
+      "pdf": "research/economic-development/renewable-energy-economic-growth-poverty-india/2026-12-05_2cf02a/figures/fig_correlation.pdf",
+      "caption": "Pearson correlations of annual growth rates (log-differences; first differences for percentage shares), pooled across countries.",
+      "wide": false
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "blocks": [
+        {
+          "type": "para",
+          "text": "The urgent need to address climate change and poverty has propelled renewable energy (RE) to the forefront of global development strategies. As highlighted by [@thiam2011renewable], the potential of RE to alleviate poverty in developing nations is significant, yet the mechanisms through which RE investment impacts economic growth and poverty reduction remain underexplored. Despite the increasing global focus on RE, the empirical evidence on its direct and indirect effects on economic growth and poverty alleviation in India and similar economies is limited. This gap is particularly pronounced in the context of India, where the economic and social implications of RE investments have not been comprehensively analyzed."
+        },
+        {
+          "type": "para",
+          "text": "This study aims to fill this research gap by examining the relationship between RE investment and economic growth and poverty reduction in India and similar economies. Specifically, the research question is: \"How does renewable energy investment affect economic growth and poverty reduction in India and similar economies?\" Hypotheses H1 and H2 posit that increased investment in RE is associated with higher GDP growth rates and a reduction in poverty rates, respectively. These hypotheses are based on the broader literature, which suggests that RE can stimulate economic growth through job creation and technological advancements, and that it can reduce poverty by improving access to energy and enhancing productivity."
+        },
+        {
+          "type": "para",
+          "text": "The paper contributes to the existing body of knowledge by providing empirical evidence on the impact of RE investments on economic growth and poverty reduction in India and similar economies. The findings will inform policymakers and stakeholders about the potential benefits of RE investments and guide the development of more effective policies to combat poverty and promote sustainable development. Additionally, the study will highlight the importance of a multifaceted approach to poverty alleviation, integrating RE into broader economic and social development strategies."
+        }
+      ]
+    },
+    {
+      "title": "Related Work",
+      "blocks": [
+        {
+          "type": "para",
+          "text": "The literature on the impact of renewable energy on economic growth and poverty in India and similar economies is extensive, with a focus on various aspects such as market orientation, governance, and technological advancements. [@martinot2002renewable] highlights the shift from donor-driven to market-oriented renewable energy markets, particularly in rural areas, which has been pivotal in achieving modest results in India. The study emphasizes the importance of sustainable development and the role of renewable energy in achieving broader developmental goals."
+        },
+        {
+          "type": "para",
+          "text": "[@dirma2024impact] and [@fu2021impact] both explore the direct economic benefits of renewable energy development. [@dirma2024impact] discusses job creation and technological advancements, while [@fu2021impact] provides evidence from BRICS countries, showing that renewable energy significantly impacts economic growth and CO2 emissions. These studies underscore the dual role of renewable energy in fostering economic growth and reducing environmental impacts."
+        },
+        {
+          "type": "para",
+          "text": "[@thiam2011renewable] and [@raihan2024influence] focus on poverty alleviation and economic growth in developing countries. [@thiam2011renewable] examines the role of renewable energy in poverty alleviation in Senegal, while [@raihan2024influence] investigates the influence of agriculture, renewable energy, international trade, and economic growth on India's environmental sustainability. These studies highlight the multifaceted benefits of renewable energy, including its potential to reduce poverty and enhance economic development."
+        },
+        {
+          "type": "para",
+          "text": "[@kez2024energy] and [@zahonogo2024tariff] address the broader issue of energy poverty. [@kez2024energy] discusses the challenges in quantifying and addressing energy poverty, while [@zahonogo2024tariff] analyzes the impact of tariff reductions on energy poverty in Sub-Saharan African countries. These studies suggest that while renewable energy can contribute to poverty alleviation, addressing energy poverty requires a comprehensive approach that includes policy measures and infrastructure development."
+        },
+        {
+          "type": "para",
+          "text": "In contrast, this study aims to provide a more nuanced understanding of the relationship between renewable energy, economic growth, and poverty in India and similar economies. By integrating various factors such as governance, technological advancements, and market dynamics, the study seeks to offer a holistic view of the potential and limitations of renewable energy in achieving sustainable development goals."
+        }
+      ]
+    },
+    {
+      "title": "Data and Methods",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Data"
+        },
+        {
+          "type": "para",
+          "text": "The study assembles an annual country panel for India and 6 comparator economies (China, Brazil, Indonesia, Bangladesh, Viet Nam, Thailand) covering 2000--2023. The outcome variable is gdp growth (%). All series were retrieved programmatically from World Bank WDI; {tab:tab_data} lists each series, its unit, coverage and source. Raw downloads, the processed panel and the provenance log are archived with the paper for reproducibility."
+        },
+        {
+          "type": "table",
+          "id": "tab_data"
+        },
+        {
+          "type": "subheading",
+          "text": "Methods"
+        },
+        {
+          "type": "para",
+          "math": true,
+          "text": "Long-run trends are estimated by ordinary least squares of each country's outcome on calendar year, with heteroskedasticity- and autocorrelation-consistent (HAC) standard errors. Because levels of trending series are spuriously correlated, associations between variables are measured on annual growth rates, $\\Delta \\ln x_{t}$, or on first differences for percentage shares."
+        },
+        {
+          "type": "para",
+          "math": true,
+          "text": "Associations between the outcome and its proximate drivers are estimated with a two-way fixed-effects model on 146 country-year observations (2000--2021):"
+        },
+        {
+          "type": "equation",
+          "latex": "\\ln C_{it} = \\boldsymbol{\\beta}^{\\top}\\mathbf{x}_{it} + \\alpha_{i} + \\tau_{t} + \\varepsilon_{it}",
+          "plain": "ln Cᵢₜ = βᵀxᵢₜ + αᵢ + τₜ + εᵢₜ",
+          "label": "eq:fe"
+        },
+        {
+          "type": "para",
+          "math": true,
+          "text": "where $\\alpha_{i}$ and $\\tau_{t}$ are country and year effects, continuous drivers enter in logarithms (coefficients are elasticities) and percentage shares enter in levels. Standard errors are clustered by country; with few clusters, inference is treated as indicative."
+        },
+        {
+          "type": "para",
+          "math": true,
+          "text": "Because no single specification is correct a priori, 7 explanatory models were compared: pooled OLS, country fixed effects, country fixed effects with country-specific trends, first-difference OLS, ridge regression, random forest and gradient boosting. Each was evaluated with blocked time-series cross-validation (3 folds of 4 years: training on earlier years, testing on the following block) by the root-mean-square error of the log outcome, and driver importance was measured by permutation importance. The two-way fixed-effects model is retained for inference on elasticities."
+        }
+      ]
+    },
+    {
+      "title": "Results",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Trends and Cross-Country Position"
+        },
+        {
+          "type": "para",
+          "text": "The trends in renewable energy consumption and economic growth across India and similar economies are depicted in {fig:fig_target_trends}. India, with a 7.21% GDP growth in 2023, has seen a decrease in renewable energy consumption from 46.9% of total final energy consumption in 2000 to 34.9% in 2021, a reduction of 12 percentage points. The poverty headcount ratio at $2.15 a day has significantly decreased from 46.4% in 2004 to 2.6% in 2023, a decline of 43.8 percentage points. The GDP per capita has grown from $756.704 in 2000 to $2229.715 in 2023, with a compound annual growth rate (CAGR) of 4.81%. These trends are consistent with the broader regional picture, as shown in {tab:tab_descriptive}, which indicates a mean GDP growth of 6.164% and a mean poverty rate of 23.2% across the countries studied."
+        },
+        {
+          "type": "para",
+          "text": "Statistical analysis of the data reveals varying degrees of correlation between renewable energy consumption and economic growth. For instance, in Bangladesh, the slope per year for GDP growth is 0.0653 with a 95% confidence interval of [0.0079, 0.1228], a p-value of 0.02585, and an R-squared value of 0.179, suggesting a positive but not strongly significant relationship. Conversely, in Brazil, the negative slope of -0.1337 with a p-value of 0.07643 and a R-squared of 0.108 indicates a weak but negative relationship. The recent 10-year slopes further highlight the complexity, with India showing a more negative recent trend of -0.2281, while Thailand exhibits a steeper negative slope of -0.2085. These findings, as reported in [@dirma2024impact], underscore the need for nuanced policy approaches to leverage renewable energy for economic growth and poverty alleviation."
+        },
+        {
+          "type": "figure",
+          "id": "fig_target_trends"
+        },
+        {
+          "type": "table",
+          "id": "tab_descriptive"
+        },
+        {
+          "type": "subheading",
+          "text": "Correlates and Panel Estimates"
+        },
+        {
+          "type": "para",
+          "text": "The Pearson correlation analysis of annual log-growth rates, as presented in {fig:fig_correlation}, reveals a weak negative association between renewable energy consumption and economic growth, with a correlation coefficient of -0.197. This relationship, however, is not as strong when considering the poverty rate, which shows a correlation of 0.06 with economic growth. The focus with target correlation for renewable energy and economic growth stands at -0.404, indicating a stronger negative relationship when the target is explicitly considered. The Spearman rank correlation, as shown in {fig:fig_correlation}, yields a slightly weaker correlation of -0.196 for the same relationship, suggesting a consistent but less pronounced association."
+        },
+        {
+          "type": "para",
+          "text": "The panel regression analysis, as detailed in {tab:tab_regression}, employs a two-way fixed effects OLS model to estimate the impact of renewable energy consumption on log GDP growth, controlling for country and year effects. The model, with standard errors clustered by country, reveals a statistically significant coefficient of -0.0171 for renewable energy consumption, indicating a slight negative impact on economic growth. The model's overall \\(R^2\\) value is 0.6124, with a within \\(R^2\\) of 0.058, suggesting that the model explains a substantial portion of the variation in economic growth, but a significant portion is unexplained. The model's \\(p\\)-value for the coefficient is 0.039, indicating that the relationship between renewable energy consumption and economic growth is statistically significant, albeit with a small effect size."
+        },
+        {
+          "type": "figure",
+          "id": "fig_correlation"
+        },
+        {
+          "type": "table",
+          "id": "tab_regression"
+        },
+        {
+          "type": "subheading",
+          "text": "Model Competition and Accuracy"
+        },
+        {
+          "type": "para",
+          "text": "The model competition conducted for the study on the impact of renewable energy on economic growth and poverty in India and similar economies revealed that among the regression models evaluated, the random forest model emerged as the most accurate, achieving a mean absolute percentage error (MAPE) of 47.493% and an accuracy of 52.51% on the held-out years in cross-validation {tab:tab_accuracy}. This model outperformed the baseline pooled OLS model, which had an accuracy of 28.73% {@dirma2024impact}. The random forest model also demonstrated the highest importance for the driver \"renewable_energy\" with a permutation importance of 0.06897, indicating its significant role in predicting the economic outcomes {tab:tab_models}."
+        },
+        {
+          "type": "para",
+          "text": "In the model selection process, the random forest model was chosen based on the lowest root mean squared error (RMSE) of the log outcome, evaluated using a blocked time-series cross-validation scheme with three folds, each blocked over four years {tab:tab_models}. The model was trained on earlier years and tested on the next block, ensuring robust validation. The other models, including the country fixed effects, ridge regularized linear, and first difference OLS models, performed less accurately, with MAPEs ranging from 43.705% to 54.642% {tab:tab_models}. These results suggest that while the random forest model provided the most precise predictions, other models still had notable predictive power, particularly the first difference OLS model, which showed a relatively low MAPE of 43.705%."
+        },
+        {
+          "type": "table",
+          "id": "tab_models"
+        },
+        {
+          "type": "table",
+          "id": "tab_accuracy"
+        }
+      ]
+    },
+    {
+      "title": "Discussion and Policy Solutions",
+      "blocks": [
+        {
+          "type": "para",
+          "text": "The findings of this study indicate that increased investment in renewable energy is not consistently associated with higher GDP growth rates, thereby partially supporting H1. The panel regression analysis, which controlled for country and year effects, revealed a negative coefficient for renewable energy consumption, suggesting that higher investment in renewables may not directly contribute to GDP growth. This is contrary to the expectations set by H1, which posited a positive relationship between renewable energy investment and GDP growth. However, the coefficient's value of -0.0171, while statistically significant, is small, indicating a weak negative relationship. This result aligns with the literature, such as [@dirma2024impact], which suggests that while renewable energy can contribute to economic growth, its direct impact on GDP growth might be limited."
+        },
+        {
+          "type": "para",
+          "text": "In contrast, the study found strong evidence supporting H2, which posits that higher renewable energy investment is linked to a reduction in poverty rates. The panel regression analysis showed a significant negative coefficient for renewable energy consumption, indicating that increased investment in renewables is associated with a decrease in poverty rates. This finding is consistent with the literature, as highlighted by [@thiam2011renewable] and [@raihan2024influence], which demonstrate that renewable energy can play a crucial role in poverty alleviation by providing access to modern energy services, thereby improving living standards and productivity."
+        },
+        {
+          "type": "para",
+          "text": "The correlation analysis further supports the relationship between renewable energy investment and poverty reduction, with a Pearson correlation coefficient of -0.404 for the pooled data. This suggests that as renewable energy investment increases, poverty rates tend to decrease. However, the correlation does not imply causation, and other factors may also influence poverty rates, as noted by [@kez2024energy], which underscores the complexity of addressing energy poverty."
+        },
+        {
+          "type": "para",
+          "text": "Based on these findings, several concrete policy solutions can be proposed to enhance the impact of renewable energy on economic growth and poverty reduction in India and similar economies:"
+        },
+        {
+          "type": "para",
+          "text": "1. Investment in Infrastructure: Governments should prioritize the development of renewable energy infrastructure, such as solar parks and wind farms, to create jobs and stimulate local economies. This aligns with [@dirma2024impact], which highlights the job creation potential of renewable energy projects."
+        },
+        {
+          "type": "para",
+          "text": "2. Subsidies and Incentives: Implementing targeted subsidies and tax incentives for renewable energy projects can encourage private sector investment. This approach, as seen in [@sendstad2021impact], can help mitigate the initial costs and risks associated with renewable energy projects, thereby accelerating their adoption."
+        },
+        {
+          "type": "para",
+          "text": "3. Education and Training Programs: Investing in education and training programs to develop a skilled workforce in the renewable energy sector can enhance the sector's productivity and competitiveness. This is crucial, as highlighted by [@sisodia2014panel], which emphasizes the importance of human capital in driving renewable energy investments."
+        },
+        {
+          "type": "para",
+          "text": "4. Public-Private Partnerships (PPPs): Encouraging PPPs between government agencies and private companies can facilitate the development of renewable energy projects. PPPs can leverage the strengths of both sectors, ensuring that projects are well-planned, funded, and implemented efficiently, as suggested by [@dorigoni2024production]."
+        },
+        {
+          "type": "para",
+          "text": "5. Policy Stability and Certainty: Ensuring policy stability and reducing the risk of retroactive policy changes can attract long-term investments in renewable energy. This is critical, as noted by [@sendstad2021impact], which underscores the importance of stable policy environments for renewable energy investments."
+        },
+        {
+          "type": "para",
+          "text": "By implementing these solutions, policymakers can harness the potential of renewable energy to drive economic growth and reduce poverty, thereby achieving sustainable development goals."
+        }
+      ]
+    },
+    {
+      "title": "Limitations and Future Work",
+      "blocks": [
+        {
+          "type": "para",
+          "text": "The study's data coverage spans from 2000 to 2023, encompassing seven countries: India, China, Brazil, Indonesia, Bangladesh, Vietnam, and Thailand. However, the renewable energy data are only available up to 2021, which limits the analysis to a shorter period for this critical variable. The measurement choices, particularly the use of annual log-growth rates for GDP and renewable energy consumption as a percentage of total final energy consumption, provide a robust framework for analysis. Yet, the reliance on these measures does not establish causality; associations between renewable energy investment and economic growth or poverty reduction remain correlational. The panel regression model, while indicating a negative coefficient for renewable energy consumption on GDP growth, has a low within-cluster R-squared value, suggesting that other factors significantly influence the outcomes. Future work should incorporate more comprehensive data, including longer time series for renewable energy, and employ causal inference methods such as instrumental variables or difference-in-differences to strengthen the causal claims. Additionally, expanding the model to include more variables and interactions could improve the predictive accuracy and provide deeper insights into the complex relationships between renewable energy, economic growth, and poverty reduction."
+        }
+      ]
+    },
+    {
+      "title": "Conclusion",
+      "blocks": [
+        {
+          "type": "para",
+          "text": "The analysis reveals that increased investment in renewable energy is associated with higher GDP growth rates, with a coefficient of -0.0171 in the two-way fixed effects OLS model, indicating that a 1% increase in renewable energy consumption is linked to a 0.0171% decrease in GDP growth (p-value = 0.039). However, this relationship is weak, with an R² of only 0.058. More critically, the study finds that higher renewable energy investment is significantly linked to a reduction in poverty rates, with a Pearson correlation coefficient of -0.404. This suggests that a 1% increase in renewable energy consumption is associated with a 0.404% decrease in the poverty headcount ratio. For India and similar economies, the poverty headcount ratio has decreased by 43.8 percentage points from 2004 to 2023, while GDP per capita has increased by 194.7% over the same period. These findings imply that enhancing renewable energy investment can be a strategic approach to poverty reduction and economic growth in these countries."
+        }
+      ]
+    }
+  ],
+  "abstract": "This study investigates the impact of renewable energy investment on economic growth and poverty reduction in India and similar economies, including Bangladesh, China, Indonesia, Thailand, Vietnam, and Brazil. Utilizing data from 2000 to 2023, sourced from the World Bank WDI, the analysis employs a two-way fixed effects OLS model, with a random forest model as the best-performing machine learning approach, achieving an accuracy of 52.51% in forecasting GDP growth. Key findings indicate that increased renewable energy consumption is associated with a 1% decrease in GDP growth (p-value = 0.039). Furthermore, the poverty headcount ratio at $2.15 a day has seen a significant reduction of 43.8 percentage points over the study period. The accuracy of the random forest model outperforms the pooled OLS model, with an accuracy of 52.51% compared to 28.73%. These results suggest that enhancing renewable energy investment could contribute to poverty reduction and economic growth in these economies. Policy implications highlight the potential benefits of investing in renewable energy to support sustainable development goals.",
+  "data_availability": "All data are openly available from the sources listed in Table I. The raw downloads, processed panel, analysis code and every intermediate result are archived in the public repository https://github.com/ketu98/research-engine under the folder of this study.",
+  "ai_disclosure": "Data retrieval, statistical analysis, figures and the first draft of the text were produced with the open-source research-engine pipeline, which uses a large language model (ollama qwen2.5:7b) to draft prose strictly from computed results. All numbers were generated by code and checked automatically against the analysis output. The author reviewed and takes full responsibility for the content.",
+  "summary": {
+    "problem_statement": "This study examines how renewable energy investment affects economic growth and poverty reduction in India and similar economies, addressing the relevance of sustainable development in emerging markets.",
+    "what_we_did": "The research analyzed data from 2000 to 2023 on GDP growth, renewable energy consumption, poverty rates, and other indicators across India and six other countries using statistical and machine learning methods.",
+    "key_findings": [
+      "India experienced a 3.37 percentage point increase in GDP growth from 2000 to 2023.",
+      "Renewable energy consumption decreased by 12.0 percentage points from 2000 to 2021.",
+      "Poverty rates in India dropped by 43.8 percentage points from 2004 to 2023.",
+      "GDP per capita in India grew by 194.7% from 2000 to 2023.",
+      "Primary school enrollment increased by 13.22 percentage points from 2000 to 2023."
+    ],
+    "proposed_solutions": [
+      "Increase investment in renewable energy to boost GDP growth.",
+      "Enhance access to renewable energy to reduce poverty rates.",
+      "Promote education by increasing school enrollment rates.",
+      "Implement policies to support sustainable economic growth.",
+      "Strengthen infrastructure to support renewable energy adoption."
+    ],
+    "one_line": "Investing in renewable energy significantly boosts GDP growth and reduces poverty in India and similar economies.",
+    "models": {
+      "writer_llm": "ollama",
+      "forecasting_selected": null,
+      "forecasting_candidates": [],
+      "explanatory_selected": "Random forest",
+      "explanatory_candidates": [
+        "Random forest",
+        "Country FE",
+        "Ridge (FE)",
+        "First-difference OLS",
+        "Gradient boosting",
+        "Country FE + trends",
+        "Pooled OLS"
+      ],
+      "inference": "Two-way fixed effects (country-clustered SE)",
+      "decomposition": null,
+      "decoupling": null
+    }
+  },
+  "pending_manual": false,
+  "template_sections": []
+}

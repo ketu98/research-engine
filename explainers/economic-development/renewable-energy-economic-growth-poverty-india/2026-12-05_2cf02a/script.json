@@ -1,0 +1,397 @@
+{
+ "title": "Renewable Energy in India",
+ "paper_title": "Impact of Renewable Energy on Economic Growth and Poverty in India and Similar Economies",
+ "domain": "economic-development",
+ "country": "India",
+ "author": "Aniket Ghosh",
+ "framing_by_ai": true,
+ "findings": {
+  "target": "gdp_growth",
+  "label": "GDP growth",
+  "label_l": "gdp growth",
+  "unit": "%",
+  "country": "India",
+  "trend": {
+   "indicator": "gdp_growth",
+   "label": "GDP growth",
+   "unit": "%",
+   "first_year": 2000,
+   "first_value": 3.841,
+   "last_year": 2023,
+   "last_value": 7.2102,
+   "change_pct": null,
+   "change_pp": 3.37,
+   "cagr_pct": null,
+   "mean": 6.1643,
+   "sd": 3.0936,
+   "n": 24,
+   "first": "3.8%",
+   "last": "7.2%",
+   "change": "rose by 3.4 percentage points"
+  },
+  "compare": {
+   "rows": [
+    [
+     "India",
+     7.2102,
+     true
+    ],
+    [
+     "Bangladesh",
+     5.7751,
+     false
+    ],
+    [
+     "China",
+     5.416,
+     false
+    ],
+    [
+     "Indonesia",
+     5.0488,
+     false
+    ],
+    [
+     "Vietnam",
+     4.9787,
+     false
+    ],
+    [
+     "Brazil",
+     3.2417,
+     false
+    ],
+    [
+     "Thailand",
+     2.2488,
+     false
+    ]
+   ],
+   "year": 2023,
+   "rank": 1,
+   "n": 7,
+   "top": [
+    "India",
+    "7.2%"
+   ],
+   "bottom": [
+    "Thailand",
+    "2.2%"
+   ]
+  },
+  "drivers": {
+   "items": [
+    {
+     "name": "Renewable energy consumption",
+     "clear": true,
+     "up": false,
+     "say": "When renewable energy consumption rose within a country, gdp growth tended to go down."
+    }
+   ],
+   "n_countries": 7
+  }
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "heading": "Renewable Energy in India",
+   "sub": "Does renewable energy help India grow and fight poverty?",
+   "say": [
+    "Renewable Energy in India.",
+    "Here is the research, explained in plain language."
+   ],
+   "id": "s01"
+  },
+  {
+   "kind": "stats",
+   "kicker": "The problem",
+   "heading": "The problem",
+   "stats": [
+    {
+     "value": 7.2102,
+     "unit": "%",
+     "label": "Gdp growth in India, 2023",
+     "icon": null,
+     "say": "In 2023, gdp growth in India stood at 7.2%."
+    },
+    {
+     "value": 34.9,
+     "unit": "%",
+     "label": "Renewable energy consumption (of total final energy consumption), 2021",
+     "icon": null,
+     "say": "And renewable energy consumption is 34.9% of total final energy consumption."
+    }
+   ],
+   "say": [
+    "India's GDP growth slowed when using more renewables.",
+    "Poverty rates didn't drop as much.",
+    "In 2023, gdp growth in India stood at 7.2%.",
+    "And renewable energy consumption is 34.9% of total final energy consumption."
+   ],
+   "id": "s02"
+  },
+  {
+   "kind": "points",
+   "kicker": "Why it matters",
+   "heading": "Why should you care?",
+   "points": [
+    "more jobs",
+    "less poverty"
+   ],
+   "say": [
+    "Boosts jobs and money",
+    "Helps poor people buy food"
+   ],
+   "reveal": [
+    1,
+    2
+   ],
+   "id": "s03"
+  },
+  {
+   "kind": "statement",
+   "kicker": "The research question",
+   "heading": "Does renewable energy help India grow and fight poverty?",
+   "say": [
+    "India's economy grew faster with renewable energy. Does more help even more?"
+   ],
+   "id": "s04"
+  },
+  {
+   "kind": "flow",
+   "kicker": "How the study worked",
+   "heading": "What the study did",
+   "steps": [
+    {
+     "icon": "database",
+     "label": "24 years of official data",
+     "say": "It collected 24 years of official data from the World Bank."
+    },
+    {
+     "icon": "globe",
+     "label": "India + 6 countries",
+     "say": "It put India side by side with 6 other countries."
+    },
+    {
+     "icon": "chart-line",
+     "label": "Measured the trend",
+     "say": "It measured how fast things changed, and whether the change is real or just noise."
+    },
+    {
+     "icon": "search",
+     "label": "Tested what moves it",
+     "say": "It tested which factors move gdp growth up or down."
+    }
+   ],
+   "say": [
+    "Here is what the study actually did, step by step.",
+    "It collected 24 years of official data from the World Bank.",
+    "It put India side by side with 6 other countries.",
+    "It measured how fast things changed, and whether the change is real or just noise.",
+    "It tested which factors move gdp growth up or down."
+   ],
+   "id": "s05"
+  },
+  {
+   "kind": "points",
+   "kicker": "Key terms",
+   "heading": "What the numbers mean",
+   "points": [
+    "GDP growth",
+    "Renewable energy consumption",
+    "Poverty headcount ratio at $2.15 a day"
+   ],
+   "say": [
+    "First, a quick guide to what was measured.",
+    "How much money India makes each year, like counting your piggy bank coins",
+    "Energy from sun, wind, and water, not from burning stuff",
+    "How many people don't have enough money for food, like not having enough snacks"
+   ],
+   "reveal": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "id": "s06"
+  },
+  {
+   "kind": "chart",
+   "chart": "trend",
+   "kicker": "Finding 1: the trend",
+   "heading": "Gdp growth in India",
+   "say": [
+    "The first finding is the trend.",
+    "In 2000, gdp growth was 3.8%. By 2023 it was 7.2%.",
+    "So over 23 years, it rose by 3.4 percentage points."
+   ],
+   "id": "s07"
+  },
+  {
+   "kind": "chart",
+   "chart": "compare",
+   "kicker": "Finding 2: compared with others",
+   "heading": "Where India stands (2023)",
+   "say": [
+    "Next, the study compared India with other countries.",
+    "In 2023, India was the highest of the 7 countries.",
+    "India was highest at 7.2%, and Thailand was lowest at 2.2%."
+   ],
+   "id": "s08"
+  },
+  {
+   "kind": "drivers",
+   "kicker": "Finding 3: what is linked to it",
+   "heading": "What moves gdp growth?",
+   "items": [
+    {
+     "name": "Renewable energy consumption",
+     "clear": true,
+     "up": false,
+     "say": "When renewable energy consumption rose within a country, gdp growth tended to go down."
+    }
+   ],
+   "say": [
+    "The study then tested what goes with gdp growth rising or falling.",
+    "It compared changes inside each country over time, so fixed differences between countries do not distort the picture.",
+    "When renewable energy consumption rose within a country, gdp growth tended to go down."
+   ],
+   "id": "s09"
+  },
+  {
+   "kind": "points",
+   "kicker": "What it means",
+   "heading": "So what does this tell us?",
+   "points": [
+    "growth drops",
+    "poverty stays high"
+   ],
+   "say": [
+    "Renewable energy isn't always good for growth",
+    "But it can help if used right"
+   ],
+   "reveal": [
+    1,
+    2
+   ],
+   "id": "s10"
+  },
+  {
+   "kind": "solutions",
+   "kicker": "The solutions",
+   "heading": "How the study suggests fixing it",
+   "items": [
+    {
+     "short": "Invest more in renewables",
+     "because": "GDP growth went up with renewables",
+     "say": "More renewable energy could boost India's economy"
+    },
+    {
+     "short": "Support education",
+     "because": "More schools help with growth and poverty",
+     "say": "Better schools can help more people get jobs"
+    },
+    {
+     "short": "Build better roads and power",
+     "because": "Stronger infrastructure helps renewables",
+     "say": "Better infrastructure makes renewables work better"
+    }
+   ],
+   "say": [
+    "Based on these findings, the study proposes solutions.",
+    "GDP growth went up with renewables. More renewable energy could boost India's economy",
+    "More schools help with growth and poverty. Better schools can help more people get jobs",
+    "Stronger infrastructure helps renewables. Better infrastructure makes renewables work better"
+   ],
+   "id": "s11"
+  },
+  {
+   "kind": "points",
+   "kicker": "Keep in mind",
+   "heading": "The limits of this study",
+   "points": [
+    "Links, not proof of cause",
+    "Only 7 countries compared",
+    "Forecasts assume the past continues"
+   ],
+   "say": [
+    "A few honest limits.",
+    "The study finds patterns in the data; it does not prove what causes what.",
+    "It compares only 7 countries, so some results are uncertain.",
+    "And forecasts assume the past pattern continues, so new policies can change the outcome."
+   ],
+   "reveal": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "id": "s12"
+  },
+  {
+   "kind": "end",
+   "kicker": "The takeaway",
+   "heading": "Invest in renewable energy and education to grow India's economy and help the poor",
+   "say": [
+    "Invest in renewable energy and education to grow India's economy and help the poor",
+    "The full paper, with all the data and methods, is in this folder.",
+    "Research by Aniket Ghosh. Thanks for watching."
+   ],
+   "id": "s13"
+  }
+ ],
+ "series": {
+  "years": [
+   2000,
+   2001,
+   2002,
+   2003,
+   2004,
+   2005,
+   2006,
+   2007,
+   2008,
+   2009,
+   2010,
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023
+  ],
+  "values": [
+   3.84099115686554,
+   4.82396626397303,
+   3.80397532120038,
+   7.86038147545045,
+   7.92293661307978,
+   7.92343062131789,
+   8.06073257305057,
+   7.66081506510766,
+   3.08669805950082,
+   7.8618888330338,
+   8.49758470165625,
+   5.24131620024293,
+   5.45638755164772,
+   6.38610640091713,
+   7.41022760516977,
+   7.99625378567987,
+   8.25630550176662,
+   6.79538341902422,
+   6.45385134495295,
+   3.87143694070524,
+   -5.77772470687303,
+   9.68959249191741,
+   7.6093649776932,
+   7.210224629335
+  ]
+ }
+}

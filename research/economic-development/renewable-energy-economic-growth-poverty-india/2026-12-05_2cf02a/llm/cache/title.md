@@ -1,0 +1,1 @@
+Impact of Renewable Energy Investment on Economic Growth and Poverty Reduction in India and Similar Economies: An Analysis Using Two-Way Fixed Effects OLS and Random Forest Models [1; 2]

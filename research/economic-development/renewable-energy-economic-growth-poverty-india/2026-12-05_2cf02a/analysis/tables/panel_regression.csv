@@ -1,0 +1,2 @@
+term,id,coef,se,p_value,ci95
+Renewable energy consumption (pp),renewable_energy,-0.0171,0.0083,0.039,"[-0.0334, -0.0009]"

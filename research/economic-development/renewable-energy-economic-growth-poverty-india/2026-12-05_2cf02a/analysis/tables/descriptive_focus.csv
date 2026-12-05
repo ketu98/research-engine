@@ -1,0 +1,6 @@
+indicator,label,unit,first_year,first_value,last_year,last_value,change_pct,change_pp,cagr_pct,mean,sd,n
+gdp_growth,GDP growth,%,2000,3.841,2023,7.2102,,3.37,,6.1643,3.0936,24
+renewable_energy,Renewable energy consumption,% of total final energy consumption,2000,46.9,2021,34.9,,-12.0,,38.5045,5.2891,22
+poverty_rate,Poverty headcount ratio at $2.15 a day,% of population,2004,46.4,2023,2.6,,-43.8,,23.2,18.8956,5
+gdp_per_capita,GDP per capita (constant 2015 US$),US$,2000,756.7041,2023,2229.7149,194.7,,4.81,1377.0602,459.5174,24
+school_enrollment,Primary school enrollment,% gross,2000,98.809,2023,112.0312,,13.22,,105.6958,5.7074,21

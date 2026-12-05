@@ -1,0 +1,8 @@
+model,family,folds,rmse_log,mape,rank
+random_forest,machine learning,3,0.4872,47.493,1
+country_fixed_effects,linear,3,0.5061,51.083,2
+ridge_fe,regularised linear,3,0.5077,51.376,3
+first_difference_ols,linear,3,0.5113,43.705,4
+gradient_boosting,machine learning,3,0.5174,45.963,5
+country_fe_with_trends,linear,3,0.5414,54.642,6
+pooled_ols,linear,3,0.6121,71.274,7

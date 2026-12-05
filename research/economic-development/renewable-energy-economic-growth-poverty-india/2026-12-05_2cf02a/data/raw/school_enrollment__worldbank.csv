@@ -1,0 +1,135 @@
+iso3,country,year,value,indicator
+BGD,Bangladesh,2023,103.116421399751,school_enrollment
+BGD,Bangladesh,2022,107.802066750685,school_enrollment
+BGD,Bangladesh,2021,106.334849059692,school_enrollment
+BGD,Bangladesh,2020,110.066619873047,school_enrollment
+BGD,Bangladesh,2018,107.18995771035,school_enrollment
+BGD,Bangladesh,2017,105.128820425409,school_enrollment
+BGD,Bangladesh,2010,94.7762261175806,school_enrollment
+BGD,Bangladesh,2009,92.5936737060547,school_enrollment
+BGD,Bangladesh,2008,90.3782272338867,school_enrollment
+BGD,Bangladesh,2007,93.662353515625,school_enrollment
+BGD,Bangladesh,2006,95.8766021728516,school_enrollment
+BGD,Bangladesh,2005,96.386833190918,school_enrollment
+BRA,Brazil,2022,104.667419433594,school_enrollment
+BRA,Brazil,2021,103.929397583008,school_enrollment
+BRA,Brazil,2020,105.912231445312,school_enrollment
+BRA,Brazil,2019,107.682991027832,school_enrollment
+BRA,Brazil,2018,108.720008850098,school_enrollment
+BRA,Brazil,2017,109.788749694824,school_enrollment
+BRA,Brazil,2016,108.583656311035,school_enrollment
+BRA,Brazil,2015,108.740180969238,school_enrollment
+BRA,Brazil,2014,109.808906555176,school_enrollment
+BRA,Brazil,2013,109.282432556152,school_enrollment
+BRA,Brazil,2012,104.05445098877,school_enrollment
+CHN,China,2023,99.1718634239571,school_enrollment
+CHN,China,2022,100.09807464465,school_enrollment
+CHN,China,2021,99.2294555866603,school_enrollment
+CHN,China,2020,98.7860625918346,school_enrollment
+CHN,China,2019,97.8174906065295,school_enrollment
+CHN,China,2018,97.8103054615567,school_enrollment
+CHN,China,2017,97.5379880463436,school_enrollment
+CHN,China,2016,96.8787921899343,school_enrollment
+CHN,China,2015,96.340011477005,school_enrollment
+CHN,China,2014,96.8963827081444,school_enrollment
+CHN,China,2013,101.231978727477,school_enrollment
+CHN,China,2012,103.181119624843,school_enrollment
+CHN,China,2011,103.329573551865,school_enrollment
+CHN,China,2010,104.181700271,school_enrollment
+CHN,China,2009,105.59065246582,school_enrollment
+CHN,China,2008,106.201782226562,school_enrollment
+CHN,China,2007,105.438949584961,school_enrollment
+CHN,China,2006,105.243812561035,school_enrollment
+CHN,China,2001,115.730102539062,school_enrollment
+IDN,Indonesia,2023,98.1566275726904,school_enrollment
+IDN,Indonesia,2022,98.7008730463611,school_enrollment
+IDN,Indonesia,2021,100.309665446849,school_enrollment
+IDN,Indonesia,2020,100.951933675872,school_enrollment
+IDN,Indonesia,2019,101.264685825869,school_enrollment
+IDN,Indonesia,2018,103.299542869882,school_enrollment
+IDN,Indonesia,2017,104.382521256166,school_enrollment
+IDN,Indonesia,2016,105.922391949136,school_enrollment
+IDN,Indonesia,2015,107.983525766989,school_enrollment
+IDN,Indonesia,2014,109.659608599994,school_enrollment
+IDN,Indonesia,2013,111.656675108204,school_enrollment
+IDN,Indonesia,2012,115.201069565404,school_enrollment
+IDN,Indonesia,2011,114.684137554242,school_enrollment
+IDN,Indonesia,2010,113.010775075983,school_enrollment
+IDN,Indonesia,2009,110.992286682129,school_enrollment
+IDN,Indonesia,2008,109.333679199219,school_enrollment
+IDN,Indonesia,2007,110.421722412109,school_enrollment
+IDN,Indonesia,2006,107.672538757324,school_enrollment
+IDN,Indonesia,2005,109.01708984375,school_enrollment
+IDN,Indonesia,2004,109.678840637207,school_enrollment
+IDN,Indonesia,2003,110.176658630371,school_enrollment
+IDN,Indonesia,2002,110.116897583008,school_enrollment
+IDN,Indonesia,2001,109.43041229248,school_enrollment
+IDN,Indonesia,2000,108.993591308594,school_enrollment
+IND,India,2023,112.031231642927,school_enrollment
+IND,India,2022,111.084455602236,school_enrollment
+IND,India,2021,102.316124063995,school_enrollment
+IND,India,2020,101.291254076896,school_enrollment
+IND,India,2019,99.5039235046054,school_enrollment
+IND,India,2018,101.097955349788,school_enrollment
+IND,India,2017,101.886981326278,school_enrollment
+IND,India,2016,103.742722477923,school_enrollment
+IND,India,2015,104.221831829753,school_enrollment
+IND,India,2014,103.55659949185,school_enrollment
+IND,India,2013,106.095840129942,school_enrollment
+IND,India,2012,112.384407043457,school_enrollment
+IND,India,2011,109.707902683748,school_enrollment
+IND,India,2010,112.218696594238,school_enrollment
+IND,India,2009,112.490791320801,school_enrollment
+IND,India,2008,113.827751159668,school_enrollment
+IND,India,2007,113.330406188965,school_enrollment
+IND,India,2003,105.664947509766,school_enrollment
+IND,India,2002,97.4474563598633,school_enrollment
+IND,India,2001,96.9014892578125,school_enrollment
+IND,India,2000,98.808967590332,school_enrollment
+THA,Thailand,2023,102.574975655738,school_enrollment
+THA,Thailand,2022,104.833004394528,school_enrollment
+THA,Thailand,2021,103.619796585158,school_enrollment
+THA,Thailand,2020,103.859900460568,school_enrollment
+THA,Thailand,2019,103.012241063391,school_enrollment
+THA,Thailand,2018,102.013545184574,school_enrollment
+THA,Thailand,2017,101.863590810489,school_enrollment
+THA,Thailand,2016,104.941299438477,school_enrollment
+THA,Thailand,2015,103.333457946777,school_enrollment
+THA,Thailand,2014,103.479377746582,school_enrollment
+THA,Thailand,2013,97.1840591430664,school_enrollment
+THA,Thailand,2012,96.4982681274414,school_enrollment
+THA,Thailand,2011,95.6526031494141,school_enrollment
+THA,Thailand,2010,89.2488479614258,school_enrollment
+THA,Thailand,2009,93.5188827514648,school_enrollment
+THA,Thailand,2008,96.5354995727539,school_enrollment
+THA,Thailand,2007,97.8308029174805,school_enrollment
+THA,Thailand,2006,98.4360427856445,school_enrollment
+THA,Thailand,2005,98.4672393798828,school_enrollment
+THA,Thailand,2004,97.9626998901367,school_enrollment
+THA,Thailand,2002,96.070182800293,school_enrollment
+THA,Thailand,2001,95.3342666625977,school_enrollment
+THA,Thailand,2000,96.5518493652344,school_enrollment
+VNM,Viet Nam,2023,105.170807361038,school_enrollment
+VNM,Viet Nam,2022,104.129392785949,school_enrollment
+VNM,Viet Nam,2021,103.391282723881,school_enrollment
+VNM,Viet Nam,2020,102.847744602601,school_enrollment
+VNM,Viet Nam,2019,103.337272102979,school_enrollment
+VNM,Viet Nam,2018,104.190504718464,school_enrollment
+VNM,Viet Nam,2017,104.437659436385,school_enrollment
+VNM,Viet Nam,2016,105.947597481197,school_enrollment
+VNM,Viet Nam,2015,103.278372065069,school_enrollment
+VNM,Viet Nam,2014,103.083557760139,school_enrollment
+VNM,Viet Nam,2013,102.262367182756,school_enrollment
+VNM,Viet Nam,2012,102.054953695526,school_enrollment
+VNM,Viet Nam,2011,101.384051611447,school_enrollment
+VNM,Viet Nam,2010,100.919677734375,school_enrollment
+VNM,Viet Nam,2009,100.057693481445,school_enrollment
+VNM,Viet Nam,2008,100.98104095459,school_enrollment
+VNM,Viet Nam,2007,102.282257080078,school_enrollment
+VNM,Viet Nam,2006,103.91251373291,school_enrollment
+VNM,Viet Nam,2005,104.89729309082,school_enrollment
+VNM,Viet Nam,2004,106.744956970215,school_enrollment
+VNM,Viet Nam,2003,107.77010345459,school_enrollment
+VNM,Viet Nam,2002,109.35701751709,school_enrollment
+VNM,Viet Nam,2001,111.295097351074,school_enrollment
+VNM,Viet Nam,2000,113.529556274414,school_enrollment

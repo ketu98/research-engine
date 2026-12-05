@@ -1,0 +1,36 @@
+2026-12-05 02:06:55,273 INFO research_engine.llm: LLM provider 'gemini' not available
+2026-12-05 02:06:55,273 INFO research_engine.llm: LLM provider 'groq' not available
+2026-12-05 02:06:55,310 WARNING research_engine.llm: GitHub Models probe failed: GitHub Models returned non-JSON (text/plain): 'OK\r\n'
+2026-12-05 02:06:55,311 INFO research_engine.llm: LLM provider 'github' not available
+2026-12-05 02:06:55,311 INFO research_engine.llm: LLM provider: ollama (qwen2.5:7b) -> fallbacks template
+2026-12-05 02:06:55,311 INFO research_engine: Study: Impact of Renewable Energy on Economic Growth and Poverty in India and Similar Economies
+2026-12-05 02:06:55,605 INFO research_engine.sources: Fetched gdp_growth         168 rows from World Bank WDI
+2026-12-05 02:06:55,842 INFO research_engine.sources: Fetched renewable_energy   154 rows from World Bank WDI
+2026-12-05 02:06:56,048 INFO research_engine.sources: Fetched poverty_rate       104 rows from World Bank WDI
+2026-12-05 02:06:56,294 INFO research_engine.sources: Fetched gdp_per_capita     168 rows from World Bank WDI
+2026-12-05 02:06:56,715 INFO research_engine.sources: Fetched school_enrollment   134 rows from World Bank WDI
+2026-12-05 02:06:57,793 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-05 02:07:12,946 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-05 02:07:43,062 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-05 02:08:43,360 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'renewable energy impact on economic growth India' (HTTPError)
+2026-12-05 02:08:44,766 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-05 02:09:00,084 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-05 02:09:30,320 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-05 02:10:30,576 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'renewable energy and poverty reduction in developing countries' (HTTPError)
+2026-12-05 02:10:32,368 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-05 02:10:47,480 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-05 02:11:17,592 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-05 02:12:17,763 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'panel data analysis of renewable energy investments' (HTTPError)
+2026-12-05 02:12:18,728 INFO research_engine: References: 25 (0 curated)
+2026-12-05 02:12:26,386 INFO research_engine: Figures: 2
+2026-12-05 03:19:27,636 INFO phonemizer: initializing backend espeak-1.52.0
+2026-12-05 03:19:34,129 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-05 03:19:37,052 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-05 03:20:05,226 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-05 03:20:09,320 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-05 03:20:14,494 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-05 03:20:16,983 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-05 03:20:22,566 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-05 03:20:44,275 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-05 03:26:20,879 INFO research_engine.explainer: Explainer videos: explainers/economic-development/renewable-energy-economic-growth-poverty-india/2026-12-05_2cf02a (192 s, landscape, portrait)
+2026-12-05 03:26:20,923 INFO research_engine: Done: research/economic-development/renewable-energy-economic-growth-poverty-india/2026-12-05_2cf02a

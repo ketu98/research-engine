@@ -1,0 +1,41 @@
+{
+  "similarity_index_pct": 8.84,
+  "largest_single_source_pct": 3.26,
+  "words_checked": 1720,
+  "sources_checked": 32,
+  "per_source": [
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "matched_words": 56,
+      "pct": 3.26
+    },
+    {
+      "source": "own-paper:water/water-stress-agriculture/2026-12-03_f431b1",
+      "matched_words": 50,
+      "pct": 2.91
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-02_d2b935",
+      "matched_words": 49,
+      "pct": 2.85
+    },
+    {
+      "source": "own-paper:macroeconomics/public-debt-sustainability/2026-12-04_477d15",
+      "matched_words": 27,
+      "pct": 1.57
+    },
+    {
+      "source": "ref:fu2021impact — Impact of Renewable Energy on Economic Growth and CO2 Emissions—Evidence from BR",
+      "matched_words": 24,
+      "pct": 1.4
+    },
+    {
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-04_fd2b6b",
+      "matched_words": 18,
+      "pct": 1.05
+    }
+  ],
+  "paraphrase_flags": [],
+  "verdict": "PASS",
+  "thresholds": "PASS if overall < 15%, no single source >= 5%, and at most 2 near-identical sentences (common editorial screening levels; each journal sets its own)."
+}

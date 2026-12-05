@@ -1,0 +1,8 @@
+iso3,country,gdp_growth,gdp_growth_year,renewable_energy,renewable_energy_year,poverty_rate,poverty_rate_year,gdp_per_capita,gdp_per_capita_year,school_enrollment,school_enrollment_year
+IND,India,7.2102,2023,34.9,2021,2.6,2023,2229.7149,2023,112.0312,2023
+BGD,Bangladesh,5.7751,2023,25.0,2021,5.9,2022,1885.3773,2023,103.1164,2023
+CHN,China,5.416,2023,15.2,2021,0.0,2022,12483.9791,2023,99.1719,2023
+IDN,Indonesia,5.0488,2023,20.2,2021,6.7,2023,4192.644,2023,98.1566,2023
+VNM,Viet Nam,4.9787,2023,24.2,2021,1.6,2022,3772.3603,2023,105.1708,2023
+BRA,Brazil,3.2417,2023,46.5,2021,3.8,2023,9288.027,2023,104.6674,2022
+THA,Thailand,2.2488,2023,19.0,2021,0.0,2023,6423.991,2023,102.575,2023

@@ -8,6 +8,12 @@ Every study produced by research-engine, grouped by domain. Regenerated after ea
 |---|---|---|---|---|---|
 | 2026-12-02 | India's Growth and CO2 Emissions: Relative Decoupling and the Coal Gap | complete | 8.0% | 35/37 | [PDF](climate-energy/india-growth-emissions-decoupling/2026-12-02_e793bd/paper/paper.pdf) · [Word](climate-energy/india-growth-emissions-decoupling/2026-12-02_e793bd/paper/paper.docx) · [folder](climate-energy/india-growth-emissions-decoupling/2026-12-02_e793bd) |
 
+## Economic Development
+
+| Date | Title | Status | Similarity | Standards | Files |
+|---|---|---|---|---|---|
+| 2026-12-05 | Impact of Renewable Energy on Economic Growth and Poverty in India and Similar Economies | complete | 8.8% | 27/29 | [PDF](economic-development/renewable-energy-economic-growth-poverty-india/2026-12-05_2cf02a/paper/paper.pdf) · [Word](economic-development/renewable-energy-economic-growth-poverty-india/2026-12-05_2cf02a/paper/paper.docx) · [folder](economic-development/renewable-energy-economic-growth-poverty-india/2026-12-05_2cf02a) |
+
 ## Food Security
 
 | Date | Title | Status | Similarity | Standards | Files |

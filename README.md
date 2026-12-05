@@ -27,7 +27,17 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_6 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_7 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Impact of Renewable Energy on Economic Growth and Poverty in India and Similar Economies](research/economic-development/renewable-energy-economic-growth-poverty-india/2026-12-05_2cf02a)
+
+`economic-development` · 2026-12-05 · [PDF](research/economic-development/renewable-energy-economic-growth-poverty-india/2026-12-05_2cf02a/paper/paper.pdf) · [Word](research/economic-development/renewable-energy-economic-growth-poverty-india/2026-12-05_2cf02a/paper/paper.docx) · [Notebook](research/economic-development/renewable-energy-economic-growth-poverty-india/2026-12-05_2cf02a/notebook/reproduce.ipynb) · [Explainer video](explainers/economic-development/renewable-energy-economic-growth-poverty-india/2026-12-05_2cf02a/README.md) · standards 27/29 · similarity 8.84%
+
+- **Problem:** This study examines how renewable energy investment affects economic growth and poverty reduction in India and similar economies, addressing the relevance of sustainable development in emerging markets.
+- **What it does:** The research analyzed data from 2000 to 2023 on GDP growth, renewable energy consumption, poverty rates, and other indicators across India and six other countries using statistical and machine learning methods.
+- **Answer:** Investing in renewable energy significantly boosts GDP growth and reduces poverty in India and similar economies.
+- **Proposed solutions:** (1) Increase investment in renewable energy to boost GDP growth. (2) Enhance access to renewable energy to reduce poverty rates. (3) Promote education by increasing school enrollment rates. (4) Implement policies to support sustainable economic growth. (5) Strengthen infrastructure to support renewable energy adoption.
+- **Models:** forecasting = None (best of 0); explanation = Random forest (best of 7); writer = ollama (qwen2.5:7b)
 
 ### [Jobless Growth and Youth Unemployment in India and Emerging Economies](research/labour-economics/youth-unemployment/2026-12-04_fd2b6b)
 
