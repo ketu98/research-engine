@@ -1,0 +1,183 @@
+{
+  "similarity_index_pct": 31.09,
+  "largest_single_source_pct": 24.19,
+  "words_checked": 3464,
+  "sources_checked": 37,
+  "per_source": [
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-02_d2b935",
+      "matched_words": 838,
+      "pct": 24.19
+    },
+    {
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-04_fd2b6b",
+      "matched_words": 388,
+      "pct": 11.2
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "matched_words": 362,
+      "pct": 10.45
+    },
+    {
+      "source": "own-paper:macroeconomics/public-debt-sustainability/2026-12-04_477d15",
+      "matched_words": 297,
+      "pct": 8.57
+    },
+    {
+      "source": "own-paper:economic-development/digital-access-manufacturing-growth-poverty/2026-12-05_d00230",
+      "matched_words": 293,
+      "pct": 8.46
+    },
+    {
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-02_e793bd",
+      "matched_words": 287,
+      "pct": 8.29
+    },
+    {
+      "source": "own-paper:economic-development/digital-access-economic-growth-poverty/2026-12-05_1e56c0",
+      "matched_words": 256,
+      "pct": 7.39
+    },
+    {
+      "source": "own-paper:economic-development/digital-access-manufacturing-poverty/2026-12-05_a25b5d",
+      "matched_words": 252,
+      "pct": 7.27
+    },
+    {
+      "source": "own-paper:agriculture-economy/digital-access-agriculture-poverty/2026-12-06_0e1923",
+      "matched_words": 238,
+      "pct": 6.87
+    },
+    {
+      "source": "own-paper:economic-development/renewable-energy-economic-growth-poverty-india/2026-12-05_2cf02a",
+      "matched_words": 46,
+      "pct": 1.33
+    },
+    {
+      "source": "own-paper:water/water-stress-agriculture/2026-12-03_f431b1",
+      "matched_words": 38,
+      "pct": 1.1
+    },
+    {
+      "source": "ref:mohanty2017pocket — Out-of-pocket expenditure and catastrophic health spending on maternal care in p",
+      "matched_words": 16,
+      "pct": 0.46
+    },
+    {
+      "source": "ref:verma2026estimation — Estimation of out-of-pocket expenditure and catastrophic health expenditure amon",
+      "matched_words": 16,
+      "pct": 0.46
+    },
+    {
+      "source": "ref:prinja2019pocket — Out-of-pocket expenditure and catastrophic health expenditure for hospitalizatio",
+      "matched_words": 14,
+      "pct": 0.4
+    },
+    {
+      "source": "ref:dieleman2017evolution — Evolution and patterns of global health financing 1995–2014: development assista",
+      "matched_words": 12,
+      "pct": 0.35
+    }
+  ],
+  "paraphrase_flags": [
+    {
+      "sentence": "Hypothesis 1 posits that higher government health expenditure as a share of GDP is associated with a lower OOP share.",
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-02_d2b935",
+      "match": "Hypothesis 1 posits that higher government health expenditure as a share of GDP is associated with a lower OOPE share.",
+      "cosine": 0.831
+    },
+    {
+      "sentence": "provided a comprehensive analysis of the evolution and patterns of global health financing from 1995 to 2014, focusing on development assistance for health, government, prepaid private, and out-of-pocket health spending in 184 countries.",
+      "source": "ref:dieleman2017evolution — Evolution and patterns of global health financing 1995–2014: development assista",
+      "match": "Evolution and patterns of global health financing 1995–2014: development assistance for health, and government, prepaid private, and out-of-pocket health spending in 184 countries.",
+      "cosine": 0.833
+    },
+    {
+      "sentence": "The study assembles an annual country panel for India and 6 comparator economies (Bangladesh, Indonesia, Viet Nam, Thailand, Brazil, China) covering 2000--2023.",
+      "source": "own-paper:agriculture-economy/digital-access-agriculture-poverty/2026-12-06_0e1923",
+      "match": "The study assembles an annual country panel for India and 6 comparator economies (Bangladesh, Indonesia, Viet Nam, Thailand, Brazil, China) covering 2000--2023.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The outcome variable is out-of-pocket expenditure (% of current health expenditure).",
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-02_d2b935",
+      "match": "The outcome variable is out-of-pocket expenditure (% of current health expenditure).",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "All series were retrieved programmatically from World Bank WDI; Table lists each series, its unit, coverage and source.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "All series were retrieved programmatically from World Bank WDI; Table lists each series, its unit, coverage and source.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Raw downloads, the processed panel and the provenance log are archived with the paper for reproducibility.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "Raw downloads, the processed panel and the provenance log are archived with the paper for reproducibility.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Long-run trends are estimated by ordinary least squares of each country's outcome on calendar year, with heteroskedasticity- and autocorrelation-consistent (HAC) standard errors.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "Long-run trends are estimated by ordinary least squares of each country's outcome on calendar year, with heteroskedasticity- and autocorrelation-consistent (HAC) standard errors.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Because levels of trending series are spuriously correlated, associations between variables are measured on annual growth rates, , or on first differences for percentage shares.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "Because levels of trending series are spuriously correlated, associations between variables are measured on annual growth rates, , or on first differences for percentage shares.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Because no single specification is correct a priori, 7 explanatory models were compared: pooled OLS, country fixed effects, country fixed effects with country-specific trends, first-difference OLS, ridge regression, random forest and gradient boosting.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "Because no single specification is correct a priori, 7 explanatory models were compared: pooled OLS, country fixed effects, country fixed effects with country-specific trends, first-difference OLS, ridge regression, random forest and gradient boosting.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Each was evaluated with blocked time-series cross-validation (3 folds of 4 years: training on earlier years, testing on the following block) by the root-mean-square error of the log outcome, and driver importance was measured by permutation importance.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "Each was evaluated with blocked time-series cross-validation (3 folds of 4 years: training on earlier years, testing on the following block) by the root-mean-square error of the log outcome, and driver importance was measured by permutation importance.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The two-way fixed-effects model is retained for inference on elasticities.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "The two-way fixed-effects model is retained for inference on elasticities.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Eight models are fitted to log values: a naive drift benchmark, a log-linear trend, Holt's linear exponential smoothing ETS(A,A,N), damped ETS(A,Ad,N), an automatically ordered ARIMA with drift (selected by AIC), the Theta method, and two machine-learning autoregressions on annual growth rates (ridge and gradient boosting), plus an equal-weight ensemble of the three best.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "Eight methods were fitted to log values: a naive drift benchmark, a log-linear trend, Holt's linear exponential smoothing ETS(A,A,N), damped ETS(A,Ad,N), an automatically ordered ARIMA with drift (selected by AIC), the Theta method, and two machine-learning autoregressions on annual growth rates (ridge and gradient boosting), plus an equal-weight ensemble of the three best.",
+      "cosine": 0.976
+    },
+    {
+      "sentence": "Each model is scored using rolling-origin cross-validation (expanding window, 6 origins, horizons 1--5 years) with mean absolute percentage error (MAPE), RMSE, and the mean absolute scaled error (MASE).",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "Each was scored by rolling-origin cross-validation (expanding window, 6 origins, horizons 1--5 years) using mean absolute percentage error (MAPE), RMSE and the mean absolute scaled error (MASE).",
+      "cosine": 0.882
+    },
+    {
+      "sentence": "The findings of this study support Hypothesis H1, which posits that higher government health expenditure as a share of GDP is associated with a lower out-of-pocket share.",
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-02_d2b935",
+      "match": "The findings of this study support Hypothesis H1: Higher government health expenditure as a share of GDP is associated with a lower out-of-pocket share.",
+      "cosine": 0.892
+    },
+    {
+      "sentence": "Hypothesis H2, which suggests that income growth alone reduces the out-of-pocket share only slowly, is also supported by the data.",
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-02_d2b935",
+      "match": "Hypothesis H2, which posits that income growth alone reduces the out-of-pocket share only slowly, is also supported by the data.",
+      "cosine": 0.811
+    },
+    {
+      "sentence": "Based on these findings, several concrete policy solutions can be proposed:\n\n1.",
+      "source": "own-paper:economic-development/digital-access-economic-growth-poverty/2026-12-05_1e56c0",
+      "match": "Based on these findings, several concrete policy solutions can be proposed:\n\n1.",
+      "cosine": 1.0
+    }
+  ],
+  "verdict": "FAIL",
+  "thresholds": "PASS if overall < 15%, no single source >= 5%, and at most 2 near-identical sentences (common editorial screening levels; each journal sets its own)."
+}

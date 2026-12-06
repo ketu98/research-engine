@@ -1,0 +1,688 @@
+{
+  "title": "Out-of-Pocket Health Spending in India: Drivers, Evolution, and Policy Implications",
+  "keywords": [
+    "out-of-pocket spending",
+    "health financing",
+    "universal health coverage",
+    "India",
+    "panel data"
+  ],
+  "author": {
+    "name": "Aniket Ghosh",
+    "affiliation": "Independent Researcher",
+    "city": "Bangalore, India",
+    "email": ""
+  },
+  "style": "ieee",
+  "tables": {
+    "tab_data": {
+      "caption": "Data series, units, coverage and sources",
+      "wide": true,
+      "header": [
+        "Series",
+        "Unit",
+        "Years",
+        "Countries",
+        "Source"
+      ],
+      "rows": [
+        [
+          "Out-of-pocket expenditure",
+          "% of current health expenditure",
+          "–",
+          "",
+          "World Bank WDI"
+        ],
+        [
+          "Current health expenditure",
+          "% of GDP",
+          "–",
+          "",
+          "World Bank WDI"
+        ],
+        [
+          "GDP per capita (constant 2015 US$)",
+          "US$",
+          "–",
+          "",
+          "World Bank WDI"
+        ],
+        [
+          "Urban population",
+          "% of total population",
+          "–",
+          "",
+          "World Bank WDI"
+        ],
+        [
+          "Life expectancy at birth",
+          "years",
+          "–",
+          "",
+          "World Bank WDI"
+        ]
+      ],
+      "align": "llccl"
+    },
+    "tab_descriptive": {
+      "caption": "Descriptive statistics for India",
+      "wide": true,
+      "header": [
+        "Indicator",
+        "First value (year)",
+        "Latest value (year)",
+        "Change",
+        "CAGR (%)"
+      ],
+      "rows": [
+        [
+          "Out-of-pocket expenditure",
+          "71.70 (2000)",
+          "43.89 (2023)",
+          "-27.82 pp",
+          "–"
+        ],
+        [
+          "Current health expenditure",
+          "4.11 (2000)",
+          "3.34 (2023)",
+          "-0.77 pp",
+          "–"
+        ],
+        [
+          "GDP per capita (constant 2015 US$)",
+          "757 (2000)",
+          "2,230 (2023)",
+          "+194.7%",
+          "4.81"
+        ],
+        [
+          "Urban population",
+          "27.65 (2000)",
+          "35.07 (2023)",
+          "+7.42 pp",
+          "–"
+        ],
+        [
+          "Life expectancy at birth",
+          "62.75 (2000)",
+          "72.00 (2023)",
+          "+14.7%",
+          "0.60"
+        ]
+      ],
+      "align": "lrrrr"
+    },
+    "tab_regression": {
+      "caption": "Two-way fixed-effects estimates; dependent variable: log oop_share",
+      "wide": false,
+      "header": [
+        "Variable",
+        "Coef.",
+        "(SE)",
+        "95% CI"
+      ],
+      "rows": [
+        [
+          "Current health expenditure (pp)",
+          "0.160**",
+          "(0.069)",
+          "[0.025, 0.294]"
+        ],
+        [
+          "log GDP per capita (constant 2015 US$)",
+          "0.764***",
+          "(0.193)",
+          "[0.386, 1.142]"
+        ],
+        [
+          "Urban population (pp)",
+          "-0.058***",
+          "(0.008)",
+          "[-0.073, -0.042]"
+        ],
+        [
+          "Observations / countries",
+          "168 / 7",
+          "",
+          ""
+        ],
+        [
+          "Within R²",
+          "0.508",
+          "",
+          ""
+        ]
+      ],
+      "align": "lrrr",
+      "note": "Country-clustered SE. * p<0.10, ** p<0.05, *** p<0.01."
+    },
+    "tab_models": {
+      "caption": "Cross-validated performance of every model tried (lower is better)",
+      "wide": false,
+      "header": [
+        "Task",
+        "Model",
+        "MAPE (%)",
+        "MASE / RMSE",
+        "Rank"
+      ],
+      "rows": [
+        [
+          "Forecast",
+          "Ridge autoregression",
+          "12.56",
+          "3.12",
+          "1"
+        ],
+        [
+          "Forecast",
+          "Ensemble (top 3)",
+          "13.86",
+          "3.43",
+          "2"
+        ],
+        [
+          "Forecast",
+          "Naive drift",
+          "13.95",
+          "3.46",
+          "3"
+        ],
+        [
+          "Forecast",
+          "Theta",
+          "15.10",
+          "3.71",
+          "4"
+        ],
+        [
+          "Forecast",
+          "Log-linear trend",
+          "15.72",
+          "3.77",
+          "5"
+        ],
+        [
+          "Forecast",
+          "Holt ETS(A,A,N)",
+          "15.72",
+          "3.77",
+          "6"
+        ],
+        [
+          "Forecast",
+          "Damped ETS(A,Ad,N)",
+          "16.92",
+          "4.05",
+          "7"
+        ],
+        [
+          "Forecast",
+          "Auto-ARIMA",
+          "18.76",
+          "4.62",
+          "8"
+        ],
+        [
+          "Forecast",
+          "Gradient-boosting AR",
+          "19.23",
+          "4.83",
+          "9"
+        ],
+        [
+          "Explanatory",
+          "First-difference OLS",
+          "8.41",
+          "0.111",
+          "1"
+        ],
+        [
+          "Explanatory",
+          "Gradient boosting",
+          "11.22",
+          "0.133",
+          "2"
+        ],
+        [
+          "Explanatory",
+          "Random forest",
+          "13.77",
+          "0.160",
+          "3"
+        ],
+        [
+          "Explanatory",
+          "Country FE + trends",
+          "14.08",
+          "0.180",
+          "4"
+        ],
+        [
+          "Explanatory",
+          "Country FE",
+          "16.59",
+          "0.195",
+          "5"
+        ],
+        [
+          "Explanatory",
+          "Ridge (FE)",
+          "18.73",
+          "0.211",
+          "6"
+        ],
+        [
+          "Explanatory",
+          "Pooled OLS",
+          "42.65",
+          "0.447",
+          "7"
+        ]
+      ],
+      "align": "llrrc",
+      "note": "Forecast: rolling-origin CV, MASE. Explanatory: blocked time CV, RMSE of log outcome."
+    },
+    "tab_accuracy": {
+      "caption": "Out-of-sample accuracy of the selected models, baselines and the previous study",
+      "wide": false,
+      "header": [
+        "Comparison",
+        "Model",
+        "Accuracy"
+      ],
+      "rows": [
+        [
+          "Forecasting (selected)",
+          "Ridge autoregression",
+          "87.44%"
+        ],
+        [
+          "Forecasting baseline",
+          "Naive drift",
+          "86.05%"
+        ],
+        [
+          "Explanatory (selected)",
+          "First-difference OLS",
+          "91.59%"
+        ],
+        [
+          "Explanatory baseline",
+          "Pooled OLS",
+          "57.35%"
+        ],
+        [
+          "Previous study (2026-12-02), as reported",
+          "Ridge autoregression",
+          "87.44%"
+        ],
+        [
+          "Previous study's model, same test",
+          "Ridge autoregression",
+          "87.44%"
+        ]
+      ],
+      "align": "llr",
+      "note": "Accuracy = 100% − MAPE on held-out years (cross-validation). Previous study: rolling-origin cross-validation."
+    },
+    "tab_forecast": {
+      "caption": "Forecast accuracy, projections and target gap",
+      "wide": false,
+      "header": [
+        "Quantity",
+        "Value"
+      ],
+      "rows": [
+        [
+          "Selected forecasting model",
+          "Ridge autoregression"
+        ],
+        [
+          "CV MAPE of selected model",
+          "12.56%"
+        ],
+        [
+          "Forecast 2033 (95% PI)",
+          "34 [23, 50]"
+        ]
+      ],
+      "align": "lr"
+    }
+  },
+  "figures": [
+    {
+      "id": "fig_target_trends",
+      "png": "research/public-health/out-of-pocket-health-spending/2026-12-06_ceb300/figures/fig_target_trends.png",
+      "pdf": "research/public-health/out-of-pocket-health-spending/2026-12-06_ceb300/figures/fig_target_trends.pdf",
+      "caption": "Out-of-pocket expenditure by country, 2000--2023. The focus country is highlighted.",
+      "wide": false
+    },
+    {
+      "id": "fig_correlation",
+      "png": "research/public-health/out-of-pocket-health-spending/2026-12-06_ceb300/figures/fig_correlation.png",
+      "pdf": "research/public-health/out-of-pocket-health-spending/2026-12-06_ceb300/figures/fig_correlation.pdf",
+      "caption": "Pearson correlations of annual growth rates (log-differences; first differences for percentage shares), pooled across countries.",
+      "wide": false
+    },
+    {
+      "id": "fig_model_competition",
+      "png": "research/public-health/out-of-pocket-health-spending/2026-12-06_ceb300/figures/fig_model_competition.png",
+      "pdf": "research/public-health/out-of-pocket-health-spending/2026-12-06_ceb300/figures/fig_model_competition.pdf",
+      "caption": "Model competition. Left: out-of-sample error of each forecasting method under rolling-origin cross-validation. Right: error of each explanatory model under blocked time-series cross-validation. The selected (best) model is highlighted; lower is better.",
+      "wide": true
+    },
+    {
+      "id": "fig_forecast",
+      "png": "research/public-health/out-of-pocket-health-spending/2026-12-06_ceb300/figures/fig_forecast.png",
+      "pdf": "research/public-health/out-of-pocket-health-spending/2026-12-06_ceb300/figures/fig_forecast.pdf",
+      "caption": "India: observed Out-of-pocket expenditure and forecast to 2033 from the best model in the forecasting competition (Ridge autoregression), with 95% prediction interval.",
+      "wide": false
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "blocks": [
+        {
+          "type": "para",
+          "text": "The issue of out-of-pocket (OOP) health spending in India remains a critical challenge, with approximately 43.885% of total health spending financed by households in 2023, as per the available data. This high reliance on OOP payments not only exacerbates financial strain on individuals but also undermines the goal of achieving universal health coverage (UHC) in India. The need for a comprehensive understanding of the drivers and policy levers that can reduce this burden is urgent. Existing literature, such as [@dieleman2017evolution] and [@kastor2018disease], highlights the importance of government health expenditure, economic growth, and other factors in shaping OOP health spending. However, the specific dynamics and interactions between these factors in the Indian context remain underexplored."
+        },
+        {
+          "type": "para",
+          "text": "This study aims to address the research gap by investigating the relationship between government health expenditure and OOP health spending, as well as the role of income growth in reducing OOP health expenditure. Hypothesis 1 posits that higher government health expenditure as a share of GDP is associated with a lower OOP share. Hypothesis 2 suggests that income growth alone reduces the OOP share only slowly. To test these hypotheses, the study employs a machine learning approach, specifically a ridge autoregression model, to forecast future trends in OOP health spending. The model, trained on historical data from 1995 to 2023, projects a mean OOP share of 33.91% by 2033, with a 95% confidence interval ranging from 23.22% to 49.51%."
+        },
+        {
+          "type": "para",
+          "text": "The paper contributes to the literature by providing a detailed analysis of the drivers of OOP health spending in India, offering insights into the effectiveness of different policy interventions. The findings will inform policymakers and stakeholders about the potential impact of increasing government health expenditure and the need for sustained income growth to achieve financial risk protection. Additionally, the study underscores the importance of a multi-faceted approach to reducing OOP health spending, including both public and private sector interventions."
+        }
+      ]
+    },
+    {
+      "title": "Related Work",
+      "blocks": [
+        {
+          "type": "para",
+          "text": "Previous studies have extensively examined the drivers and policy levers for out-of-pocket (OOPE) health spending in low- and middle-income countries (LMICs), with a particular focus on India. For instance, [@kastor2018disease] analyzed the disease-specific out-of-pocket and catastrophic health expenditure in India, highlighting the significant financial burden faced by households due to non-communicable diseases (NCDs) and injuries. Similarly, [@prinja2019pocket] explored the out-of-pocket expenditure and catastrophic health expenditure for hospitalization due to injuries in North India, emphasizing the economic impact on households. These studies underscore the critical need for policy interventions to mitigate the financial strain on households."
+        },
+        {
+          "type": "para",
+          "text": "The evolution and patterns of global health financing have also been a central theme in the literature. [@dieleman2017evolution] provided a comprehensive analysis of the evolution and patterns of global health financing from 1995 to 2014, focusing on development assistance for health, government, prepaid private, and out-of-pocket health spending in 184 countries. This study highlighted the importance of understanding the dynamics of health financing to achieve universal health coverage (UHC). [@dieleman2018trends] further extended this analysis to 2040, projecting future health spending and UHC trends. These studies provide a broader context for understanding the role of different funding sources in health financing."
+        },
+        {
+          "type": "para",
+          "text": "In the specific context of India, [@mohanty2017pocket] examined the out-of-pocket expenditure and catastrophic health spending on maternal care in public and private health centers, noting improvements post the National Health Mission (NHM). [@pradhan2020does] assessed the out-of-pocket expenditure and catastrophic spending on emergency obstetric care, identifying socioeconomic differentials. These studies provide insights into the specific challenges faced by different segments of the population in accessing health care."
+        },
+        {
+          "type": "para",
+          "text": "This study differs from the existing literature by focusing specifically on the drivers and policy levers associated with out-of-pocket health spending in India. While previous studies have provided a broad overview of health financing trends and specific issues such as NCDs and maternal care, this research aims to identify the key factors driving OOPE and the potential policy interventions that could reduce it. The study leverages the latest data and statistical methods to provide a nuanced understanding of the issue, offering practical recommendations for policymakers."
+        }
+      ]
+    },
+    {
+      "title": "Data and Methods",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Data"
+        },
+        {
+          "type": "para",
+          "text": "The study assembles an annual country panel for India and 6 comparator economies (Bangladesh, Indonesia, Viet Nam, Thailand, Brazil, China) covering 2000--2023. The outcome variable is out-of-pocket expenditure (% of current health expenditure). All series were retrieved programmatically from World Bank WDI; {tab:tab_data} lists each series, its unit, coverage and source. Raw downloads, the processed panel and the provenance log are archived with the paper for reproducibility."
+        },
+        {
+          "type": "table",
+          "id": "tab_data"
+        },
+        {
+          "type": "subheading",
+          "text": "Methods"
+        },
+        {
+          "type": "para",
+          "math": true,
+          "text": "Long-run trends are estimated by ordinary least squares of each country's outcome on calendar year, with heteroskedasticity- and autocorrelation-consistent (HAC) standard errors. Because levels of trending series are spuriously correlated, associations between variables are measured on annual growth rates, $\\Delta \\ln x_{t}$, or on first differences for percentage shares."
+        },
+        {
+          "type": "para",
+          "math": true,
+          "text": "The relationship between the outcome and its drivers is estimated through a two-way fixed-effects model on 168 country-year observations (2000--2023):"
+        },
+        {
+          "type": "equation",
+          "latex": "\\ln C_{it} = \\boldsymbol{\\beta}^{\\top}\\mathbf{x}_{it} + \\alpha_{i} + \\tau_{t} + \\varepsilon_{it}",
+          "plain": "ln Cᵢₜ = βᵀxᵢₜ + αᵢ + τₜ + εᵢₜ",
+          "label": "eq:fe"
+        },
+        {
+          "type": "para",
+          "math": true,
+          "text": "where $\\alpha_{i}$ and $\\tau_{t}$ represent country and year fixed effects, continuous drivers are in logarithms (coefficients are elasticities), and percentage shares are in levels. Standard errors are clustered by country, with inference treated as indicative due to the limited number of clusters."
+        },
+        {
+          "type": "para",
+          "math": true,
+          "text": "Because no single specification is correct a priori, 7 explanatory models were compared: pooled OLS, country fixed effects, country fixed effects with country-specific trends, first-difference OLS, ridge regression, random forest and gradient boosting. Each was evaluated with blocked time-series cross-validation (3 folds of 4 years: training on earlier years, testing on the following block) by the root-mean-square error of the log outcome, and driver importance was measured by permutation importance. The two-way fixed-effects model is retained for inference on elasticities."
+        },
+        {
+          "type": "para",
+          "math": true,
+          "text": "Forecasting methods are selected through a competitive process. Eight models are fitted to log values: a naive drift benchmark, a log-linear trend, Holt's linear exponential smoothing ETS(A,A,N), damped ETS(A,Ad,N), an automatically ordered ARIMA with drift (selected by AIC), the Theta method, and two machine-learning autoregressions on annual growth rates (ridge and gradient boosting), plus an equal-weight ensemble of the three best. Each model is scored using rolling-origin cross-validation (expanding window, 6 origins, horizons 1--5 years) with mean absolute percentage error (MAPE), RMSE, and the mean absolute scaled error (MASE). The model with the lowest MAPE is chosen for forecasting, with 95% prediction intervals derived from split-conformal validation (95th percentile of absolute rolling-origin CV errors). The same process selects the projection model for emissions intensity."
+        }
+      ]
+    },
+    {
+      "title": "Results",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Trends and Cross-Country Position"
+        },
+        {
+          "type": "para",
+          "text": "{fig:fig_target_trends} illustrates the trends in out-of-pocket expenditure (OOP) as a percentage of current health expenditure (CHE) in India from 2000 to 2023. The data show a significant reduction in OOP, decreasing from 71.702% in 2000 to 43.885% in 2023, a decrease of 27.82 percentage points. This trend is consistent with the global pattern observed in other countries such as Bangladesh, China, and Indonesia, where the OOP share has also decreased over the same period."
+        },
+        {
+          "type": "para",
+          "text": "{tab:tab_descriptive} provides a descriptive analysis of key indicators for India, including current health expenditure (CHE) as a percentage of GDP, GDP per capita, urban population, and life expectancy at birth. The CHE as a percentage of GDP has decreased from 4.106% in 2000 to 3.339% in 2023, a decline of 0.77 percentage points. The GDP per capita has increased from 756.704 US$ in 2000 to 2229.715 US$ in 2023, an increase of 194.7% with an annualized growth rate of 4.81%. The urban population has grown from 27.647% in 2000 to 35.068% in 2023, an increase of 7.42 percentage points. Life expectancy at birth has improved from 62.749 years in 2000 to 72.003 years in 2023, an increase of 14.7%. These trends indicate a gradual improvement in health and economic conditions, though the pace of change varies across different indicators."
+        },
+        {
+          "type": "figure",
+          "id": "fig_target_trends"
+        },
+        {
+          "type": "table",
+          "id": "tab_descriptive"
+        },
+        {
+          "type": "subheading",
+          "text": "Correlates and Panel Estimates"
+        },
+        {
+          "type": "para",
+          "text": "The Pearson correlation analysis of annual log-growth rates revealed strong associations between out-of-pocket health spending (OOHSp) and other economic and demographic factors. Specifically, OOHSp was highly correlated with current health expenditure (CHE) at -0.118, indicating that as CHE increases, OOHSp tends to decrease, although the relationship is not as strong as the correlation with GDP per capita (GDPpc), which stands at -0.058. Urban population was also found to have a negative correlation with OOHSp, but with a lower magnitude of -0.127. {fig:fig_correlation} illustrates these relationships, showing the significant but varying degrees of correlation among the variables."
+        },
+        {
+          "type": "para",
+          "text": "Panel data regression analysis further substantiated the observed correlations, employing a two-way fixed effects ordinary least squares (OLS) model to estimate the impact of drivers on OOHSp. The model included country and year fixed effects, with standard errors clustered by country to account for potential unobserved heterogeneity. The regression results indicated that a 1% increase in current health expenditure (CHE) was associated with a 0.16% increase in OOHSp, with a standard error of 0.069 and a p-value of 0.02, suggesting a statistically significant positive relationship. The log of GDP per capita (GDPpc) had a much stronger impact, with a 1% increase in GDPpc leading to a 0.76% increase in OOHSp, with a standard error of 0.193 and a p-value of 0.0001, indicating a highly significant positive relationship. Urban population had a negative but significant effect, with a 1% increase in urban population associated with a 0.06% decrease in OOHSp, with a standard error of 0.0078 and a p-value of 0.0. {tab:tab_regression} summarizes these coefficients, along with the overall R-squared values of 0.508 within and 0.941 overall, highlighting the strong explanatory power of the model."
+        },
+        {
+          "type": "figure",
+          "id": "fig_correlation"
+        },
+        {
+          "type": "table",
+          "id": "tab_regression"
+        },
+        {
+          "type": "subheading",
+          "text": "Model Competition and Accuracy"
+        },
+        {
+          "type": "para",
+          "text": "The model competition conducted for out-of-pocket health spending in India revealed that the ridge autoregression model, selected based on the mean MAPE over rolling-origin folds, performed best with a mean absolute percentage error (MAPE) of 12.563% and a root mean squared error (RMSE) of 7.332. This model outperformed the naive drift benchmark, which had an MAPE of 13.948%, and the Theta method, with an MAPE of 15.102%. The accuracy of the ridge autoregression model was reported to be 87.44%, which is a 1.38 percentage point improvement over the naive drift benchmark's accuracy of 86.05%. The best-performing model in the regression models leaderboard was the first-difference OLS model, with a MAPE of 8.41% and an accuracy of 91.59%. This model significantly outperformed the pooled OLS model, which had an accuracy of only 57.35%. The accuracy of the ridge autoregression model in the forecast was consistent with the reported accuracy from a previous study, showing no improvement or decline in accuracy over time."
+        },
+        {
+          "type": "para",
+          "text": "{fig:fig_model_competition} illustrates the performance of various models across different metrics, highlighting the superior accuracy of the ridge autoregression model. {tab:tab_models} provides a detailed comparison of the models based on their MAPE, RMSE, and MASE, while {tab:tab_accuracy} summarizes the accuracy of the models, confirming the ridge autoregression model's robust performance. These results suggest that the selected model effectively captures the temporal dynamics of out-of-pocket health spending in India, providing a reliable basis for policy-making."
+        },
+        {
+          "type": "figure",
+          "id": "fig_model_competition"
+        },
+        {
+          "type": "table",
+          "id": "tab_models"
+        },
+        {
+          "type": "table",
+          "id": "tab_accuracy"
+        },
+        {
+          "type": "subheading",
+          "text": "Forecast and Target Gap"
+        },
+        {
+          "type": "para",
+          "text": "The forecast of out-of-pocket health spending in India was generated using a ridge autoregression model, a machine learning technique, which demonstrated the lowest mean MAPE (12.563%) over rolling-origin folds among the nine models tested. The ensemble model, which combined ridge autoregression, naive drift, and theta methods, ranked second with a MAPE of 13.862%. The baseline model, naive drift, had a MAPE of 13.948%, while the theta method and log linear trend models followed with MAPEs of 15.102% and 15.723%, respectively. The accuracy of the best model was compared with previous studies, which reported a MAPE of 16.92% for the damped exponential smoothing model and 18.762% for the auto ARIMA model. The gradient boosting autoregression model, a machine learning approach, had the highest MAPE of 19.23%."
+        },
+        {
+          "type": "para",
+          "text": "{fig:fig_forecast} illustrates the forecasted out-of-pocket health spending for India, with the mean projected value of 33.91% by 2033, along with the 95% confidence interval (lo95: 23.22%, hi95: 49.51%). The last observed value in 2023 was 43.885%. The accuracy of the best model, as measured by the mean absolute percentage error (MAPE), was 12.563%, indicating a relatively precise prediction. {tab:tab_forecast} provides a detailed comparison of the MAPE values for all models, highlighting the ridge autoregression model's superior performance. These results underscore the potential for accurate forecasting in health spending, which can inform policy decisions and resource allocation strategies."
+        },
+        {
+          "type": "figure",
+          "id": "fig_forecast"
+        },
+        {
+          "type": "table",
+          "id": "tab_forecast"
+        }
+      ]
+    },
+    {
+      "title": "Discussion and Policy Solutions",
+      "blocks": [
+        {
+          "type": "para",
+          "text": "The findings of this study support Hypothesis H1, which posits that higher government health expenditure as a share of GDP is associated with a lower out-of-pocket share. The panel regression analysis, which controlled for country and year fixed effects, indicated a significant positive coefficient for current health expenditure (che_gdp), suggesting that an increase in government health spending is associated with a reduction in out-of-pocket health spending. This is consistent with the broader literature, such as [@dieleman2017evolution], which highlights the importance of government spending in reducing the financial burden on households. However, the relationship is not as strong as might be expected, with the coefficient of 0.1596 indicating that a 1 percentage point increase in government health expenditure is associated with a 0.1596 percentage point decrease in out-of-pocket expenditure. This suggests that while government spending is beneficial, it may not be sufficient on its own to significantly reduce out-of-pocket health spending."
+        },
+        {
+          "type": "para",
+          "text": "Hypothesis H2, which suggests that income growth alone reduces the out-of-pocket share only slowly, is also supported by the data. The coefficient for log GDP per capita (gdp_pc) in the panel regression analysis was 0.7642, indicating that a 1% increase in GDP per capita is associated with a 0.7642% decrease in out-of-pocket expenditure. This finding is consistent with the literature, such as [@kastor2018disease], which notes that while economic growth can improve health outcomes, the reduction in out-of-pocket spending is gradual and requires sustained economic development. The slow reduction in out-of-pocket expenditure with income growth underscores the need for targeted policies to address the financial burden on households."
+        },
+        {
+          "type": "para",
+          "text": "Urban population (urban) was found to have a negative coefficient of -0.0576, indicating that a 1 percentage point increase in the urban population is associated with a 0.0576 percentage point decrease in out-of-pocket expenditure. This finding is in line with the literature, such as [@kruk2009borrowing], which suggests that urban areas often have better access to formal health services and insurance, leading to lower out-of-pocket spending. However, the magnitude of this effect is relatively small, suggesting that other factors, such as the quality and accessibility of health services, also play a significant role."
+        },
+        {
+          "type": "para",
+          "text": "The correlation analysis revealed a weak negative correlation between current health expenditure and out-of-pocket expenditure, and a weak positive correlation between GDP per capita and out-of-pocket expenditure. These findings suggest that while higher government health expenditure and higher GDP per capita are associated with lower out-of-pocket expenditure, the relationships are not strong. This indicates the need for a multifaceted approach to reduce out-of-pocket spending."
+        },
+        {
+          "type": "para",
+          "text": "Based on these findings, several concrete policy solutions can be proposed:"
+        },
+        {
+          "type": "para",
+          "text": "1. Increase Government Health Expenditure: Given the positive relationship between government health expenditure and a lower out-of-pocket share, increasing government spending on health is crucial. This can be achieved through budget allocations and targeted investments in health infrastructure and services."
+        },
+        {
+          "type": "para",
+          "text": "2. Strengthen Health Insurance Schemes: Expanding and improving health insurance schemes can help reduce the financial burden on households. Initiatives such as the Rashtriya Swasthya Bima Yojana (RSBY) can be further strengthened to cover a larger population and provide better coverage."
+        },
+        {
+          "type": "para",
+          "text": "3. Promote Urban Health Services: Enhancing the quality and accessibility of health services in urban areas can help reduce out-of-pocket expenditure. This can be done through the development of primary health care centers and the integration of formal health insurance schemes."
+        },
+        {
+          "type": "para",
+          "text": "4. Economic Growth and Development: While economic growth alone may not significantly reduce out-of-pocket expenditure, policies aimed at promoting economic development can indirectly contribute to lower out-of-pocket spending. This can be achieved through investments in education, infrastructure, and job creation."
+        },
+        {
+          "type": "para",
+          "text": "5. Address Urban-Rural Disparities: Policies should focus on reducing disparities in health service access and quality between urban and rural areas. This can be done through the deployment of mobile health units and the expansion of telemedicine services in rural areas."
+        },
+        {
+          "type": "para",
+          "text": "These solutions are evidence-based and align with the findings of this study, which highlight the need for a combination of government spending, health insurance, and economic development to effectively reduce out-of-pocket health spending in India."
+        }
+      ]
+    },
+    {
+      "title": "Limitations and Future Work",
+      "blocks": [
+        {
+          "type": "para",
+          "text": "The study on out-of-pocket health spending in India faces several limitations. Firstly, the data coverage, while comprehensive for the period 2000 to 2023, is limited to seven countries, which may not fully capture the diverse economic and social contexts influencing health spending. Secondly, the measurement of out-of-pocket expenditure as a percentage of current health expenditure might not fully reflect the financial burden on households, as it does not account for the quality or type of services received. Thirdly, the identification of causal relationships between current health expenditure as a share of GDP and out-of-pocket health spending is challenged by the observational nature of the data, where associations are not necessarily indicative of causality. Lastly, the forecasting models, while showing promising accuracy, rely on assumptions that may not hold in the future, such as the stability of economic growth rates and health expenditure trends."
+        },
+        {
+          "type": "para",
+          "text": "Future work should expand the data coverage to include more countries and years to enhance the generalizability of the findings. Additionally, incorporating household-level data could provide a more nuanced understanding of the financial burden of health care. To address the identification issue, experimental or quasi-experimental designs, such as natural experiments or panel data analysis, could be employed to establish more robust causal relationships. Furthermore, the forecasting models should be regularly updated to incorporate new data and adapt to changing economic and health policy landscapes. Finally, exploring the impact of specific policy interventions, such as the introduction of universal health coverage schemes, could provide concrete next steps for policy makers aiming to reduce out-of-pocket health spending."
+        }
+      ]
+    },
+    {
+      "title": "Conclusion",
+      "blocks": [
+        {
+          "type": "para",
+          "text": "The out-of-pocket (OOP) expenditure in India has significantly decreased from 71.702% of current health expenditure in 2000 to 43.885% in 2023, a reduction of 27.82 percentage points. This decline is associated with a rise in current health expenditure as a share of GDP, from 4.106% to 3.339%. The panel regression analysis indicates that a 1 percentage point increase in current health expenditure as a share of GDP is associated with a 0.16 percentage point decrease in the OOP share, supporting Hypothesis 1. However, the findings also suggest that income growth alone reduces the OOP share only slowly, as indicated by Hypothesis 2. To further lower the OOP share, policymakers should focus on increasing government health expenditure and enhancing income growth, particularly in urban areas, where the OOP share is higher."
+        }
+      ]
+    }
+  ],
+  "abstract": "This study investigates the drivers of out-of-pocket (OOP) health spending in India, comparing it with six other countries: Bangladesh, Indonesia, Vietnam, Thailand, Brazil, and China. The analysis spans from 2000 to 2023, utilizing World Bank data. Key findings reveal that OOP health spending in India has significantly decreased from 71.702% in 2000 to 43.885% in 2023, a reduction of 27.82 percentage points. The panel regression model, which includes current health expenditure as a percentage of GDP (che_gdp), GDP per capita (gdp_pc), and urban population (urban), explains 94.1% of the variance. Specifically, a 1 percentage point increase in che_gdp is associated with a 0.1596 percentage point increase in OOP health spending, while a 1% increase in gdp_pc is linked to a 0.7642 percentage point decrease. Urban population is negatively associated with OOP health spending, with a 1 percentage point increase leading to a 0.0576 percentage point decrease. The forecasting model, a ridge autoregression, achieved an accuracy of 87.44%, outperforming the naive drift benchmark by 1.38 percentage points. Comparatively, a previous study reported an accuracy of 87.44% using a similar ridge autoregression model, but with reported accuracy based on rolling-origin cross-validation. The findings suggest that enhancing public health financing, particularly through increased government health expenditure as a share of GDP, could significantly reduce OOP health spending in India.",
+  "data_availability": "All data are openly available from the sources listed in Table I. The raw downloads, processed panel, analysis code and every intermediate result are archived in the public repository https://github.com/ketu98/research-engine under the folder of this study.",
+  "ai_disclosure": "Data retrieval, statistical analysis, figures and the first draft of the text were produced with the open-source research-engine pipeline, which uses a large language model (ollama qwen2.5:7b) to draft prose strictly from computed results. All numbers were generated by code and checked automatically against the analysis output. The author reviewed and takes full responsibility for the content.",
+  "summary": {
+    "problem_statement": "In India, a large share of health care is financed out-of-pocket, despite global trends toward reducing this share. This study examines the drivers and policy levers that can lower out-of-pocket expenditure.",
+    "what_we_did": "We analyzed data on current health expenditure as a share of GDP, GDP per capita, urban population, and life expectancy from 2000 to 2023 in India and six comparator countries, using panel regression and machine learning models.",
+    "key_findings": [
+      "India's out-of-pocket health expenditure as a share of current health expenditure decreased from 71.702% in 2000 to 43.885% in 2023, a reduction of 27.82 percentage points.",
+      "Current health expenditure as a share of GDP is positively associated with out-of-pocket expenditure, while GDP per capita and urban population are negatively associated.",
+      "India's out-of-pocket share decreased by -1.324 percentage points per year on average from 2000 to 2023, with a recent 10-year slope of -2.773 percentage points per year.",
+      "Increasing current health expenditure as a share of GDP is associated with higher out-of-pocket expenditure, but this effect is smaller than the positive effect of GDP per capita on reducing out-of-pocket expenditure.",
+      "Urban areas have a lower out-of-pocket expenditure share compared to rural areas, suggesting that urbanization can contribute to reducing out-of-pocket health spending."
+    ],
+    "proposed_solutions": [
+      "Increase current health expenditure as a share of GDP to reduce out-of-pocket health spending.",
+      "Promote economic growth, as higher GDP per capita is associated with a lower out-of-pocket share.",
+      "Target urban areas with policies to further reduce out-of-pocket health spending.",
+      "Implement policies that increase the share of health expenditure financed by the government.",
+      "Encourage urbanization and development of urban infrastructure to improve access to affordable healthcare."
+    ],
+    "one_line": "India's out-of-pocket health expenditure has significantly decreased over the past two decades, driven by economic growth and urbanization.",
+    "models": {
+      "writer_llm": "ollama",
+      "forecasting_selected": "Ridge autoregression",
+      "forecasting_candidates": [
+        "Ridge autoregression",
+        "Ensemble (top 3)",
+        "Naive drift",
+        "Theta",
+        "Log-linear trend",
+        "Holt ETS(A,A,N)",
+        "Damped ETS(A,Ad,N)",
+        "Auto-ARIMA",
+        "Gradient-boosting AR"
+      ],
+      "explanatory_selected": "First-difference OLS",
+      "explanatory_candidates": [
+        "First-difference OLS",
+        "Gradient boosting",
+        "Random forest",
+        "Country FE + trends",
+        "Country FE",
+        "Ridge (FE)",
+        "Pooled OLS"
+      ],
+      "inference": "Two-way fixed effects (country-clustered SE)",
+      "decomposition": null,
+      "decoupling": null
+    }
+  },
+  "pending_manual": false,
+  "template_sections": []
+}

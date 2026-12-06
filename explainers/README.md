@@ -2,7 +2,11 @@
 
 Plain-language video explainers of every study in [research/](../research), for readers with no technical background. Each folder has the video (with captions), subtitles, the script and the paper.
 
-_11 explainers. Auto-updated after every run._
+_12 explainers. Auto-updated after every run._
+
+### [Health Costs in India](public-health/out-of-pocket-health-spending/2026-12-06_ceb300/README.md)
+
+`public-health` · 2026-12-06 · [Watch](public-health/out-of-pocket-health-spending/2026-12-06_ceb300/explainer.mp4) · [Vertical](public-health/out-of-pocket-health-spending/2026-12-06_ceb300/explainer_vertical.mp4) · [Captions](public-health/out-of-pocket-health-spending/2026-12-06_ceb300/captions.srt) · [Script](public-health/out-of-pocket-health-spending/2026-12-06_ceb300/script.md) · [Paper](public-health/out-of-pocket-health-spending/2026-12-06_ceb300/paper.pdf)
 
 ### [Digital Access and Farming](agriculture-economy/digital-access-agriculture-poverty/2026-12-06_0e1923/README.md)
 

@@ -27,7 +27,18 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_11 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_12 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Out-of-Pocket Health Spending in India: Drivers, Evolution, and Policy Implications](research/public-health/out-of-pocket-health-spending/2026-12-06_ceb300)
+
+`public-health` · 2026-12-06 · [PDF](research/public-health/out-of-pocket-health-spending/2026-12-06_ceb300/paper/paper.pdf) · [Word](research/public-health/out-of-pocket-health-spending/2026-12-06_ceb300/paper/paper.docx) · [Notebook](research/public-health/out-of-pocket-health-spending/2026-12-06_ceb300/notebook/reproduce.ipynb) · [Explainer video](explainers/public-health/out-of-pocket-health-spending/2026-12-06_ceb300/README.md) · standards 29/32 · similarity 31.09%
+
+- **Problem:** In India, a large share of health care is financed out-of-pocket, despite global trends toward reducing this share. This study examines the drivers and policy levers that can lower out-of-pocket expenditure.
+- **What it does:** We analyzed data on current health expenditure as a share of GDP, GDP per capita, urban population, and life expectancy from 2000 to 2023 in India and six comparator countries, using panel regression and machine learning models.
+- **Answer:** India's out-of-pocket health expenditure has significantly decreased over the past two decades, driven by economic growth and urbanization.
+- **Proposed solutions:** (1) Increase current health expenditure as a share of GDP to reduce out-of-pocket health spending. (2) Promote economic growth, as higher GDP per capita is associated with a lower out-of-pocket share. (3) Target urban areas with policies to further reduce out-of-pocket health spending. (4) Implement policies that increase the share of health expenditure financed by the government. (5) Encourage urbanization and development of urban infrastructure to improve access to affordable healthcare.
+- **Models:** forecasting = Ridge autoregression (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
+- **Accuracy:** forecasting 87.44%, explanatory 91.59%; previous study 87.44% as reported, 87.44% on the same test
 
 ### [Impact of Digital Access on Agricultural Growth and Poverty in India and Similar Economies](research/agriculture-economy/digital-access-agriculture-poverty/2026-12-06_0e1923)
 

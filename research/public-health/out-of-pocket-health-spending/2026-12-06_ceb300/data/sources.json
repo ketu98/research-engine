@@ -1,0 +1,77 @@
+[
+  {
+    "indicator": "SH.XPD.OOPC.CH.ZS",
+    "label": "Out-of-pocket expenditure",
+    "unit": "% of current health expenditure",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/SH.XPD.OOPC.CH.ZS",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-06T09:05:26"
+  },
+  {
+    "indicator": "SH.XPD.CHEX.GD.ZS",
+    "label": "Current health expenditure",
+    "unit": "% of GDP",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/SH.XPD.CHEX.GD.ZS",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-06T09:05:28"
+  },
+  {
+    "indicator": "NY.GDP.PCAP.KD",
+    "label": "GDP per capita (constant 2015 US$)",
+    "unit": "US$",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/NY.GDP.PCAP.KD",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-06T09:05:28"
+  },
+  {
+    "indicator": "SP.URB.TOTL.IN.ZS",
+    "label": "Urban population",
+    "unit": "% of total population",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/SP.URB.TOTL.IN.ZS",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-06T09:05:28"
+  },
+  {
+    "indicator": "SP.DYN.LE00.IN",
+    "label": "Life expectancy at birth",
+    "unit": "years",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/SP.DYN.LE00.IN",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-06T09:05:28"
+  }
+]

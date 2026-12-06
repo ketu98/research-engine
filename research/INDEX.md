@@ -45,6 +45,7 @@ Every study produced by research-engine, grouped by domain. Regenerated after ea
 
 | Date | Title | Status | Similarity | Standards | Files |
 |---|---|---|---|---|---|
+| 2026-12-06 | Out-of-Pocket Health Spending in India: Drivers, Evolution, and Policy Implications | complete | 31.1% | 29/32 | [PDF](public-health/out-of-pocket-health-spending/2026-12-06_ceb300/paper/paper.pdf) · [Word](public-health/out-of-pocket-health-spending/2026-12-06_ceb300/paper/paper.docx) · [folder](public-health/out-of-pocket-health-spending/2026-12-06_ceb300) |
 | 2026-12-02 | Out-of-Pocket Health Spending in India and Peer Economies | complete | 11.3% | 30/32 | [PDF](public-health/out-of-pocket-health-spending/2026-12-02_d2b935/paper/paper.pdf) · [Word](public-health/out-of-pocket-health-spending/2026-12-02_d2b935/paper/paper.docx) · [folder](public-health/out-of-pocket-health-spending/2026-12-02_d2b935) |
 
 ## Water

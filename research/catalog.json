@@ -925,6 +925,122 @@
     "_path": "public-health/out-of-pocket-health-spending/2026-12-02_d2b935"
   },
   {
+    "slug": "out-of-pocket-health-spending",
+    "domain": "public-health",
+    "title": "Out-of-Pocket Health Spending in India: Drivers, Evolution, and Policy Implications",
+    "created": "2026-12-06T09:05:24",
+    "status": "complete",
+    "topic_input": null,
+    "style": "ieee",
+    "llm_provider": "gemini,groq,ollama,github",
+    "updated": "2026-12-06T10:14:25",
+    "working_title": "Out-of-Pocket Health Spending in India: Drivers and Policy Levers",
+    "pdf": true,
+    "llm": "ollama",
+    "llm_model": "qwen2.5:7b",
+    "llm_failed_calls": [],
+    "similarity_index": 31.09,
+    "similarity_verdict": "FAIL",
+    "compliance_score": "29/32",
+    "pages": 6,
+    "words": 3249,
+    "headline": {
+      "forecast_end": {
+        "year": 2033,
+        "mean": 33.91,
+        "lo95": 23.22,
+        "hi95": 49.51
+      }
+    },
+    "accuracy": {
+      "definition": "Accuracy = 100% minus the mean absolute percentage error (MAPE) on held-out years in cross-validation",
+      "forecast": {
+        "model": "Ridge autoregression",
+        "model_id": "ridge_autoregression",
+        "mape_pct": 12.563,
+        "accuracy_pct": 87.44
+      },
+      "forecast_benchmark": {
+        "model": "Naive drift",
+        "accuracy_pct": 86.05
+      },
+      "forecast_gain_over_benchmark_pp": 1.38,
+      "explanatory": {
+        "model": "First-difference OLS",
+        "model_id": "first_difference_ols",
+        "mape_pct": 8.41,
+        "accuracy_pct": 91.59
+      },
+      "explanatory_benchmark": {
+        "model": "Pooled OLS",
+        "accuracy_pct": 57.35
+      },
+      "previous_study": {
+        "date": "2026-12-02",
+        "model": "Ridge autoregression",
+        "model_id": "ridge_autoregression",
+        "reported_accuracy_pct": 87.44,
+        "reported_method": "rolling-origin cross-validation",
+        "note": null,
+        "same_test_accuracy_pct": 87.44,
+        "improvement_same_test_pp": 0.0,
+        "improvement_vs_reported_pp": 0.0
+      }
+    },
+    "notebook": "notebook/reproduce.ipynb",
+    "notebook_executed": true,
+    "summary": {
+      "problem_statement": "In India, a large share of health care is financed out-of-pocket, despite global trends toward reducing this share. This study examines the drivers and policy levers that can lower out-of-pocket expenditure.",
+      "what_we_did": "We analyzed data on current health expenditure as a share of GDP, GDP per capita, urban population, and life expectancy from 2000 to 2023 in India and six comparator countries, using panel regression and machine learning models.",
+      "key_findings": [
+        "India's out-of-pocket health expenditure as a share of current health expenditure decreased from 71.702% in 2000 to 43.885% in 2023, a reduction of 27.82 percentage points.",
+        "Current health expenditure as a share of GDP is positively associated with out-of-pocket expenditure, while GDP per capita and urban population are negatively associated.",
+        "India's out-of-pocket share decreased by -1.324 percentage points per year on average from 2000 to 2023, with a recent 10-year slope of -2.773 percentage points per year.",
+        "Increasing current health expenditure as a share of GDP is associated with higher out-of-pocket expenditure, but this effect is smaller than the positive effect of GDP per capita on reducing out-of-pocket expenditure.",
+        "Urban areas have a lower out-of-pocket expenditure share compared to rural areas, suggesting that urbanization can contribute to reducing out-of-pocket health spending."
+      ],
+      "proposed_solutions": [
+        "Increase current health expenditure as a share of GDP to reduce out-of-pocket health spending.",
+        "Promote economic growth, as higher GDP per capita is associated with a lower out-of-pocket share.",
+        "Target urban areas with policies to further reduce out-of-pocket health spending.",
+        "Implement policies that increase the share of health expenditure financed by the government.",
+        "Encourage urbanization and development of urban infrastructure to improve access to affordable healthcare."
+      ],
+      "one_line": "India's out-of-pocket health expenditure has significantly decreased over the past two decades, driven by economic growth and urbanization.",
+      "models": {
+        "writer_llm": "ollama",
+        "forecasting_selected": "Ridge autoregression",
+        "forecasting_candidates": [
+          "Ridge autoregression",
+          "Ensemble (top 3)",
+          "Naive drift",
+          "Theta",
+          "Log-linear trend",
+          "Holt ETS(A,A,N)",
+          "Damped ETS(A,Ad,N)",
+          "Auto-ARIMA",
+          "Gradient-boosting AR"
+        ],
+        "explanatory_selected": "First-difference OLS",
+        "explanatory_candidates": [
+          "First-difference OLS",
+          "Gradient boosting",
+          "Random forest",
+          "Country FE + trends",
+          "Country FE",
+          "Ridge (FE)",
+          "Pooled OLS"
+        ],
+        "inference": "Two-way fixed effects (country-clustered SE)",
+        "decomposition": null,
+        "decoupling": null
+      }
+    },
+    "llm_label": "ollama (qwen2.5:7b)",
+    "explainer": "explainers/public-health/out-of-pocket-health-spending/2026-12-06_ceb300",
+    "_path": "public-health/out-of-pocket-health-spending/2026-12-06_ceb300"
+  },
+  {
     "slug": "water-stress-agriculture",
     "domain": "water",
     "title": "Evolution of Water Stress in India: Role of Agricultural Withdrawal and Productivity Improvement",
