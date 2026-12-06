@@ -1,0 +1,399 @@
+{
+ "title": "Digital Access and Farming",
+ "paper_title": "Impact of Digital Access on Agricultural Growth and Poverty in India and Similar Economies",
+ "domain": "agriculture-economy",
+ "country": "India",
+ "author": "Aniket Ghosh",
+ "framing_by_ai": true,
+ "findings": {
+  "target": "ag_gdp",
+  "label": "Agricultural GDP growth",
+  "label_l": "agricultural growth",
+  "unit": "% of GDP",
+  "country": "India",
+  "trend": {
+   "indicator": "ag_gdp",
+   "label": "Agricultural GDP growth",
+   "unit": "% of GDP",
+   "first_year": 2000,
+   "first_value": 21.6111,
+   "last_year": 2023,
+   "last_value": 17.6565,
+   "change_pct": null,
+   "change_pp": -3.95,
+   "cagr_pct": null,
+   "mean": 17.6534,
+   "sd": 1.5319,
+   "n": 24,
+   "first": "21.6%",
+   "last": "17.7%",
+   "change": "fell by 4 percentage points"
+  },
+  "compare": {
+   "rows": [
+    [
+     "India",
+     17.6565,
+     true
+    ],
+    [
+     "Indonesia",
+     12.5294,
+     false
+    ],
+    [
+     "Vietnam",
+     11.8713,
+     false
+    ],
+    [
+     "Bangladesh",
+     11.0037,
+     false
+    ],
+    [
+     "Thailand",
+     8.5552,
+     false
+    ],
+    [
+     "China",
+     6.8895,
+     false
+    ],
+    [
+     "Brazil",
+     6.0231,
+     false
+    ]
+   ],
+   "year": 2023,
+   "rank": 1,
+   "n": 7,
+   "top": [
+    "India",
+    "17.7%"
+   ],
+   "bottom": [
+    "Brazil",
+    "6%"
+   ]
+  },
+  "drivers": {
+   "items": [
+    {
+     "name": "Digital access",
+     "clear": false,
+     "say": "For digital access, the study found no clear link once each country's own differences were taken into account."
+    },
+    {
+     "name": "Mobile cellular subscriptions",
+     "clear": false,
+     "say": "For mobile cellular subscriptions, the study found no clear link once each country's own differences were taken into account."
+    }
+   ],
+   "n_countries": 7
+  }
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "heading": "Digital Access and Farming",
+   "sub": "How does internet use affect farming and poverty in India?",
+   "say": [
+    "Digital Access and Farming.",
+    "Here is the research, explained in plain language."
+   ],
+   "id": "s01"
+  },
+  {
+   "kind": "stats",
+   "kicker": "The problem",
+   "heading": "The problem",
+   "stats": [
+    {
+     "value": 17.6565,
+     "unit": "% of GDP",
+     "label": "Agricultural growth in India, 2023",
+     "icon": null,
+     "say": "In 2023, agricultural growth in India stood at 17.7%."
+    }
+   ],
+   "say": [
+    "Farming in India is growing slower than before.",
+    "No clear link between internet use and farming growth.",
+    "In 2023, agricultural growth in India stood at 17.7%."
+   ],
+   "id": "s02"
+  },
+  {
+   "kind": "points",
+   "kicker": "Why it matters",
+   "heading": "Why should you care?",
+   "points": [
+    "grow more food",
+    "earn more money"
+   ],
+   "say": [
+    "Help farmers grow more food and earn more money.",
+    "Reduce poverty by improving farming."
+   ],
+   "reveal": [
+    1,
+    2
+   ],
+   "id": "s03"
+  },
+  {
+   "kind": "statement",
+   "kicker": "The research question",
+   "heading": "How does internet use affect farming and poverty in India?",
+   "say": [
+    "Farming in India is changing. More internet use? Better or worse?",
+    "Find out how digital tools can help or hurt farmers."
+   ],
+   "id": "s04"
+  },
+  {
+   "kind": "flow",
+   "kicker": "How the study worked",
+   "heading": "What the study did",
+   "steps": [
+    {
+     "icon": "database",
+     "label": "24 years of official data",
+     "say": "It collected 24 years of official data from the World Bank."
+    },
+    {
+     "icon": "globe",
+     "label": "India + 6 countries",
+     "say": "It put India side by side with 6 other countries."
+    },
+    {
+     "icon": "chart-line",
+     "label": "Measured the trend",
+     "say": "It measured how fast things changed, and whether the change is real or just noise."
+    },
+    {
+     "icon": "search",
+     "label": "Tested what moves it",
+     "say": "It tested which factors move agricultural growth up or down."
+    }
+   ],
+   "say": [
+    "Here is what the study actually did, step by step.",
+    "It collected 24 years of official data from the World Bank.",
+    "It put India side by side with 6 other countries.",
+    "It measured how fast things changed, and whether the change is real or just noise.",
+    "It tested which factors move agricultural growth up or down."
+   ],
+   "id": "s05"
+  },
+  {
+   "kind": "points",
+   "kicker": "Key terms",
+   "heading": "What the numbers mean",
+   "points": [
+    "Agricultural GDP growth",
+    "Digital access",
+    "Mobile cellular subscriptions"
+   ],
+   "say": [
+    "First, a quick guide to what was measured.",
+    "Agricultural growth, like how much food is made each year.",
+    "Digital access is measured in Individuals using the Internet (per 100 people).",
+    "Mobile cellular subscriptions is measured in Per 100 people."
+   ],
+   "reveal": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "id": "s06"
+  },
+  {
+   "kind": "chart",
+   "chart": "trend",
+   "kicker": "Finding 1: the trend",
+   "heading": "Agricultural growth in India",
+   "say": [
+    "The first finding is the trend.",
+    "In 2000, agricultural growth was 21.6%. By 2023 it was 17.7%.",
+    "So over 23 years, it fell by 4 percentage points."
+   ],
+   "id": "s07"
+  },
+  {
+   "kind": "chart",
+   "chart": "compare",
+   "kicker": "Finding 2: compared with others",
+   "heading": "Where India stands (2023)",
+   "say": [
+    "Next, the study compared India with other countries.",
+    "In 2023, India was the highest of the 7 countries.",
+    "India was highest at 17.7%, and Brazil was lowest at 6%."
+   ],
+   "id": "s08"
+  },
+  {
+   "kind": "drivers",
+   "kicker": "Finding 3: what is linked to it",
+   "heading": "What moves agricultural growth?",
+   "items": [
+    {
+     "name": "Digital access",
+     "clear": false,
+     "say": "For digital access, the study found no clear link once each country's own differences were taken into account."
+    },
+    {
+     "name": "Mobile cellular subscriptions",
+     "clear": false,
+     "say": "For mobile cellular subscriptions, the study found no clear link once each country's own differences were taken into account."
+    }
+   ],
+   "say": [
+    "The study then tested what goes with agricultural growth rising or falling.",
+    "It compared changes inside each country over time, so fixed differences between countries do not distort the picture.",
+    "For digital access, the study found no clear link once each country's own differences were taken into account.",
+    "For mobile cellular subscriptions, the study found no clear link once each country's own differences were taken into account."
+   ],
+   "id": "s09"
+  },
+  {
+   "kind": "points",
+   "kicker": "What it means",
+   "heading": "So what does this tell us?",
+   "points": [
+    "no clear link",
+    "need better ways"
+   ],
+   "say": [
+    "Internet use doesn't clearly help or hurt farming growth.",
+    "Need better ways to help farmers."
+   ],
+   "reveal": [
+    1,
+    2
+   ],
+   "id": "s10"
+  },
+  {
+   "kind": "solutions",
+   "kicker": "The solutions",
+   "heading": "How the study suggests fixing it",
+   "items": [
+    {
+     "short": "Build better internet",
+     "because": "No clear link between internet and farming growth",
+     "say": "More internet can help farmers learn and sell more."
+    },
+    {
+     "short": "Teach digital skills",
+     "because": "No clear link between internet and farming growth",
+     "say": "Teach farmers how to use the internet better."
+    },
+    {
+     "short": "Watch trends",
+     "because": "No clear link between internet and farming growth",
+     "say": "Check how internet use changes farming."
+    }
+   ],
+   "say": [
+    "Based on these findings, the study proposes solutions.",
+    "No clear link between internet and farming growth. More internet can help farmers learn and sell more.",
+    "No clear link between internet and farming growth. Teach farmers how to use the internet better.",
+    "No clear link between internet and farming growth. Check how internet use changes farming."
+   ],
+   "id": "s11"
+  },
+  {
+   "kind": "points",
+   "kicker": "Keep in mind",
+   "heading": "The limits of this study",
+   "points": [
+    "Links, not proof of cause",
+    "Only 7 countries compared",
+    "Forecasts assume the past continues"
+   ],
+   "say": [
+    "A few honest limits.",
+    "The study finds patterns in the data; it does not prove what causes what.",
+    "It compares only 7 countries, so some results are uncertain.",
+    "And forecasts assume the past pattern continues, so new policies can change the outcome."
+   ],
+   "reveal": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "id": "s12"
+  },
+  {
+   "kind": "end",
+   "kicker": "The takeaway",
+   "heading": "Internet can help farmers, but we need to figure out how.",
+   "say": [
+    "Internet can help farmers, but we need to figure out how.",
+    "The full paper, with all the data and methods, is in this folder.",
+    "Research by Aniket Ghosh. Thanks for watching."
+   ],
+   "id": "s13"
+  }
+ ],
+ "series": {
+  "years": [
+   2000,
+   2001,
+   2002,
+   2003,
+   2004,
+   2005,
+   2006,
+   2007,
+   2008,
+   2009,
+   2010,
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023
+  ],
+  "values": [
+   21.6110620465121,
+   21.6188848861438,
+   19.5345432709546,
+   19.5919979784251,
+   17.8146906487994,
+   17.6202069548839,
+   16.8094420944381,
+   16.7501197597569,
+   16.7909423598037,
+   16.7442701563161,
+   17.0265090136912,
+   17.191973558015,
+   16.8453770661356,
+   17.1484235433697,
+   16.7919345145039,
+   16.1745081068401,
+   16.3638005616331,
+   16.5583314049368,
+   16.031630686449,
+   16.7555683032837,
+   18.6685376603727,
+   17.3725615260314,
+   18.2106659929942,
+   17.6565389328245
+  ]
+ }
+}

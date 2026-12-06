@@ -1,0 +1,163 @@
+1
+00:00:00,650 --> 00:00:02,485
+Digital Access and Farming.
+
+2
+00:00:02,835 --> 00:00:05,949
+Here is the research, explained in plain language.
+
+3
+00:00:07,317 --> 00:00:10,325
+Farming in India is growing slower than before.
+
+4
+00:00:10,675 --> 00:00:14,067
+No clear link between internet use and farming growth.
+
+5
+00:00:14,417 --> 00:00:20,667
+In 2023, agricultural growth in India stood at 17.7%.
+
+6
+00:00:22,050 --> 00:00:25,015
+Help farmers grow more food and earn more money.
+
+7
+00:00:25,365 --> 00:00:27,755
+Reduce poverty by improving farming.
+
+8
+00:00:29,117 --> 00:00:33,767
+Farming in India is changing. More internet use? Better or worse?
+
+9
+00:00:34,117 --> 00:00:37,424
+Find out how digital tools can help or hurt farmers.
+
+10
+00:00:38,783 --> 00:00:41,962
+Here is what the study actually did, step by step.
+
+11
+00:00:42,312 --> 00:00:46,109
+It collected 24 years of official data from the World Bank.
+
+12
+00:00:46,459 --> 00:00:49,553
+It put India side by side with 6 other countries.
+
+13
+00:00:49,903 --> 00:00:54,895
+It measured how fast things changed, and whether the change is real or just noise.
+
+14
+00:00:55,245 --> 00:00:59,213
+It tested which factors move agricultural growth up or down.
+
+15
+00:01:00,583 --> 00:01:02,930
+First, a quick guide to what was measured.
+
+16
+00:01:03,280 --> 00:01:06,715
+Agricultural growth, like how much food is made each year.
+
+17
+00:01:07,065 --> 00:01:12,483
+Digital access is measured in Individuals using the Internet (per 100 people).
+
+18
+00:01:12,833 --> 00:01:17,164
+Mobile cellular subscriptions is measured in Per 100 people.
+
+19
+00:01:18,517 --> 00:01:20,373
+The first finding is the trend.
+
+20
+00:01:20,723 --> 00:01:29,896
+In 2000, agricultural growth was 21.6%. By 2023 it was 17.7%.
+
+21
+00:01:30,246 --> 00:01:34,001
+So over 23 years, it fell by 4 percentage points.
+
+22
+00:01:35,383 --> 00:01:38,391
+Next, the study compared India with other countries.
+
+23
+00:01:38,741 --> 00:01:43,285
+In 2023, India was the highest of the 7 countries.
+
+24
+00:01:43,635 --> 00:01:49,587
+India was highest at 17.7%, and Brazil was lowest at 6%.
+
+25
+00:01:50,950 --> 00:01:55,899
+The study then tested what goes with agricultural growth rising or falling.
+
+26
+00:01:56,249 --> 00:02:03,823
+It compared changes inside each country over time, so fixed differences between countries do not distort the picture.
+
+27
+00:02:04,173 --> 00:02:10,871
+For digital access, the study found no clear link once each country's own differences were taken into account.
+
+28
+00:02:11,221 --> 00:02:18,923
+For mobile cellular subscriptions, the study found no clear link once each country's own differences were taken into account.
+
+29
+00:02:20,283 --> 00:02:23,675
+Internet use doesn't clearly help or hurt farming growth.
+
+30
+00:02:24,025 --> 00:02:26,052
+Need better ways to help farmers.
+
+31
+00:02:27,417 --> 00:02:30,851
+Based on these findings, the study proposes solutions.
+
+32
+00:02:31,201 --> 00:02:37,473
+No clear link between internet and farming growth. More internet can help farmers learn and sell more.
+
+33
+00:02:37,823 --> 00:02:43,967
+No clear link between internet and farming growth. Teach farmers how to use the internet better.
+
+34
+00:02:44,317 --> 00:02:50,077
+No clear link between internet and farming growth. Check how internet use changes farming.
+
+35
+00:02:51,450 --> 00:02:52,901
+A few honest limits.
+
+36
+00:02:53,251 --> 00:02:57,859
+The study finds patterns in the data; it does not prove what causes what.
+
+37
+00:02:58,209 --> 00:03:02,198
+It compares only 7 countries, so some results are uncertain.
+
+38
+00:03:02,548 --> 00:03:08,073
+And forecasts assume the past pattern continues, so new policies can change the outcome.
+
+39
+00:03:09,450 --> 00:03:12,885
+Internet can help farmers, but we need to figure out how.
+
+40
+00:03:13,235 --> 00:03:17,011
+The full paper, with all the data and methods, is in this folder.
+
+41
+00:03:17,361 --> 00:03:20,475
+Research by Aniket Ghosh. Thanks for watching.

@@ -2,7 +2,11 @@
 
 Plain-language video explainers of every study in [research/](../research), for readers with no technical background. Each folder has the video (with captions), subtitles, the script and the paper.
 
-_10 explainers. Auto-updated after every run._
+_11 explainers. Auto-updated after every run._
+
+### [Digital Access and Farming](agriculture-economy/digital-access-agriculture-poverty/2026-12-06_0e1923/README.md)
+
+`agriculture-economy` · 2026-12-06 · [Watch](agriculture-economy/digital-access-agriculture-poverty/2026-12-06_0e1923/explainer.mp4) · [Vertical](agriculture-economy/digital-access-agriculture-poverty/2026-12-06_0e1923/explainer_vertical.mp4) · [Captions](agriculture-economy/digital-access-agriculture-poverty/2026-12-06_0e1923/captions.srt) · [Script](agriculture-economy/digital-access-agriculture-poverty/2026-12-06_0e1923/script.md) · [Paper](agriculture-economy/digital-access-agriculture-poverty/2026-12-06_0e1923/paper.pdf)
 
 ### [Digital Access and Growth](economic-development/digital-access-manufacturing-poverty/2026-12-05_a25b5d/README.md)
 

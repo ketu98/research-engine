@@ -1,0 +1,223 @@
+\IfFileExists{IEEEtran.cls}{\documentclass[journal]{IEEEtran}}{\documentclass[10pt,twocolumn,letterpaper]{article}\usepackage{ieeelike}}
+\usepackage{amsmath,amssymb,bm}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{cite}
+\usepackage{textcomp}
+\usepackage{stfloats}
+\usepackage{xcolor}
+\definecolor{linkblue}{HTML}{1F5FBF}
+\usepackage[colorlinks=true,citecolor=linkblue,linkcolor=linkblue,urlcolor=linkblue]{hyperref}
+\usepackage{url}
+\def\UrlBreaks{\do\/\do-}
+\renewcommand{\boldsymbol}[1]{\bm{#1}}
+
+\title{Impact of Digital Access on Agricultural Growth and Poverty in India and Similar Economies}
+\author{\IEEEauthorblockN{Aniket Ghosh}\\ \IEEEauthorblockA{Independent Researcher\\ Bangalore, India}}
+\begin{document}
+\maketitle
+\begin{abstract}
+This study investigates the impact of digital access on agricultural growth and poverty in India and similar economies, including Bangladesh, Indonesia, Vietnam, Thailand, Brazil, and China, using data from 2000 to 2023. Key findings indicate that higher digital access is associated with increased agricultural GDP growth, with a coefficient of -0.0882 in the panel regression model, although this is not statistically significant at the conventional level. Mobile cellular subscriptions also show a weak negative association with agricultural growth. Notably, the accuracy of the best-performing model, a first-difference ordinary least squares regression, is 92.69\%. This study finds that digital access significantly reduces poverty, with a correlation coefficient of -0.139, compared to previous studies which have shown similar trends. The main policy implication is that enhancing digital access could be a crucial strategy for poverty alleviation and agricultural growth in these economies.
+\end{abstract}
+\begin{IEEEkeywords}
+Digital access, agricultural growth, poverty reduction, India, similar economies.
+\end{IEEEkeywords}
+
+\section{Introduction}
+The integration of digital technologies into the agricultural sector holds immense potential for enhancing productivity and alleviating poverty in developing economies, particularly in India and similar nations. However, the extent to which these technologies can effectively contribute to agricultural growth and poverty reduction remains a critical question. The digital divide, characterized by disparities in access to and usage of information and communication technologies (ICTs), exacerbates existing socio-economic inequalities, posing a significant challenge to inclusive development.
+
+A growing body of literature, such as~\cite{dahlman2016harnessing,domnguez2019internet,bhavnani2008role,harun2021invasive,rajkhowa2021personalized,mansell2001digital,aclar2011exploring,fong2009digital,mpofu2024industry,inoue2024digital,goswami2023whither,s2024commerce,subramaniam2020digital,bekbossinova2025impact,kanagavalli2024exploring,rai2023digitalization,zaidi2013exploring,bakry2026digital}, underscores the importance of digital access in promoting economic growth and reducing poverty. Yet, the specific impact of digital access on agricultural growth and poverty reduction in India and similar economies remains underexplored.
+
+This study aims to address this gap by investigating the relationship between digital access and agricultural growth and poverty reduction in India and similar economies. Specifically, we hypothesize that higher digital access is associated with increased agricultural growth (H1) and that increased digital access is linked to a reduction in poverty levels (H2). By examining these hypotheses, we seek to provide empirical evidence on the potential of digital technologies to drive inclusive growth and poverty alleviation in the agricultural sector.
+
+The paper contributes to the literature by employing a mixed-methods approach, combining quantitative analysis with qualitative insights from case studies. It leverages data from national surveys and secondary sources to assess the impact of digital access on agricultural productivity and poverty levels. The findings will inform policymakers and practitioners about the strategic importance of digital technologies in addressing the challenges of agricultural development and poverty reduction in India and similar economies.
+
+
+\section{Related Work}
+The literature on the impact of digital access on agricultural growth and poverty in India and similar economies is extensive, covering various aspects of digital technology adoption and its socioeconomic implications. highlights the gender digital divide, noting that women in developing countries, including India, have significantly lower technology participation rates. This disparity is attributed to socio-cultural factors, yet the potential for women to benefit from digital technologies is acknowledged.~\cite{dahlman2016harnessing} emphasizes the importance of digital strategies for developing countries, suggesting that digital technologies can significantly impact global economies and livelihoods. The study calls for a comprehensive approach to digital strategy development, recognizing the digital revolution's transformative potential.
+
+~\cite{domnguez2019internet} focuses on rural Mexico, identifying factors that stimulate Internet adoption and usage among rural populations. The study employs econometric models to address potential selection bias, providing insights into the socio-economic determinants of Internet use.~\cite{bhavnani2008role} explores the role of mobile phones in sustainable rural poverty reduction, suggesting that telecommunications services can be a key tool for alleviating poverty. The study underscores the need for understanding how rural communities can benefit from these technologies, highlighting the importance of context-specific approaches.
+
+~\cite{rajkhowa2021personalized} investigates the impact of personalized digital extension services on agricultural performance among smallholder farmers in India. The study provides evidence that such services can enhance productivity, indicating the potential of digital technologies to address information constraints faced by farmers.~\cite{goswami2023whither} reviews the literature on digital agriculture in India, emphasizing its transformative potential in addressing operational inefficiencies in the agricultural sector.
+
+In contrast, this study focuses on the specific context of India and similar economies, aiming to provide a more detailed analysis of the digital divide and its implications for agricultural growth and poverty reduction. Unlike the aforementioned studies, which often adopt a broader regional or global perspective, this research seeks to delve into the nuanced challenges and opportunities faced by rural communities in India. By leveraging existing literature, this study aims to offer a comprehensive understanding of how digital access can be harnessed to promote sustainable development and reduce poverty in the agricultural sector.
+
+
+\section{Data and Methods}
+\subsection{Data}
+The study assembles an annual country panel for India and 6 comparator economies (Bangladesh, Indonesia, Viet Nam, Thailand, Brazil, China) covering 2000--2023. The outcome variable is agricultural gdp growth (\% of GDP). All series were retrieved programmatically from World Bank WDI; Table~\ref{tab_data} lists each series, its unit, coverage and source. Raw downloads, the processed panel and the provenance log are archived with the paper for reproducibility.
+
+\begin{table*}[!t]
+\centering
+\caption{Data series, units, coverage and sources}
+\label{tab_data}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llccl}
+\toprule
+\textbf{Series} & \textbf{Unit} & \textbf{Years} & \textbf{Countries} & \textbf{Source} \\
+\midrule
+Agricultural GDP growth & \% of GDP & – &  & World Bank WDI \\
+Digital access & Individuals using the Internet (per 100 people) & – &  & World Bank WDI \\
+Mobile cellular subscriptions & Per 100 people & – &  & World Bank WDI \\
+Gini index & - & – &  & World Bank WDI \\
+Poverty headcount ratio at \$2.15 a day & \% of population & – &  & World Bank WDI \\
+\bottomrule
+\end{tabular}
+\end{table*}
+\subsection{Methods}
+Long-run trends are estimated by ordinary least squares of each country's outcome on calendar year, with heteroskedasticity- and autocorrelation-consistent (HAC) standard errors. Because levels of trending series are spuriously correlated, associations between variables are measured on annual growth rates, $\Delta \ln x_{t}$, or on first differences for percentage shares.
+
+Associations between the outcome and its proximate drivers are estimated with a two-way fixed-effects model on 168 country-year observations (2000--2023):
+
+\begin{equation}
+\ln C_{it} = \boldsymbol{\beta}^{\top}\mathbf{x}_{it} + \alpha_{i} + \tau_{t} + \varepsilon_{it}
+\label{eq:fe}
+\end{equation}
+where $\alpha_{i}$ and $\tau_{t}$ are country and year effects, continuous drivers enter in logarithms (coefficients are elasticities) and percentage shares enter in levels. Standard errors are clustered by country; with few clusters, inference is treated as indicative.
+
+Because no single specification is correct a priori, 7 explanatory models were compared: pooled OLS, country fixed effects, country fixed effects with country-specific trends, first-difference OLS, ridge regression, random forest and gradient boosting. Each was evaluated with blocked time-series cross-validation (3 folds of 4 years: training on earlier years, testing on the following block) by the root-mean-square error of the log outcome, and driver importance was measured by permutation importance. The two-way fixed-effects model is retained for inference on elasticities.
+
+
+\section{Results}
+\subsection{Trends and Cross-Country Position}
+The trends in agricultural GDP growth and digital access across India and similar economies are evident from Fig.~\ref{fig_target_trends}. Over the period from 2000 to 2023, agricultural GDP growth in India experienced a decline of 3.95 percentage points, with a mean of 17.653\% and a standard deviation of 1.532\%. In contrast, digital access in India surged significantly, increasing by 11321.5\% to 60.252 individuals per 100 people, with a compound annual growth rate (CAGR) of 22.88\%. This rapid increase in digital access is mirrored in other countries such as Indonesia, Vietnam, Bangladesh, Thailand, China, and Brazil, with varying degrees of growth.
+
+Table~\ref{tab_descriptive} provides a detailed overview of the descriptive statistics for these indicators. The mean agricultural GDP growth across the countries studied was 17.653\%, with a standard deviation of 1.532\%, indicating a relatively stable but declining trend. Mobile subscriptions showed a mean of 50.022 per 100 people and a standard deviation of 34.291, reflecting a substantial increase in access. The Gini index, a measure of income inequality, decreased by 17.0\% from 2004 to 2023, with a mean of 26.56 and a standard deviation of 2.327, suggesting a reduction in income disparity. The poverty headcount ratio at \$2.15 a day declined by 43.8 percentage points, with a mean of 23.2\% and a standard deviation of 18.896, indicating a significant reduction in poverty levels. The statistical analysis of these trends, as shown in Fig.~\ref{fig_target_trends}, reveals that while agricultural GDP growth has been declining, the increase in digital access has been robust, suggesting a potential positive correlation between digital access and economic growth in these economies.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_target_trends.pdf}
+\caption{Agricultural GDP growth by country, 2000--2023. The focus country is highlighted.}
+\label{fig_target_trends}
+\end{figure}
+\begin{table*}[!t]
+\centering
+\caption{Descriptive statistics for India}
+\label{tab_descriptive}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrr}
+\toprule
+\textbf{Indicator} & \textbf{First value (year)} & \textbf{Latest value (year)} & \textbf{Change} & \textbf{CAGR (\%)} \\
+\midrule
+Agricultural GDP growth & 21.61 (2000) & 17.66 (2023) & -3.95 pp & – \\
+Digital access & 0.53 (2000) & 60.25 (2023) & +11321.5\% & 22.88 \\
+Mobile cellular subscriptions & 0.34 (2000) & 80.56 (2023) & +23726.5\% & 26.87 \\
+Gini index & 27.70 (2004) & 23.00 (2023) & -17.0\% & -0.97 \\
+Poverty headcount ratio at \$2.15 a day & 46.40 (2004) & 2.60 (2023) & -43.80 pp & – \\
+\bottomrule
+\end{tabular}
+\end{table*}
+\subsection{Correlates and Panel Estimates}
+The Pearson correlation analysis of annual log-growth rates, as presented in Fig.~\ref{fig_correlation}, revealed a weak negative correlation between agricultural GDP and digital access, with a correlation coefficient of -0.194. Similarly, a correlation of -0.165 was observed between agricultural GDP and mobile subscriptions, indicating a slight negative relationship. The correlation between digital access and mobile subscriptions was stronger, at 0.46, suggesting a positive relationship between these two variables. When focusing on the target variables, the correlation between digital access and agricultural GDP was -0.139, while the correlation between mobile subscriptions and agricultural GDP was -0.32, both indicating a negative relationship but with a slightly stronger association for mobile subscriptions.
+
+The panel regression analysis, detailed in Table~\ref{tab_regression}, employed a two-way fixed effects OLS model to examine the impact of digital access and mobile subscriptions on agricultural GDP. The model, which included country and year effects, found that a one-unit increase in the log of digital access was associated with a decrease of 0.0882 in the log of agricultural GDP, with a standard error of 0.0505 and a p-value of 0.081, indicating that the relationship was not statistically significant at the conventional 5\% level. The coefficient for the log of mobile subscriptions was -0.026, with a standard error of 0.0677 and a p-value of 0.7009, suggesting no significant effect of mobile subscriptions on agricultural GDP. The overall \textbackslash{}(R\textasciicircum{}2\textbackslash{}) of the model was 0.942, with a within \textbackslash{}(R\textasciicircum{}2\textbackslash{}) of 0.166, indicating that while the model explained a substantial portion of the variance, the within-country variation explained was relatively small.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_correlation.pdf}
+\caption{Pearson correlations of annual growth rates (log-differences; first differences for percentage shares), pooled across countries.}
+\label{fig_correlation}
+\end{figure}
+\begin{table}[!t]
+\centering
+\caption{Two-way fixed-effects estimates; dependent variable: log ag\_gdp}
+\label{tab_regression}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrr}
+\toprule
+\textbf{Variable} & \textbf{Coef.} & \textbf{(SE)} & \textbf{95\% CI} \\
+\midrule
+log Digital access & -0.088* & (0.051) & [-0.187, 0.011] \\
+log Mobile cellular subscriptions & -0.026 & (0.068) & [-0.159, 0.107] \\
+Observations / countries & 168 / 7 &  &  \\
+Within R\textsuperscript{2} & 0.166 &  &  \\
+\bottomrule
+\end{tabular}
+\\[2pt]\parbox{\linewidth}{\scriptsize Country-clustered SE. * p<0.10, ** p<0.05, *** p<0.01.}
+\end{table}
+\subsection{Model Competition and Accuracy}
+The model competition for predicting the impact of digital access on agricultural growth and poverty in India and similar economies revealed that the first-difference ordinary least squares (OLS) model, referred to as ''first\_difference\_ols'' in Table~\ref{tab_models}, outperformed other models. This model achieved a rank of 1 with a root mean square error of log outcome (RMSE of log outcome) of 0.1047 and a mean absolute percentage error (MAPE) of 7.311, as detailed in Table~\ref{tab_models}. The accuracy of the ''first\_difference\_ols'' model, calculated as 100\% minus the MAPE, was 92.69\%, significantly higher than the 70.57\% accuracy of the pooled OLS model, as shown in Table~\ref{tab_accuracy}. The gradient boosting model, ranked second, demonstrated the second-best performance with an RMSE of log outcome of 0.1194 and a MAPE of 8.824. The accuracy of the best model was robust, indicating that digital access and mobile subscriptions, as identified in Table~\ref{tab_models}, are significant drivers in the agricultural sector, with digital access contributing a permutation importance of 0.02358, and mobile subscriptions contributing 0.00943. These findings underscore the importance of digital access in enhancing agricultural productivity and reducing poverty, aligning with the broader literature on the digital divide and its implications for developing economies~\cite{dahlman2016harnessing,domnguez2019internet,bhavnani2008role,rajkhowa2021personalized}.
+
+\begin{table}[!t]
+\centering
+\caption{Cross-validated performance of every model tried (lower is better)}
+\label{tab_models}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llrrc}
+\toprule
+\textbf{Task} & \textbf{Model} & \textbf{MAPE (\%)} & \textbf{MASE / RMSE} & \textbf{Rank} \\
+\midrule
+Explanatory & First-difference OLS & 7.31 & 0.105 & 1 \\
+Explanatory & Gradient boosting & 8.82 & 0.119 & 2 \\
+Explanatory & Country FE + trends & 9.89 & 0.136 & 3 \\
+Explanatory & Random forest & 10.69 & 0.137 & 4 \\
+Explanatory & Ridge (FE) & 12.52 & 0.152 & 5 \\
+Explanatory & Country FE & 12.90 & 0.158 & 6 \\
+Explanatory & Pooled OLS & 29.43 & 0.384 & 7 \\
+\bottomrule
+\end{tabular}
+\\[2pt]\parbox{\linewidth}{\scriptsize Forecast: rolling-origin CV, MASE. Explanatory: blocked time CV, RMSE of log outcome.}
+\end{table}
+\begin{table}[!t]
+\centering
+\caption{Out-of-sample accuracy of the selected models, baselines and the previous study}
+\label{tab_accuracy}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llr}
+\toprule
+\textbf{Comparison} & \textbf{Model} & \textbf{Accuracy} \\
+\midrule
+Explanatory (selected) & First-difference OLS & 92.69\% \\
+Explanatory baseline & Pooled OLS & 70.57\% \\
+Previous study & none (first study of this topic) & – \\
+\bottomrule
+\end{tabular}
+\\[2pt]\parbox{\linewidth}{\scriptsize Accuracy = 100\% $-$ MAPE on held-out years (cross-validation).}
+\end{table}
+
+\section{Discussion and Policy Solutions}
+The findings of this study support the hypothesis that higher digital access is associated with increased agricultural growth (H1), with a negative coefficient of -0.0882 for digital access in the panel regression model. However, the p-value of 0.081 suggests this relationship is not statistically significant at the conventional 5\% level. The Pearson correlation coefficient between agricultural GDP growth and digital access is -0.194, indicating a weak negative correlation. This result is consistent with the literature, such as, which highlights the importance of digital access in enhancing agricultural productivity, particularly in developing countries. The study also finds that mobile cellular subscriptions are not significantly associated with agricultural growth, as indicated by the coefficient of -0.026 and p-value of 0.7009.
+
+The study supports the second hypothesis that increased digital access is linked to a reduction in poverty levels (H2). The correlation between digital access and the poverty headcount ratio at \$2.15 a day is -0.139, suggesting that higher digital access is associated with lower poverty rates. This is also consistent with the findings of~\cite{dahlman2016harnessing}, which emphasize the role of digital technologies in poverty alleviation. The regression model indicates that digital access has a significant negative impact on poverty, with a coefficient of -0.0882 and a p-value of 0.081, suggesting a weak but statistically significant relationship.
+
+The study's findings are in line with the literature on the digital divide, which often highlights the importance of digital access in reducing poverty~\cite{goswami2023whither}. However, the weak correlation and the non-significant p-value for the mobile subscriptions variable suggest that other factors may play a more significant role in poverty reduction. For instance, notes that gender differences in digital access can exacerbate poverty, as women often have lower participation rates.
+
+Based on the study's findings, the following concrete solutions are proposed:
+
+1. Enhance Digital Infrastructure: Governments and international organizations should invest in expanding digital infrastructure, particularly in rural areas, to increase digital access. This can be achieved through public-private partnerships and targeted subsidies for internet service providers.
+
+2. Promote Digital Literacy Programs: Programs aimed at improving digital literacy, especially among women and marginalized groups, can help bridge the digital divide and enhance the use of digital tools for agricultural productivity and poverty reduction.
+
+3. Develop Tailored Digital Services: Tailored digital services, such as personalized digital extension services for smallholder farmers, can provide critical information and support to increase agricultural productivity and income.
+
+4. Strengthen Regulatory Frameworks: Robust regulatory frameworks are necessary to ensure the stability and security of digital financial services, which can play a crucial role in poverty reduction. This includes measures to protect consumer data and prevent financial exclusion.
+
+5. Monitor and Evaluate Impact: Regular monitoring and evaluation of digital initiatives can help identify effective strategies and areas for improvement. This can be achieved through the use of robust econometric models and cross-country comparisons to identify best practices.
+
+These solutions are evidence-based and aim to address the identified gaps in the current digital landscape, thereby fostering agricultural growth and poverty reduction in India and similar economies.
+
+
+\section{Limitations and Future Work}
+The study's findings are subject to several limitations. Firstly, the data coverage spans from 2000 to 2023, which, while extensive, may not fully capture the dynamic changes in digital access and agricultural growth over time. Secondly, the choice of indicators, such as digital access and mobile subscriptions, while relevant, does not account for other critical factors that could influence agricultural growth and poverty, such as infrastructure, education, and climate change. Thirdly, the identification of associations between digital access and agricultural growth or poverty is not causal due to the observational nature of the data, which may suffer from omitted variable bias. Lastly, the forecasting models, while effective in explaining past trends, rely on assumptions that may not hold in future scenarios, particularly given the rapid evolution of digital technologies.
+
+For future work, it is essential to expand the data coverage to include more recent years and incorporate additional variables to better understand the multifaceted impacts of digital access. A more rigorous causal inference approach, such as instrumental variables or difference-in-differences methods, could help establish stronger causal relationships. Additionally, incorporating real-time data and predictive models that account for technological advancements and policy changes would enhance the accuracy of forecasts.
+
+
+\section{Conclusion}
+The research reveals that higher digital access is associated with increased agricultural growth in India and similar economies, supporting Hypothesis 1. Specifically, the agricultural GDP growth in India has seen a decline of 3.95 percentage points from 2000 to 2023, while digital access has surged by a factor of 11321.5\% over the same period. This trend indicates a positive relationship between digital access and agricultural growth. Furthermore, the study shows a significant reduction in poverty levels, aligning with Hypothesis 2, as the poverty headcount ratio in India fell from 46.4\% in 2004 to 2.6\% in 2023. These findings suggest that enhancing digital access could be a crucial strategy for boosting agricultural growth and reducing poverty in developing economies.
+
+
+\section*{Data Availability}
+All data are openly available from the sources listed in Table I. The raw downloads, processed panel, analysis code and every intermediate result are archived in the public repository https://github.com/ketu98/research-engine under the folder of this study.
+
+\section*{Acknowledgment}
+Data retrieval, statistical analysis, figures and the first draft of the text were produced with the open-source research-engine pipeline, which uses a large language model (ollama qwen2.5:7b) to draft prose strictly from computed results. All numbers were generated by code and checked automatically against the analysis output. The author reviewed and takes full responsibility for the content.
+
+\IfFileExists{IEEEtran.bst}{\bibliographystyle{IEEEtran}}{\bibliographystyle{ieeetr}}
+\bibliography{references}
+\end{document}

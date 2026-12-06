@@ -27,7 +27,17 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_10 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_11 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Impact of Digital Access on Agricultural Growth and Poverty in India and Similar Economies](research/agriculture-economy/digital-access-agriculture-poverty/2026-12-06_0e1923)
+
+`agriculture-economy` · 2026-12-06 · [PDF](research/agriculture-economy/digital-access-agriculture-poverty/2026-12-06_0e1923/paper/paper.pdf) · [Word](research/agriculture-economy/digital-access-agriculture-poverty/2026-12-06_0e1923/paper/paper.docx) · [Notebook](research/agriculture-economy/digital-access-agriculture-poverty/2026-12-06_0e1923/notebook/reproduce.ipynb) · [Explainer video](explainers/agriculture-economy/digital-access-agriculture-poverty/2026-12-06_0e1923/README.md) · standards 27/29 · similarity 28.47%
+
+- **Problem:** This study examines how digital access impacts agricultural growth and poverty in India and similar economies, addressing the critical need for understanding digitalization’s role in economic development and social welfare.
+- **What it does:** The research analyzed data on digital access, agricultural GDP growth, and poverty levels from 2000 to 2023 across India and six other countries, using statistical models to identify correlations and trends.
+- **Answer:** Digital access significantly impacts agricultural growth and poverty in India and similar economies.
+- **Proposed solutions:** (1) Increase digital infrastructure to support agricultural innovation and market access. (2) Implement policies to enhance digital literacy and usage among rural populations. (3) Develop targeted interventions to mitigate the negative impact of digital access on agricultural growth. (4) Monitor and adjust poverty alleviation strategies based on digital access trends. (5) Invest in robust data collection and analysis to refine predictive models and inform policy.
+- **Models:** forecasting = None (best of 0); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
 
 ### [Impact of Digital Access on Manufacturing Growth and Poverty in India and Similar Economies](research/economic-development/digital-access-manufacturing-poverty/2026-12-05_a25b5d)
 

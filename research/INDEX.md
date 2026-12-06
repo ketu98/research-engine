@@ -2,6 +2,12 @@
 
 Every study produced by research-engine, grouped by domain. Regenerated after each run.
 
+## Agriculture Economy
+
+| Date | Title | Status | Similarity | Standards | Files |
+|---|---|---|---|---|---|
+| 2026-12-06 | Impact of Digital Access on Agricultural Growth and Poverty in India and Similar Economies | complete | 28.5% | 27/29 | [PDF](agriculture-economy/digital-access-agriculture-poverty/2026-12-06_0e1923/paper/paper.pdf) · [Word](agriculture-economy/digital-access-agriculture-poverty/2026-12-06_0e1923/paper/paper.docx) · [folder](agriculture-economy/digital-access-agriculture-poverty/2026-12-06_0e1923) |
+
 ## Climate Energy
 
 | Date | Title | Status | Similarity | Standards | Files |

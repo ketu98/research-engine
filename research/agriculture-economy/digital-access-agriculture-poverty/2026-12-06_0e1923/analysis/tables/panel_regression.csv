@@ -1,0 +1,3 @@
+term,id,coef,se,p_value,ci95
+log Digital access,digital_access,-0.0882,0.0505,0.081,"[-0.1872, 0.0109]"
+log Mobile cellular subscriptions,mobile_subscriptions,-0.026,0.0677,0.7009,"[-0.1586, 0.1066]"

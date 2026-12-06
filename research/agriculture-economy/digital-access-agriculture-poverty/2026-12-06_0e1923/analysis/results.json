@@ -1,0 +1,526 @@
+{
+  "focus_country": "IND",
+  "focus_name": "India",
+  "countries": {
+    "BGD": "Bangladesh",
+    "BRA": "Brazil",
+    "CHN": "China",
+    "IDN": "Indonesia",
+    "IND": "India",
+    "THA": "Thailand",
+    "VNM": "Viet Nam"
+  },
+  "target": "ag_gdp",
+  "indicators": {
+    "ag_gdp": {
+      "label": "Agricultural GDP growth",
+      "unit": "% of GDP"
+    },
+    "digital_access": {
+      "label": "Digital access",
+      "unit": "Individuals using the Internet (per 100 people)"
+    },
+    "mobile_subscriptions": {
+      "label": "Mobile cellular subscriptions",
+      "unit": "Per 100 people"
+    },
+    "gini_index": {
+      "label": "Gini index",
+      "unit": "-"
+    },
+    "poverty_headcount": {
+      "label": "Poverty headcount ratio at $2.15 a day",
+      "unit": "% of population"
+    }
+  },
+  "coverage": {
+    "ag_gdp": {
+      "countries": 7,
+      "years": [
+        2000,
+        2023
+      ],
+      "obs": 168
+    },
+    "digital_access": {
+      "countries": 7,
+      "years": [
+        2000,
+        2023
+      ],
+      "obs": 168
+    },
+    "gini_index": {
+      "countries": 7,
+      "years": [
+        2000,
+        2023
+      ],
+      "obs": 104
+    },
+    "mobile_subscriptions": {
+      "countries": 7,
+      "years": [
+        2000,
+        2023
+      ],
+      "obs": 168
+    },
+    "poverty_headcount": {
+      "countries": 7,
+      "years": [
+        2000,
+        2023
+      ],
+      "obs": 104
+    }
+  },
+  "descriptive": {
+    "focus": [
+      {
+        "indicator": "ag_gdp",
+        "label": "Agricultural GDP growth",
+        "unit": "% of GDP",
+        "first_year": 2000,
+        "first_value": 21.6111,
+        "last_year": 2023,
+        "last_value": 17.6565,
+        "change_pct": null,
+        "change_pp": -3.95,
+        "cagr_pct": null,
+        "mean": 17.6534,
+        "sd": 1.5319,
+        "n": 24
+      },
+      {
+        "indicator": "digital_access",
+        "label": "Digital access",
+        "unit": "Individuals using the Internet (per 100 people)",
+        "first_year": 2000,
+        "first_value": 0.5275,
+        "last_year": 2023,
+        "last_value": 60.2523,
+        "change_pct": 11321.5,
+        "change_pp": null,
+        "cagr_pct": 22.88,
+        "mean": 16.1468,
+        "sd": 18.1868,
+        "n": 24
+      },
+      {
+        "indicator": "mobile_subscriptions",
+        "label": "Mobile cellular subscriptions",
+        "unit": "Per 100 people",
+        "first_year": 2000,
+        "first_value": 0.3381,
+        "last_year": 2023,
+        "last_value": 80.5632,
+        "change_pct": 23726.5,
+        "change_pp": null,
+        "cagr_pct": 26.87,
+        "mean": 50.0222,
+        "sd": 34.2907,
+        "n": 24
+      },
+      {
+        "indicator": "gini_index",
+        "label": "Gini index",
+        "unit": "-",
+        "first_year": 2004,
+        "first_value": 27.7,
+        "last_year": 2023,
+        "last_value": 23.0,
+        "change_pct": -17.0,
+        "change_pp": null,
+        "cagr_pct": -0.97,
+        "mean": 26.56,
+        "sd": 2.3266,
+        "n": 5
+      },
+      {
+        "indicator": "poverty_headcount",
+        "label": "Poverty headcount ratio at $2.15 a day",
+        "unit": "% of population",
+        "first_year": 2004,
+        "first_value": 46.4,
+        "last_year": 2023,
+        "last_value": 2.6,
+        "change_pct": null,
+        "change_pp": -43.8,
+        "cagr_pct": null,
+        "mean": 23.2,
+        "sd": 18.8956,
+        "n": 5
+      }
+    ],
+    "latest_by_country": [
+      {
+        "iso3": "IND",
+        "country": "India",
+        "ag_gdp": 17.6565,
+        "ag_gdp_year": 2023,
+        "digital_access": 60.2523,
+        "digital_access_year": 2023,
+        "mobile_subscriptions": 80.5632,
+        "mobile_subscriptions_year": 2023,
+        "gini_index": 23.0,
+        "gini_index_year": 2023,
+        "poverty_headcount": 2.6,
+        "poverty_headcount_year": 2023
+      },
+      {
+        "iso3": "IDN",
+        "country": "Indonesia",
+        "ag_gdp": 12.5294,
+        "ag_gdp_year": 2023,
+        "digital_access": 69.2084,
+        "digital_access_year": 2023,
+        "mobile_subscriptions": 125.2382,
+        "mobile_subscriptions_year": 2023,
+        "gini_index": 36.1,
+        "gini_index_year": 2023,
+        "poverty_headcount": 6.7,
+        "poverty_headcount_year": 2023
+      },
+      {
+        "iso3": "VNM",
+        "country": "Viet Nam",
+        "ag_gdp": 11.8713,
+        "ag_gdp_year": 2023,
+        "digital_access": 78.08,
+        "digital_access_year": 2023,
+        "mobile_subscriptions": 130.9914,
+        "mobile_subscriptions_year": 2023,
+        "gini_index": 36.1,
+        "gini_index_year": 2022,
+        "poverty_headcount": 1.6,
+        "poverty_headcount_year": 2022
+      },
+      {
+        "iso3": "BGD",
+        "country": "Bangladesh",
+        "ag_gdp": 11.0037,
+        "ag_gdp_year": 2023,
+        "digital_access": 44.5027,
+        "digital_access_year": 2023,
+        "mobile_subscriptions": 111.2809,
+        "mobile_subscriptions_year": 2023,
+        "gini_index": 30.9,
+        "gini_index_year": 2022,
+        "poverty_headcount": 5.9,
+        "poverty_headcount_year": 2022
+      },
+      {
+        "iso3": "THA",
+        "country": "Thailand",
+        "ag_gdp": 8.5552,
+        "ag_gdp_year": 2023,
+        "digital_access": 89.5353,
+        "digital_access_year": 2023,
+        "mobile_subscriptions": 168.6428,
+        "mobile_subscriptions_year": 2023,
+        "gini_index": 33.5,
+        "gini_index_year": 2023,
+        "poverty_headcount": 0.0,
+        "poverty_headcount_year": 2023
+      },
+      {
+        "iso3": "CHN",
+        "country": "China",
+        "ag_gdp": 6.8895,
+        "ag_gdp_year": 2023,
+        "digital_access": 90.6,
+        "digital_access_year": 2023,
+        "mobile_subscriptions": 128.247,
+        "mobile_subscriptions_year": 2023,
+        "gini_index": 36.0,
+        "gini_index_year": 2022,
+        "poverty_headcount": 0.0,
+        "poverty_headcount_year": 2022
+      },
+      {
+        "iso3": "BRA",
+        "country": "Brazil",
+        "ag_gdp": 6.0231,
+        "ag_gdp_year": 2023,
+        "digital_access": 84.1506,
+        "digital_access_year": 2023,
+        "mobile_subscriptions": 101.0203,
+        "mobile_subscriptions_year": 2023,
+        "gini_index": 51.5,
+        "gini_index_year": 2023,
+        "poverty_headcount": 3.8,
+        "poverty_headcount_year": 2023
+      }
+    ]
+  },
+  "trend": {
+    "BGD": {
+      "country": "Bangladesh",
+      "slope_per_year": -0.4838,
+      "ci95": [
+        -0.5251,
+        -0.4425
+      ],
+      "p_value": 0.0,
+      "r2": 0.981,
+      "recent10_slope": -0.4644,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "BRA": {
+      "country": "Brazil",
+      "slope_per_year": 0.0186,
+      "ci95": [
+        -0.0458,
+        0.083
+      ],
+      "p_value": 0.57091,
+      "r2": 0.033,
+      "recent10_slope": 0.2235,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "CHN": {
+      "country": "China",
+      "slope_per_year": -0.3164,
+      "ci95": [
+        -0.3838,
+        -0.2489
+      ],
+      "p_value": 0.0,
+      "r2": 0.912,
+      "recent10_slope": -0.1527,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "IDN": {
+      "country": "Indonesia",
+      "slope_per_year": -0.1209,
+      "ci95": [
+        -0.1764,
+        -0.0655
+      ],
+      "p_value": 2e-05,
+      "r2": 0.6,
+      "recent10_slope": -0.0872,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "IND": {
+      "country": "India",
+      "slope_per_year": -0.1157,
+      "ci95": [
+        -0.2493,
+        0.0179
+      ],
+      "p_value": 0.08963,
+      "r2": 0.285,
+      "recent10_slope": 0.2069,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "THA": {
+      "country": "Thailand",
+      "slope_per_year": -0.027,
+      "ci95": [
+        -0.0895,
+        0.0356
+      ],
+      "p_value": 0.39857,
+      "r2": 0.034,
+      "recent10_slope": -0.0787,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "VNM": {
+      "country": "Viet Nam",
+      "slope_per_year": -0.5687,
+      "ci95": [
+        -0.6494,
+        -0.4881
+      ],
+      "p_value": 0.0,
+      "r2": 0.937,
+      "recent10_slope": -0.3192,
+      "years": [
+        2000,
+        2023
+      ]
+    }
+  },
+  "correlation": {
+    "method": "Pearson correlation of annual log-growth rates (first differences for % shares)",
+    "pooled": {
+      "ag_gdp": {
+        "ag_gdp": 1.0,
+        "digital_access": -0.194,
+        "mobile_subscriptions": -0.165
+      },
+      "digital_access": {
+        "ag_gdp": -0.194,
+        "digital_access": 1.0,
+        "mobile_subscriptions": 0.46
+      },
+      "mobile_subscriptions": {
+        "ag_gdp": -0.165,
+        "digital_access": 0.46,
+        "mobile_subscriptions": 1.0
+      }
+    },
+    "focus_with_target": {
+      "digital_access": -0.139,
+      "mobile_subscriptions": -0.32
+    },
+    "pooled_with_target": {
+      "digital_access": -0.194,
+      "mobile_subscriptions": -0.165
+    },
+    "spearman_pooled_with_target": {
+      "digital_access": -0.18,
+      "mobile_subscriptions": -0.11
+    },
+    "n_obs": 161
+  },
+  "panel_regression": {
+    "model": "two-way fixed effects OLS: log ag_gdp on drivers, country and year effects; standard errors clustered by country",
+    "dependent": "log ag_gdp",
+    "coefficients": [
+      {
+        "term": "log Digital access",
+        "id": "digital_access",
+        "coef": -0.0882,
+        "se": 0.0505,
+        "p_value": 0.081,
+        "ci95": [
+          -0.1872,
+          0.0109
+        ]
+      },
+      {
+        "term": "log Mobile cellular subscriptions",
+        "id": "mobile_subscriptions",
+        "coef": -0.026,
+        "se": 0.0677,
+        "p_value": 0.7009,
+        "ci95": [
+          -0.1586,
+          0.1066
+        ]
+      }
+    ],
+    "n_obs": 168,
+    "n_countries": 7,
+    "years": [
+      2000,
+      2023
+    ],
+    "r2_within": 0.166,
+    "r2_overall": 0.942,
+    "note": "Few clusters: treat p-values as indicative."
+  },
+  "regression_models": {
+    "leaderboard": [
+      {
+        "model": "first_difference_ols",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.1047,
+        "mape": 7.311,
+        "rank": 1
+      },
+      {
+        "model": "gradient_boosting",
+        "family": "machine learning",
+        "folds": 3,
+        "rmse_log": 0.1194,
+        "mape": 8.824,
+        "rank": 2
+      },
+      {
+        "model": "country_fe_with_trends",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.1362,
+        "mape": 9.887,
+        "rank": 3
+      },
+      {
+        "model": "random_forest",
+        "family": "machine learning",
+        "folds": 3,
+        "rmse_log": 0.1372,
+        "mape": 10.687,
+        "rank": 4
+      },
+      {
+        "model": "ridge_fe",
+        "family": "regularised linear",
+        "folds": 3,
+        "rmse_log": 0.1519,
+        "mape": 12.516,
+        "rank": 5
+      },
+      {
+        "model": "country_fixed_effects",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.1579,
+        "mape": 12.9,
+        "rank": 6
+      },
+      {
+        "model": "pooled_ols",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.3843,
+        "mape": 29.428,
+        "rank": 7
+      }
+    ],
+    "best": "first_difference_ols",
+    "selection_metric": "RMSE of log outcome, blocked time-series CV",
+    "cv": {
+      "folds": 3,
+      "block_years": 4,
+      "scheme": "train on earlier years, test on next block"
+    },
+    "importance_model": "gradient_boosting",
+    "permutation_importance": [
+      {
+        "driver": "digital_access",
+        "importance": 0.02358
+      },
+      {
+        "driver": "mobile_subscriptions",
+        "importance": 0.00943
+      }
+    ]
+  },
+  "accuracy": {
+    "definition": "Accuracy = 100% minus the mean absolute percentage error (MAPE) on held-out years in cross-validation",
+    "explanatory": {
+      "model": "First-difference OLS",
+      "model_id": "first_difference_ols",
+      "mape_pct": 7.311,
+      "accuracy_pct": 92.69
+    },
+    "explanatory_benchmark": {
+      "model": "Pooled OLS",
+      "accuracy_pct": 70.57
+    }
+  },
+  "model_selection_file": "analysis/model_selection.json"
+}

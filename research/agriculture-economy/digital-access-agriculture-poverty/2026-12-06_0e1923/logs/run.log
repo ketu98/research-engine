@@ -1,0 +1,32 @@
+2026-12-06 02:04:26,844 INFO research_engine.llm: LLM provider 'gemini' not available
+2026-12-06 02:04:26,844 INFO research_engine.llm: LLM provider 'groq' not available
+2026-12-06 02:04:27,043 WARNING research_engine.llm: GitHub Models probe failed: GitHub Models returned non-JSON (text/plain): 'OK\r\n'
+2026-12-06 02:04:27,044 INFO research_engine.llm: LLM provider 'github' not available
+2026-12-06 02:04:27,044 INFO research_engine.llm: LLM provider: ollama (qwen2.5:7b) -> fallbacks template
+2026-12-06 02:04:27,044 INFO research_engine: Study: Impact of Digital Access on Agricultural Growth and Poverty in India and Similar Economies
+2026-12-06 02:04:27,880 INFO research_engine.sources: Fetched ag_gdp             168 rows from World Bank WDI
+2026-12-06 02:04:27,881 INFO research_engine.sources: Fetched digital_access     168 rows from World Bank WDI
+2026-12-06 02:04:27,883 INFO research_engine.sources: Fetched mobile_subscriptions   168 rows from World Bank WDI
+2026-12-06 02:04:28,152 INFO research_engine.sources: Fetched gini_index         104 rows from World Bank WDI
+2026-12-06 02:04:28,153 INFO research_engine.sources: Fetched poverty_headcount   104 rows from World Bank WDI
+2026-12-06 02:04:29,326 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-06 02:04:44,447 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-06 02:05:14,541 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-06 02:06:14,676 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'digital access agricultural growth India' (HTTPError)
+2026-12-06 02:06:16,158 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-06 02:06:31,251 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-06 02:07:01,367 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-06 02:08:01,455 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'digital divide and poverty reduction in developing countries' (HTTPError)
+2026-12-06 02:08:03,904 INFO research_engine: References: 25 (0 curated)
+2026-12-06 02:08:06,178 INFO research_engine: Figures: 2
+2026-12-06 02:47:51,079 WARNING research_engine: Removed 1 sentence(s) with unsupported numbers
+2026-12-06 02:49:53,552 INFO phonemizer: initializing backend espeak-1.52.0
+2026-12-06 02:49:58,975 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-06 02:50:24,371 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-06 02:50:28,141 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-06 02:50:31,223 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-06 02:50:33,206 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-06 02:50:37,869 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-06 02:50:59,666 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-06 02:55:53,424 INFO research_engine.explainer: Explainer videos: explainers/agriculture-economy/digital-access-agriculture-poverty/2026-12-06_0e1923 (201 s, landscape, portrait)
+2026-12-06 02:55:53,464 INFO research_engine: Done: research/agriculture-economy/digital-access-agriculture-poverty/2026-12-06_0e1923

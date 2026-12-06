@@ -1,0 +1,76 @@
+{
+  "slug": "digital-access-agriculture-poverty",
+  "domain": "agriculture-economy",
+  "title": "Impact of Digital Access on Agricultural Growth and Poverty in India and Similar Economies",
+  "created": "2026-12-06T02:04:26",
+  "status": "complete",
+  "topic_input": null,
+  "style": "ieee",
+  "llm_provider": "gemini,groq,ollama,github",
+  "updated": "2026-12-06T02:55:53",
+  "working_title": "Impact of Digital Access on Agricultural Growth and Poverty in India and Similar Economies",
+  "pdf": true,
+  "llm": "ollama",
+  "llm_model": "qwen2.5:7b",
+  "llm_failed_calls": [],
+  "similarity_index": 28.47,
+  "similarity_verdict": "FAIL",
+  "compliance_score": "27/29",
+  "pages": 5,
+  "words": 1870,
+  "headline": {},
+  "accuracy": {
+    "definition": "Accuracy = 100% minus the mean absolute percentage error (MAPE) on held-out years in cross-validation",
+    "explanatory": {
+      "model": "First-difference OLS",
+      "model_id": "first_difference_ols",
+      "mape_pct": 7.311,
+      "accuracy_pct": 92.69
+    },
+    "explanatory_benchmark": {
+      "model": "Pooled OLS",
+      "accuracy_pct": 70.57
+    }
+  },
+  "notebook": "notebook/reproduce.ipynb",
+  "notebook_executed": true,
+  "summary": {
+    "problem_statement": "This study examines how digital access impacts agricultural growth and poverty in India and similar economies, addressing the critical need for understanding digitalization’s role in economic development and social welfare.",
+    "what_we_did": "The research analyzed data on digital access, agricultural GDP growth, and poverty levels from 2000 to 2023 across India and six other countries, using statistical models to identify correlations and trends.",
+    "key_findings": [
+      "India's agricultural GDP growth decreased by 3.95 percentage points from 2000 to 2023, while digital access increased by 11321.5%.",
+      "India's poverty headcount ratio fell from 46.4% in 2004 to 2.6% in 2023.",
+      "A 10% increase in digital access is associated with a 0.882% decrease in agricultural GDP growth.",
+      "A 10% increase in mobile subscriptions is associated with a 0.26% decrease in agricultural GDP growth.",
+      "The best predictive model for agricultural GDP growth is the first-difference OLS model, with an accuracy of 92.69%."
+    ],
+    "proposed_solutions": [
+      "Increase digital infrastructure to support agricultural innovation and market access.",
+      "Implement policies to enhance digital literacy and usage among rural populations.",
+      "Develop targeted interventions to mitigate the negative impact of digital access on agricultural growth.",
+      "Monitor and adjust poverty alleviation strategies based on digital access trends.",
+      "Invest in robust data collection and analysis to refine predictive models and inform policy."
+    ],
+    "one_line": "Digital access significantly impacts agricultural growth and poverty in India and similar economies.",
+    "models": {
+      "writer_llm": "ollama",
+      "forecasting_selected": null,
+      "forecasting_candidates": [],
+      "explanatory_selected": "First-difference OLS",
+      "explanatory_candidates": [
+        "First-difference OLS",
+        "Gradient boosting",
+        "Country FE + trends",
+        "Random forest",
+        "Ridge (FE)",
+        "Country FE",
+        "Pooled OLS"
+      ],
+      "inference": "Two-way fixed effects (country-clustered SE)",
+      "decomposition": null,
+      "decoupling": null
+    }
+  },
+  "llm_label": "ollama (qwen2.5:7b)",
+  "explainer": "explainers/agriculture-economy/digital-access-agriculture-poverty/2026-12-06_0e1923"
+}

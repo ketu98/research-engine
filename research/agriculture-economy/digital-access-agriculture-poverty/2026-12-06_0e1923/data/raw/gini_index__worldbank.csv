@@ -1,0 +1,105 @@
+iso3,country,year,value,indicator
+BGD,Bangladesh,2022,30.9,gini_index
+BGD,Bangladesh,2016,32.4,gini_index
+BGD,Bangladesh,2010,32.1,gini_index
+BGD,Bangladesh,2005,33.2,gini_index
+BGD,Bangladesh,2000,33.4,gini_index
+BRA,Brazil,2023,51.5,gini_index
+BRA,Brazil,2022,51.9,gini_index
+BRA,Brazil,2021,52.9,gini_index
+BRA,Brazil,2020,48.8,gini_index
+BRA,Brazil,2019,53.5,gini_index
+BRA,Brazil,2018,53.9,gini_index
+BRA,Brazil,2017,53.3,gini_index
+BRA,Brazil,2016,53.4,gini_index
+BRA,Brazil,2015,51.9,gini_index
+BRA,Brazil,2014,52.1,gini_index
+BRA,Brazil,2013,52.7,gini_index
+BRA,Brazil,2012,53.4,gini_index
+BRA,Brazil,2011,52.9,gini_index
+BRA,Brazil,2009,53.7,gini_index
+BRA,Brazil,2008,54.0,gini_index
+BRA,Brazil,2007,54.9,gini_index
+BRA,Brazil,2006,55.6,gini_index
+BRA,Brazil,2005,56.3,gini_index
+BRA,Brazil,2004,56.5,gini_index
+BRA,Brazil,2003,57.6,gini_index
+BRA,Brazil,2002,58.1,gini_index
+BRA,Brazil,2001,58.4,gini_index
+CHN,China,2022,36.0,gini_index
+CHN,China,2021,35.8,gini_index
+CHN,China,2020,37.1,gini_index
+CHN,China,2019,38.2,gini_index
+CHN,China,2018,38.5,gini_index
+CHN,China,2017,39.0,gini_index
+CHN,China,2016,38.5,gini_index
+CHN,China,2015,38.6,gini_index
+CHN,China,2014,39.2,gini_index
+CHN,China,2013,39.7,gini_index
+CHN,China,2012,42.1,gini_index
+CHN,China,2011,42.3,gini_index
+CHN,China,2010,43.7,gini_index
+CHN,China,2008,42.9,gini_index
+CHN,China,2005,40.9,gini_index
+CHN,China,2002,42.0,gini_index
+IDN,Indonesia,2023,36.1,gini_index
+IDN,Indonesia,2022,35.5,gini_index
+IDN,Indonesia,2021,35.5,gini_index
+IDN,Indonesia,2020,35.3,gini_index
+IDN,Indonesia,2019,35.4,gini_index
+IDN,Indonesia,2018,36.3,gini_index
+IDN,Indonesia,2017,36.4,gini_index
+IDN,Indonesia,2016,36.9,gini_index
+IDN,Indonesia,2015,38.2,gini_index
+IDN,Indonesia,2014,38.8,gini_index
+IDN,Indonesia,2013,38.9,gini_index
+IDN,Indonesia,2012,37.1,gini_index
+IDN,Indonesia,2011,37.9,gini_index
+IDN,Indonesia,2010,34.6,gini_index
+IDN,Indonesia,2009,33.4,gini_index
+IDN,Indonesia,2008,32.6,gini_index
+IDN,Indonesia,2007,33.2,gini_index
+IDN,Indonesia,2006,31.5,gini_index
+IDN,Indonesia,2005,29.9,gini_index
+IDN,Indonesia,2004,30.4,gini_index
+IDN,Indonesia,2003,29.3,gini_index
+IDN,Indonesia,2002,30.2,gini_index
+IDN,Indonesia,2001,31.2,gini_index
+IDN,Indonesia,2000,30.3,gini_index
+IND,India,2023,23.0,gini_index
+IND,India,2022,25.5,gini_index
+IND,India,2011,28.8,gini_index
+IND,India,2009,27.8,gini_index
+IND,India,2004,27.7,gini_index
+THA,Thailand,2023,33.5,gini_index
+THA,Thailand,2022,34.3,gini_index
+THA,Thailand,2021,34.9,gini_index
+THA,Thailand,2020,35.0,gini_index
+THA,Thailand,2019,34.9,gini_index
+THA,Thailand,2018,36.4,gini_index
+THA,Thailand,2017,36.4,gini_index
+THA,Thailand,2016,36.7,gini_index
+THA,Thailand,2015,36.0,gini_index
+THA,Thailand,2014,37.0,gini_index
+THA,Thailand,2013,37.8,gini_index
+THA,Thailand,2012,39.3,gini_index
+THA,Thailand,2011,37.5,gini_index
+THA,Thailand,2010,39.4,gini_index
+THA,Thailand,2009,39.6,gini_index
+THA,Thailand,2008,40.3,gini_index
+THA,Thailand,2007,39.8,gini_index
+THA,Thailand,2006,41.8,gini_index
+THA,Thailand,2004,42.5,gini_index
+THA,Thailand,2002,41.9,gini_index
+THA,Thailand,2000,42.8,gini_index
+VNM,Viet Nam,2022,36.1,gini_index
+VNM,Viet Nam,2020,36.8,gini_index
+VNM,Viet Nam,2018,35.7,gini_index
+VNM,Viet Nam,2016,35.3,gini_index
+VNM,Viet Nam,2014,34.8,gini_index
+VNM,Viet Nam,2012,35.6,gini_index
+VNM,Viet Nam,2010,39.3,gini_index
+VNM,Viet Nam,2008,35.6,gini_index
+VNM,Viet Nam,2006,35.8,gini_index
+VNM,Viet Nam,2004,36.8,gini_index
+VNM,Viet Nam,2002,37.0,gini_index

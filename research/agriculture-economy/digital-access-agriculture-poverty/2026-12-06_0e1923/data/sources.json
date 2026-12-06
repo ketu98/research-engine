@@ -1,0 +1,77 @@
+[
+  {
+    "indicator": "NV.AGR.TOTL.ZS",
+    "label": "Agricultural GDP growth",
+    "unit": "% of GDP",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/NV.AGR.TOTL.ZS",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-06T02:04:27"
+  },
+  {
+    "indicator": "IT.NET.USER.ZS",
+    "label": "Digital access",
+    "unit": "Individuals using the Internet (per 100 people)",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/IT.NET.USER.ZS",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-06T02:04:27"
+  },
+  {
+    "indicator": "IT.CEL.SETS.P2",
+    "label": "Mobile cellular subscriptions",
+    "unit": "Per 100 people",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/IT.CEL.SETS.P2",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-06T02:04:27"
+  },
+  {
+    "indicator": "SI.POV.GINI",
+    "label": "Gini index",
+    "unit": "-",
+    "status": "ok",
+    "rows": 104,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/SI.POV.GINI",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-06T02:04:28"
+  },
+  {
+    "indicator": "SI.POV.DDAY",
+    "label": "Poverty headcount ratio at $2.15 a day",
+    "unit": "% of population",
+    "status": "ok",
+    "rows": 104,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/SI.POV.DDAY",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-06T02:04:28"
+  }
+]

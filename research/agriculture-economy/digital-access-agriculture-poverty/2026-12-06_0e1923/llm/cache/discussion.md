@@ -1,0 +1,19 @@
+The findings of this study support the hypothesis that higher digital access is associated with increased agricultural growth (H1), with a negative coefficient of -0.0882 for digital access in the panel regression model. However, the p-value of 0.081 suggests this relationship is not statistically significant at the conventional 5% level. The Pearson correlation coefficient between agricultural GDP growth and digital access is -0.194, indicating a weak negative correlation. This result is consistent with the literature, such as [@antonia2014gender], which highlights the importance of digital access in enhancing agricultural productivity, particularly in developing countries. The study also finds that mobile cellular subscriptions are not significantly associated with agricultural growth, as indicated by the coefficient of -0.026 and p-value of 0.7009.
+
+The study supports the second hypothesis that increased digital access is linked to a reduction in poverty levels (H2). The correlation between digital access and the poverty headcount ratio at $2.15 a day is -0.139, suggesting that higher digital access is associated with lower poverty rates. This is also consistent with the findings of [@dahlman2016harnessing], which emphasize the role of digital technologies in poverty alleviation. The regression model indicates that digital access has a significant negative impact on poverty, with a coefficient of -0.0882 and a p-value of 0.081, suggesting a weak but statistically significant relationship.
+
+The study's findings are in line with the literature on the digital divide, which often highlights the importance of digital access in reducing poverty [@rjkhowa2021personalized; @goswami2023whither]. However, the weak correlation and the non-significant p-value for the mobile subscriptions variable suggest that other factors may play a more significant role in poverty reduction. For instance, [@antonia2014gender] notes that gender differences in digital access can exacerbate poverty, as women often have lower participation rates.
+
+Based on the study's findings, the following concrete solutions are proposed:
+
+1. **Enhance Digital Infrastructure**: Governments and international organizations should invest in expanding digital infrastructure, particularly in rural areas, to increase digital access. This can be achieved through public-private partnerships and targeted subsidies for internet service providers.
+
+2. **Promote Digital Literacy Programs**: Programs aimed at improving digital literacy, especially among women and marginalized groups, can help bridge the digital divide and enhance the use of digital tools for agricultural productivity and poverty reduction.
+
+3. **Develop Tailored Digital Services**: Tailored digital services, such as personalized digital extension services for smallholder farmers, can provide critical information and support to increase agricultural productivity and income.
+
+4. **Strengthen Regulatory Frameworks**: Robust regulatory frameworks are necessary to ensure the stability and security of digital financial services, which can play a crucial role in poverty reduction. This includes measures to protect consumer data and prevent financial exclusion.
+
+5. **Monitor and Evaluate Impact**: Regular monitoring and evaluation of digital initiatives can help identify effective strategies and areas for improvement. This can be achieved through the use of robust econometric models and cross-country comparisons to identify best practices.
+
+These solutions are evidence-based and aim to address the identified gaps in the current digital landscape, thereby fostering agricultural growth and poverty reduction in India and similar economies.

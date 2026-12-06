@@ -1,0 +1,85 @@
+{
+  "slug": "digital-access-agriculture-poverty",
+  "domain": "agriculture-economy",
+  "title": "Impact of Digital Access on Agricultural Growth and Poverty in India and Similar Economies",
+  "question": "How does digital access affect agricultural growth and poverty in India and similar economies?",
+  "hypotheses": [
+    "H1: Higher digital access is associated with increased agricultural growth.",
+    "H2: Increased digital access is linked to a reduction in poverty levels."
+  ],
+  "focus_country": "IND",
+  "comparators": [
+    "BGD",
+    "IDN",
+    "VNM",
+    "THA",
+    "BRA",
+    "CHN"
+  ],
+  "years": [
+    2000,
+    2023
+  ],
+  "indicators": [
+    {
+      "id": "ag_gdp",
+      "label": "Agricultural GDP growth",
+      "unit": "% of GDP",
+      "source": "worldbank",
+      "code": "NV.AGR.TOTL.ZS",
+      "role": "target"
+    },
+    {
+      "id": "digital_access",
+      "label": "Digital access",
+      "unit": "Individuals using the Internet (per 100 people)",
+      "source": "worldbank",
+      "code": "IT.NET.USER.ZS",
+      "role": "driver"
+    },
+    {
+      "id": "mobile_subscriptions",
+      "label": "Mobile cellular subscriptions",
+      "unit": "Per 100 people",
+      "source": "worldbank",
+      "code": "IT.CEL.SETS.P2",
+      "role": "driver"
+    },
+    {
+      "id": "gini_index",
+      "label": "Gini index",
+      "unit": "-",
+      "source": "worldbank",
+      "code": "SI.POV.GINI",
+      "role": "context"
+    },
+    {
+      "id": "poverty_headcount",
+      "label": "Poverty headcount ratio at $2.15 a day",
+      "unit": "% of population",
+      "source": "worldbank",
+      "code": "SI.POV.DDAY",
+      "role": "context"
+    }
+  ],
+  "analyses": [
+    "descriptive",
+    "trend",
+    "correlation",
+    "panel_regression"
+  ],
+  "keywords": [
+    "digital access",
+    "agricultural growth",
+    "poverty reduction",
+    "India",
+    "similar economies"
+  ],
+  "literature_queries": [
+    "digital access agricultural growth India",
+    "digital divide and poverty reduction in developing countries",
+    "impact of internet penetration on rural economies"
+  ],
+  "seed_references": [],
+  "topic_input": "Impact of Digital Access on Agricultural Growth and Poverty in India and Similar Economies"
+}
