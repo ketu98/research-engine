@@ -1,0 +1,253 @@
+iso3,country,year,value,indicator
+BRA,Brazil,1990,149143223.0,population
+BRA,Brazil,1991,151724253.0,population
+BRA,Brazil,1992,154275077.0,population
+BRA,Brazil,1993,156794574.0,population
+BRA,Brazil,1994,159265011.0,population
+BRA,Brazil,1995,161735079.0,population
+BRA,Brazil,1996,164202549.0,population
+BRA,Brazil,1997,166661662.0,population
+BRA,Brazil,1998,169159651.0,population
+BRA,Brazil,1999,171641544.0,population
+BRA,Brazil,2000,174018278.0,population
+BRA,Brazil,2001,176301201.0,population
+BRA,Brazil,2002,178503485.0,population
+BRA,Brazil,2003,180622688.0,population
+BRA,Brazil,2004,182675144.0,population
+BRA,Brazil,2005,184688101.0,population
+BRA,Brazil,2006,186653099.0,population
+BRA,Brazil,2007,188552311.0,population
+BRA,Brazil,2008,190367297.0,population
+BRA,Brazil,2009,192079958.0,population
+BRA,Brazil,2010,193701931.0,population
+BRA,Brazil,2011,195284736.0,population
+BRA,Brazil,2012,196876113.0,population
+BRA,Brazil,2013,198478290.0,population
+BRA,Brazil,2014,200085126.0,population
+BRA,Brazil,2015,201675534.0,population
+BRA,Brazil,2016,203218108.0,population
+BRA,Brazil,2017,204703440.0,population
+BRA,Brazil,2018,206107265.0,population
+BRA,Brazil,2019,207455459.0,population
+BRA,Brazil,2020,208660845.0,population
+BRA,Brazil,2021,209550291.0,population
+BRA,Brazil,2022,210306411.0,population
+BRA,Brazil,2023,211140731.0,population
+BRA,Brazil,2024,211998565.0,population
+BRA,Brazil,2025,212812397.0,population
+CHN,China,1990,1153582725.0,population
+CHN,China,1991,1170788533.0,population
+CHN,China,1992,1184574236.0,population
+CHN,China,1993,1197308574.0,population
+CHN,China,1994,1209003099.0,population
+CHN,China,1995,1220133929.0,population
+CHN,China,1996,1230944809.0,population
+CHN,China,1997,1241139623.0,population
+CHN,China,1998,1250847122.0,population
+CHN,China,1999,1260176650.0,population
+CHN,China,2000,1269581174.0,population
+CHN,China,2001,1278725061.0,population
+CHN,China,2002,1286866835.0,population
+CHN,China,2003,1294517323.0,population
+CHN,China,2004,1302100316.0,population
+CHN,China,2005,1310027135.0,population
+CHN,China,2006,1318054030.0,population
+CHN,China,2007,1325813576.0,population
+CHN,China,2008,1333821011.0,population
+CHN,China,2009,1342522717.0,population
+CHN,China,2010,1351561505.0,population
+CHN,China,2011,1360250658.0,population
+CHN,China,2012,1369520866.0,population
+CHN,China,2013,1379008040.0,population
+CHN,China,2014,1387951970.0,population
+CHN,China,2015,1396134171.0,population
+CHN,China,2016,1404052628.0,population
+CHN,China,2017,1412354730.0,population
+CHN,China,2018,1419008954.0,population
+CHN,China,2019,1423520357.0,population
+CHN,China,2020,1426106093.0,population
+CHN,China,2021,1426437269.0,population
+CHN,China,2022,1425179562.0,population
+CHN,China,2023,1422584930.0,population
+CHN,China,2024,1419321284.0,population
+CHN,China,2025,1416096093.0,population
+DEU,Germany,1990,79707963.0,population
+DEU,Germany,1991,80303190.0,population
+DEU,Germany,1992,80934901.0,population
+DEU,Germany,1993,81486771.0,population
+DEU,Germany,1994,81773613.0,population
+DEU,Germany,1995,82019890.0,population
+DEU,Germany,1996,82263195.0,population
+DEU,Germany,1997,82389631.0,population
+DEU,Germany,1998,82011933.0,population
+DEU,Germany,1999,81678279.0,population
+DEU,Germany,2000,81797255.0,population
+DEU,Germany,2001,81933882.0,population
+DEU,Germany,2002,82068328.0,population
+DEU,Germany,2003,82111619.0,population
+DEU,Germany,2004,82092706.0,population
+DEU,Germany,2005,82046733.0,population
+DEU,Germany,2006,81701971.0,population
+DEU,Germany,2007,81298546.0,population
+DEU,Germany,2008,81110780.0,population
+DEU,Germany,2009,80935276.0,population
+DEU,Germany,2010,80830916.0,population
+DEU,Germany,2011,80857877.0,population
+DEU,Germany,2012,80916391.0,population
+DEU,Germany,2013,81041581.0,population
+DEU,Germany,2014,81376078.0,population
+DEU,Germany,2015,82077546.0,population
+DEU,Germany,2016,82760102.0,population
+DEU,Germany,2017,83104010.0,population
+DEU,Germany,2018,83368507.0,population
+DEU,Germany,2019,83559184.0,population
+DEU,Germany,2020,83628711.0,population
+DEU,Germany,2021,83697080.0,population
+DEU,Germany,2022,84086227.0,population
+DEU,Germany,2023,84548233.0,population
+DEU,Germany,2024,84552234.0,population
+DEU,Germany,2025,84075075.0,population
+IND,India,1990,864972221.0,population
+IND,India,1991,883927605.0,population
+IND,India,1992,902957075.0,population
+IND,India,1993,922118380.0,population
+IND,India,1994,941163772.0,population
+IND,India,1995,960301046.0,population
+IND,India,1996,979678460.0,population
+IND,India,1997,999133764.0,population
+IND,India,1998,1018665080.0,population
+IND,India,1999,1038225822.0,population
+IND,India,2000,1057922731.0,population
+IND,India,2001,1077898579.0,population
+IND,India,2002,1097600380.0,population
+IND,India,2003,1116803000.0,population
+IND,India,2004,1135991509.0,population
+IND,India,2005,1154676321.0,population
+IND,India,2006,1172878888.0,population
+IND,India,2007,1190676028.0,population
+IND,India,2008,1207930960.0,population
+IND,India,2009,1225524764.0,population
+IND,India,2010,1243481565.0,population
+IND,India,2011,1261224956.0,population
+IND,India,2012,1278674501.0,population
+IND,India,2013,1295829507.0,population
+IND,India,2014,1312277184.0,population
+IND,India,2015,1328024494.0,population
+IND,India,2016,1343944296.0,population
+IND,India,2017,1359657398.0,population
+IND,India,2018,1374659067.0,population
+IND,India,2019,1389030307.0,population
+IND,India,2020,1402617694.0,population
+IND,India,2021,1414203896.0,population
+IND,India,2022,1425423209.0,population
+IND,India,2023,1438069597.0,population
+IND,India,2024,1450935785.0,population
+IND,India,2025,1463865527.0,population
+IDN,Indonesia,1990,183501097.0,population
+IDN,Indonesia,1991,186778239.0,population
+IDN,Indonesia,1992,190043742.0,population
+IDN,Indonesia,1993,193305169.0,population
+IDN,Indonesia,1994,196591829.0,population
+IDN,Indonesia,1995,199888055.0,population
+IDN,Indonesia,1996,203204353.0,population
+IDN,Indonesia,1997,206536089.0,population
+IDN,Indonesia,1998,209826791.0,population
+IDN,Indonesia,1999,213004667.0,population
+IDN,Indonesia,2000,216077789.0,population
+IDN,Indonesia,2001,219097905.0,population
+IDN,Indonesia,2002,222088499.0,population
+IDN,Indonesia,2003,225048005.0,population
+IDN,Indonesia,2004,227926649.0,population
+IDN,Indonesia,2005,230871648.0,population
+IDN,Indonesia,2006,233951650.0,population
+IDN,Indonesia,2007,237062338.0,population
+IDN,Indonesia,2008,240157902.0,population
+IDN,Indonesia,2009,243220024.0,population
+IDN,Indonesia,2010,246305327.0,population
+IDN,Indonesia,2011,249470029.0,population
+IDN,Indonesia,2012,252698525.0,population
+IDN,Indonesia,2013,255852464.0,population
+IDN,Indonesia,2014,258877395.0,population
+IDN,Indonesia,2015,261799249.0,population
+IDN,Indonesia,2016,264627429.0,population
+IDN,Indonesia,2017,267346654.0,population
+IDN,Indonesia,2018,269951847.0,population
+IDN,Indonesia,2019,272489381.0,population
+IDN,Indonesia,2020,274814861.0,population
+IDN,Indonesia,2021,276758056.0,population
+IDN,Indonesia,2022,278830527.0,population
+IDN,Indonesia,2023,281190068.0,population
+IDN,Indonesia,2024,283487933.0,population
+IDN,Indonesia,2025,285721230.0,population
+GBR,United Kingdom,1990,57367867.0,population
+GBR,United Kingdom,1991,57555199.0,population
+GBR,United Kingdom,1992,57719273.0,population
+GBR,United Kingdom,1993,57861037.0,population
+GBR,United Kingdom,1994,58003200.0,population
+GBR,United Kingdom,1995,58154632.0,population
+GBR,United Kingdom,1996,58298563.0,population
+GBR,United Kingdom,1997,58447091.0,population
+GBR,United Kingdom,1998,58626822.0,population
+GBR,United Kingdom,1999,58838663.0,population
+GBR,United Kingdom,2000,59057333.0,population
+GBR,United Kingdom,2001,59288095.0,population
+GBR,United Kingdom,2002,59540764.0,population
+GBR,United Kingdom,2003,59820385.0,population
+GBR,United Kingdom,2004,60169964.0,population
+GBR,United Kingdom,2005,60596107.0,population
+GBR,United Kingdom,2006,61051093.0,population
+GBR,United Kingdom,2007,61535859.0,population
+GBR,United Kingdom,2008,62027303.0,population
+GBR,United Kingdom,2009,62506222.0,population
+GBR,United Kingdom,2010,63006482.0,population
+GBR,United Kingdom,2011,63509285.0,population
+GBR,United Kingdom,2012,63960488.0,population
+GBR,United Kingdom,2013,64389386.0,population
+GBR,United Kingdom,2014,64865914.0,population
+GBR,United Kingdom,2015,65382107.0,population
+GBR,United Kingdom,2016,65893359.0,population
+GBR,United Kingdom,2017,66354473.0,population
+GBR,United Kingdom,2018,66752473.0,population
+GBR,United Kingdom,2019,67110958.0,population
+GBR,United Kingdom,2020,67351860.0,population
+GBR,United Kingdom,2021,67668788.0,population
+GBR,United Kingdom,2022,68179315.0,population
+GBR,United Kingdom,2023,68682965.0,population
+GBR,United Kingdom,2024,69138185.0,population
+GBR,United Kingdom,2025,69551334.0,population
+USA,United States,1990,253373387.0,population
+USA,United States,1991,256471424.0,population
+USA,United States,1992,259606021.0,population
+USA,United States,1993,262633229.0,population
+USA,United States,1994,265474811.0,population
+USA,United States,1995,268205796.0,population
+USA,United States,1996,270860695.0,population
+USA,United States,1997,273468014.0,population
+USA,United States,1998,276119323.0,population
+USA,United States,1999,278785482.0,population
+USA,United States,2000,281484126.0,population
+USA,United States,2001,284279634.0,population
+USA,United States,2002,287084335.0,population
+USA,United States,2003,289908091.0,population
+USA,United States,2004,292786248.0,population
+USA,United States,2005,295716666.0,population
+USA,United States,2006,298730208.0,population
+USA,United States,2007,301844223.0,population
+USA,United States,2008,304970325.0,population
+USA,United States,2009,308023452.0,population
+USA,United States,2010,311062785.0,population
+USA,United States,2011,314105075.0,population
+USA,United States,2012,317115349.0,population
+USA,United States,2013,320110752.0,population
+USA,United States,2014,323115377.0,population
+USA,United States,2015,326126496.0,population
+USA,United States,2016,329179423.0,population
+USA,United States,2017,332204657.0,population
+USA,United States,2018,335056492.0,population
+USA,United States,2019,337790069.0,population
+USA,United States,2020,339436156.0,population
+USA,United States,2021,340161438.0,population
+USA,United States,2022,341534041.0,population
+USA,United States,2023,343477330.0,population
+USA,United States,2024,345426566.0,population
+USA,United States,2025,347275809.0,population

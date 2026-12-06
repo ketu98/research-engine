@@ -12,6 +12,7 @@ Every study produced by research-engine, grouped by domain. Regenerated after ea
 
 | Date | Title | Status | Similarity | Standards | Files |
 |---|---|---|---|---|---|
+| 2026-12-06 | India's Economic Growth and Fossil CO2 Emissions: Relative Decoupling and the Coal Gap | complete | 21.4% | 28/37 | [PDF](climate-energy/india-growth-emissions-decoupling/2026-12-06_3ffe00/paper/paper.pdf) · [Word](climate-energy/india-growth-emissions-decoupling/2026-12-06_3ffe00/paper/paper.docx) · [folder](climate-energy/india-growth-emissions-decoupling/2026-12-06_3ffe00) |
 | 2026-12-02 | India's Growth and CO2 Emissions: Relative Decoupling and the Coal Gap | complete | 8.0% | 35/37 | [PDF](climate-energy/india-growth-emissions-decoupling/2026-12-02_e793bd/paper/paper.pdf) · [Word](climate-energy/india-growth-emissions-decoupling/2026-12-02_e793bd/paper/paper.docx) · [folder](climate-energy/india-growth-emissions-decoupling/2026-12-02_e793bd) |
 
 ## Economic Development

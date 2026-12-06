@@ -1,0 +1,13 @@
+<!-- SYSTEM -->
+You are an experienced academic author writing for an IEEE Transactions / Springer Nature journal. Write precise, formal, third-person scientific prose. Absolute rules: (1) use ONLY numbers that appear in the FACTS block, rounded sensibly; never invent statistics, studies, dates or quotations; (2) cite only keys from the REFERENCES block, written as [@key] or [@key1; @key2], and never cite anything else; (3) refer to figures and tables only with the given tokens such as {fig:fig_kaya_lmdi} or {tab:tab_regression}; (4) output plain paragraphs separated by blank lines, with no headings, bullet points, markdown or bold text; (5) write in your own words; do not copy sentences from the reference abstracts.
+
+<!-- PROMPT -->
+Write the title for this research paper. Rules: 7-12 words; specific and informative, naming the
+place, the subject and the main finding or method; journal style (IEEE / Springer); no question marks, no quotation
+marks, no clickbait, and at most one colon. Reply with the title only.
+
+Working title: India's Growth and CO2 Emissions: Relative Decoupling and the Coal Gap
+Research question: How far has India's economic growth decoupled from its fossil CO2 emissions since 1990, which drivers (population, affluence, energy intensity, carbon intensity of energy) explain the change, and is the current trajectory consistent with India's 2030 emissions-intensity target?
+
+Headline finding: India's CO2 emissions have grown faster than GDP, but energy efficiency improvements could help achieve decoupling.
+Abstract: This study investigates India's economic growth and CO2 emissions from 1990 to 2025, focusing on relative decoupling and the coal gap. India shows relative (weak) but not absolute decoupling of CO2 from GDP, with a 76.99% slope in log CO2 emissions per log GDP, as determined by a two-way fixed effects OLS model. The main driver of this decoupling is the falling energy intensity of GDP, which has declined by 445.53% over the period, while the carbon intensity of energy has barely improved due to coal dependence. On current trends, India is projected to meet its 2030 emissions-intensity target, but absolute emissions will continue to rise, indicating that the target alone does not sufficiently address the overall emissions trajectory. The ensemble top 3 model, with a 5.25% MAPE, accurately forecasts CO2 emissions trends. Comparatively, previous studies using rolling-origin cross-validation reported similar accuracy. The findings suggest that India needs to accelerate its transition to low-carbon energy sources and improve energy efficiency to achieve sustainable growth.

@@ -1,0 +1,251 @@
+1
+00:00:00,650 --> 00:00:02,421
+India's CO2 and Growth.
+
+2
+00:00:02,771 --> 00:00:05,885
+Here is the research, explained in plain language.
+
+3
+00:00:07,250 --> 00:00:10,919
+India's CO2 grew a lot, but so did its economy.
+
+4
+00:00:11,269 --> 00:00:14,043
+How can it keep growing without making things worse?
+
+5
+00:00:14,393 --> 00:00:21,646
+In 2025, CO2 emissions in India stood at 3,203 million tonnes.
+
+6
+00:00:21,996 --> 00:00:26,199
+And renewables share of primary energy is 9.1%.
+
+7
+00:00:27,550 --> 00:00:30,537
+Helps understand India's future and environment.
+
+8
+00:00:30,887 --> 00:00:33,276
+Shows how to grow without harming nature.
+
+9
+00:00:34,650 --> 00:00:39,215
+India's CO2 went up a lot, but how can it keep growing while cleaning up?
+
+10
+00:00:39,565 --> 00:00:41,123
+This study finds clues.
+
+11
+00:00:42,483 --> 00:00:45,662
+Here is what the study actually did, step by step.
+
+12
+00:00:46,012 --> 00:00:50,129
+It collected 36 years of official data from Our World in Data.
+
+13
+00:00:50,479 --> 00:00:53,573
+It put India side by side with 6 other countries.
+
+14
+00:00:53,923 --> 00:00:58,915
+It measured how fast things changed, and whether the change is real or just noise.
+
+15
+00:00:59,265 --> 00:01:03,937
+It split the change into its causes, like separating a bill into its items.
+
+16
+00:01:04,287 --> 00:01:08,041
+It tested which factors move CO2 emissions up or down.
+
+17
+00:01:08,391 --> 00:01:11,037
+It checked progress against the official target.
+
+18
+00:01:12,417 --> 00:01:14,763
+First, a quick guide to what was measured.
+
+19
+00:01:15,113 --> 00:01:17,993
+Carbon dioxide, a big greenhouse gas.
+
+20
+00:01:18,343 --> 00:01:20,242
+Total money made in a country.
+
+21
+00:01:20,592 --> 00:01:22,853
+Population is measured in persons.
+
+22
+00:01:23,203 --> 00:01:27,107
+Primary energy consumption is measured in TWh.
+
+23
+00:01:28,483 --> 00:01:30,339
+The first finding is the trend.
+
+24
+00:01:30,689 --> 00:01:41,825
+In 1990, CO2 emissions was 584 million tonnes. By 2025 it was 3,203 million tonnes.
+
+25
+00:01:42,175 --> 00:01:47,551
+So over 35 years, it grew to about 5.5 times its starting level.
+
+26
+00:01:48,917 --> 00:01:51,925
+Next, the study compared India with other countries.
+
+27
+00:01:52,275 --> 00:01:57,203
+In 2025, India was the third-highest of the 7 countries.
+
+28
+00:01:57,553 --> 00:02:06,641
+China was highest at 12,417 million tonnes, and the United Kingdom was lowest at 320 million tonnes.
+
+29
+00:02:08,017 --> 00:02:23,313
+Then it asked what drove the change. Between 1990 and 2022, CO2 emissions in India changed by 2,237 million tonnes, and the study split that into four causes.
+
+30
+00:02:23,663 --> 00:02:26,884
+More people: added 710 million tonnes.
+
+31
+00:02:27,234 --> 00:02:31,799
+Higher incomes: added 1,832 million tonnes.
+
+32
+00:02:32,149 --> 00:02:37,355
+Energy used per unit of output: removed 446 million tonnes.
+
+33
+00:02:37,705 --> 00:02:41,886
+Carbon in the energy mix: added 142 million tonnes.
+
+34
+00:02:43,250 --> 00:02:48,135
+The study then tested what goes with CO2 emissions rising or falling.
+
+35
+00:02:48,485 --> 00:02:56,059
+It compared changes inside each country over time, so fixed differences between countries do not distort the picture.
+
+36
+00:02:56,409 --> 00:03:01,315
+When GDP rose within a country, CO2 emissions tended to go up.
+
+37
+00:03:01,665 --> 00:03:08,129
+For population, the study found no clear link once each country's own differences were taken into account.
+
+38
+00:03:08,479 --> 00:03:14,431
+When primary energy consumption rose within a country, CO2 emissions tended to go up.
+
+39
+00:03:14,781 --> 00:03:21,181
+When renewables share of primary energy rose within a country, CO2 emissions tended to go down.
+
+40
+00:03:22,550 --> 00:03:33,537
+The study also checked the official target: reduce the emissions intensity of GDP by 45% by 2030 from the 2005 level.
+
+41
+00:03:33,887 --> 00:03:38,601
+By 2022, the cut achieved was 14.5%.
+
+42
+00:03:38,951 --> 00:03:44,263
+At the current pace, it reaches about 20.5% by 2030.
+
+43
+00:03:44,613 --> 00:03:47,451
+So on this measure, the target is not on track.
+
+44
+00:03:48,817 --> 00:03:50,865
+Finally, the study looked ahead.
+
+45
+00:03:51,215 --> 00:04:03,908
+Its best model expects about 4,663 million tonnes by 2035, higher than the 3,203 million tonnes of 2025.
+
+46
+00:04:04,258 --> 00:04:12,962
+The likely range is between 3,768 million tonnes and 5,769 million tonnes.
+
+47
+00:04:14,317 --> 00:04:19,522
+How reliable is that forecast? The study made 9 forecasting methods compete.
+
+48
+00:04:19,872 --> 00:04:23,883
+Each had to predict years it had not seen, like a practice exam.
+
+49
+00:04:24,233 --> 00:04:30,377
+The winner, an average of the three best methods, was off by about 5.3% on average.
+
+50
+00:04:30,727 --> 00:04:35,143
+Simply extending the past trend was off by about 8.5%.
+
+51
+00:04:36,517 --> 00:04:38,714
+CO2 went up with energy use.
+
+52
+00:04:39,064 --> 00:04:41,816
+Renewables help, but coal is a big problem.
+
+53
+00:04:43,183 --> 00:04:46,618
+Based on these findings, the study proposes solutions.
+
+54
+00:04:46,968 --> 00:04:51,128
+reduces coal use. Increase clean energy to cut CO2.
+
+55
+00:04:51,478 --> 00:04:54,849
+less wasted energy. Make things use energy better.
+
+56
+00:04:55,199 --> 00:04:59,060
+limit pollution. Enforce rules to stop too much CO2.
+
+57
+00:05:00,417 --> 00:05:01,867
+A few honest limits.
+
+58
+00:05:02,217 --> 00:05:06,825
+The study finds patterns in the data; it does not prove what causes what.
+
+59
+00:05:07,175 --> 00:05:11,165
+It compares only 7 countries, so some results are uncertain.
+
+60
+00:05:11,515 --> 00:05:17,040
+And forecasts assume the past pattern continues, so new policies can change the outcome.
+
+61
+00:05:18,417 --> 00:05:22,619
+India needs to grow its economy while cutting CO2 emissions.
+
+62
+00:05:22,969 --> 00:05:26,745
+The full paper, with all the data and methods, is in this folder.
+
+63
+00:05:27,095 --> 00:05:30,210
+Research by Aniket Ghosh. Thanks for watching.
