@@ -1,0 +1,1 @@
+Evolution of Water Stress and Agricultural Withdrawal in India: 1995 to 2022

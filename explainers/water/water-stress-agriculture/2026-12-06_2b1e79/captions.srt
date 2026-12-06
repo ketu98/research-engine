@@ -1,0 +1,199 @@
+1
+00:00:00,650 --> 00:00:02,250
+Water Stress in India.
+
+2
+00:00:02,600 --> 00:00:05,715
+Here is the research, explained in plain language.
+
+3
+00:00:07,083 --> 00:00:08,918
+Water stress is increasing.
+
+4
+00:00:09,268 --> 00:00:11,807
+Agriculture uses a lot of water.
+
+5
+00:00:12,157 --> 00:00:17,874
+In 2022, Water stress in India stood at 66.5%.
+
+6
+00:00:18,224 --> 00:00:22,875
+And agricultural freshwater withdrawal is 90.4% of total.
+
+7
+00:00:24,250 --> 00:00:25,829
+More people need water.
+
+8
+00:00:26,179 --> 00:00:27,608
+Water becomes scarce.
+
+9
+00:00:28,983 --> 00:00:31,757
+Water stress is rising in India. Why?
+
+10
+00:00:32,107 --> 00:00:33,707
+Is it because of farming?
+
+11
+00:00:35,083 --> 00:00:38,262
+Here is what the study actually did, step by step.
+
+12
+00:00:38,612 --> 00:00:42,367
+It collected 28 years of official data from the World Bank.
+
+13
+00:00:42,717 --> 00:00:45,810
+It put India side by side with 6 other countries.
+
+14
+00:00:46,160 --> 00:00:51,152
+It measured how fast things changed, and whether the change is real or just noise.
+
+15
+00:00:51,502 --> 00:00:54,809
+It tested which factors move Water stress up or down.
+
+16
+00:00:55,159 --> 00:01:00,492
+And it made 9 forecasting models compete, then used the most accurate one to look ahead.
+
+17
+00:01:01,850 --> 00:01:04,197
+First, a quick guide to what was measured.
+
+18
+00:01:04,547 --> 00:01:07,939
+how much water is needed vs available, like thirst
+
+19
+00:01:08,289 --> 00:01:10,721
+how much water farms use, like a drink
+
+20
+00:01:11,071 --> 00:01:18,111
+Water productivity is measured in constant 2015 US$ GDP per m3.
+
+21
+00:01:19,483 --> 00:01:21,339
+The first finding is the trend.
+
+22
+00:01:21,689 --> 00:01:30,393
+In 1995, Water stress was 57%. By 2022 it was 66.5%.
+
+23
+00:01:30,743 --> 00:01:35,501
+So over 27 years, it rose by 9.5 percentage points.
+
+24
+00:01:36,883 --> 00:01:39,891
+Next, the study compared India with other countries.
+
+25
+00:01:40,241 --> 00:01:45,148
+In 2022, India was the third-highest of the 7 countries.
+
+26
+00:01:45,498 --> 00:01:52,218
+Egypt was highest at 141%, and Australia was lowest at 4.7%.
+
+27
+00:01:53,583 --> 00:01:57,871
+The study then tested what goes with Water stress rising or falling.
+
+28
+00:01:58,221 --> 00:02:05,795
+It compared changes inside each country over time, so fixed differences between countries do not distort the picture.
+
+29
+00:02:06,145 --> 00:02:14,017
+For agricultural freshwater withdrawal, the study found no clear link once each country's own differences were taken into account.
+
+30
+00:02:14,367 --> 00:02:21,364
+For water productivity, the study found no clear link once each country's own differences were taken into account.
+
+31
+00:02:22,717 --> 00:02:24,765
+Finally, the study looked ahead.
+
+32
+00:02:25,115 --> 00:02:36,144
+Its best model expects about 66.5% by 2032, about the same as the 66.5% of 2022.
+
+33
+00:02:36,494 --> 00:02:42,318
+The likely range is between 66.4% and 66.7%.
+
+34
+00:02:43,683 --> 00:02:48,889
+How reliable is that forecast? The study made 9 forecasting methods compete.
+
+35
+00:02:49,239 --> 00:02:53,249
+Each had to predict years it had not seen, like a practice exam.
+
+36
+00:02:53,599 --> 00:03:01,194
+The winner, a machine-learning model (gradient boosting), was off by about 0.05% on average.
+
+37
+00:03:01,544 --> 00:03:06,024
+Simply extending the past trend was off by about 2.4%.
+
+38
+00:03:07,383 --> 00:03:08,983
+Water is getting scarcer.
+
+39
+00:03:09,333 --> 00:03:12,576
+Agriculture isn't using water more efficiently.
+
+40
+00:03:13,950 --> 00:03:17,385
+Based on these findings, the study proposes solutions.
+
+41
+00:03:17,735 --> 00:03:21,788
+no clear link to farming. Use better irrigation to save water.
+
+42
+00:03:22,138 --> 00:03:25,999
+no clear link to farming. Improve farming to use less water.
+
+43
+00:03:26,349 --> 00:03:30,339
+forecast for 2032. Track water to plan better.
+
+44
+00:03:31,717 --> 00:03:33,167
+A few honest limits.
+
+45
+00:03:33,517 --> 00:03:38,125
+The study finds patterns in the data; it does not prove what causes what.
+
+46
+00:03:38,475 --> 00:03:42,465
+It compares only 7 countries, so some results are uncertain.
+
+47
+00:03:42,815 --> 00:03:48,340
+And forecasts assume the past pattern continues, so new policies can change the outcome.
+
+48
+00:03:49,717 --> 00:03:53,365
+Water stress is rising, but farming isn't the main cause.
+
+49
+00:03:53,715 --> 00:03:57,491
+The full paper, with all the data and methods, is in this folder.
+
+50
+00:03:57,841 --> 00:04:00,955
+Research by Aniket Ghosh. Thanks for watching.

@@ -1,0 +1,197 @@
+iso3,country,year,value,indicator
+AUS,Australia,2022,4.672295939,water_stress
+AUS,Australia,2021,4.44712505,water_stress
+AUS,Australia,2020,3.369521512,water_stress
+AUS,Australia,2019,4.246079614,water_stress
+AUS,Australia,2018,4.957780458,water_stress
+AUS,Australia,2017,4.84866963,water_stress
+AUS,Australia,2016,4.271411339,water_stress
+AUS,Australia,2015,3.707277845,water_stress
+AUS,Australia,2014,7.42380378,water_stress
+AUS,Australia,2013,7.699236027,water_stress
+AUS,Australia,2012,6.380377965,water_stress
+AUS,Australia,2011,5.313630881,water_stress
+AUS,Australia,2010,5.297547246,water_stress
+AUS,Australia,2009,5.640128669,water_stress
+AUS,Australia,2008,6.113208685,water_stress
+AUS,Australia,2007,6.586288701,water_stress
+AUS,Australia,2006,7.059368717,water_stress
+AUS,Australia,2005,7.532448733,water_stress
+AUS,Australia,2004,7.813992762,water_stress
+AUS,Australia,2003,8.095536791,water_stress
+AUS,Australia,2002,8.37708082,water_stress
+AUS,Australia,2001,8.658624849,water_stress
+AUS,Australia,2000,8.70898271,water_stress
+AUS,Australia,1999,8.731885806,water_stress
+AUS,Australia,1998,8.774507439,water_stress
+AUS,Australia,1997,8.817129071,water_stress
+AUS,Australia,1996,8.910414154,water_stress
+AUS,Australia,1995,7.981584238,water_stress
+CHN,China,2022,41.5185288,water_stress
+CHN,China,2021,41.5185288,water_stress
+CHN,China,2020,41.5185288,water_stress
+CHN,China,2019,43.2121938,water_stress
+CHN,China,2018,43.30275631,water_stress
+CHN,China,2017,43.54449979,water_stress
+CHN,China,2016,44.11416719,water_stress
+CHN,China,2015,43.22168826,water_stress
+CHN,China,2014,43.33854311,water_stress
+CHN,China,2013,44.02506537,water_stress
+CHN,China,2012,43.73292824,water_stress
+CHN,China,2011,43.45539796,water_stress
+CHN,China,2010,42.85870788,water_stress
+CHN,China,2009,42.59359343,water_stress
+CHN,China,2008,42.07505003,water_stress
+CHN,China,2007,41.53459634,water_stress
+CHN,China,2006,41.48347234,water_stress
+CHN,China,2005,40.46829582,water_stress
+CHN,China,2004,40.42155388,water_stress
+CHN,China,2003,40.37481194,water_stress
+CHN,China,2002,40.32807,water_stress
+CHN,China,2001,40.28132806,water_stress
+CHN,China,2000,40.23458611,water_stress
+CHN,China,1999,39.96853266,water_stress
+CHN,China,1998,39.7024792,water_stress
+CHN,China,1997,39.43642574,water_stress
+CHN,China,1996,39.17037229,water_stress
+CHN,China,1995,38.90431883,water_stress
+EGY,"Egypt, Arab Rep.",2022,141.1657559,water_stress
+EGY,"Egypt, Arab Rep.",2021,141.1657559,water_stress
+EGY,"Egypt, Arab Rep.",2020,141.1657559,water_stress
+EGY,"Egypt, Arab Rep.",2019,141.1657559,water_stress
+EGY,"Egypt, Arab Rep.",2018,141.1657559,water_stress
+EGY,"Egypt, Arab Rep.",2017,141.1657559,water_stress
+EGY,"Egypt, Arab Rep.",2016,110.4735883,water_stress
+EGY,"Egypt, Arab Rep.",2015,110.9289617,water_stress
+EGY,"Egypt, Arab Rep.",2014,110.564663,water_stress
+EGY,"Egypt, Arab Rep.",2013,132.9690346,water_stress
+EGY,"Egypt, Arab Rep.",2012,131.6939891,water_stress
+EGY,"Egypt, Arab Rep.",2011,130.5100182,water_stress
+EGY,"Egypt, Arab Rep.",2010,134.4262295,water_stress
+EGY,"Egypt, Arab Rep.",2009,131.3715847,water_stress
+EGY,"Egypt, Arab Rep.",2008,128.3169399,water_stress
+EGY,"Egypt, Arab Rep.",2007,125.2622951,water_stress
+EGY,"Egypt, Arab Rep.",2006,122.2076503,water_stress
+EGY,"Egypt, Arab Rep.",2005,119.1530055,water_stress
+EGY,"Egypt, Arab Rep.",2004,116.0983607,water_stress
+EGY,"Egypt, Arab Rep.",2003,113.0437158,water_stress
+EGY,"Egypt, Arab Rep.",2002,109.989071,water_stress
+EGY,"Egypt, Arab Rep.",2001,106.9344262,water_stress
+EGY,"Egypt, Arab Rep.",2000,103.8797814,water_stress
+EGY,"Egypt, Arab Rep.",1999,119.6799896,water_stress
+EGY,"Egypt, Arab Rep.",1998,116.3909446,water_stress
+EGY,"Egypt, Arab Rep.",1997,113.1018996,water_stress
+EGY,"Egypt, Arab Rep.",1996,109.8128545,water_stress
+EGY,"Egypt, Arab Rep.",1995,106.5238095,water_stress
+IND,India,2022,66.49209283,water_stress
+IND,India,2021,66.49209283,water_stress
+IND,India,2020,66.49209283,water_stress
+IND,India,2019,66.49209283,water_stress
+IND,India,2018,66.49209283,water_stress
+IND,India,2017,66.49209283,water_stress
+IND,India,2016,66.49209283,water_stress
+IND,India,2015,66.49209283,water_stress
+IND,India,2014,66.49209283,water_stress
+IND,India,2013,66.49209283,water_stress
+IND,India,2012,66.49209283,water_stress
+IND,India,2011,66.49209283,water_stress
+IND,India,2010,66.49209283,water_stress
+IND,India,2009,66.11110598,water_stress
+IND,India,2008,65.73011912,water_stress
+IND,India,2007,65.34913227,water_stress
+IND,India,2006,64.96814541,water_stress
+IND,India,2005,64.58715855,water_stress
+IND,India,2004,64.2061717,water_stress
+IND,India,2003,67.32177757,water_stress
+IND,India,2002,65.77525981,water_stress
+IND,India,2001,64.22874204,water_stress
+IND,India,2000,62.68222428,water_stress
+IND,India,1999,61.54852639,water_stress
+IND,India,1998,60.41482851,water_stress
+IND,India,1997,59.28113062,water_stress
+IND,India,1996,58.14743274,water_stress
+IND,India,1995,57.01373485,water_stress
+MEX,Mexico,2022,44.94514734,water_stress
+MEX,Mexico,2021,45.01521461,water_stress
+MEX,Mexico,2020,44.81702434,water_stress
+MEX,Mexico,2019,44.71842969,water_stress
+MEX,Mexico,2018,44.46268418,water_stress
+MEX,Mexico,2017,32.94972017,water_stress
+MEX,Mexico,2016,32.47595541,water_stress
+MEX,Mexico,2015,32.13197893,water_stress
+MEX,Mexico,2014,31.85814815,water_stress
+MEX,Mexico,2013,30.6277852,water_stress
+MEX,Mexico,2012,31.03290471,water_stress
+MEX,Mexico,2011,29.81379507,water_stress
+MEX,Mexico,2010,29.87006167,water_stress
+MEX,Mexico,2009,29.92632827,water_stress
+MEX,Mexico,2008,29.92666587,water_stress
+MEX,Mexico,2007,29.50245322,water_stress
+MEX,Mexico,2006,28.88352064,water_stress
+MEX,Mexico,2005,28.58343211,water_stress
+MEX,Mexico,2004,28.20832145,water_stress
+MEX,Mexico,2003,28.02076613,water_stress
+MEX,Mexico,2002,27.12050055,water_stress
+MEX,Mexico,2001,25.80044863,water_stress
+MEX,Mexico,2000,25.57161506,water_stress
+MEX,Mexico,1999,25.34278148,water_stress
+MEX,Mexico,1998,25.1139479,water_stress
+MEX,Mexico,1997,24.88511432,water_stress
+MEX,Mexico,1996,24.65628075,water_stress
+MEX,Mexico,1995,24.42744717,water_stress
+PAK,Pakistan,2022,109.9932519,water_stress
+PAK,Pakistan,2021,112.9746641,water_stress
+PAK,Pakistan,2020,116.3057481,water_stress
+PAK,Pakistan,2019,108.6497761,water_stress
+PAK,Pakistan,2018,118.2381449,water_stress
+PAK,Pakistan,2017,122.6734556,water_stress
+PAK,Pakistan,2016,122.5507638,water_stress
+PAK,Pakistan,2015,120.7962702,water_stress
+PAK,Pakistan,2014,119.5448132,water_stress
+PAK,Pakistan,2013,112.569781,water_stress
+PAK,Pakistan,2012,115.2567327,water_stress
+PAK,Pakistan,2011,110.1036746,water_stress
+PAK,Pakistan,2010,113.6617385,water_stress
+PAK,Pakistan,2009,112.3182627,water_stress
+PAK,Pakistan,2008,112.569781,water_stress
+PAK,Pakistan,2007,111.6166186,water_stress
+PAK,Pakistan,2006,110.6941292,water_stress
+PAK,Pakistan,2005,109.7716398,water_stress
+PAK,Pakistan,2004,108.9890191,water_stress
+PAK,Pakistan,2003,108.2063984,water_stress
+PAK,Pakistan,2002,107.4237777,water_stress
+PAK,Pakistan,2001,106.641157,water_stress
+PAK,Pakistan,2000,105.8585363,water_stress
+PAK,Pakistan,1999,104.7025063,water_stress
+PAK,Pakistan,1998,103.5464764,water_stress
+PAK,Pakistan,1997,102.3904464,water_stress
+PAK,Pakistan,1996,101.2344164,water_stress
+PAK,Pakistan,1995,100.0783865,water_stress
+USA,United States,2022,28.15525982,water_stress
+USA,United States,2021,28.15525982,water_stress
+USA,United States,2020,28.15525982,water_stress
+USA,United States,2019,28.15525982,water_stress
+USA,United States,2018,28.15525982,water_stress
+USA,United States,2017,28.15525982,water_stress
+USA,United States,2016,28.15525982,water_stress
+USA,United States,2015,28.15525982,water_stress
+USA,United States,2014,27.83219265,water_stress
+USA,United States,2013,27.50912548,water_stress
+USA,United States,2012,27.1860583,water_stress
+USA,United States,2011,26.86299113,water_stress
+USA,United States,2010,26.53992395,water_stress
+USA,United States,2009,27.29784537,water_stress
+USA,United States,2008,28.05576679,water_stress
+USA,United States,2007,28.81368821,water_stress
+USA,United States,2006,29.57160963,water_stress
+USA,United States,2005,30.32953105,water_stress
+USA,United States,2004,30.2661597,water_stress
+USA,United States,2003,30.20278834,water_stress
+USA,United States,2002,30.13941698,water_stress
+USA,United States,2001,30.07604563,water_stress
+USA,United States,2000,30.01267427,water_stress
+USA,United States,1999,29.95880862,water_stress
+USA,United States,1998,29.90494297,water_stress
+USA,United States,1997,29.85107731,water_stress
+USA,United States,1996,29.79721166,water_stress
+USA,United States,1995,29.74334601,water_stress

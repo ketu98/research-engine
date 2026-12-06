@@ -27,7 +27,18 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_13 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_14 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Evolution of Water Stress and Agricultural Withdrawal in India: 1995 to 2022](research/water/water-stress-agriculture/2026-12-06_2b1e79)
+
+`water` · 2026-12-06 · [PDF](research/water/water-stress-agriculture/2026-12-06_2b1e79/paper/paper.pdf) · [Word](research/water/water-stress-agriculture/2026-12-06_2b1e79/paper/paper.docx) · [Notebook](research/water/water-stress-agriculture/2026-12-06_2b1e79/notebook/reproduce.ipynb) · [Explainer video](explainers/water/water-stress-agriculture/2026-12-06_2b1e79/README.md) · standards 30/32 · similarity 27.4%
+
+- **Problem:** India faces increasing water stress, with agricultural water withdrawal contributing significantly. This study examines trends and drivers of water stress in India and other countries, highlighting the need for sustainable water management.
+- **What it does:** We analyzed data on agricultural water withdrawal, water productivity, population, and water stress from 1995 to 2022 using statistical and machine learning methods.
+- **Answer:** India's water stress increased by 9.48 percentage points from 1995 to 2022, driven by agricultural withdrawal and slow productivity gains.
+- **Proposed solutions:** (1) Implement water-saving irrigation techniques to reduce agricultural withdrawal. (2) Enhance water productivity through technological and policy interventions. (3) Develop and enforce water management policies to address the increasing water stress. (4) Promote water-efficient agricultural practices and crop diversification. (5) Strengthen monitoring and forecasting of water stress to inform timely interventions.
+- **Models:** forecasting = Gradient-boosting AR (best of 9); explanation = Country FE + trends (best of 7); writer = ollama (qwen2.5:7b)
+- **Accuracy:** forecasting 99.95%, explanatory 94.42%; previous study 99.95% as reported, 99.95% on the same test
 
 ### [India's Economic Growth and Fossil CO2 Emissions: Relative Decoupling and the Coal Gap](research/climate-energy/india-growth-emissions-decoupling/2026-12-06_3ffe00)
 

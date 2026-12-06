@@ -1,0 +1,62 @@
+[
+  {
+    "indicator": "ER.H2O.FWST.ZS",
+    "label": "Level of water stress",
+    "unit": "% of available freshwater",
+    "status": "ok",
+    "rows": 196,
+    "years": [
+      1995,
+      2022
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;PAK;CHN;EGY;MEX;USA;AUS/indicator/ER.H2O.FWST.ZS",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-06T21:29:49"
+  },
+  {
+    "indicator": "ER.H2O.FWAG.ZS",
+    "label": "Agricultural freshwater withdrawal",
+    "unit": "% of total",
+    "status": "ok",
+    "rows": 196,
+    "years": [
+      1995,
+      2022
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;PAK;CHN;EGY;MEX;USA;AUS/indicator/ER.H2O.FWAG.ZS",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-06T21:29:49"
+  },
+  {
+    "indicator": "ER.GDP.FWTL.M3.KD",
+    "label": "Water productivity",
+    "unit": "constant 2015 US$ GDP per m3",
+    "status": "ok",
+    "rows": 196,
+    "years": [
+      1995,
+      2022
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;PAK;CHN;EGY;MEX;USA;AUS/indicator/ER.GDP.FWTL.M3.KD",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-06T21:29:49"
+  },
+  {
+    "indicator": "SP.POP.TOTL",
+    "label": "Population",
+    "unit": "persons",
+    "status": "ok",
+    "rows": 196,
+    "years": [
+      1995,
+      2022
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;PAK;CHN;EGY;MEX;USA;AUS/indicator/SP.POP.TOTL",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-06T21:29:50"
+  }
+]

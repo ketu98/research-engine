@@ -1,0 +1,95 @@
+{
+  "similarity_index_pct": 27.4,
+  "largest_single_source_pct": 21.34,
+  "words_checked": 1865,
+  "sources_checked": 39,
+  "per_source": [
+    {
+      "source": "own-paper:water/water-stress-agriculture/2026-12-03_f431b1",
+      "matched_words": 398,
+      "pct": 21.34
+    },
+    {
+      "source": "own-paper:macroeconomics/public-debt-sustainability/2026-12-04_477d15",
+      "matched_words": 37,
+      "pct": 1.98
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-06_ceb300",
+      "matched_words": 35,
+      "pct": 1.88
+    },
+    {
+      "source": "own-paper:economic-development/renewable-energy-economic-growth-poverty-india/2026-12-05_2cf02a",
+      "matched_words": 27,
+      "pct": 1.45
+    },
+    {
+      "source": "own-paper:agriculture-economy/digital-access-agriculture-poverty/2026-12-06_0e1923",
+      "matched_words": 23,
+      "pct": 1.23
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-02_d2b935",
+      "matched_words": 21,
+      "pct": 1.13
+    },
+    {
+      "source": "own-paper:economic-development/digital-access-manufacturing-growth-poverty/2026-12-05_d00230",
+      "matched_words": 20,
+      "pct": 1.07
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "matched_words": 19,
+      "pct": 1.02
+    },
+    {
+      "source": "own-paper:economic-development/digital-access-manufacturing-poverty/2026-12-05_a25b5d",
+      "matched_words": 19,
+      "pct": 1.02
+    },
+    {
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-04_fd2b6b",
+      "matched_words": 17,
+      "pct": 0.91
+    },
+    {
+      "source": "own-paper:economic-development/digital-access-economic-growth-poverty/2026-12-05_1e56c0",
+      "matched_words": 17,
+      "pct": 0.91
+    },
+    {
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-06_3ffe00",
+      "matched_words": 16,
+      "pct": 0.86
+    },
+    {
+      "source": "ref:bierkens2019shadow — The Shadow Price of Irrigation Water in Major Groundwater‐Depleting Countries",
+      "matched_words": 11,
+      "pct": 0.59
+    }
+  ],
+  "paraphrase_flags": [
+    {
+      "sentence": "This indicates that higher agricultural water withdrawal is associated with lower water stress, though the relationship is weak.",
+      "source": "own-paper:water/water-stress-agriculture/2026-12-03_f431b1",
+      "match": "This indicates that higher agricultural withdrawal is associated with lower water stress, though the relationship is weak.",
+      "cosine": 0.92
+    },
+    {
+      "sentence": "Water productivity in India increased from 1.074 constant 2015 US$ GDP per m3 in 1995 to 4.619 in 2022, a 330.2% increase.",
+      "source": "own-paper:water/water-stress-agriculture/2026-12-03_f431b1",
+      "match": "Water productivity in India increased from 1.074 constant 2015 US$ GDP per m3 in 1995 to 4.619 in 2022, a substantial 330.2% increase (Fig.",
+      "cosine": 0.866
+    },
+    {
+      "sentence": "Given these findings, several concrete policy solutions can be proposed to address the rising water stress in India.",
+      "source": "own-paper:water/water-stress-agriculture/2026-12-03_f431b1",
+      "match": "Based on these findings, several concrete policy solutions can be proposed to address the rising water stress in India:\n\n1.",
+      "cosine": 0.885
+    }
+  ],
+  "verdict": "FAIL",
+  "thresholds": "PASS if overall < 15%, no single source >= 5%, and at most 2 near-identical sentences (common editorial screening levels; each journal sets its own)."
+}
