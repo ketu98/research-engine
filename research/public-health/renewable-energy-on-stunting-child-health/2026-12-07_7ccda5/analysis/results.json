@@ -1,0 +1,386 @@
+{
+  "focus_country": "IND",
+  "focus_name": "India",
+  "countries": {
+    "BGD": "Bangladesh",
+    "BRA": "Brazil",
+    "CHN": "China",
+    "IDN": "Indonesia",
+    "IND": "India",
+    "THA": "Thailand",
+    "VNM": "Viet Nam"
+  },
+  "target": "sh_sta_stnt_me_zs",
+  "indicators": {
+    "sh_sta_stnt_me_zs": {
+      "label": "Prevalence of stunting, height for age",
+      "unit": "% of children under 5"
+    },
+    "sh_sta_airp_p5": {
+      "label": "Mortality rate attributed to household and ambient air pollution",
+      "unit": "per 100,000 live births"
+    },
+    "eg_fec_rnew_zs": {
+      "label": "Renewable energy consumption",
+      "unit": "% of total final energy consumption"
+    },
+    "sh_xpd_chex_gd_zs": {
+      "label": "Current health expenditure",
+      "unit": "% of GDP"
+    },
+    "sp_dyn_le00_in": {
+      "label": "Life expectancy at birth",
+      "unit": "years"
+    }
+  },
+  "coverage": {
+    "eg_fec_rnew_zs": {
+      "countries": 7,
+      "years": [
+        2000,
+        2021
+      ],
+      "obs": 154
+    },
+    "sh_sta_airp_p5": {
+      "countries": 7,
+      "years": [
+        2019,
+        2019
+      ],
+      "obs": 7
+    },
+    "sh_sta_stnt_me_zs": {
+      "countries": 7,
+      "years": [
+        2000,
+        2023
+      ],
+      "obs": 168
+    },
+    "sh_xpd_chex_gd_zs": {
+      "countries": 7,
+      "years": [
+        2000,
+        2023
+      ],
+      "obs": 168
+    },
+    "sp_dyn_le00_in": {
+      "countries": 7,
+      "years": [
+        2000,
+        2023
+      ],
+      "obs": 168
+    }
+  },
+  "descriptive": {
+    "focus": [
+      {
+        "indicator": "sh_sta_stnt_me_zs",
+        "label": "Prevalence of stunting, height for age",
+        "unit": "% of children under 5",
+        "first_year": 2000,
+        "first_value": 362.0,
+        "last_year": 2023,
+        "last_value": 80.0,
+        "change_pct": null,
+        "change_pp": -282.0,
+        "cagr_pct": null,
+        "mean": 194.0,
+        "sd": 89.1228,
+        "n": 24
+      },
+      {
+        "indicator": "eg_fec_rnew_zs",
+        "label": "Renewable energy consumption",
+        "unit": "% of total final energy consumption",
+        "first_year": 2000,
+        "first_value": 46.9,
+        "last_year": 2021,
+        "last_value": 34.9,
+        "change_pct": null,
+        "change_pp": -12.0,
+        "cagr_pct": null,
+        "mean": 38.5045,
+        "sd": 5.2891,
+        "n": 22
+      },
+      {
+        "indicator": "sh_xpd_chex_gd_zs",
+        "label": "Current health expenditure",
+        "unit": "% of GDP",
+        "first_year": 2000,
+        "first_value": 4.1057,
+        "last_year": 2023,
+        "last_value": 3.3394,
+        "change_pct": null,
+        "change_pp": -0.77,
+        "cagr_pct": null,
+        "mean": 3.569,
+        "sd": 0.4022,
+        "n": 24
+      },
+      {
+        "indicator": "sp_dyn_le00_in",
+        "label": "Life expectancy at birth",
+        "unit": "years",
+        "first_year": 2000,
+        "first_value": 62.749,
+        "last_year": 2023,
+        "last_value": 72.003,
+        "change_pct": 14.7,
+        "change_pp": null,
+        "cagr_pct": 0.6,
+        "mean": 67.4535,
+        "sd": 2.7622,
+        "n": 24
+      }
+    ],
+    "latest_by_country": [
+      {
+        "iso3": "IDN",
+        "country": "Indonesia",
+        "sh_sta_stnt_me_zs": 140.0,
+        "sh_sta_stnt_me_zs_year": 2023,
+        "sh_sta_airp_p5": 96.1,
+        "sh_sta_airp_p5_year": 2019,
+        "eg_fec_rnew_zs": 20.2,
+        "eg_fec_rnew_zs_year": 2021,
+        "sh_xpd_chex_gd_zs": 2.7024,
+        "sh_xpd_chex_gd_zs_year": 2023,
+        "sp_dyn_le00_in": 71.146,
+        "sp_dyn_le00_in_year": 2023
+      },
+      {
+        "iso3": "BGD",
+        "country": "Bangladesh",
+        "sh_sta_stnt_me_zs": 115.0,
+        "sh_sta_stnt_me_zs_year": 2023,
+        "sh_sta_airp_p5": 143.9,
+        "sh_sta_airp_p5_year": 2019,
+        "eg_fec_rnew_zs": 25.0,
+        "eg_fec_rnew_zs_year": 2021,
+        "sh_xpd_chex_gd_zs": 2.1701,
+        "sh_xpd_chex_gd_zs_year": 2023,
+        "sp_dyn_le00_in": 74.672,
+        "sp_dyn_le00_in_year": 2023
+      },
+      {
+        "iso3": "IND",
+        "country": "India",
+        "sh_sta_stnt_me_zs": 80.0,
+        "sh_sta_stnt_me_zs_year": 2023,
+        "sh_sta_airp_p5": 139.3,
+        "sh_sta_airp_p5_year": 2019,
+        "eg_fec_rnew_zs": 34.9,
+        "eg_fec_rnew_zs_year": 2021,
+        "sh_xpd_chex_gd_zs": 3.3394,
+        "sh_xpd_chex_gd_zs_year": 2023,
+        "sp_dyn_le00_in": 72.003,
+        "sp_dyn_le00_in_year": 2023
+      },
+      {
+        "iso3": "BRA",
+        "country": "Brazil",
+        "sh_sta_stnt_me_zs": 67.0,
+        "sh_sta_stnt_me_zs_year": 2023,
+        "sh_sta_airp_p5": 28.9,
+        "sh_sta_airp_p5_year": 2019,
+        "eg_fec_rnew_zs": 46.5,
+        "eg_fec_rnew_zs_year": 2021,
+        "sh_xpd_chex_gd_zs": 9.7309,
+        "sh_xpd_chex_gd_zs_year": 2023,
+        "sp_dyn_le00_in": 75.848,
+        "sp_dyn_le00_in_year": 2023
+      },
+      {
+        "iso3": "VNM",
+        "country": "Viet Nam",
+        "sh_sta_stnt_me_zs": 48.0,
+        "sh_sta_stnt_me_zs_year": 2023,
+        "sh_sta_airp_p5": 102.8,
+        "sh_sta_airp_p5_year": 2019,
+        "eg_fec_rnew_zs": 24.2,
+        "eg_fec_rnew_zs_year": 2021,
+        "sh_xpd_chex_gd_zs": 4.5611,
+        "sh_xpd_chex_gd_zs_year": 2023,
+        "sp_dyn_le00_in": 74.588,
+        "sp_dyn_le00_in_year": 2023
+      },
+      {
+        "iso3": "THA",
+        "country": "Thailand",
+        "sh_sta_stnt_me_zs": 34.0,
+        "sh_sta_stnt_me_zs_year": 2023,
+        "sh_sta_airp_p5": 46.5,
+        "sh_sta_airp_p5_year": 2019,
+        "eg_fec_rnew_zs": 19.0,
+        "eg_fec_rnew_zs_year": 2021,
+        "sh_xpd_chex_gd_zs": 4.5379,
+        "sh_xpd_chex_gd_zs_year": 2023,
+        "sp_dyn_le00_in": 76.412,
+        "sp_dyn_le00_in_year": 2023
+      },
+      {
+        "iso3": "CHN",
+        "country": "China",
+        "sh_sta_stnt_me_zs": 16.0,
+        "sh_sta_stnt_me_zs_year": 2023,
+        "sh_sta_airp_p5": 95.3,
+        "sh_sta_airp_p5_year": 2019,
+        "eg_fec_rnew_zs": 15.2,
+        "eg_fec_rnew_zs_year": 2021,
+        "sh_xpd_chex_gd_zs": 5.9439,
+        "sh_xpd_chex_gd_zs_year": 2023,
+        "sp_dyn_le00_in": 77.953,
+        "sp_dyn_le00_in_year": 2023
+      }
+    ]
+  },
+  "trend": {
+    "BGD": {
+      "country": "Bangladesh",
+      "slope_per_year": -16.4917,
+      "ci95": [
+        -19.322,
+        -13.6615
+      ],
+      "p_value": 0.0,
+      "r2": 0.943,
+      "recent10_slope": -9.1273,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "BRA": {
+      "country": "Brazil",
+      "slope_per_year": 0.7561,
+      "ci95": [
+        -0.4363,
+        1.9485
+      ],
+      "p_value": 0.21393,
+      "r2": 0.123,
+      "recent10_slope": 4.3515,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "CHN": {
+      "country": "China",
+      "slope_per_year": -1.6039,
+      "ci95": [
+        -1.7776,
+        -1.4302
+      ],
+      "p_value": 0.0,
+      "r2": 0.978,
+      "recent10_slope": -1.1939,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "IDN": {
+      "country": "Indonesia",
+      "slope_per_year": -6.6991,
+      "ci95": [
+        -7.83,
+        -5.5683
+      ],
+      "p_value": 0.0,
+      "r2": 0.898,
+      "recent10_slope": -3.4545,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "IND": {
+      "country": "India",
+      "slope_per_year": -12.0809,
+      "ci95": [
+        -14.4436,
+        -9.7182
+      ],
+      "p_value": 0.0,
+      "r2": 0.919,
+      "recent10_slope": -3.9879,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "THA": {
+      "country": "Thailand",
+      "slope_per_year": 0.197,
+      "ci95": [
+        -0.9598,
+        1.3537
+      ],
+      "p_value": 0.73859,
+      "r2": 0.008,
+      "recent10_slope": 3.4667,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "VNM": {
+      "country": "Viet Nam",
+      "slope_per_year": -1.297,
+      "ci95": [
+        -1.4691,
+        -1.1248
+      ],
+      "p_value": 0.0,
+      "r2": 0.962,
+      "recent10_slope": -1.1818,
+      "years": [
+        2000,
+        2023
+      ]
+    }
+  },
+  "correlation": {
+    "method": "Pearson correlation of annual log-growth rates (first differences for % shares)",
+    "pooled": {
+      "sh_sta_stnt_me_zs": {
+        "sh_sta_stnt_me_zs": 1.0,
+        "sh_sta_airp_p5": null,
+        "eg_fec_rnew_zs": 0.128
+      },
+      "sh_sta_airp_p5": {
+        "sh_sta_stnt_me_zs": null,
+        "sh_sta_airp_p5": null,
+        "eg_fec_rnew_zs": null
+      },
+      "eg_fec_rnew_zs": {
+        "sh_sta_stnt_me_zs": 0.128,
+        "sh_sta_airp_p5": null,
+        "eg_fec_rnew_zs": 1.0
+      }
+    },
+    "focus_with_target": {
+      "sh_sta_airp_p5": null,
+      "eg_fec_rnew_zs": 0.139
+    },
+    "pooled_with_target": {
+      "sh_sta_airp_p5": null,
+      "eg_fec_rnew_zs": 0.128
+    },
+    "spearman_pooled_with_target": {
+      "sh_sta_airp_p5": null,
+      "eg_fec_rnew_zs": 0.323
+    },
+    "n_obs": 161
+  },
+  "panel_regression": null,
+  "regression_models": null,
+  "accuracy": null,
+  "model_selection_file": "analysis/model_selection.json"
+}

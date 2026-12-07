@@ -1364,6 +1364,63 @@
     "_path": "public-health/out-of-pocket-health-spending/2026-12-06_ceb300"
   },
   {
+    "slug": "renewable-energy-on-stunting-child-health",
+    "domain": "public-health",
+    "title": "Impact of Renewable Energy on Stunting and Child Health in India and Similar Economies",
+    "created": "2026-12-07T14:07:50",
+    "status": "complete",
+    "topic_input": null,
+    "style": "ieee",
+    "llm_provider": "gemini,groq,ollama,github",
+    "updated": "2026-12-07T14:55:57",
+    "working_title": "Impact of Renewable Energy on Stunting and Child Health in India and Similar Economies",
+    "pdf": true,
+    "llm": "ollama",
+    "llm_model": "qwen2.5:7b",
+    "llm_failed_calls": [],
+    "similarity_index": 14.42,
+    "similarity_verdict": "REVIEW",
+    "compliance_score": "25/26",
+    "pages": 4,
+    "words": 2247,
+    "headline": {},
+    "accuracy": null,
+    "notebook": "notebook/reproduce.ipynb",
+    "notebook_executed": true,
+    "summary": {
+      "problem_statement": "The study examines how renewable energy consumption impacts stunting and child health outcomes in India and similar economies, addressing the critical need for improved health and development in these regions.",
+      "what_we_did": "We analyzed data on renewable energy consumption, stunting rates, and other health indicators from 2000 to 2023 across India and six similar economies, using World Bank WDI data.",
+      "key_findings": [
+        "India and other countries saw a 12% decrease in renewable energy consumption from 2000 to 2021, associated with a 362% reduction in stunting rates from 2000 to 2023.",
+        "Countries with higher renewable energy consumption had lower stunting rates, with a correlation of 0.139.",
+        "Life expectancy increased by 14.7% in the study period, from 62.75 years in 2000 to 72.00 years in 2023.",
+        "Health expenditure as a percentage of GDP decreased slightly, from 4.11% in 2000 to 3.34% in 2023.",
+        "Mortality rates attributed to air pollution decreased in countries with higher renewable energy consumption."
+      ],
+      "proposed_solutions": [
+        "Increase renewable energy consumption to reduce stunting rates and improve child health outcomes.",
+        "Invest in renewable energy infrastructure to support long-term health improvements.",
+        "Implement policies that encourage higher renewable energy use to address air pollution and related health issues.",
+        "Enhance health expenditure to support overall child health, despite trends showing a slight decrease.",
+        "Promote life expectancy improvements through a combination of health policies and renewable energy initiatives."
+      ],
+      "one_line": "Higher renewable energy consumption correlates with lower stunting rates and better child health outcomes in India and similar economies.",
+      "models": {
+        "writer_llm": "ollama",
+        "forecasting_selected": null,
+        "forecasting_candidates": [],
+        "explanatory_selected": null,
+        "explanatory_candidates": [],
+        "inference": null,
+        "decomposition": null,
+        "decoupling": null
+      }
+    },
+    "llm_label": "ollama (qwen2.5:7b)",
+    "explainer": "explainers/public-health/renewable-energy-on-stunting-child-health/2026-12-07_7ccda5",
+    "_path": "public-health/renewable-energy-on-stunting-child-health/2026-12-07_7ccda5"
+  },
+  {
     "slug": "water-stress-agriculture",
     "domain": "water",
     "title": "Evolution of Water Stress in India: Role of Agricultural Withdrawal and Productivity Improvement",

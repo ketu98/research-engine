@@ -27,7 +27,17 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_16 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_17 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Impact of Renewable Energy on Stunting and Child Health in India and Similar Economies](research/public-health/renewable-energy-on-stunting-child-health/2026-12-07_7ccda5)
+
+`public-health` · 2026-12-07 · [PDF](research/public-health/renewable-energy-on-stunting-child-health/2026-12-07_7ccda5/paper/paper.pdf) · [Word](research/public-health/renewable-energy-on-stunting-child-health/2026-12-07_7ccda5/paper/paper.docx) · [Notebook](research/public-health/renewable-energy-on-stunting-child-health/2026-12-07_7ccda5/notebook/reproduce.ipynb) · [Explainer video](explainers/public-health/renewable-energy-on-stunting-child-health/2026-12-07_7ccda5/README.md) · standards 25/26 · similarity 14.42%
+
+- **Problem:** The study examines how renewable energy consumption impacts stunting and child health outcomes in India and similar economies, addressing the critical need for improved health and development in these regions.
+- **What it does:** We analyzed data on renewable energy consumption, stunting rates, and other health indicators from 2000 to 2023 across India and six similar economies, using World Bank WDI data.
+- **Answer:** Higher renewable energy consumption correlates with lower stunting rates and better child health outcomes in India and similar economies.
+- **Proposed solutions:** (1) Increase renewable energy consumption to reduce stunting rates and improve child health outcomes. (2) Invest in renewable energy infrastructure to support long-term health improvements. (3) Implement policies that encourage higher renewable energy use to address air pollution and related health issues. (4) Enhance health expenditure to support overall child health, despite trends showing a slight decrease. (5) Promote life expectancy improvements through a combination of health policies and renewable energy initiatives.
+- **Models:** forecasting = None (best of 0); explanation = None (best of 0); writer = ollama (qwen2.5:7b)
 
 ### [Impact of Digital Access on Agricultural Growth and Stunting in India and Similar Economies](research/agriculture/digital-access-agricultural-growth-stunting/2026-12-07_f107a0)
 

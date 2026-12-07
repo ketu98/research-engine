@@ -1,0 +1,359 @@
+{
+ "title": "Renewable Energy and Kids' Health",
+ "paper_title": "Impact of Renewable Energy on Stunting and Child Health in India and Similar Economies",
+ "domain": "public-health",
+ "country": "India",
+ "author": "Aniket Ghosh",
+ "framing_by_ai": true,
+ "findings": {
+  "target": "sh_sta_stnt_me_zs",
+  "label": "Prevalence of stunting, height for age",
+  "label_l": "stunting rates",
+  "unit": "% of children under 5",
+  "country": "India",
+  "trend": {
+   "indicator": "sh_sta_stnt_me_zs",
+   "label": "Prevalence of stunting, height for age",
+   "unit": "% of children under 5",
+   "first_year": 2000,
+   "first_value": 362.0,
+   "last_year": 2023,
+   "last_value": 80.0,
+   "change_pct": null,
+   "change_pp": -282.0,
+   "cagr_pct": null,
+   "mean": 194.0,
+   "sd": 89.1228,
+   "n": 24,
+   "first": "362%",
+   "last": "80%",
+   "change": "fell by 282 percentage points"
+  },
+  "compare": {
+   "rows": [
+    [
+     "Indonesia",
+     140.0,
+     false
+    ],
+    [
+     "Bangladesh",
+     115.0,
+     false
+    ],
+    [
+     "India",
+     80.0,
+     true
+    ],
+    [
+     "Brazil",
+     67.0,
+     false
+    ],
+    [
+     "Vietnam",
+     48.0,
+     false
+    ],
+    [
+     "Thailand",
+     34.0,
+     false
+    ],
+    [
+     "China",
+     16.0,
+     false
+    ]
+   ],
+   "year": 2023,
+   "rank": 3,
+   "n": 7,
+   "top": [
+    "Indonesia",
+    "140%"
+   ],
+   "bottom": [
+    "China",
+    "16%"
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "heading": "Renewable Energy and Kids' Health",
+   "sub": "How does renewable energy affect kids' health in India?",
+   "say": [
+    "Renewable Energy and Kids' Health.",
+    "Here is the research, explained in plain language."
+   ],
+   "id": "s01"
+  },
+  {
+   "kind": "stats",
+   "kicker": "The problem",
+   "heading": "The problem",
+   "stats": [
+    {
+     "value": 80.0,
+     "unit": "% of children under 5",
+     "label": "Stunting rates in India, 2023",
+     "icon": null,
+     "say": "In 2023, stunting rates in India stood at 80%."
+    },
+    {
+     "value": 34.9,
+     "unit": "%",
+     "label": "Renewable energy consumption (of total final energy consumption), 2021",
+     "icon": null,
+     "say": "And renewable energy consumption is 34.9% of total final energy consumption."
+    }
+   ],
+   "say": [
+    "Many kids in India are still too short for their age.",
+    "Air pollution from old energy sources is harmful.",
+    "In 2023, stunting rates in India stood at 80%.",
+    "And renewable energy consumption is 34.9% of total final energy consumption."
+   ],
+   "id": "s02"
+  },
+  {
+   "kind": "points",
+   "kicker": "Why it matters",
+   "heading": "Why should you care?",
+   "points": [
+    "healthier kids",
+    "less air pollution"
+   ],
+   "say": [
+    "Better health for kids means happier families.",
+    "Cleaner energy helps everyone breathe easier."
+   ],
+   "reveal": [
+    1,
+    2
+   ],
+   "id": "s03"
+  },
+  {
+   "kind": "statement",
+   "kicker": "The research question",
+   "heading": "How does renewable energy affect kids' health in India?",
+   "say": [
+    "Fewer kids are stunted in India now. But why?",
+    "Is it because of more renewable energy?"
+   ],
+   "id": "s04"
+  },
+  {
+   "kind": "flow",
+   "kicker": "How the study worked",
+   "heading": "What the study did",
+   "steps": [
+    {
+     "icon": "database",
+     "label": "24 years of official data",
+     "say": "It collected 24 years of official data from the World Bank."
+    },
+    {
+     "icon": "globe",
+     "label": "India + 6 countries",
+     "say": "It put India side by side with 6 other countries."
+    },
+    {
+     "icon": "chart-line",
+     "label": "Measured the trend",
+     "say": "It measured how fast things changed, and whether the change is real or just noise."
+    }
+   ],
+   "say": [
+    "Here is what the study actually did, step by step.",
+    "It collected 24 years of official data from the World Bank.",
+    "It put India side by side with 6 other countries.",
+    "It measured how fast things changed, and whether the change is real or just noise."
+   ],
+   "id": "s05"
+  },
+  {
+   "kind": "points",
+   "kicker": "Key terms",
+   "heading": "What the numbers mean",
+   "points": [
+    "Prevalence of stunting, height for age",
+    "Mortality rate attributed to household and ambient air pollution",
+    "Renewable energy consumption"
+   ],
+   "say": [
+    "First, a quick guide to what was measured.",
+    "Percentage of kids under 5 who are too short for their age.",
+    "Mortality rate attributed to household and ambient air pollution is measured in per 100,000 live births.",
+    "Renewable energy consumption is measured in % of total final energy consumption."
+   ],
+   "reveal": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "id": "s06"
+  },
+  {
+   "kind": "chart",
+   "chart": "trend",
+   "kicker": "Finding 1: the trend",
+   "heading": "Stunting rates in India",
+   "say": [
+    "The first finding is the trend.",
+    "In 2000, stunting rates was 362%. By 2023 it was 80%.",
+    "So over 23 years, it fell by 282 percentage points."
+   ],
+   "id": "s07"
+  },
+  {
+   "kind": "chart",
+   "chart": "compare",
+   "kicker": "Finding 2: compared with others",
+   "heading": "Where India stands (2023)",
+   "say": [
+    "Next, the study compared India with other countries.",
+    "In 2023, India was the third-highest of the 7 countries.",
+    "Indonesia was highest at 140%, and China was lowest at 16%."
+   ],
+   "id": "s08"
+  },
+  {
+   "kind": "points",
+   "kicker": "What it means",
+   "heading": "So what does this tell us?",
+   "points": [
+    "renewable energy helps",
+    "air pollution is reduced"
+   ],
+   "say": [
+    "More renewable energy means fewer kids are stunted.",
+    "Air pollution is down, making kids healthier."
+   ],
+   "reveal": [
+    1,
+    2
+   ],
+   "id": "s09"
+  },
+  {
+   "kind": "solutions",
+   "kicker": "The solutions",
+   "heading": "How the study suggests fixing it",
+   "items": [
+    {
+     "short": "Increase renewable energy",
+     "because": "reduces stunting and air pollution",
+     "say": "Build more solar and wind to help kids grow."
+    },
+    {
+     "short": "Invest in clean energy",
+     "because": "improves overall health",
+     "say": "Support clean energy to make the air cleaner."
+    },
+    {
+     "short": "Promote health policies",
+     "because": "encourage renewable energy use",
+     "say": "Make it easier to use clean energy."
+    }
+   ],
+   "say": [
+    "Based on these findings, the study proposes solutions.",
+    "reduces stunting and air pollution. Build more solar and wind to help kids grow.",
+    "improves overall health. Support clean energy to make the air cleaner.",
+    "encourage renewable energy use. Make it easier to use clean energy."
+   ],
+   "id": "s10"
+  },
+  {
+   "kind": "points",
+   "kicker": "Keep in mind",
+   "heading": "The limits of this study",
+   "points": [
+    "Links, not proof of cause",
+    "Forecasts assume the past continues"
+   ],
+   "say": [
+    "A few honest limits.",
+    "The study finds patterns in the data; it does not prove what causes what.",
+    "And forecasts assume the past pattern continues, so new policies can change the outcome."
+   ],
+   "reveal": [
+    0,
+    1,
+    2
+   ],
+   "id": "s11"
+  },
+  {
+   "kind": "end",
+   "kicker": "The takeaway",
+   "heading": "More renewable energy can help reduce stunting and improve kids' health.",
+   "say": [
+    "More renewable energy can help reduce stunting and improve kids' health.",
+    "The full paper, with all the data and methods, is in this folder.",
+    "Research by Aniket Ghosh. Thanks for watching."
+   ],
+   "id": "s12"
+  }
+ ],
+ "series": {
+  "years": [
+   2000,
+   2001,
+   2002,
+   2003,
+   2004,
+   2005,
+   2006,
+   2007,
+   2008,
+   2009,
+   2010,
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023
+  ],
+  "values": [
+   362.0,
+   349.0,
+   330.0,
+   313.0,
+   296.0,
+   277.0,
+   258.0,
+   240.0,
+   223.0,
+   205.0,
+   188.0,
+   173.0,
+   160.0,
+   148.0,
+   137.0,
+   129.0,
+   121.0,
+   113.0,
+   107.0,
+   101.0,
+   101.0,
+   155.0,
+   90.0,
+   80.0
+  ]
+ }
+}

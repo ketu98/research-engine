@@ -1,0 +1,85 @@
+{
+  "slug": "renewable-energy-on-stunting-child-health",
+  "domain": "public-health",
+  "title": "Impact of Renewable Energy on Stunting and Child Health in India and Similar Economies",
+  "question": "How does renewable energy consumption affect stunting and child health outcomes in India and similar economies?",
+  "hypotheses": [
+    "H1: Higher renewable energy consumption is associated with lower stunting rates among children.",
+    "H2: Higher renewable energy consumption is associated with better child health outcomes, including lower mortality rates."
+  ],
+  "focus_country": "IND",
+  "comparators": [
+    "BGD",
+    "IDN",
+    "VNM",
+    "THA",
+    "BRA",
+    "CHN"
+  ],
+  "years": [
+    2000,
+    2023
+  ],
+  "indicators": [
+    {
+      "id": "sh_sta_stnt_me_zs",
+      "label": "Prevalence of stunting, height for age",
+      "unit": "% of children under 5",
+      "source": "worldbank",
+      "code": "SH.STA.MMRT",
+      "role": "target"
+    },
+    {
+      "id": "sh_sta_airp_p5",
+      "label": "Mortality rate attributed to household and ambient air pollution",
+      "unit": "per 100,000 live births",
+      "source": "worldbank",
+      "code": "SH.STA.AIRP.P5",
+      "role": "driver"
+    },
+    {
+      "id": "eg_fec_rnew_zs",
+      "label": "Renewable energy consumption",
+      "unit": "% of total final energy consumption",
+      "source": "worldbank",
+      "code": "EG.FEC.RNEW.ZS",
+      "role": "driver"
+    },
+    {
+      "id": "sh_xpd_chex_gd_zs",
+      "label": "Current health expenditure",
+      "unit": "% of GDP",
+      "source": "worldbank",
+      "code": "SH.XPD.CHEX.GD.ZS",
+      "role": "context"
+    },
+    {
+      "id": "sp_dyn_le00_in",
+      "label": "Life expectancy at birth",
+      "unit": "years",
+      "source": "worldbank",
+      "code": "SP.DYN.LE00.IN",
+      "role": "context"
+    }
+  ],
+  "analyses": [
+    "descriptive",
+    "trend",
+    "correlation",
+    "panel_regression"
+  ],
+  "keywords": [
+    "renewable energy",
+    "stunting",
+    "child health",
+    "India",
+    "similar economies"
+  ],
+  "literature_queries": [
+    "renewable energy and stunting",
+    "renewable energy impact on child health",
+    "renewable energy and health outcomes"
+  ],
+  "seed_references": [],
+  "topic_input": "Impact of Renewable Energy on Stunting and Child Health in India and Similar Economies"
+}

@@ -1,0 +1,143 @@
+1
+00:00:00,650 --> 00:00:02,805
+Renewable Energy and Kids' Health.
+
+2
+00:00:03,155 --> 00:00:06,269
+Here is the research, explained in plain language.
+
+3
+00:00:07,650 --> 00:00:10,978
+Many kids in India are still too short for their age.
+
+4
+00:00:11,328 --> 00:00:14,528
+Air pollution from old energy sources is harmful.
+
+5
+00:00:14,878 --> 00:00:19,507
+In 2023, stunting rates in India stood at 80%.
+
+6
+00:00:19,857 --> 00:00:26,556
+And renewable energy consumption is 34.9% of total final energy consumption.
+
+7
+00:00:27,917 --> 00:00:30,647
+Better health for kids means happier families.
+
+8
+00:00:30,997 --> 00:00:33,899
+Cleaner energy helps everyone breathe easier.
+
+9
+00:00:35,250 --> 00:00:38,258
+Fewer kids are stunted in India now. But why?
+
+10
+00:00:38,608 --> 00:00:41,083
+Is it because of more renewable energy?
+
+11
+00:00:42,450 --> 00:00:45,629
+Here is what the study actually did, step by step.
+
+12
+00:00:45,979 --> 00:00:49,776
+It collected 24 years of official data from the World Bank.
+
+13
+00:00:50,126 --> 00:00:53,219
+It put India side by side with 6 other countries.
+
+14
+00:00:53,569 --> 00:00:58,561
+It measured how fast things changed, and whether the change is real or just noise.
+
+15
+00:00:59,917 --> 00:01:02,263
+First, a quick guide to what was measured.
+
+16
+00:01:02,613 --> 00:01:06,325
+Percentage of kids under 5 who are too short for their age.
+
+17
+00:01:06,675 --> 00:01:14,505
+Mortality rate attributed to household and ambient air pollution is measured in per 100,000 live births.
+
+18
+00:01:14,855 --> 00:01:20,615
+Renewable energy consumption is measured in % of total final energy consumption.
+
+19
+00:01:21,983 --> 00:01:23,839
+The first finding is the trend.
+
+20
+00:01:24,189 --> 00:01:31,869
+In 2000, stunting rates was 362%. By 2023 it was 80%.
+
+21
+00:01:32,219 --> 00:01:37,041
+So over 23 years, it fell by 282 percentage points.
+
+22
+00:01:38,417 --> 00:01:41,425
+Next, the study compared India with other countries.
+
+23
+00:01:41,775 --> 00:01:46,724
+In 2023, India was the third-highest of the 7 countries.
+
+24
+00:01:47,074 --> 00:01:53,154
+Indonesia was highest at 140%, and China was lowest at 16%.
+
+25
+00:01:54,517 --> 00:01:57,823
+More renewable energy means fewer kids are stunted.
+
+26
+00:01:58,173 --> 00:02:01,011
+Air pollution is down, making kids healthier.
+
+27
+00:02:02,383 --> 00:02:05,818
+Based on these findings, the study proposes solutions.
+
+28
+00:02:06,168 --> 00:02:11,629
+reduces stunting and air pollution. Build more solar and wind to help kids grow.
+
+29
+00:02:11,979 --> 00:02:16,395
+improves overall health. Support clean energy to make the air cleaner.
+
+30
+00:02:16,745 --> 00:02:21,311
+encourage renewable energy use. Make it easier to use clean energy.
+
+31
+00:02:22,683 --> 00:02:24,134
+A few honest limits.
+
+32
+00:02:24,484 --> 00:02:29,092
+The study finds patterns in the data; it does not prove what causes what.
+
+33
+00:02:29,442 --> 00:02:34,967
+And forecasts assume the past pattern continues, so new policies can change the outcome.
+
+34
+00:02:36,350 --> 00:02:40,766
+More renewable energy can help reduce stunting and improve kids' health.
+
+35
+00:02:41,116 --> 00:02:44,892
+The full paper, with all the data and methods, is in this folder.
+
+36
+00:02:45,242 --> 00:02:48,357
+Research by Aniket Ghosh. Thanks for watching.

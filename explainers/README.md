@@ -2,7 +2,11 @@
 
 Plain-language video explainers of every study in [research/](../research), for readers with no technical background. Each folder has the video (with captions), subtitles, the script and the paper.
 
-_16 explainers. Auto-updated after every run._
+_17 explainers. Auto-updated after every run._
+
+### [Renewable Energy and Kids' Health](public-health/renewable-energy-on-stunting-child-health/2026-12-07_7ccda5/README.md)
+
+`public-health` · 2026-12-07 · [Watch](public-health/renewable-energy-on-stunting-child-health/2026-12-07_7ccda5/explainer.mp4) · [Vertical](public-health/renewable-energy-on-stunting-child-health/2026-12-07_7ccda5/explainer_vertical.mp4) · [Captions](public-health/renewable-energy-on-stunting-child-health/2026-12-07_7ccda5/captions.srt) · [Script](public-health/renewable-energy-on-stunting-child-health/2026-12-07_7ccda5/script.md) · [Paper](public-health/renewable-energy-on-stunting-child-health/2026-12-07_7ccda5/paper.pdf)
 
 ### [Digital Access and Farm Growth](agriculture/digital-access-agricultural-growth-stunting/2026-12-07_f107a0/README.md)
 

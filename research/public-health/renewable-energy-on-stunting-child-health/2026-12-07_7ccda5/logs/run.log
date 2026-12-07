@@ -1,0 +1,41 @@
+2026-12-07 14:07:50,861 INFO research_engine.llm: LLM provider 'gemini' not available
+2026-12-07 14:07:50,861 INFO research_engine.llm: LLM provider 'groq' not available
+2026-12-07 14:07:51,079 WARNING research_engine.llm: GitHub Models probe failed: GitHub Models returned non-JSON (text/plain): 'OK\r\n'
+2026-12-07 14:07:51,080 INFO research_engine.llm: LLM provider 'github' not available
+2026-12-07 14:07:51,080 INFO research_engine.llm: LLM provider: ollama (qwen2.5:7b) -> fallbacks template
+2026-12-07 14:07:51,080 INFO research_engine: Study: Impact of Renewable Energy on Stunting and Child Health in India and Similar Economies
+2026-12-07 14:07:56,076 INFO research_engine.sources: Fetched sh_sta_stnt_me_zs   168 rows from World Bank WDI
+2026-12-07 14:07:59,161 INFO research_engine.sources: Fetched sh_sta_airp_p5       7 rows from World Bank WDI
+2026-12-07 14:08:01,359 INFO research_engine.sources: Fetched eg_fec_rnew_zs     154 rows from World Bank WDI
+2026-12-07 14:08:01,361 INFO research_engine.sources: Fetched sh_xpd_chex_gd_zs   168 rows from World Bank WDI
+2026-12-07 14:08:01,363 INFO research_engine.sources: Fetched sp_dyn_le00_in     168 rows from World Bank WDI
+2026-12-07 14:08:03,368 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-07 14:08:18,538 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-07 14:08:48,646 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-07 14:09:48,749 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'renewable energy and stunting' (HTTPError)
+2026-12-07 14:10:04,420 INFO research_engine.sources: Retrying https://export.arxiv.org/api/query in 15s (HTTPError)
+2026-12-07 14:10:35,231 INFO research_engine.sources: Retrying https://export.arxiv.org/api/query in 30s (HTTPError)
+2026-12-07 14:11:05,444 INFO research_engine.sources: Retrying https://export.arxiv.org/api/query in 60s (HTTPError)
+2026-12-07 14:12:15,788 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-07 14:12:30,931 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-07 14:13:01,071 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-07 14:14:01,225 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'renewable energy impact on child health' (HTTPError)
+2026-12-07 14:14:03,079 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-07 14:14:18,231 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-07 14:14:48,396 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-07 14:15:48,528 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'renewable energy and health outcomes' (HTTPError)
+2026-12-07 14:15:49,247 INFO research_engine: References: 25 (0 curated)
+2026-12-07 14:15:49,286 INFO research_engine.analysis: Analysis panel_regression skipped (insufficient data)
+2026-12-07 14:15:49,985 INFO research_engine: Figures: 2
+2026-12-07 14:49:09,738 WARNING research_engine: Removed 4 sentence(s) with unsupported numbers
+2026-12-07 14:50:52,886 INFO phonemizer: initializing backend espeak-1.52.0
+2026-12-07 14:50:59,483 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-07 14:51:01,497 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-07 14:51:19,480 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-07 14:51:26,215 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-07 14:51:29,385 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-07 14:51:32,914 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-07 14:51:35,087 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-07 14:51:49,214 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-07 14:55:57,037 INFO research_engine.explainer: Explainer videos: explainers/public-health/renewable-energy-on-stunting-child-health/2026-12-07_7ccda5 (169 s, landscape, portrait)
+2026-12-07 14:55:57,075 INFO research_engine: Done: research/public-health/renewable-energy-on-stunting-child-health/2026-12-07_7ccda5

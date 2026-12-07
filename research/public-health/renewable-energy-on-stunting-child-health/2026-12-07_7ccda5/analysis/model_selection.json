@@ -1,0 +1,13 @@
+{
+  "forecasting": {
+    "model": null,
+    "selection": null,
+    "cv": null,
+    "pi_method": null,
+    "leaderboard": null,
+    "arima_order": null
+  },
+  "regression": null,
+  "inference_model": null,
+  "goal_projection": []
+}
