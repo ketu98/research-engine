@@ -1,0 +1,38 @@
+2026-12-07 10:08:59,815 INFO research_engine.llm: LLM provider 'gemini' not available
+2026-12-07 10:08:59,815 INFO research_engine.llm: LLM provider 'groq' not available
+2026-12-07 10:09:00,053 WARNING research_engine.llm: GitHub Models probe failed: GitHub Models returned non-JSON (text/plain): 'OK\r\n'
+2026-12-07 10:09:00,054 INFO research_engine.llm: LLM provider 'github' not available
+2026-12-07 10:09:00,054 INFO research_engine.llm: LLM provider: ollama (qwen2.5:7b) -> fallbacks template
+2026-12-07 10:09:00,054 INFO research_engine: Study: Impact of Digital Access on Agricultural Growth and Stunting in India and Similar Economies
+2026-12-07 10:09:00,059 INFO research_engine.sources: Fetched ag_growth          168 rows from World Bank WDI
+2026-12-07 10:09:29,502 INFO research_engine.sources: Fetched stunting_rate      168 rows from World Bank WDI
+2026-12-07 10:09:29,504 INFO research_engine.sources: Fetched internet_access    168 rows from World Bank WDI
+2026-12-07 10:09:29,507 INFO research_engine.sources: Fetched mobile_subscriptions   168 rows from World Bank WDI
+2026-12-07 10:09:30,198 INFO research_engine.sources: Fetched electricity_access   168 rows from World Bank WDI
+2026-12-07 10:09:32,178 INFO research_engine.sources: Fetched clean_fuel_access   168 rows from World Bank WDI
+2026-12-07 10:09:32,180 INFO research_engine.sources: Fetched gdp_per_capita     168 rows from World Bank WDI
+2026-12-07 10:09:32,254 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-07 10:09:47,324 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-07 10:10:17,398 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-07 10:11:17,500 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'digital access agricultural growth India' (HTTPError)
+2026-12-07 10:11:18,710 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-07 10:11:33,768 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-07 10:12:03,856 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-07 10:13:08,477 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-07 10:13:23,573 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-07 10:13:53,663 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-07 10:14:53,766 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'agricultural productivity and digital access' (HTTPError)
+2026-12-07 10:14:54,230 INFO research_engine: References: 25 (0 curated)
+2026-12-07 10:14:57,017 INFO research_engine: Figures: 2
+2026-12-07 11:25:57,009 WARNING research_engine: Removed 3 sentence(s) with unsupported numbers
+2026-12-07 11:28:24,579 INFO phonemizer: initializing backend espeak-1.52.0
+2026-12-07 11:28:30,073 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-07 11:28:33,080 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-07 11:29:01,498 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-07 11:29:05,608 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-07 11:29:09,749 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-07 11:29:12,233 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-07 11:29:17,876 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-07 11:29:48,289 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-07 11:36:22,084 INFO research_engine.explainer: Explainer videos: explainers/agriculture/digital-access-agricultural-growth-stunting/2026-12-07_f107a0 (206 s, landscape, portrait)
+2026-12-07 11:36:22,130 INFO research_engine: Done: research/agriculture/digital-access-agricultural-growth-stunting/2026-12-07_f107a0

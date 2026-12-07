@@ -1,0 +1,179 @@
+1
+00:00:00,650 --> 00:00:02,805
+Digital Access and Farm Growth.
+
+2
+00:00:03,155 --> 00:00:06,269
+Here is the research, explained in plain language.
+
+3
+00:00:07,650 --> 00:00:09,485
+Farm growth slowed in India.
+
+4
+00:00:09,835 --> 00:00:11,669
+Many kids are still too short.
+
+5
+00:00:12,019 --> 00:00:17,801
+In 2023, Agricultural growth in India stood at 7.2%.
+
+6
+00:00:18,151 --> 00:00:22,140
+And internet users is 60.3% of population.
+
+7
+00:00:23,517 --> 00:00:25,330
+Helps farmers use new tools.
+
+8
+00:00:25,680 --> 00:00:27,707
+Reduces tiredness from cooking.
+
+9
+00:00:29,083 --> 00:00:32,006
+Better farming means more food, healthier kids.
+
+10
+00:00:32,356 --> 00:00:34,255
+What makes farms grow faster?
+
+11
+00:00:35,617 --> 00:00:38,795
+Here is what the study actually did, step by step.
+
+12
+00:00:39,145 --> 00:00:42,943
+It collected 24 years of official data from the World Bank.
+
+13
+00:00:43,293 --> 00:00:46,386
+It put India side by side with 6 other countries.
+
+14
+00:00:46,736 --> 00:00:51,728
+It measured how fast things changed, and whether the change is real or just noise.
+
+15
+00:00:52,078 --> 00:00:56,046
+It tested which factors move Agricultural growth up or down.
+
+16
+00:00:57,417 --> 00:00:59,763
+First, a quick guide to what was measured.
+
+17
+00:01:00,113 --> 00:01:02,140
+How much farming improves each year
+
+18
+00:01:02,490 --> 00:01:04,730
+How many kids are too short for their age
+
+19
+00:01:05,080 --> 00:01:08,493
+Internet users is measured in % of population.
+
+20
+00:01:08,843 --> 00:01:13,174
+Mobile cellular subscriptions is measured in per 100 people.
+
+21
+00:01:14,550 --> 00:01:16,406
+The first finding is the trend.
+
+22
+00:01:16,756 --> 00:01:25,097
+In 2000, Agricultural growth was 3.8%. By 2023 it was 7.2%.
+
+23
+00:01:25,447 --> 00:01:29,991
+So over 23 years, it rose by 3.4 percentage points.
+
+24
+00:01:31,350 --> 00:01:34,358
+Next, the study compared India with other countries.
+
+25
+00:01:34,708 --> 00:01:39,252
+In 2023, India was the highest of the 7 countries.
+
+26
+00:01:39,602 --> 00:01:45,597
+India was highest at 7.2%, and Thailand was lowest at 2.2%.
+
+27
+00:01:46,950 --> 00:01:51,899
+The study then tested what goes with Agricultural growth rising or falling.
+
+28
+00:01:52,249 --> 00:01:59,823
+It compared changes inside each country over time, so fixed differences between countries do not distort the picture.
+
+29
+00:02:00,173 --> 00:02:06,786
+For internet users, the study found no clear link once each country's own differences were taken into account.
+
+30
+00:02:07,136 --> 00:02:14,837
+For mobile cellular subscriptions, the study found no clear link once each country's own differences were taken into account.
+
+31
+00:02:15,187 --> 00:02:20,841
+When access to electricity rose within a country, Agricultural growth tended to go up.
+
+32
+00:02:21,191 --> 00:02:28,359
+When access to clean fuels and technologies for cooking rose within a country, Agricultural growth tended to go up.
+
+33
+00:02:29,717 --> 00:02:32,298
+Electricity helps farms more than internet.
+
+34
+00:02:32,648 --> 00:02:34,675
+Clean cooking fuels also help.
+
+35
+00:02:36,050 --> 00:02:39,485
+Based on these findings, the study proposes solutions.
+
+36
+00:02:39,835 --> 00:02:44,315
+Electricity helps farms grow. Boost power to farms for better growth.
+
+37
+00:02:44,665 --> 00:02:49,337
+Clean fuels help farms grow. Use cleaner cooking fuels for better farms.
+
+38
+00:02:49,687 --> 00:02:54,060
+Internet might help a little. Add internet for small farm growth gains.
+
+39
+00:02:55,417 --> 00:02:56,867
+A few honest limits.
+
+40
+00:02:57,217 --> 00:03:01,825
+The study finds patterns in the data; it does not prove what causes what.
+
+41
+00:03:02,175 --> 00:03:06,165
+It compares only 7 countries, so some results are uncertain.
+
+42
+00:03:06,515 --> 00:03:12,040
+And forecasts assume the past pattern continues, so new policies can change the outcome.
+
+43
+00:03:13,417 --> 00:03:17,257
+Electricity and clean cooking fuels are key to better farming.
+
+44
+00:03:17,607 --> 00:03:21,383
+The full paper, with all the data and methods, is in this folder.
+
+45
+00:03:21,733 --> 00:03:24,847
+Research by Aniket Ghosh. Thanks for watching.

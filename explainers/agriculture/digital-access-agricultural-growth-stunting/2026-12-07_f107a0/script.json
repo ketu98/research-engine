@@ -1,0 +1,436 @@
+{
+ "title": "Digital Access and Farm Growth",
+ "paper_title": "Impact of Digital Access on Agricultural Growth and Stunting in India and Similar Economies",
+ "domain": "agriculture",
+ "country": "India",
+ "author": "Aniket Ghosh",
+ "framing_by_ai": true,
+ "findings": {
+  "target": "ag_growth",
+  "label": "Agricultural growth",
+  "label_l": "Agricultural growth",
+  "unit": "%",
+  "country": "India",
+  "trend": {
+   "indicator": "ag_growth",
+   "label": "Agricultural growth",
+   "unit": "%",
+   "first_year": 2000,
+   "first_value": 3.841,
+   "last_year": 2023,
+   "last_value": 7.2102,
+   "change_pct": null,
+   "change_pp": 3.37,
+   "cagr_pct": null,
+   "mean": 6.1643,
+   "sd": 3.0936,
+   "n": 24,
+   "first": "3.8%",
+   "last": "7.2%",
+   "change": "rose by 3.4 percentage points"
+  },
+  "compare": {
+   "rows": [
+    [
+     "India",
+     7.2102,
+     true
+    ],
+    [
+     "Bangladesh",
+     5.7751,
+     false
+    ],
+    [
+     "China",
+     5.416,
+     false
+    ],
+    [
+     "Indonesia",
+     5.0488,
+     false
+    ],
+    [
+     "Vietnam",
+     4.9787,
+     false
+    ],
+    [
+     "Brazil",
+     3.2417,
+     false
+    ],
+    [
+     "Thailand",
+     2.2488,
+     false
+    ]
+   ],
+   "year": 2023,
+   "rank": 1,
+   "n": 7,
+   "top": [
+    "India",
+    "7.2%"
+   ],
+   "bottom": [
+    "Thailand",
+    "2.2%"
+   ]
+  },
+  "drivers": {
+   "items": [
+    {
+     "name": "Internet users",
+     "clear": false,
+     "say": "For internet users, the study found no clear link once each country's own differences were taken into account."
+    },
+    {
+     "name": "Mobile cellular subscriptions",
+     "clear": false,
+     "say": "For mobile cellular subscriptions, the study found no clear link once each country's own differences were taken into account."
+    },
+    {
+     "name": "Access to electricity",
+     "clear": true,
+     "up": true,
+     "say": "When access to electricity rose within a country, Agricultural growth tended to go up."
+    },
+    {
+     "name": "Access to clean fuels and technologies for cooking",
+     "clear": true,
+     "up": true,
+     "say": "When access to clean fuels and technologies for cooking rose within a country, Agricultural growth tended to go up."
+    }
+   ],
+   "n_countries": 7
+  }
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "heading": "Digital Access and Farm Growth",
+   "sub": "How does digital access affect farming and kids' health in India?",
+   "say": [
+    "Digital Access and Farm Growth.",
+    "Here is the research, explained in plain language."
+   ],
+   "id": "s01"
+  },
+  {
+   "kind": "stats",
+   "kicker": "The problem",
+   "heading": "The problem",
+   "stats": [
+    {
+     "value": 7.2102,
+     "unit": "%",
+     "label": "Agricultural growth in India, 2023",
+     "icon": null,
+     "say": "In 2023, Agricultural growth in India stood at 7.2%."
+    },
+    {
+     "value": 60.2523,
+     "unit": "%",
+     "label": "Internet users (of population), 2023",
+     "icon": null,
+     "say": "And internet users is 60.3% of population."
+    }
+   ],
+   "say": [
+    "Farm growth slowed in India.",
+    "Many kids are still too short.",
+    "In 2023, Agricultural growth in India stood at 7.2%.",
+    "And internet users is 60.3% of population."
+   ],
+   "id": "s02"
+  },
+  {
+   "kind": "points",
+   "kicker": "Why it matters",
+   "heading": "Why should you care?",
+   "points": [
+    "New farming tech",
+    "Cleaner cooking"
+   ],
+   "say": [
+    "Helps farmers use new tools.",
+    "Reduces tiredness from cooking."
+   ],
+   "reveal": [
+    1,
+    2
+   ],
+   "id": "s03"
+  },
+  {
+   "kind": "statement",
+   "kicker": "The research question",
+   "heading": "How does digital access affect farming and kids' health in India?",
+   "say": [
+    "Better farming means more food, healthier kids.",
+    "What makes farms grow faster?"
+   ],
+   "id": "s04"
+  },
+  {
+   "kind": "flow",
+   "kicker": "How the study worked",
+   "heading": "What the study did",
+   "steps": [
+    {
+     "icon": "database",
+     "label": "24 years of official data",
+     "say": "It collected 24 years of official data from the World Bank."
+    },
+    {
+     "icon": "globe",
+     "label": "India + 6 countries",
+     "say": "It put India side by side with 6 other countries."
+    },
+    {
+     "icon": "chart-line",
+     "label": "Measured the trend",
+     "say": "It measured how fast things changed, and whether the change is real or just noise."
+    },
+    {
+     "icon": "search",
+     "label": "Tested what moves it",
+     "say": "It tested which factors move Agricultural growth up or down."
+    }
+   ],
+   "say": [
+    "Here is what the study actually did, step by step.",
+    "It collected 24 years of official data from the World Bank.",
+    "It put India side by side with 6 other countries.",
+    "It measured how fast things changed, and whether the change is real or just noise.",
+    "It tested which factors move Agricultural growth up or down."
+   ],
+   "id": "s05"
+  },
+  {
+   "kind": "points",
+   "kicker": "Key terms",
+   "heading": "What the numbers mean",
+   "points": [
+    "Agricultural growth",
+    "Prevalence of stunting",
+    "Internet users",
+    "Mobile cellular subscriptions"
+   ],
+   "say": [
+    "First, a quick guide to what was measured.",
+    "How much farming improves each year",
+    "How many kids are too short for their age",
+    "Internet users is measured in % of population.",
+    "Mobile cellular subscriptions is measured in per 100 people."
+   ],
+   "reveal": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "id": "s06"
+  },
+  {
+   "kind": "chart",
+   "chart": "trend",
+   "kicker": "Finding 1: the trend",
+   "heading": "Agricultural growth in India",
+   "say": [
+    "The first finding is the trend.",
+    "In 2000, Agricultural growth was 3.8%. By 2023 it was 7.2%.",
+    "So over 23 years, it rose by 3.4 percentage points."
+   ],
+   "id": "s07"
+  },
+  {
+   "kind": "chart",
+   "chart": "compare",
+   "kicker": "Finding 2: compared with others",
+   "heading": "Where India stands (2023)",
+   "say": [
+    "Next, the study compared India with other countries.",
+    "In 2023, India was the highest of the 7 countries.",
+    "India was highest at 7.2%, and Thailand was lowest at 2.2%."
+   ],
+   "id": "s08"
+  },
+  {
+   "kind": "drivers",
+   "kicker": "Finding 3: what is linked to it",
+   "heading": "What moves Agricultural growth?",
+   "items": [
+    {
+     "name": "Internet users",
+     "clear": false,
+     "say": "For internet users, the study found no clear link once each country's own differences were taken into account."
+    },
+    {
+     "name": "Mobile cellular subscriptions",
+     "clear": false,
+     "say": "For mobile cellular subscriptions, the study found no clear link once each country's own differences were taken into account."
+    },
+    {
+     "name": "Access to electricity",
+     "clear": true,
+     "up": true,
+     "say": "When access to electricity rose within a country, Agricultural growth tended to go up."
+    },
+    {
+     "name": "Access to clean fuels and technologies for cooking",
+     "clear": true,
+     "up": true,
+     "say": "When access to clean fuels and technologies for cooking rose within a country, Agricultural growth tended to go up."
+    }
+   ],
+   "say": [
+    "The study then tested what goes with Agricultural growth rising or falling.",
+    "It compared changes inside each country over time, so fixed differences between countries do not distort the picture.",
+    "For internet users, the study found no clear link once each country's own differences were taken into account.",
+    "For mobile cellular subscriptions, the study found no clear link once each country's own differences were taken into account.",
+    "When access to electricity rose within a country, Agricultural growth tended to go up.",
+    "When access to clean fuels and technologies for cooking rose within a country, Agricultural growth tended to go up."
+   ],
+   "id": "s09"
+  },
+  {
+   "kind": "points",
+   "kicker": "What it means",
+   "heading": "So what does this tell us?",
+   "points": [
+    "Electricity matters more",
+    "Clean fuels help"
+   ],
+   "say": [
+    "Electricity helps farms more than internet.",
+    "Clean cooking fuels also help."
+   ],
+   "reveal": [
+    1,
+    2
+   ],
+   "id": "s10"
+  },
+  {
+   "kind": "solutions",
+   "kicker": "The solutions",
+   "heading": "How the study suggests fixing it",
+   "items": [
+    {
+     "short": "More electricity",
+     "because": "Electricity helps farms grow",
+     "say": "Boost power to farms for better growth."
+    },
+    {
+     "short": "Cleaner cooking fuels",
+     "because": "Clean fuels help farms grow",
+     "say": "Use cleaner cooking fuels for better farms."
+    },
+    {
+     "short": "Internet access",
+     "because": "Internet might help a little",
+     "say": "Add internet for small farm growth gains."
+    }
+   ],
+   "say": [
+    "Based on these findings, the study proposes solutions.",
+    "Electricity helps farms grow. Boost power to farms for better growth.",
+    "Clean fuels help farms grow. Use cleaner cooking fuels for better farms.",
+    "Internet might help a little. Add internet for small farm growth gains."
+   ],
+   "id": "s11"
+  },
+  {
+   "kind": "points",
+   "kicker": "Keep in mind",
+   "heading": "The limits of this study",
+   "points": [
+    "Links, not proof of cause",
+    "Only 7 countries compared",
+    "Forecasts assume the past continues"
+   ],
+   "say": [
+    "A few honest limits.",
+    "The study finds patterns in the data; it does not prove what causes what.",
+    "It compares only 7 countries, so some results are uncertain.",
+    "And forecasts assume the past pattern continues, so new policies can change the outcome."
+   ],
+   "reveal": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "id": "s12"
+  },
+  {
+   "kind": "end",
+   "kicker": "The takeaway",
+   "heading": "Electricity and clean cooking fuels are key to better farming.",
+   "say": [
+    "Electricity and clean cooking fuels are key to better farming.",
+    "The full paper, with all the data and methods, is in this folder.",
+    "Research by Aniket Ghosh. Thanks for watching."
+   ],
+   "id": "s13"
+  }
+ ],
+ "series": {
+  "years": [
+   2000,
+   2001,
+   2002,
+   2003,
+   2004,
+   2005,
+   2006,
+   2007,
+   2008,
+   2009,
+   2010,
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023
+  ],
+  "values": [
+   3.84099115686554,
+   4.82396626397303,
+   3.80397532120038,
+   7.86038147545045,
+   7.92293661307978,
+   7.92343062131789,
+   8.06073257305057,
+   7.66081506510766,
+   3.08669805950082,
+   7.8618888330338,
+   8.49758470165625,
+   5.24131620024293,
+   5.45638755164772,
+   6.38610640091713,
+   7.41022760516977,
+   7.99625378567987,
+   8.25630550176662,
+   6.79538341902422,
+   6.45385134495295,
+   3.87143694070524,
+   -5.77772470687303,
+   9.68959249191741,
+   7.6093649776932,
+   7.210224629335
+  ]
+ }
+}

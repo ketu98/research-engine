@@ -27,7 +27,17 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_15 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_16 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Impact of Digital Access on Agricultural Growth and Stunting in India and Similar Economies](research/agriculture/digital-access-agricultural-growth-stunting/2026-12-07_f107a0)
+
+`agriculture` · 2026-12-07 · [PDF](research/agriculture/digital-access-agricultural-growth-stunting/2026-12-07_f107a0/paper/paper.pdf) · [Word](research/agriculture/digital-access-agricultural-growth-stunting/2026-12-07_f107a0/paper/paper.docx) · [Notebook](research/agriculture/digital-access-agricultural-growth-stunting/2026-12-07_f107a0/notebook/reproduce.ipynb) · [Explainer video](explainers/agriculture/digital-access-agricultural-growth-stunting/2026-12-07_f107a0/README.md) · standards 27/29 · similarity 23.75%
+
+- **Problem:** The study examines how digital access influences agricultural growth and stunting rates in India and similar economies, addressing the relevance of digital infrastructure in socio-economic development.
+- **What it does:** We analyzed data on agricultural growth, stunting rates, and various digital and socio-economic indicators from 2000 to 2023, using panel regression and machine learning models to identify key drivers.
+- **Answer:** Higher internet access and electricity access correlate with increased agricultural growth and reduced stunting in India and similar economies.
+- **Proposed solutions:** (1) Increase internet access to boost agricultural growth by 0.32 percentage points per 1% increase in internet users. (2) Enhance access to electricity to achieve a 1.15 percentage point increase in agricultural growth per 1% increase in access. (3) Promote clean fuels and technologies for cooking to increase agricultural growth by 0.0046 percentage points per 1% increase in access. (4) Expand mobile subscriptions to potentially improve agricultural growth, though the effect is not statistically significant. (5) Reduce stunting rates by focusing on improving access to electricity and clean fuels, which are more strongly correlated with stunting reduction.
+- **Models:** forecasting = None (best of 0); explanation = Ridge (FE) (best of 7); writer = ollama (qwen2.5:7b)
 
 ### [Sanitation, Income and Child Stunting in South Asia](research/food-security/child-stunting-food-security/2026-12-07_2bbdb7)
 

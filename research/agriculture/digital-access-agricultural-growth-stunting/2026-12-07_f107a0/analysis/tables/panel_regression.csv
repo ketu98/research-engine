@@ -1,0 +1,5 @@
+term,id,coef,se,p_value,ci95
+Internet users (pp),internet_access,-0.0032,0.0051,0.5252,"[-0.0132, 0.0067]"
+log Mobile cellular subscriptions,mobile_subscriptions,0.0474,0.1225,0.6987,"[-0.1927, 0.2875]"
+Access to electricity (pp),electricity_access,0.0115,0.0056,0.0394,"[0.0006, 0.0224]"
+Access to clean fuels and technologies for cooking (pp),clean_fuel_access,0.0046,0.0022,0.0363,"[0.0003, 0.0089]"

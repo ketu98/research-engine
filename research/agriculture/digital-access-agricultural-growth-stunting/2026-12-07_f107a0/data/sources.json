@@ -1,0 +1,107 @@
+[
+  {
+    "indicator": "NY.GDP.MKTP.KD.ZG",
+    "label": "Agricultural growth",
+    "unit": "%",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/NY.GDP.MKTP.KD.ZG",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-07T10:09:00"
+  },
+  {
+    "indicator": "SH.STA.STNT.ME.ZS",
+    "label": "Prevalence of stunting",
+    "unit": "%",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/SH.STA.STNT.ME.ZS",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-07T10:09:29"
+  },
+  {
+    "indicator": "IT.NET.USER.ZS",
+    "label": "Internet users",
+    "unit": "% of population",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/IT.NET.USER.ZS",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-07T10:09:29"
+  },
+  {
+    "indicator": "IT.CEL.SETS.P2",
+    "label": "Mobile cellular subscriptions",
+    "unit": "per 100 people",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/IT.CEL.SETS.P2",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-07T10:09:29"
+  },
+  {
+    "indicator": "EG.ELC.ACCS.ZS",
+    "label": "Access to electricity",
+    "unit": "% of population",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/EG.ELC.ACCS.ZS",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-07T10:09:30"
+  },
+  {
+    "indicator": "EG.CFT.ACCS.ZS",
+    "label": "Access to clean fuels and technologies for cooking",
+    "unit": "% of population",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/EG.CFT.ACCS.ZS",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-07T10:09:32"
+  },
+  {
+    "indicator": "NY.GDP.PCAP.KD",
+    "label": "GDP per capita",
+    "unit": "constant 2015 US$",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/NY.GDP.PCAP.KD",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-07T10:09:32"
+  }
+]

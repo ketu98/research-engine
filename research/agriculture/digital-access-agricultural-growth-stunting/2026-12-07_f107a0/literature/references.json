@@ -1,0 +1,442 @@
+[
+  {
+    "title": "Application of digital technologies for ensuring agricultural productivity",
+    "authors": [
+      "Rambod Abiri",
+      "Nastaran Rizan",
+      "Siva K. Balasundram",
+      "Arash Bayat Shahbazi",
+      "Hazandy Abdul Hamid"
+    ],
+    "year": 2023,
+    "venue": "Heliyon",
+    "doi": "10.1016/j.heliyon.2023.e22601",
+    "url": "https://doi.org/10.1016/j.heliyon.2023.e22601",
+    "abstract": "Over the decades, agri-food security has become one of the most critical concerns in the world. Sustainable agri-food production technologies have been reliable in mitigating poverty caused by high demands for food. Recently, the applications of agri-food system technologies have been meaningfully changing the worldwide scene due to both external strengths and internal forces. Digital agriculture (DA) is a pioneering technology helping to meet the growing global demand for sustainable food production. Integrating different sub-branches of DA technologies such as artificial intelligence, automation and robotics, sensors, Internet of Things (IoT) and data analytics into agriculture practices to reduce waste, optimize farming inputs and enhance crop production. This can help shift from tedious operations to continuously automated processes, resulting in increasing agricultural production by enabling the traceability of products and processes. The application of DA provides agri-food producers with accurate and real-time observations regarding different features influencing their productivity, such as plant health, soil quality, weather conditions, and pest and disease pressure. Analyzing the results achieved by DA can help agricultural producers and scholars make better decisions to increase yields, improve efficiency, reduce costs, and manage resources. The core focus of the current work is to clarify the benefits of some sub-branches of DA in increasing agricultural production efficiency, discuss the challenges of practical DA in the field, and highlight the future perspectives of DA. This review paper can open new directions to speed up the DA application on the farm and link traditional agriculture with modern farming technologies.",
+    "cited_by": 551,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "abiri2023application"
+  },
+  {
+    "title": "Enhancing Smart Agriculture by Implementing Digital Twins: A Comprehensive Review",
+    "authors": [
+      "Nikolaos Peladarinos",
+      "Dimitrios D. Piromalis",
+      "Vasileios Cheimaras",
+      "Efthymios Tserepas",
+      "Radu Adrian Munteanu",
+      "Panagiotis G. Papageorgas"
+    ],
+    "year": 2023,
+    "venue": "Sensors",
+    "doi": "10.3390/s23167128",
+    "url": "https://doi.org/10.3390/s23167128",
+    "abstract": "Digital Twins serve as virtual counterparts, replicating the characteristics and functionalities of tangible objects, processes, or systems within the digital space, leveraging their capability to simulate and forecast real-world behavior. They have found valuable applications in smart farming, facilitating a comprehensive virtual replica of a farm that encompasses vital aspects such as crop cultivation, soil composition, and prevailing weather conditions. By amalgamating data from diverse sources, including soil, plants condition, environmental sensor networks, meteorological predictions, and high-resolution UAV and Satellite imagery, farmers gain access to dynamic and up-to-date visualization of their agricultural domains empowering them to make well-informed and timely choices concerning critical aspects like efficient irrigation plans, optimal fertilization methods, and effective pest management strategies, enhancing overall farm productivity and sustainability. This research paper aims to present a comprehensive overview of the contemporary state of research on digital twins in smart farming, including crop modelling, precision agriculture, and associated technologies, while exploring their potential applications and their impact on agricultural practices, addressing the challenges and limitations such as data privacy concerns, the need for high-quality data for accurate simulations and predictions, and the complexity of integrating multiple data sources. Lastly, the paper explores the prospects of digital twins in agriculture, highlighting potential avenues for future research and advancement in this domain.",
+    "cited_by": 320,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "peladarinos2023enhancing"
+  },
+  {
+    "title": "Water, Sanitation, and Hygiene: Linkages with Stunting in Rural Ethiopia",
+    "authors": [
+      "Corina Shika Kwami",
+      "Samuel Godfrey",
+      "Hippolyte Gavilan",
+      "Monica Lakhanpaul",
+      "Priti Parikh"
+    ],
+    "year": 2019,
+    "venue": "International Journal of Environmental Research and Public Health",
+    "doi": "10.3390/ijerph16203793",
+    "url": "https://doi.org/10.3390/ijerph16203793",
+    "abstract": "Stunting is a global burden affecting nearly 160 million children younger than five years of age. Whilst the linkages between nutrition and stunting are well recognized, there is a need to explore environmental factors such as water and sanitation, which may influence feeding practices and result in potential infection pathways. This paper explores the linkages between stunting and water, sanitation and hygiene (WASH) factors in Ethiopia, which is a relatively understudied context. The research draws upon baseline data for children under the age of five from 3200 households across four regions in Ethiopia as part of a wider study and integrated program led by the United Nations Children's Fund (UNICEF). Using World Health Organization (WHO) z-scoring, the average stunting rate in the sample is 47.5%. This paper also takes into account demographic and social behavioural factors such as the age, gender of children, and gender of the primary caregiver, in addition to handwashing behaviour and drinking water facilities. The evidence recommends efforts to improve handwashing behaviour for mothers and children with a focus on access to clean water. Higher stunting rates with an increase in the age of children highlight the need for continued interventions, as efforts to improve nutrition and WASH behaviours are most effective early on in promoting long-term health outcomes for children.",
+    "cited_by": 278,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "kwami2019water"
+  },
+  {
+    "title": "Digital agriculture practices in the context of agriculture 4.0",
+    "authors": [
+      "Burak Özdoğan",
+      "Anıl GACAR",
+      "Hüseyin Aktaş"
+    ],
+    "year": 2017,
+    "venue": "Pressacademia",
+    "doi": "10.17261/pressacademia.2017.448",
+    "url": "https://doi.org/10.17261/pressacademia.2017.448",
+    "abstract": "Purpose-Agricultural production is under heavy pressure based upon increasing world population and significant changes in the climate. In this study, the concept of digital agriculture practices and their effects on agricultural productivity is discussed. An evaluation of current circumstance is made through the cases of Doktar Inc. and Tarla.iowhich are digital agriculture companies located in Turkey. Methodology-This study has utilized case method to evaluate the current circumstance of digital agriculture applications in Turkey. Since digital agriculture is an area that is still in early development stage in Turkey, case method is one of the most suitable methods.11 openended questions and subsequent interviews sent to Doktor Inc and Tarla.ioGeneral Managers via e-mail and answers are evaluated with other collected data. Findings-Digital agriculture applications are in the early development stage in Turkey. The companies that are discussed in the paper have made meaningful progress regarding raising awareness of farmers and other involved parts of agriculture sector in Turkey. While the penetration of the two companies is currently not enough both as volume and quantity, the applications used for digital agriculture by them are parallel with the applications in developed countries. Conclusion-Digital agriculture practices in Turkey have yet to be implemented in very limited, but there are steps to be taken to acceleration. To develop digital farming in Turkey, supports of government have strategic priorities. In this context, the development of a digital agriculture action plan and supporting of this strategy with related policies and implementations, like in the EU countries and USA, will enable the expansion of agricultural production vision in Turkey. Technopolis and incubation centers of universities will be able to transform the accumulated scientific knowledge into initiatives and create a digital agriculture-focused ecosystem.",
+    "cited_by": 231,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "zdoan2017digital"
+  },
+  {
+    "title": "Determinants of underweight, stunting and wasting among schoolchildren",
+    "authors": [
+      "Mekides Wolde",
+      "Yifru Berhan",
+      "Alemzewed Challa Roba"
+    ],
+    "year": 2015,
+    "venue": "BMC Public Health",
+    "doi": "10.1186/s12889-014-1337-2",
+    "url": "https://doi.org/10.1186/s12889-014-1337-2",
+    "abstract": "BACKGROUND: The cause of under-nutrition in schoolchildren is complex and varying from region to region. However, identifying the cause is the basic step for nutritional intervention programs. METHODS: School based cross-sectional survey was conducted among 450 schoolchildren aged 7-14 years, using multi-stage sampling techniques in Dale Woreda, southern Ethiopia. A structured questionnaire and 24-hour recall methods were administered to determine the sociodemographic and dietary intake of participants. Stool microscopic examination was done. Weight and height were measured using a standard calibrated scale. Odds ratio generated from logistic regression was used to determine the strength of variables association. RESULTS: Older age group (10-14 vs. 7-9) (AOR = 3.4; 95% CI, 1.7-6.6) and having Trichuris Trichura infection (AOR = 3.9; 95% CI, 1.4 -11.6) increased the risk of being stunted. Children whose mothers have completed primary education are less likely to be stunted than children whose mothers do not have formal education (AOR = 0.3; 95% CI, 0.2-0.8). Having large family size (AOR = 3.3; 95% CI, 1.4-7.9) and inadequate intake of carbohydrate (AOR = 3.1; 95% CI, 1.4-6.8) were independent predictors of wasting. Children whose mothers completed primary education are less likely to be underweight (AOR = 0.3; 95% CI, 0.1-0.9). Children live in food insecure households are more likely to be stunted, under-weight and wasted than children live in food secure households (AOR = 2.5; 95%, 1-5.6; AOR = 3.9; 95% CI, 1.2-12.0; AOR = 4.8; 95% CI, 1.7-13.6;). CONCLUSION: Household food insecurity, low maternal education and infection with Trichuris trichura were some of the major factors contributing to under-nutrition in the study area.",
+    "cited_by": 181,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "wolde2015determinants"
+  },
+  {
+    "title": "Personalized digital extension services and agricultural performance: Evidence from smallholder farmers in India",
+    "authors": [
+      "Pallavi Rajkhowa",
+      "Matin Qaim"
+    ],
+    "year": 2021,
+    "venue": "PLoS ONE",
+    "doi": "10.1371/journal.pone.0259319",
+    "url": "https://doi.org/10.1371/journal.pone.0259319",
+    "abstract": "Productivity growth in smallholder agriculture is an important driver of rural economic development and poverty reduction. However, smallholder farmers often have limited access to information, which can be a serious constraint for increasing productivity. One potential mechanism to reduce information constraints is the public agricultural extension service, but its effectiveness has often been low in the past. Digital technologies could enhance the effectiveness of extension by reducing outreach costs and helping to better tailor the information to farmers' individual needs and conditions. Using primary data from India, this study analyses the association between digital extension services and smallholder agricultural performance. The digital extension services that some of the farmers use provide personalized information on the types of crops to grow, the types and quantities of inputs to use, and other methods of cultivation. Problems of selection bias in the impact evaluation are reduced through propensity score matching (PSM) combined with estimates of farmers' willingness to pay for digital extension. Results show that use of personalized digital extension services is positively and significantly associated with input intensity, production diversity, crop productivity, and crop income.",
+    "cited_by": 152,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "rajkhowa2021personalized"
+  },
+  {
+    "title": "Impact of Digital Technologies in Agricultural Extension",
+    "authors": [
+      "Nishant Kumar Singh",
+      "N. H. Sunitha",
+      "Gagan Tripathi",
+      "D. R. K. Saikanth",
+      "Akanksha Sharma",
+      "Asha Elizabeth Jose"
+    ],
+    "year": 2023,
+    "venue": "Asian Journal of Agricultural Extension Economics & Sociology",
+    "doi": "10.9734/ajaees/2023/v41i92127",
+    "url": "https://doi.org/10.9734/ajaees/2023/v41i92127",
+    "abstract": "The emergence and widespread adoption of digital technologies have reshaped the landscape of agriculture extension services, fostering increased efficiency, accessibility, and sustainability. The proliferation of digital technologies such as smartphones, the internet, data analytics, and sensor-based devices has ushered in a new era of agriculture extension services. These technologies have enabled real-time communication, data-driven decision-making, and access to a vast repository of agricultural information. Farmers, extension agents, and policymakers now have a wealth of tools and applications at their disposal, empowering them to make informed choices for increased agricultural productivity and sustainability. Digital tools have profoundly impacted agricultural extension services, revolutionizing how information is disseminated and accessed by farmers. Some analysis of how mobile apps, web platforms, and data analytics have transformed agricultural extension, empowering farmers and increasing productivity. Mobile applications and web-based platforms have facilitated the dissemination of agricultural knowledge, empowering farmers with up-to-date practices. By reducing the digital divide, ICT-based extension services promote equitable access to information, leading to enhanced agricultural productivity and sustainability. By bridging the information gap, digital technologies enhance agricultural productivity, profitability, and sustainability. Local language support ensures farmers from various linguistic backgrounds can easily understand and benefit from the information provided, enhancing the tool's usability and impact. Tailoring agricultural information to specific regions addresses diverse farming practices and challenges, enhancing relevance and adoption. By promoting language and regional adaptation, digital technologies can bridge the digital divide and empower farmers with valuable insights for sustainable agricultural development.",
+    "cited_by": 110,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "singh2023impact"
+  },
+  {
+    "title": "Is digital transformation the key to agricultural strength? A novel approach to productivity and supply chain resilience",
+    "authors": [
+      "Ghulam Raza Sargani",
+      "Bowen Wang",
+      "Shah Jahan Leghari",
+      "Junhu Ruan"
+    ],
+    "year": 2025,
+    "venue": "Smart Agricultural Technology",
+    "doi": "10.1016/j.atech.2025.100838",
+    "url": "https://doi.org/10.1016/j.atech.2025.100838",
+    "abstract": "This study addresses the critical gap in understanding how digital technology adoption influences supply chain resilience and agricultural productivity within China's evolving agrarian sector. While digital technologies promise transformative benefits, their specific impacts on key factors such as infrastructure, market access, government policies, and environmental conditions remain underexplored. Our research aims to uncover the interrelationships between Digital Technology Adoption Rates (DTAR), Agricultural Infrastructure (AI), Market Access (MA), Government Support (GS), and Environmental Factors (EF) to provide actionable insights for enhancing Agricultural Productivity (AP) and Supply Chain Resilience (SCR) in regional contexts. We employed SEM path analysis modeling to evaluate data from agricultural stakeholders across five Chinese provinces (Shaanxi, Sichuan, Anhui, Hubei, and Hunan), representing diverse age groups, farm sizes, and practices. The model assessed hypotheses linking DTAR, AI, MA, GS, and EF to AP and SCR, enabling a systematic assessment of direct and indirect effects. DTAR and AI emerged as pivotal drivers of AP (68% variance explained), which subsequently strengthened MA (73% variance) and SCR (62% variance). GS and EF were also critical, directly enhancing SCR and underscoring the role of policy and environmental stability. Regional disparities were evident: Shaanxi (24.95%), Sichuan (20.79%), and Hubei (19.75%) exhibited higher contributions, attributed to varying technology adoption rates, farm sizes, and production scales, signaling the need for region-specific digital strategies. This study is among the first to apply SEM in analyzing digital agriculture's role in supply chain resilience, offering a holistic framework that integrates technological, infrastructural, policy, and environmental dimensions. It advances theory by elucidating how digital integration mediates productivity and resilience, while practical contributions include targeted recommendations for scaling digital infrastructure and tailoring policies to regional conditions. Policymakers and stakeholders can leverage these insights to fortify supply chains against global and local disruptions, fostering sustainable agricultural transformation.",
+    "cited_by": 92,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "sargani2025digital"
+  },
+  {
+    "title": "An introduction to rural and agricultural development in the digital age",
+    "authors": [
+      "Wanglin Ma",
+      "Andy McKay",
+      "Dil Bahadur Rahut",
+      "Tetsushi Sonobe"
+    ],
+    "year": 2023,
+    "venue": "Review of Development Economics",
+    "doi": "10.1111/rode.13025",
+    "url": "https://doi.org/10.1111/rode.13025",
+    "abstract": "This special issue contributes to the development economics literature by highlighting the role of information communication and technologies (ICTs) in supporting rural and agricultural development. It is comprised of nine papers. Key findings from this special issue include: (1) internet use increases rural consumption diversity and agricultural productivity; (2) smartphone use empowers rural women in household decision‐making and off‐farm work participation; (3) smartphone‐based agricultural extension services boost rural income growth; (4) a lack of ICT infrastructure and inadequate skills to use digital technologies are two key factors that lead to digital poverty traps for smallholder rural farmers; (5) ICT adoption increases the probability of rural households' access to credit and empowers rural women and farm households in relatively less developed regions to access credit; (6) digital financial inclusion reduces farmers' vulnerability to poverty; and (7) e‐commerce adoption increases both sales prices and marketing costs, but the magnitude of increasing the former is higher than the magnitude of increasing the latter, which finally contributes to a higher gross return. This special issue also proposes practical instruments and implications for advancing the application of ICTs in rural areas to accelerate rural and agricultural development in the digital age.",
+    "cited_by": 90,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "ma2023introduction"
+  },
+  {
+    "title": "Exploring the Influence of Religious Institutions on the Implementation of Technology for Stunting Understanding",
+    "authors": [
+      "Rojali Rojali",
+      "Arif Sumanri",
+      "Masri Mansoer",
+      "Usep Abdul Matin"
+    ],
+    "year": 2024,
+    "venue": "Aptisi Transactions On Technopreneurship (ATT)",
+    "doi": "10.34306/att.v6i1.373",
+    "url": "https://doi.org/10.34306/att.v6i1.373",
+    "abstract": "This study examines the role of religious institutions in enhancing the acceptance and implementation of technology for stunting education in Cijeruk, Bogor Regency, with an entrepreneurial perspective. Utilizing a mixed-methods approach and Structural Equation Modeling Partial Least Squares (SEM-PLS) with the Technology Acceptance Model (TAM), it explores variables like Perceived Usefulness, Perceived Ease of Use, Attitude Towards Using, and Behavioral Intention to Use. This research bridges the gap between the influence of religion, entrepreneurship, and the adoption of technology in public health education, an area that remains unexplored. The primary aim is to investigate the extent to which religious institutions can mobilize public support for ICT-based stunting interventions, demonstrating an entrepreneurial spirit in public health strategies, a largely unexplored area. Results reveal a significant positive correlation between religious endorsement and technology adoption, highlighting the potential of integrating religious perspectives with entrepreneurial initiatives to enhance the effectiveness and acceptability of stunting education programs, ultimately contributing to the broader goal of stunting reduction in the region.",
+    "cited_by": 67,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "rojali2024exploring"
+  },
+  {
+    "title": "Impact of disasters on child stunting in Nepal",
+    "authors": [
+      "Surya Gaire",
+      "Tefera Darge Delbiso",
+      "Debarati Guha‐Sapir",
+      "Srijana Pandey Gaire"
+    ],
+    "year": 2016,
+    "venue": "Risk Management and Healthcare Policy",
+    "doi": "10.2147/rmhp.s101124",
+    "url": "https://doi.org/10.2147/rmhp.s101124",
+    "abstract": "BACKGROUND: Stunting is a major public health problem that results from inadequate nutritional intake over a long period of time. Disasters have major implications in poor and vulnerable children. The aim of this study was, therefore, to assess the impact of disasters on child stunting in Nepal. METHOD: A sample consisting of 2,111 children aged 6-59 months was obtained from the 2011 Nepal Demographic and Health Survey. We used bivariate and multivariate analyses to examine moderate and severe stunting against disaster, controlling for all possible confounders. RESULT: Out of the total study sample, 43% were stunted (17.1% severely and 25.9% moderately). The final model, after adjusting for confounders, showed that epidemics have no impact on child stunting (adjusted odds ratio [OR] =1.14, 95% confidence interval [CI]: 0.66, 1.97 and adjusted OR =1.04, 95% CI: 0.66, 1.65 for severe and moderate stunting, respectively). Floods have impact on child stunting (adjusted OR =0.57, 95% CI: 0.31, 0.96 and adjusted OR =0.66, 95% CI: 0.41, 0.94 for severe and moderate stunting, respectively). However, children aged 6-11 months, nonvaccinated children, children of working women, children who live in mountainous areas, and children from the poorest households were more likely to be moderately stunted. Similarly, children aged 36-47 months, Dalit and other ethnic groups, children from rural settings, and children from the poorest households were more likely to be severely stunted. CONCLUSION: This article illustrates the need to rethink about child stunting in Nepal. This study suggests need for further research, integration of disaster data in the Nepal Demography Health Survey, educational interventions, public awareness, promotion of vaccination, and equity in health service delivery.",
+    "cited_by": 64,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "gaire2016impact"
+  },
+  {
+    "title": "Stunting Super App as an Effort Toward Stunting Management in Indonesia: Delphi and Pilot Study",
+    "authors": [
+      "Kadek Ayu Erika",
+      "Nur Fadilah",
+      "Aulia Insani Latif",
+      "Nurhikmawaty Hasbiah",
+      "Aidah Juliaty",
+      "Harun Achmad"
+    ],
+    "year": 2024,
+    "venue": "JMIR Human Factors",
+    "doi": "10.2196/54862",
+    "url": "https://doi.org/10.2196/54862",
+    "abstract": "Background: Currently, 30 million children are experiencing acute malnutrition, and 8 million children are severely underweight. Objective: This study aimed to develop a stunting super app, a one-stop app designed to prevent and manage stunting in Indonesia. Methods: This study consisted of three stages. Stage 1 used a 3-round Delphi study involving 12 experts. In stage 2, 4 experts and a parent of children with stunted growth created an Android app containing stunting educational materials. In stage 3, a pilot study involving a control group was conducted to evaluate parents' knowledge about stunting prevention through the app and standard interventions. Results: In the Delphi study, 11 consensus statements were extracted; arranged in three major themes, including maternal health education, child health education, and environmental education; and applied in the form of the Sistem Evaluasi Kesehatan Anak Tumbuh Ideal (SEHATI) app. This app was assessed using a content validity index, with a cumulative agreement of ≥80% among the 5 individuals. The pilot study showed an increase in the knowledge of mothers of toddlers with stunted growth before and after the educational intervention (P=.001). Conclusions: The SEHATI app provides educational content on stunting prevention that can increase the knowledge of mothers of toddlers with stunted growth.",
+    "cited_by": 56,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "erika2024stunting"
+  },
+  {
+    "title": "Agricultural Productivity in Kenya: Barriers and Opportunities",
+    "authors": [
+      "Izzy Birch"
+    ],
+    "year": 2018,
+    "venue": "Figshare",
+    "doi": "",
+    "url": "https://openalex.org/W2912689692",
+    "abstract": "The purpose of this rapid literature review is to help identify barriers and opportunities for increasing the long term sustainable agricultural productivity in Kenya. The scope of this report does not include the livestock sub-sector. Pastoral and agro-pastoral livestock production is covered in a separate report. And no good quality information about the relationship between agricultural productivity and devolution since 2013 was found. The review finds that there are six areas of principal barriers: land and population pressures, agricultural research and development and agricultural extension, markets, climate change, soil fertility and land degradation and public expenditure. In addition to this, through the rapid synthesis of literatures, the review is able to identify some of the opportunities to increase the agricultural productivity. First, it is important to re-orient public expenditures from private to public goods, particularly to agricultural research and development, extension and training, and measures that reduce market transaction costs. Secondly, the implementation of farmer-centre approached will be beneficial considering that the knowledge of farmers themselves is often overlooked. There is also an association between women’s empowerment and productivity. New forms of farmer organisation may be required. Finally, index insurance in the agriculture sector is expanding and demonstrating results, as are digital technologies that facilitate market access. Measures to bring financial and agricultural markets closer together could improve productivity.",
+    "cited_by": 54,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "birch2018agricultural"
+  },
+  {
+    "title": "Harnessing digital technology to improve agricultural productivity?",
+    "authors": [
+      "Arjunan Subramanian"
+    ],
+    "year": 2021,
+    "venue": "PLoS ONE",
+    "doi": "10.1371/journal.pone.0253377",
+    "url": "https://doi.org/10.1371/journal.pone.0253377",
+    "abstract": "Can improving access to mobile extension improve agricultural productivity? Recent evidence suggests both significant and insignificant ways in which SMS-based agricultural information could affect farming outcomes. It is unclear if variations in the programs' design or the methodological challenges in evaluating the programs cause wide-ranging impacts. Extension hotline services provide rapid, unambiguous information by agricultural experts over the phone, tailored to time- and crop-specific shocks. Using methods from experimental economics, we randomly distributed the hotline number to generate exogenous variation in the access to farming information. We conducted our study among 300 farmers in the South Indian state of Karnataka. Our results show that eliminating informational inefficiencies increases farmers' average yields for a high-stakes pigeon pea crop that faced adverse aggregate shock. The impact on the yield is through the adoption of cost-effective and improved farming practices. However, we do not observe any effect on the crops that were not affected by the shock. Our findings reveal that advisory recommendations customized to time- and crop-specific shocks are associated with a greater impact on agricultural productivity.",
+    "cited_by": 41,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "subramanian2021harnessing"
+  },
+  {
+    "title": "Whither digital agriculture in India?",
+    "authors": [
+      "Rupak Goswami",
+      "Sudarshan Kumar Dutta",
+      "Sanchayeeta Misra",
+      "Shubhadip Dasgupta",
+      "Somsubhra Chakraborty",
+      "Kousik Mallick"
+    ],
+    "year": 2023,
+    "venue": "Australian Journal of Agricultural Research",
+    "doi": "10.1071/cp21624",
+    "url": "https://doi.org/10.1071/cp21624",
+    "abstract": "Agriculture is central to the Indian economy and suffers from widespread operational inefficiencies that could be corrected by the use of digital agriculture technologies (DA). We review and synthesise available literature concerning digital agriculture in India and anticipate its transformative potential in the coming decade. Although the initial growth of DA was more conspicuous in the downstream sectors and high-value crops, reaching smallholder farmers upstream is slowly emerging despite significant obstacles such as small fragmented holdings, inadequate data infrastructure and public policy, and unequal access to digital infrastructure. Agri-tech enables innovation at many locations within value chains, and a steady shift is occurring in change from individual farms to the whole value chain. Technology in the sector is progressing from information and communication technology-based solutions to Internet of Things and artificial intelligence–machine learning-enabled services. India’s public policy shows signs of a longstanding investment and collaboration in the sector, with an explicit focus on data infrastructure development. We find smallholder predominance, diversity in production systems, the predominance of commodity crops, proximity to urban markets, and public policy as the major factors of DA’s success in India. A stocktake of the available technologies and their applications by the public sector, tech giants, information technology leaders and agri-food tech startups in India strongly indicates a digital transformation of Indian agriculture. However, given the federal structure of governance and agriculture being a state (province) subject, we need to wait to see how DA policies are rolled out and taken up across the country.",
+    "cited_by": 32,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "goswami2023whither"
+  },
+  {
+    "title": "Digital Onboarding in Agricultural Platforms and its Impact on Agricultural Productivity",
+    "authors": [
+      "Richard Andre Sunarjo",
+      "Tri Pujiati",
+      "Dwi Apriliasari",
+      "Marviola Hardini"
+    ],
+    "year": 2025,
+    "venue": "IAIC Transactions on Sustainable Digital Innovation (ITSDI)",
+    "doi": "10.34306/itsdi.v6i2.688",
+    "url": "https://doi.org/10.34306/itsdi.v6i2.688",
+    "abstract": "This study explores the transformative role of digital onboarding in the agricultural sector, emphasizing its potential to bridge the digital divide, enhance productivity, and promote sustainability. By integrating advanced technologies such as Artificial Intelligence (AI), blockchain, and the Internet of Things (IoT), digital onboarding provides a pathway for stakeholders to adopt precision agriculture. It also helps overcome key obstacles such as limited digital skills and unequal access to tools or infrastructure. The research extends digital ecosystem theory by framing onboarding as a practical pathway for building inclusive and resilient farming systems. It highlights the importance of integrating technological innovations with policy frameworks and capacity building initiatives to ensure equitable benefits for smallholder farmers and marginalized groups. A qualitative and analytical approach was employed, synthesizing insights from scientific literature, case studies, and expert reviews. The study examines global agricultural digital platforms such as Estagrx to evaluate the effectiveness of digital onboarding strategies in diverse geographical and socio- economic contexts. Findings reveal that digital onboarding strengthens agricultural system robustness by enhancing stakeholder engagement, improving supply chain transparency, and optimizing resource utilization. Additionally, it supports sustainable agricultural practices through precision techniques that reduce wastage and conserve resources. The study concludes that addressing barriers such as cultural resistance and socioeconomic disparities requires collaborative efforts among governments, private sectors, and international organizations to scale digital solutions for agriculture effectively.",
+    "cited_by": 24,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "sunarjo2025digital"
+  },
+  {
+    "title": "Does the synergy between digitalization and sustainability matter for agricultural productivity in Asia?",
+    "authors": [
+      "Rida Muzammal",
+      "Xinhui Peng",
+      "Hongmei Wang",
+      "Abdul Salami Bah"
+    ],
+    "year": 2026,
+    "venue": "Cogent Food & Agriculture",
+    "doi": "10.1080/23311932.2026.2641283",
+    "url": "https://doi.org/10.1080/23311932.2026.2641283",
+    "abstract": "Asia’s agricultural sector faces increasing pressure to enhance productivity while addressing environmental challenges and ensuring food security for a growing population. This study examines key determinants of agricultural productivity in Asia, focusing on the combined influence of digitalisation and sustainability practices. Using panel data for 11 Asian countries from 2012 to 2022, the analysis employs a Fixed-Effects model with robustness checks using the Generalized Method of Moments and Panel Corrected Standard Errors. Quantile Regression and Dumitrescu Hurlin panel Granger causality tests capture heterogeneity and dynamic relationships. The results show that digitalisation indicators, including financial access, internet penetration, and mobile technology, have positive and statistically significant effects on agricultural productivity, with stronger impacts in countries with lower productivity levels. Sustainability related factors such as forest area, organic farming, and irrigation water use also contribute positively, while fertilizer application shows a negative but statistically insignificant effect. Carbon emissions exert a negative influence across productivity quantiles, highlighting environmental constraints. Causality analysis reveals bidirectional relationships between productivity and several digital and sustainability variables, while agricultural GDP and carbon emissions show unidirectional causal effects. The findings highlight the need for policies that integrate digital transformation with sustainable resource management to support agricultural development in Asia.",
+    "cited_by": 10,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "muzammal2026does"
+  },
+  {
+    "title": "E-Agriculture Framework to Improve Agricultural Productivity: Literature Review",
+    "authors": [
+      "Fredrick Mzee Awuor",
+      "Daisy Mbucu Ireri"
+    ],
+    "year": 2022,
+    "venue": "Modern Economy",
+    "doi": "10.4236/me.2022.138059",
+    "url": "https://doi.org/10.4236/me.2022.138059",
+    "abstract": "The agricultural sector is increasingly becoming knowledge-intensive as farm automation is significantly improving the productivity of these farms. High-tech developments in agriculture offer vast possibilities for entrepreneurs, agriculturalists, and investors to ameliorate the productivity and efficiency of agriculture at a time when several issues, such as drought, emerging diseases, fertilizer dependency, and global warming, are threatening food security. While there have been significant innovations and increased adoption of ICTs in agriculture, it is arguable that this has not been reflected in agricultural productivity as much. In improving agricultural output, farmers need access to timely, accurate, relevant, and consumable information in relation to their farming activities. In this regard, this paper seeks to identify and demonstrate the role of digital applications in improving agricultural productivity and output, and to review the E-agriculture frameworks supporting the design and development of these digital solutions for improving agricultural productivity.",
+    "cited_by": 9,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "awuor2022agriculture"
+  },
+  {
+    "title": "Ojo Stunting Application, Health Promotion Media Prevention Stunting Era 4.0",
+    "authors": [
+      "D. Prasiska",
+      "Aryoko Widodo",
+      "Yudhi Suryanto"
+    ],
+    "year": 2020,
+    "venue": "",
+    "doi": "10.46366/IPHJI.1.2.91-100",
+    "url": "https://www.semanticscholar.org/paper/89d92a30a4a4e4bfdf8cede23fc76d177162c218",
+    "abstract": "",
+    "cited_by": 6,
+    "type": "article",
+    "via": "Semantic Scholar",
+    "key": "prasiska2020stunting"
+  },
+  {
+    "title": "Exploring the Growth of E-commerce in the Agricultural Products Sector: A Case Study of India",
+    "authors": [
+      "G. Kanagavalli",
+      "U Arumugam",
+      "B. Jarinaa",
+      "M Manida"
+    ],
+    "year": 2024,
+    "venue": "Recent Trends in Data Mining and Business Forecasting",
+    "doi": "",
+    "url": "https://openalex.org/W7220274079",
+    "abstract": "This paper investigates the burgeoning growth of e-commerce within the agricultural products sector in India. As one of the world's largest agricultural economies, India presents a unique landscape for examining the intersection of technology and traditional farming practices. The study employs a case study approach to analyze the evolution, challenges, and opportunities arising from the adoption of e-commerce platforms in connecting agricultural producers with consumers and markets. The research delves into the factors driving the expansion of e-commerce in the farming sector, including increased internet penetration, smartphone adoption, government initiatives, and changing consumer preferences. It explores how digital platforms transform the supply chain by enabling direct farmer-to-consumer transactions, reducing intermediaries, and improving market access for small-scale farmers. Moreover, the paper addresses the challenges e-commerce platforms face in the agricultural domain, such as logistics constraints, quality assurance, payment mechanisms, and trust issues. It examines the role of technology in overcoming these challenges, including the use of data analytics, blockchain, and IoT devices to enhance transparency, traceability, and efficiency in agricultural transactions. Furthermore, the study assesses the socioeconomic impacts of e-commerce adoption on various stakeholders, including farmers, consumers, traders, and policymakers. It discusses the potential benefits, such as increased farmer incomes, price transparency, and broader market reach, as well as the implications for traditional market structures and rural livelihoods. Overall, this research contributes to understanding the dynamics of e-commerce growth in the agricultural products sector in India and provides insights for policymakers, businesses, and development practitioners aiming to leverage digital technologies for inclusive and sustainable agricultural development.",
+    "cited_by": 5,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "kanagavalli2024exploring"
+  },
+  {
+    "title": "Digitalization in agriculture for innovative transformation in India",
+    "authors": [
+      "Anil Rai"
+    ],
+    "year": 2023,
+    "venue": "Indian Farming",
+    "doi": "",
+    "url": "https://openalex.org/W7217825988",
+    "abstract": "Digitalization in agriculture has a great potential to bring about significant innovation and transformation in India's agricultural sector. The adoption of digital technologies can help India to increase agricultural productivity, reduce waste, increase agricultural export, increase farmers’ income and improve food and nutrition security. Apart from this, this will help in protecting environment and sustainable development of overall agricultural sector. The increase in internet and mobile phone penetration in India has had a significant impact on various sectors, including agriculture, education, healthcare, and e-commerce. This clearly shows that now Indian agricultural is ready for digital transformation.",
+    "cited_by": 5,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "rai2023digitalization"
+  },
+  {
+    "title": "Digital Agriculture and Information and Communication Technology for Ensuring Sustainable Development in India: A Review",
+    "authors": [
+      "Amanat Husain",
+      "Alfishan Rehmat"
+    ],
+    "year": 2025,
+    "venue": "Asian Journal of Agricultural Extension Economics & Sociology",
+    "doi": "10.9734/ajaees/2025/v43i62780",
+    "url": "https://doi.org/10.9734/ajaees/2025/v43i62780",
+    "abstract": "India is described as an agricultural powerhouse on a global scale due to its vast agri-ecological diversity. Even though attaining food adequacy in production, India still faces issues related resource-intensive agriculture and less farmer productivity, raising poverty and malnutrition. The involvement of information and communication technology (ICT) in evolving agriculture has become even more essential. It assists farmers with timely information related to environmental conditions, soil health, and crop management and beyond it, where it has the potential to stimulate growth in agricultural productivity and promote sustainable farming through informed decision-making and resource management. This paper reviews the relevance of ICTs in farming for rural development, food security, and resilience. Newer technologies such as 5G, AI, and cloud computing provide exciting new possibilities to explore for a robust vision for Indian agriculture that is organised, data-oriented, and productive. It can stimulate economic development through improved access to markets and knowledge sharing, with ICT playing an important role in supporting rural communities. However, challenges such as limited connectivity and low digital literacy must be addressed to facilitate widespread adoption of ICTs. ICT in agriculture draws parallels to the \"Third Green Revolution,\" where there is a need to strive towards more affirmative inclusion of small farm households and women, especially amongst developing countries. Enhancing the agenda of sustainability through ICT and sustainable practices will be a major strategy in creating ecological balance, environmental health, and resilience for agricultural systems for the future.",
+    "cited_by": 4,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "husain2025digital"
+  },
+  {
+    "title": "Implementation of Digital Anthropometry for Real Time Toddlers Nutrition Status at Balongdowo Village Posyandu",
+    "authors": [
+      "T. Triwiyanto",
+      "S. Luthfiyah",
+      "Torib Hamzah",
+      "B. Utomo",
+      "L. Lamidi",
+      "S. Setyobudi"
+    ],
+    "year": 2025,
+    "venue": "Indonesian Journal of Electronics Electromedical Engineering and Medical Informatics",
+    "doi": "10.35882/ijeeemi.v5i4.185",
+    "url": "https://www.semanticscholar.org/paper/7afd85ae54f67e90806c27549f5263fe77c71605",
+    "abstract": "The current web page context is a research article that discusses the implementation and evaluation of a digital anthropometry device for the early detection of stunting in children under five years old in a rural village in Indonesia. The aim of the study was to apply a technology-based solution to overcome the challenges of measuring height and weight of children, as well as to provide timely and actionable information for the prevention and reduction of stunting. The contribution of the study was to demonstrate the feasibility and effectiveness of a community service program that integrated education, empowerment, and technology components to address the stunting problem in a local context and need. The method of the study involved a mixed-methods design, which combined quantitative and qualitative data collection and analysis, to evaluate the impact and outcomes of the digital anthropometry device and the community service program. The result of the study showed that the program improved the knowledge and awareness of stunting among the mothers and the cadres, as well as their skills in using the digital anthropometry device. The program also reduced the stunting cases and increased the nutritional status among the children, as indicated by the z-score indicators. The conclusion of the study was that the program was successful in achieving its objectives and outcomes, but also faced some challenges and limitations, such as the limited availability of the device, the technical difficulties in operating and maintaining the device, the low participation and compliance of some mothers and children, and the lack of follow-up and evaluation after the program ended",
+    "cited_by": 3,
+    "type": "article",
+    "via": "Semantic Scholar",
+    "key": "triwiyanto2025implementation"
+  },
+  {
+    "title": "E-Agriculture And Rural Development In India",
+    "authors": [
+      "Palla Rajyalakshmi",
+      "V. Mohan Nayak"
+    ],
+    "year": 2024,
+    "venue": "",
+    "doi": "10.53555/kuey.v30i5.3364",
+    "url": "https://doi.org/10.53555/kuey.v30i5.3364",
+    "abstract": "E-agriculture, the integration of information and communication technologies (ICTs) into agricultural practices, has emerged as a critical driver of rural development in India. This paper provides an overview of e-agriculture initiatives and their impact on rural communities in the Indian context. It explores key components such as information access, market linkages, financial inclusion, precision farming, skill development, and policy support. Through a comprehensive review of literature and analysis of case studies, this paper highlights the transformative potential of e-agriculture in enhancing agricultural productivity, improving livelihoods, and promoting inclusive growth. It examines the role of digital platforms, mobile applications, and ICT-enabled services in providing farmers with access to crucial information, facilitating market interactions, and enabling financial transactions. Furthermore, this paper identifies challenges such as infrastructural limitations, digital divide, and the need for tailored solutions to address the diverse needs of rural communities. It underscores the importance of policy support, capacity building, and public-private partnerships in fostering the adoption and scalability of e-agriculture initiatives. Overall, this paper underscores the significance of e-agriculture as a catalyst for sustainable rural development in India. It offers insights into the opportunities, challenges, and policy implications associated with harnessing ICTs to transform agriculture and empower rural communities. Through continued research, innovation, and stakeholder collaboration, e-agriculture holds the promise of driving inclusive and resilient growth in India's agrarian landscape. E-agriculture",
+    "cited_by": 3,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "rajyalakshmi2024agriculture"
+  },
+  {
+    "title": "Digital stunt philanthropy",
+    "authors": [
+      "Monica Lea",
+      "Lucia Gomez"
+    ],
+    "year": 2024,
+    "venue": "Routledge eBooks",
+    "doi": "10.4324/9781003468615-21",
+    "url": "https://doi.org/10.4324/9781003468615-21",
+    "abstract": "In today’s philanthropic landscape, digital platforms and social media have revolutionized the way charitable causes gain awareness and support. This chapter investigates the phenomenon of Digital Stunt Philanthropy (DSP), wherein content creators leverage social media platforms to engage audiences in extraordinary stunt activities while promoting philanthropic goals. Artificial Intelligence (AI), operating behind the scenes on these platforms for recommendation, is a fundamental building block of how this type of content is gaining traction and boosting the visibility of philanthropy. Drawing on the case study of “MrBeast” and “Beast Philanthropy,” we analyze the mechanisms of success and the ethics surrounding this emerging trend. Through a combination of mass outreach and AI-powered algorithmic recommendation, DSP offers innovative ways to engage private philanthropic partnerships with corporate sponsors and nonprofit organizations. However, it also raises significant ethical questions regarding client agency, democratic decision-making, and the broader impact of online exposure to philanthropic issues. By examining the dynamics of this rising trend, this research contributes to a deeper understanding of philanthropy in the digital age and the role of algorithms in fostering viral philanthropic-centered content on platforms like YouTube. Insights derived from this study can inform scholars, nonprofit organizations, and content creators about the potential and challenges of merging entertainment with charitable activities in the digital realm. Ultimately, this research underscores the importance of critically examining the ethical implications of leveraging AI-powered social media platforms for philanthropic endeavors, to ensure that such initiatives uphold principles of transparency and accountability for the greater good.",
+    "cited_by": 3,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "lea2024digital"
+  }
+]
