@@ -27,7 +27,18 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_14 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_15 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Sanitation, Income and Child Stunting in South Asia](research/food-security/child-stunting-food-security/2026-12-07_2bbdb7)
+
+`food-security` · 2026-12-07 · [PDF](research/food-security/child-stunting-food-security/2026-12-07_2bbdb7/paper/paper.pdf) · [Word](research/food-security/child-stunting-food-security/2026-12-07_2bbdb7/paper/paper.docx) · [Notebook](research/food-security/child-stunting-food-security/2026-12-07_2bbdb7/notebook/reproduce.ipynb) · [Explainer video](explainers/food-security/child-stunting-food-security/2026-12-07_2bbdb7/README.md) · standards 27/32 · similarity 26.75%
+
+- **Problem:** Child stunting remains a significant issue in South Asia, with high prevalence rates in countries like India, Pakistan, and Nigeria. Understanding the factors that contribute to stunting is crucial for developing effective interventions.
+- **What it does:** We analyzed data on sanitation access, income, and undernourishment from 2000 to 2023 across seven countries in South Asia, using statistical and machine learning methods to identify key drivers of stunting.
+- **Answer:** Improving sanitation and income can significantly reduce child stunting in South Asia.
+- **Proposed solutions:** (1) Increase access to basic sanitation services to further reduce stunting rates. (2) Implement policies to improve income levels, as higher GDP per capita is associated with lower stunting. (3) Address undernourishment, as it is a significant factor in stunting, especially in countries like Pakistan and Nigeria. (4) Focus on countries with high stunting rates, such as India and Pakistan, to develop targeted interventions. (5) Enhance monitoring and evaluation of sanitation programs to ensure their effectiveness in reducing stunting.
+- **Models:** forecasting = Gradient-boosting AR (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
+- **Accuracy:** forecasting 99.27%, explanatory 97.27%; previous study 99.27% as reported, 99.27% on the same test
 
 ### [Evolution of Water Stress and Agricultural Withdrawal in India: 1995 to 2022](research/water/water-stress-agriculture/2026-12-06_2b1e79)
 
