@@ -47,6 +47,7 @@ Every study produced by research-engine, grouped by domain. Regenerated after ea
 
 | Date | Title | Status | Similarity | Standards | Files |
 |---|---|---|---|---|---|
+| 2026-12-08 | Sustainability of Public Debt in Emerging Markets: Evidence from IND and Trend Analysis | complete | 23.6% | 23/32 | [PDF](macroeconomics/public-debt-sustainability/2026-12-08_237540/paper/paper.pdf) · [Word](macroeconomics/public-debt-sustainability/2026-12-08_237540/paper/paper.docx) · [folder](macroeconomics/public-debt-sustainability/2026-12-08_237540) |
 | 2026-12-04 | Growth, Inflation and Public Debt Sustainability in Emerging Markets | complete | 12.3% | 24/32 | [PDF](macroeconomics/public-debt-sustainability/2026-12-04_477d15/paper/paper.pdf) · [Word](macroeconomics/public-debt-sustainability/2026-12-04_477d15/paper/paper.docx) · [folder](macroeconomics/public-debt-sustainability/2026-12-04_477d15) |
 
 ## Public Health

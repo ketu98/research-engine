@@ -1,0 +1,213 @@
+{
+  "similarity_index_pct": 23.58,
+  "largest_single_source_pct": 21.14,
+  "words_checked": 4351,
+  "sources_checked": 41,
+  "per_source": [
+    {
+      "source": "own-paper:macroeconomics/public-debt-sustainability/2026-12-04_477d15",
+      "matched_words": 920,
+      "pct": 21.14
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "matched_words": 400,
+      "pct": 9.19
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-07_2bbdb7",
+      "matched_words": 390,
+      "pct": 8.96
+    },
+    {
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-04_fd2b6b",
+      "matched_words": 384,
+      "pct": 8.83
+    },
+    {
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-06_3ffe00",
+      "matched_words": 361,
+      "pct": 8.3
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-02_d2b935",
+      "matched_words": 361,
+      "pct": 8.3
+    },
+    {
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-02_e793bd",
+      "matched_words": 340,
+      "pct": 7.81
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-06_ceb300",
+      "matched_words": 313,
+      "pct": 7.19
+    },
+    {
+      "source": "own-paper:public-health/renewable-energy-economic-growth-stunting/2026-12-08_8c95be",
+      "matched_words": 284,
+      "pct": 6.53
+    },
+    {
+      "source": "own-paper:economic-development/digital-access-manufacturing-growth-poverty/2026-12-05_d00230",
+      "matched_words": 280,
+      "pct": 6.44
+    },
+    {
+      "source": "own-paper:economic-development/digital-access-economic-growth-poverty/2026-12-05_1e56c0",
+      "matched_words": 252,
+      "pct": 5.79
+    },
+    {
+      "source": "own-paper:economic-development/digital-access-manufacturing-poverty/2026-12-05_a25b5d",
+      "matched_words": 250,
+      "pct": 5.75
+    },
+    {
+      "source": "own-paper:agriculture/digital-access-agricultural-growth-stunting/2026-12-07_f107a0",
+      "matched_words": 250,
+      "pct": 5.75
+    },
+    {
+      "source": "own-paper:agriculture-economy/digital-access-agriculture-poverty/2026-12-06_0e1923",
+      "matched_words": 241,
+      "pct": 5.54
+    },
+    {
+      "source": "own-paper:public-health/renewable-energy-on-stunting-child-health/2026-12-07_7ccda5",
+      "matched_words": 102,
+      "pct": 2.34
+    }
+  ],
+  "paraphrase_flags": [
+    {
+      "sentence": "explores the impact of high public debt on long-run economic growth, using a panel of advanced and emerging economies over nearly four decades.",
+      "source": "own-paper:macroeconomics/public-debt-sustainability/2026-12-04_477d15",
+      "match": "explores the impact of high public debt on long-run economic growth, using a panel of advanced and emerging economies over nearly four decades.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The study suggests that this creates a revenue opportunity for the government as the supplier of special services, such as storage of value, safety, and liquidity.",
+      "source": "own-paper:macroeconomics/public-debt-sustainability/2026-12-04_477d15",
+      "match": "This creates a revenue opportunity for the government as the supplier of special services, such as storage of value, safety, liquidity, and a safe asset.",
+      "cosine": 0.831
+    },
+    {
+      "sentence": "The study assembles an annual country panel for IND and 6 comparator economies (BRA, ZAF, IDN, MEX, TUR, CHN) covering 2000--2029.",
+      "source": "own-paper:macroeconomics/public-debt-sustainability/2026-12-04_477d15",
+      "match": "The study assembles an annual country panel for IND and 6 comparator economies (BRA, ZAF, IDN, MEX, TUR, CHN) covering 2000--2029.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The outcome variable is general government gross debt (% of GDP).",
+      "source": "own-paper:macroeconomics/public-debt-sustainability/2026-12-04_477d15",
+      "match": "The outcome variable is general government gross debt (% of GDP).",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "All series were retrieved programmatically from IMF DataMapper (WEO); Table lists each series, its unit, coverage and source.",
+      "source": "own-paper:macroeconomics/public-debt-sustainability/2026-12-04_477d15",
+      "match": "All series were retrieved programmatically from IMF DataMapper (WEO); Table lists each series, its unit, coverage and source.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Raw downloads, the processed panel and the provenance log are archived with the paper for reproducibility.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "Raw downloads, the processed panel and the provenance log are archived with the paper for reproducibility.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Long-run trends are estimated by ordinary least squares of each country's outcome on calendar year, with heteroskedasticity- and autocorrelation-consistent (HAC) standard errors.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "Long-run trends are estimated by ordinary least squares of each country's outcome on calendar year, with heteroskedasticity- and autocorrelation-consistent (HAC) standard errors.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Because levels of trending series are spuriously correlated, associations between variables are measured on annual growth rates, , or on first differences for percentage shares.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "Because levels of trending series are spuriously correlated, associations between variables are measured on annual growth rates, , or on first differences for percentage shares.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Associations between the outcome and its proximate drivers are estimated with a two-way fixed-effects model on 6479 country-year observations (2000--2029):\n\nwhere  and  are country and year effects, continuous drivers enter in logarithms (coefficients are elasticities) and percentage shares enter in levels.",
+      "source": "own-paper:macroeconomics/public-debt-sustainability/2026-12-04_477d15",
+      "match": "Associations between the outcome and its proximate drivers are estimated with a two-way fixed-effects model on 6479 country-year observations (2000--2029):\n\nwhere  and  are country and year effects, continuous drivers enter in logarithms (coefficients are elasticities) and percentage shares enter in levels.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Standard errors are clustered by country; with few clusters, inference is treated as indicative.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "Standard errors are clustered by country; with few clusters, inference is treated as indicative.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Because no single specification is correct a priori, 7 explanatory models were compared: pooled OLS, country fixed effects, country fixed effects with country-specific trends, first-difference OLS, ridge regression, random forest and gradient boosting.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "Because no single specification is correct a priori, 7 explanatory models were compared: pooled OLS, country fixed effects, country fixed effects with country-specific trends, first-difference OLS, ridge regression, random forest and gradient boosting.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Each was evaluated with blocked time-series cross-validation (3 folds of 4 years: training on earlier years, testing on the following block) by the root-mean-square error of the log outcome, and driver importance was measured by permutation importance.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "Each was evaluated with blocked time-series cross-validation (3 folds of 4 years: training on earlier years, testing on the following block) by the root-mean-square error of the log outcome, and driver importance was measured by permutation importance.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The two-way fixed-effects model is retained for inference on elasticities.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "The two-way fixed-effects model is retained for inference on elasticities.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Eight methods were fitted to log values: a naive drift benchmark, a log-linear trend, Holt's linear exponential smoothing ETS(A,A,N), damped ETS(A,Ad,N), an automatically ordered ARIMA with drift (selected by AIC), the Theta method, and two machine-learning autoregressions on annual growth rates (ridge and gradient boosting), plus an equal-weight ensemble of the three best.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "Eight methods were fitted to log values: a naive drift benchmark, a log-linear trend, Holt's linear exponential smoothing ETS(A,A,N), damped ETS(A,Ad,N), an automatically ordered ARIMA with drift (selected by AIC), the Theta method, and two machine-learning autoregressions on annual growth rates (ridge and gradient boosting), plus an equal-weight ensemble of the three best.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Each was scored by rolling-origin cross-validation (expanding window, 6 origins, horizons 1--5 years) using mean absolute percentage error (MAPE), RMSE and the mean absolute scaled error (MASE).",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "Each was scored by rolling-origin cross-validation (expanding window, 6 origins, horizons 1--5 years) using mean absolute percentage error (MAPE), RMSE and the mean absolute scaled error (MASE).",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The model with the lowest MAPE produces the forecast; its 95\\% prediction intervals are model-based.",
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-04_fd2b6b",
+      "match": "The model with the lowest MAPE produces the forecast; its 95\\% prediction intervals are model-based.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The same competition selects the projection model for emissions intensity.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "The same competition selects the projection model for emissions intensity.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "If you need further analysis or specific insights on any country, please let me know!",
+      "source": "own-paper:macroeconomics/public-debt-sustainability/2026-12-04_477d15",
+      "match": "If you need further analysis or specific insights on any country, please let me know!",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The model competition for forecasting public debt sustainability in emerging markets revealed that the Theta method, a member of the Theta family, outperformed other models in terms of accuracy.",
+      "source": "own-paper:macroeconomics/public-debt-sustainability/2026-12-04_477d15",
+      "match": "The model competition for forecasting public debt sustainability in emerging markets revealed that the Theta method, a member of the Theta method family, outperformed other models in terms of accuracy.",
+      "cosine": 0.936
+    },
+    {
+      "sentence": "Specifically, the Theta method achieved a mean absolute percentage error (MAPE) of 4.503% across six rolling-origin folds, corresponding to an accuracy of 95.5% (see Table and Table).",
+      "source": "own-paper:macroeconomics/public-debt-sustainability/2026-12-04_477d15",
+      "match": "Specifically, the Theta method achieved a mean absolute percentage error (MAPE) of 4.503% over the six rolling-origin folds, corresponding to an accuracy of 95.5%.",
+      "cosine": 0.92
+    },
+    {
+      "sentence": "This model was selected based on the RMSE of the log outcome, using a blocked time-series cross-validation scheme.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-07_2bbdb7",
+      "match": "This model was selected based on the RMSE of the log outcome using a blocked time-series cross-validation scheme.",
+      "cosine": 1.0
+    }
+  ],
+  "verdict": "REVIEW",
+  "thresholds": "PASS if overall < 15%, no single source >= 5%, and at most 2 near-identical sentences (common editorial screening levels; each journal sets its own)."
+}

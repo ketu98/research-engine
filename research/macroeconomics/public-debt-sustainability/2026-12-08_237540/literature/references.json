@@ -1,0 +1,356 @@
+[
+  {
+    "title": "Public Debt and Growth",
+    "authors": [
+      "Jaejoon Woo",
+      "Manmohan Singh Kumar"
+    ],
+    "year": 2010,
+    "venue": "IMF Working Paper",
+    "doi": "10.5089/9781455201853.001",
+    "url": "https://doi.org/10.5089/9781455201853.001",
+    "abstract": "This paper explores the impact of high public debt on long-run economic growth. The analysis, based on a panel of advanced and emerging economies over almost four decades, takes into account a broad range of determinants of growth as well as various estimation issues including reverse causality and endogeneity. In addition, threshold effects, nonlinearities, and differences between advanced and emerging market economies are examined. The empirical results suggest an inverse relationship between initial debt and subsequent growth, controlling for other determinants of growth: on average, a 10 percentage point increase in the initial debt-to-GDP ratio is associated with a slowdown in annual real per capita GDP growth of around 0.2 percentage points per year, with the impact being somewhat smaller in advanced economies. There is some evidence of nonlinearity with higher levels of initial debt having a proportionately larger negative effect on subsequent growth. Analysis of the components of growth suggests that the adverse effect largely reflects a slowdown in labor productivity growth mainly due to reduced investment and slower growth of capital stock.",
+    "cited_by": 878,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "woo2010public"
+  },
+  {
+    "title": "FISCAL POLICY RULES AND THE SUSTAINABILITY OF PUBLIC DEBT IN EUROPE*",
+    "authors": [
+      "Stefan Collignon"
+    ],
+    "year": 2012,
+    "venue": "International Economic Review",
+    "doi": "10.1111/j.1468-2354.2012.00691.x",
+    "url": "https://doi.org/10.1111/j.1468-2354.2012.00691.x",
+    "abstract": "The sustainability of public debt is interpreted as the result of the interaction of fiscal policy with the economic environment, and not as a statistical concept as in most of the recent literature. If debt is not to explode over time, policymakers have to respond to the changing conditions in the macroeconomic environment. This article defines the conditions that will ensure compliance of fiscal policy with the intertemporal budget constraint in the context of Europe's fiscal policy rules. The empirical part of the article reveals that European public debt is sustainable in this respect, but questions regarding long‐run liquidity requirements remain unresolved.",
+    "cited_by": 127,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "collignon2012fiscal"
+  },
+  {
+    "title": "The determinants of the composition of public debt in developing and emerging market countries",
+    "authors": [
+      "Kristine Forslund",
+      "Lycia Lima",
+      "Ugo G. Panizza"
+    ],
+    "year": 2011,
+    "venue": "Review of Development Finance",
+    "doi": "10.1016/j.rdf.2011.09.004",
+    "url": "https://doi.org/10.1016/j.rdf.2011.09.004",
+    "abstract": "This paper uses a new dataset on the composition of public debt in developing and emerging market countries to look at the correlation between country characteristics and domestic debt share. While the paper finds that most variables have the expected sign, it also finds that country characteristics cannot explain regional differences in the composition of public debt. Moreover, the paper finds a weak correlation between inflationary history and the composition of public debt. The paper explores the determinants of this finding and shows that the results are driven by the presence of capital controls.",
+    "cited_by": 118,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "forslund2011determinants"
+  },
+  {
+    "title": "A Risk Management Approach to Emerging Market's Sovereign Debt Sustainability with an Application to Brazilian Data",
+    "authors": [
+      "Marcio García",
+      "Roberto Rigobon B C"
+    ],
+    "year": 2004,
+    "venue": "National Bureau of Economic Research",
+    "doi": "10.3386/w10336",
+    "url": "https://doi.org/10.3386/w10336",
+    "abstract": "In this paper we study the question of debt sustainability from a risk management perspective. The debt accumulation equation for any country involves variables that are stochastic and closely intertwined. When these aspects are taken into consideration the notion of debt sustainability is expanded to studying the stochastic properties of the debt dynamics. We illustrate the methodology by studying the Brazilian case. We find that even though the debt could be sustainable in the absence of risk, there are paths in which it is clearly unsustainable. Furthermore, we show that properties of the debt dynamics are closely related to the spreads on sovereign dollar denominated debt.",
+    "cited_by": 96,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "garca2004risk"
+  },
+  {
+    "title": "Debt Revenue and the Sustainability of Public Debt",
+    "authors": [
+      "Ricardo A.M.R. Reis"
+    ],
+    "year": 2022,
+    "venue": "The Journal of Economic Perspectives",
+    "doi": "10.1257/jep.36.4.103",
+    "url": "https://doi.org/10.1257/jep.36.4.103",
+    "abstract": "While public debt has risen in the last two decades, the return that it offers to investors has fallen, especially relative to the return on private investment. This creates a revenue for the government as the supplier of the special services offered by public bonds, which include storage of value, safety, liquidity, and reprieve from repression. The present value of this debt revenue is large relative to the stock of public debt, keeping it sustainable even as the present value of primary balances is zero or negative. It gives rise to different policy tradeoffs than the conventional analysis of primary balances and makes different recommendation on the effects of austerity, the optimal amount of debt, or the spillovers between monetary and fiscal policy.",
+    "cited_by": 94,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "reis2022debt"
+  },
+  {
+    "title": "Global Debt Report 2025: Financing Growth in a Challenging Debt Market Environment",
+    "authors": [
+      "OECD"
+    ],
+    "year": 2025,
+    "venue": "OECD eBooks",
+    "doi": "10.1787/8ee42b13-en",
+    "url": "https://doi.org/10.1787/8ee42b13-en",
+    "abstract": "Global debt markets have played a key role in supporting the recoveries from the 2008 financial crisis and COVID-19 pandemic, continuously providing capital to governments and companies. But their role needs to shift from supporting recovery to financing investment and growth. This will be a challenge. Debt levels are already high and increasingly costly, economic growth is slowing, and geopolitical risks are rising. The report analyses the latest trends in global sovereign and corporate bond markets up to end 2024. It also looks at sovereign borrowing in emerging markets and developing economies and assesses how debt markets could help finance the climate transition.",
+    "cited_by": 66,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "oecd2025global"
+  },
+  {
+    "title": "Interest-Growth Differentials and Debt Limits in Advanced Economies",
+    "authors": [
+      "Philip Barrett"
+    ],
+    "year": 2018,
+    "venue": "IMF Working Paper",
+    "doi": "10.5089/9781484350980.001",
+    "url": "https://doi.org/10.5089/9781484350980.001",
+    "abstract": "Do persistently low nominal interest rates mean that governments can safely borrow more? To addresses this question, I extend the model of Ghosh et al. [2013] to allow for persistent stochastic changes in nominal interest and growth rates. The key model parameter is the long-run difference between nominal interest and growth rates; if negative, maximum sustainable debts (debt limits) are unbounded. I show how both VAR- and spectral-based methods produce negative point estimates of this long-run differential, but cannot reject positive values at standard significance levels. I calibrate the model to the UK using positive but statistically plausible average interest-growth differentials. This produces debt limits which increase by only around 5% GDP as interest rates fall after 2008. In contrast, only a tiny change in the long-run average interest-growth differential – from the 95th to the 97.5th percentile of the distribution – is required to move average debt limits by the same amount.",
+    "cited_by": 40,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "barrett2018interest"
+  },
+  {
+    "title": "The Impact of Debt Sustainability and the Level of Debt on Emerging Markets Spreads",
+    "authors": [
+      "Nazim Belhocine",
+      "Salvatore Dell’Erba"
+    ],
+    "year": 2013,
+    "venue": "IMF Working Paper",
+    "doi": "10.5089/9781484382769.001",
+    "url": "https://doi.org/10.5089/9781484382769.001",
+    "abstract": "How do financial markets respond to concerns over debt sustainability and the level of public debt in emerging markets? We introduce a measure of debt sustainability – the difference between the debt stabilizing primary balance and the primary balance–in an otherwise standard spread regression model applied to a panel of 26 emerging market economies. We find that debt sustainability is an important determinant of spreads. In addition, using a panel smooth transition regression model, we find that the sensitivity of spreads to debt sustainability doubles as public debt increases above 45 percent of GDP. These results suggest that market interest rates react more to debt sustainability concerns in a country with a high level of debt compared to a country with a low level of debt.",
+    "cited_by": 36,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "belhocine2013impact"
+  },
+  {
+    "title": "Assessing Debt Sustainability in Emerging Market Economies Using Stochastic Simulation Methods",
+    "authors": [
+      "Philippe Karam",
+      "Doug Hostland"
+    ],
+    "year": 2005,
+    "venue": "IMF Working Paper",
+    "doi": "10.5089/9781451862454.001",
+    "url": "https://doi.org/10.5089/9781451862454.001",
+    "abstract": "This paper applies stochastic simulation methods to assess debt sustainability in emerging market economies and provide probability measures for projections of the external and public debt burden over the medium term. The vulnerability of public debt to adverse shocks is determined by a number of interrelated factors, including the volatility of output, financial fragility, the endogenous response of the risk premium, and sudden stops in private capital flows. The vulnerability of external debt is sensitive to the determination of the exchange rate and to the pricing of traded goods. We show that fiscal policy can act in a preemptive manner to prevent the debt burden from rising significantly over the medium term. This requires flexibility in fiscal planning, which many emerging market economies lack. Emerging market economies therefore face a difficult trade-off between managing the risk of a debt crisis and pursuing other important fiscal policy objectives.",
+    "cited_by": 33,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "karam2005assessing"
+  },
+  {
+    "title": "Public debt sustainability and debt dynamics: The case of Tanzania",
+    "authors": [
+      "Maureen Were",
+      "Lekinyi N Mollel"
+    ],
+    "year": 2020,
+    "venue": "WIDER Working Paper Series",
+    "doi": "10.35188/unu-wider/2020/869-6",
+    "url": "https://doi.org/10.35188/unu-wider/2020/869-6",
+    "abstract": "Rising public debt in sub-Saharan Africa remains a matter of concern. We provide an analysis of public debt and debt sustainability in Tanzania, focusing on external debt. Though current and previous analyses using the IMF-World Bank debt sustainability framework indicate low risk of public external debt distress, these analyses are sensitive to exchange rate volatility and export shocks and are predicated on strong assumptions of robust future economic growth and reduced government borrowing. Moreover, empirical evidence of debt sustainability based on the fiscal reaction function approach is weak. The challenge lies in ensuring debt remains sustainable, given the need to scale up development expenditure to address infrastructure gaps amid dwindling donor financing and vulnerability to exogenous shocks, particularly in light of the COVID-19 pandemic. Rapid debt accumulation—particularly commercial debt—could expose Tanzania to external risks. Leveraging on concessional borrowing, efficient public investment, enhanced debt management, and domestic resource mobilization are critical.",
+    "cited_by": 30,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "were2020public"
+  },
+  {
+    "title": "World Economic Outlook, September 2003: Public Debt in Emerging Markets",
+    "authors": [
+      "IMF. Research Dept."
+    ],
+    "year": 2003,
+    "venue": "World economic outlook",
+    "doi": "10.5089/9781589062832.081",
+    "url": "https://doi.org/10.5089/9781589062832.081",
+    "abstract": "The World Economic Outlook, published twice a year in English, French, Spanish, and Arabic, presents IMF staff economists' analyses of global economic developments during the near and medium term. Chapters give an overview of the world economy; consider issues affecting industrial countries, and economics in transition to market; and address topics of pressing current interest. Annexes, boxes, charts, and an extensive statistical appendix augment the text.",
+    "cited_by": 26,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "dept2003world"
+  },
+  {
+    "title": "Market Reforms and Public Debt Dynamics in Emerging Market and Developing Economies",
+    "authors": [
+      "Zamid Aligishiev",
+      "Gabriela Cugat",
+      "Romain Duval",
+      "Davide Furceri",
+      "João Tovar Jalles",
+      "Margaux MacDonald"
+    ],
+    "year": 2023,
+    "venue": "IMF staff discussion note",
+    "doi": "10.5089/9798400247101.006",
+    "url": "https://doi.org/10.5089/9798400247101.006",
+    "abstract": "Many emerging market and developing economies face a difficult trade-off between economic support and fiscal sustainability. Market-oriented structural reforms ease this trade-off by promoting economic growth and strengthening public finances. The empirical analysis in this note, based on 62 EMDEs over 1973-2014, shows that reforms are associated with sizeable and long-lasting reductions in the debt-to-GDP ratio mainly through higher fiscal revenues and lower borrowing costs. These effects are larger in countries with greater tax efficiency, lower informality, and higher initial debt. Moreover, a model-based analysis elaborates on how such fiscal gains can be enhanced when revenue windfalls associated with reforms are saved or channeled through higher public investment.",
+    "cited_by": 9,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "aligishiev2023market"
+  },
+  {
+    "title": "The ‘Hidden Cost’ of Sustainable Debt Financing in Emerging Markets",
+    "authors": [
+      "Jamie Rickman",
+      "Sumit Kothari",
+      "Nadia Ameli"
+    ],
+    "year": 2024,
+    "venue": "Research Square",
+    "doi": "10.21203/rs.3.rs-5246329/v1",
+    "url": "https://doi.org/10.21203/rs.3.rs-5246329/v1",
+    "abstract": "International sustainable debt markets are a critical source of capital for EMDEs progressing sustainable development and climate goals. However, finance provided in ‘hard’ currencies preferred by international investors, rather than local currencies in which borrowers earn revenue, transfers currency risk from developed country lenders to EMDE borrowers. This shift amplifies financial vulnerabilities at both the micro and macroeconomic level. Here we investigate the risk factors influencing the currency composition of EMDE sustainable corporate debt over the past two decades. We show that EMDE borrowers choose hard currency financing as the price for market access during volatile periods, creating a ‘hidden cost’ of sustainable debt. In addition to currency risk, global uncertainty depresses access to local currency financing in a ‘flight-to-safety’ phenomenon. A ‘ratings trap’ further develops whereby improved sovereign credit ratings increase foreign currency borrowing with potentially negative feedback effects on sovereign credit stability and ongoing access to debt markets.",
+    "cited_by": 2,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "rickman2024hidden"
+  },
+  {
+    "title": "Fiscal Sustainability and Public Debt Risks: A Comparative Macroeconomic Study of Advanced and Emerging Economies",
+    "authors": [
+      "Xinyue Liang"
+    ],
+    "year": 2025,
+    "venue": "Advances in Economics Management and Political Sciences",
+    "doi": "10.54254/2754-1169/2025.bl30708",
+    "url": "https://doi.org/10.54254/2754-1169/2025.bl30708",
+    "abstract": "In the post-pandemic world economy, public debt has reached unprecedented levels. Fiscal sustainability and debt risk management have thus become central to macroeconomic stability. This paper reviews theoretical and empirical perspectives on fiscal sustainability and compares how advanced economies and emerging market economies differ in debt dynamics, risk structures, and policy responses. It discusses key indicators such as the debt-to-GDP ratio, fiscal deficit, and the interest-growth differential (r-g). The findings reveal that while advanced economies can sustain high debt levels due to institutional credibility and negative r-g, emerging markets remain vulnerable to external shocks and refinancing pressures. This comparative analysis underscores the necessity of context-specific, multi-dimensional frameworks for assessing fiscal health, moving beyond a one-size-fits-all approach based solely on debt thresholds. The paper concludes with suggestions for future research directions, including the integration of institutional quality and climate-related fiscal risks into sustainability analysis.",
+    "cited_by": 1,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "liang2025fiscal"
+  },
+  {
+    "title": "Rethinking Indonesia's Public Debt in the Era of Negative Interest Rate-Growth Differentials",
+    "authors": [
+      "Mervin Goklas Hamonangan"
+    ],
+    "year": 2025,
+    "venue": "arXiv preprint",
+    "doi": "",
+    "url": "http://arxiv.org/abs/2507.18092v1",
+    "abstract": "This study contributes to the discussion about how higher public debt may not be costly because of the negative interest rate-growth differentials by simulating OLG models introduced by Blanchard (2019) under uncertainty, showing debt and welfare dynamics in two scenarios: intergenerational transfers and debt rollovers in the case of Indonesia. The simulation is done by modifying the model parameters based on interest rate-growth differentials historic data from 2004-2019. It is found that the fiscal consensus does not hold when implementing Blanchard (2019) analysis with Indonesian-based rate parameters. Increasing public debt makes the economy more volatile and high risk. Modifying other factors supports the initial finding, with lower initial endowment diminishing the benefits of public debt and higher capital share under Cobb-Douglas. When the threat of debt explosion appears, efforts to reduce debt share will reduce the welfare of the society. The policy implication is to be careful of the opportunity. Increasing public debt may not be the way to go, avoiding possible dire consequences.",
+    "cited_by": 0,
+    "type": "misc",
+    "via": "arXiv",
+    "key": "hamonangan2025rethinking"
+  },
+  {
+    "title": "An early warning system for emerging markets",
+    "authors": [
+      "Artem Kraevskiy",
+      "Artem Prokhorov",
+      "Evgeniy Sokolovskiy"
+    ],
+    "year": 2024,
+    "venue": "arXiv preprint",
+    "doi": "",
+    "url": "http://arxiv.org/abs/2404.03319v3",
+    "abstract": "Financial markets of emerging economies are vulnerable to extreme and cascading information spillovers, surges, sudden stops and reversals. With this in mind, we develop a new online early warning system (EWS) to detect what is referred to as `concept drift' in machine learning, as a `regime shift' in economics and as a `change-point' in statistics. The system explores nonlinearities in financial information flows and remains robust to heavy tails and dependence of extremes. The key component is the use of conditional entropy, which captures shifts in various channels of information transmission, not only in conditional mean or variance. We design a baseline method, and adapt it to a modern high-dimensional setting through the use of random forests and copulas. We show the relevance of each system component to the analysis of emerging markets. The new approach detects significant shifts where conventional methods fail. We explore when this happens using simulations and we provide two illustrations when the methods generate meaningful warnings. The ability to detect changes early helps improve resilience in emerging markets against shocks and provides new economic and financial insights into their operation.",
+    "cited_by": 0,
+    "type": "misc",
+    "via": "arXiv",
+    "key": "kraevskiy2024early"
+  },
+  {
+    "title": "How do financial variables impact public debt growth in China? An empirical study based on Markov regime-switching model",
+    "authors": [
+      "Tianbao Zhou",
+      "Zhixin Liu",
+      "Yingying Xu"
+    ],
+    "year": 2024,
+    "venue": "arXiv preprint",
+    "doi": "",
+    "url": "http://arxiv.org/abs/2407.02183v1",
+    "abstract": "The deep financial turmoil in China caused by the COVID-19 pandemic has exacerbated fiscal shocks and soaring public debt levels, which raises concerns about the stability and sustainability of China's public debt growth in the future. This paper employs the Markov regime-switching model with time-varying transition probability (TVTP-MS) to investigate the growth pattern of China's public debt and the impact of financial variables such as credit, house prices and stock prices on the growth of public debt. We identify two distinct regimes of China's public debt, i.e., the surge regime with high growth rate and high volatility and the steady regime with low growth rate and low volatility. The main results are twofold. On the one hand, an increase in the growth rate of the financial variables helps to moderate the growth rate of public debt, whereas the effects differ between the two regimes. More specifically, the impacts of credit and house prices are significant in the surge regime, whereas stock prices affect public debt growth significantly in the steady regime. On the other hand, a higher growth rate of financial variables also increases the probability of public debt either staying in or switching to the steady regime. These findings highlight the necessity of aligning financial adjustments with the prevailing public debt regime when developing sustainable fiscal policies.",
+    "cited_by": 0,
+    "type": "misc",
+    "via": "arXiv",
+    "key": "zhou2024financial"
+  },
+  {
+    "title": "Business-Driven Technical Debt Prioritization: An Industrial Case Study",
+    "authors": [
+      "Rodrigo Rebouças de Almeida",
+      "Rafael do Nascimento Ribeiro",
+      "Christoph Treude",
+      "Uirá Kulesza"
+    ],
+    "year": 2020,
+    "venue": "arXiv preprint",
+    "doi": "",
+    "url": "http://arxiv.org/abs/2010.09711v2",
+    "abstract": "Incorporating the business perspective into prioritizing technical debt is essential to contribute to decision making in industry. In this paper, we evolve and evaluate a business-driven approach for technical debt prioritization. The approach was evaluated during a five-month industrial case study with business and technical stakeholders' active participation. The results show that the approach contributed to aligning business criteria between the business and technical stakeholders. We also observed a downward trend in the amount of technical debt that affects high-value business assets. Moreover, we identified eight business factors that affect the decision making related to the prioritization of technical debt. The study results suggest that the proposed business-driven technical debt prioritization approach can help teams to focus their efforts on paying off the business' most relevant debt.",
+    "cited_by": 0,
+    "type": "misc",
+    "via": "arXiv",
+    "key": "almeida2020business"
+  },
+  {
+    "title": "Bio-inspired Synthetic Ivory as a Sustainable Material for Piano Keys",
+    "authors": [
+      "Dieter Fischer",
+      "Sarah Parks",
+      "Jochen Mannhart"
+    ],
+    "year": 2019,
+    "venue": "arXiv preprint",
+    "doi": "",
+    "url": "http://arxiv.org/abs/1912.06481v1",
+    "abstract": "Natural ivory is no longer readily or legally available, as it is obtained primarily from elephant tusks, which now enjoy international protection. Ivory, however, is the best material known for piano keys. We present a hydroxylapatite-gelatin biocomposite that is chemically identical to natural ivory but with functional properties optimized to replace it. As this biocomposite is fabricated from abundant materials in an environmentally friendly process and is furthermore biodegradable, it is a sustainable solution for piano keys with the ideal functional properties of natural ivory.",
+    "cited_by": 0,
+    "type": "misc",
+    "via": "arXiv",
+    "key": "fischer2019inspired"
+  },
+  {
+    "title": "Growth, Industrial Externality, Prospect Dynamics, and Well-being on Markets",
+    "authors": [
+      "Emmanuel Chauvet"
+    ],
+    "year": 2018,
+    "venue": "arXiv preprint",
+    "doi": "",
+    "url": "http://arxiv.org/abs/1812.09302v4",
+    "abstract": "Functions or 'functionings' enable to give a structure to any activity and their combinations constitute the capabilities which characterize economic assets such as work utility. The basic law of supply and demand naturally emerges from that structure while integrating this utility within frames of reference in which conditions of growth and associated inflation are identified in the exchange mechanisms. Growth sustainability is built step by step taking into account functional and organizational requirements which are followed through a project up to a product delivery with different levels of externalities. Entering the market through that structure leads to designing basic equations of its dynamics and to finding canonical solutions, or particular equilibria, after specifying the notion of maturity introduced in order to refine the basic model. This approach allows to tackle behavioral foundations of Prospect Theory through a generalization of its probability weighting function for rationality analyses which apply to Western, Educated, Industrialized, Rich, and Democratic societies as well as to the poorest ones. The nature of reality and well-being appears then as closely related to the relative satisfaction reached on the market, as it can be conceived by an agent, according to business cycles; this reality being the result of the complementary systems that govern human mind as structured by rational psychologists. The final concepts of growth integrate and extend the maturity part of the behavioral model into virtuous or erroneous sustainability.",
+    "cited_by": 0,
+    "type": "misc",
+    "via": "arXiv",
+    "key": "chauvet2018growth"
+  },
+  {
+    "title": "On the Optimal Management of Public Debt: a Singular Stochastic Control Problem",
+    "authors": [
+      "Giorgio Ferrari"
+    ],
+    "year": 2016,
+    "venue": "arXiv preprint",
+    "doi": "",
+    "url": "http://arxiv.org/abs/1607.04153v3",
+    "abstract": "Consider the problem of a government that wants to reduce the debt-to-GDP (gross domestic product) ratio of a country. The government aims at choosing a debt reduction policy which minimises the total expected cost of having debt, plus the total expected cost of interventions on the debt ratio. We model this problem as a singular stochastic control problem over an infinite time-horizon. In a general not necessarily Markovian framework, we first show by probabilistic arguments that the optimal debt reduction policy can be expressed in terms of the optimal stopping rule of an auxiliary optimal stopping problem. We then exploit such link to characterise the optimal control in a two-dimensional Markovian setting in which the state variables are the level of the debt-to-GDP ratio and the current inflation rate of the country. The latter follows uncontrolled Ornstein-Uhlenbeck dynamics and affects the growth rate of the debt ratio. We show that it is optimal for the government to adopt a policy that keeps the debt-to-GDP ratio under an inflation-dependent ceiling. This curve is given in terms of the solution of a nonlinear integral equation arising in the study of a fully two-dimensional optimal stopping problem.",
+    "cited_by": 0,
+    "type": "misc",
+    "via": "arXiv",
+    "key": "ferrari2016optimal"
+  },
+  {
+    "title": "Automated Trading Systems: Developed and Emerging Capital Markets",
+    "authors": [
+      "Ondrej Hudak",
+      "Jana Tothova"
+    ],
+    "year": 2005,
+    "venue": "arXiv preprint",
+    "doi": "",
+    "url": "http://arxiv.org/abs/physics/0505032v2",
+    "abstract": "Automated trading systems on developed and emerging capital markets are studied in this paper. The standard for developed market is automated trading system with 40-days simple moving average. We tested it for the index SIX Industrial for 1000 and 730 trading days of the slovak emerging capital market. The Buy and Hold trading system was 7.80 times more profitable than this etalon trading system for active trading. Taking of profitable standard trading system from a developed capital market does not lead to optimal results on the emerging capital markets. We then studied optimized standard trading system based on the simple moving average. The parameter of optimization was the number of weeks. An optimal system was that with 5 weeks. This trading system has some of its characteristics comparable with the etalon trading system on the NYSE Composite Index. The emerging market is more risky than the developed market. The profit on the emerging market is also higher. The range of optimized system parameter is quite robust. Observed was increase of number of trades in the range from the 21 weeks to the 25 weeks. This indicates creation of a new optimal middle range trading system. Results of testing for liquid shares are quantitatively similar.",
+    "cited_by": 0,
+    "type": "misc",
+    "via": "arXiv",
+    "key": "hudak2005automated"
+  }
+]

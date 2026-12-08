@@ -2,7 +2,11 @@
 
 Plain-language video explainers of every study in [research/](../research), for readers with no technical background. Each folder has the video (with captions), subtitles, the script and the paper.
 
-_18 explainers. Auto-updated after every run._
+_19 explainers. Auto-updated after every run._
+
+### [Debt in Emerging Markets](macroeconomics/public-debt-sustainability/2026-12-08_237540/README.md)
+
+`macroeconomics` · 2026-12-08 · [Watch](macroeconomics/public-debt-sustainability/2026-12-08_237540/explainer.mp4) · [Vertical](macroeconomics/public-debt-sustainability/2026-12-08_237540/explainer_vertical.mp4) · [Captions](macroeconomics/public-debt-sustainability/2026-12-08_237540/captions.srt) · [Script](macroeconomics/public-debt-sustainability/2026-12-08_237540/script.md) · [Paper](macroeconomics/public-debt-sustainability/2026-12-08_237540/paper.pdf)
 
 ### [Renewable Energy and Growth](public-health/renewable-energy-economic-growth-stunting/2026-12-08_8c95be/README.md)
 

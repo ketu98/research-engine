@@ -27,7 +27,18 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_18 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_19 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Sustainability of Public Debt in Emerging Markets: Evidence from IND and Trend Analysis](research/macroeconomics/public-debt-sustainability/2026-12-08_237540)
+
+`macroeconomics` · 2026-12-08 · [PDF](research/macroeconomics/public-debt-sustainability/2026-12-08_237540/paper/paper.pdf) · [Word](research/macroeconomics/public-debt-sustainability/2026-12-08_237540/paper/paper.docx) · [Notebook](research/macroeconomics/public-debt-sustainability/2026-12-08_237540/notebook/reproduce.ipynb) · [Explainer video](explainers/macroeconomics/public-debt-sustainability/2026-12-08_237540/README.md) · standards 23/32 · similarity 23.58%
+
+- **Problem:** Is the general government debt ratio on a sustainable path given growth and inflation dynamics?
+- **What it does:** Open data were analysed with trend, decomposition, regression and forecasting models selected by cross-validation.
+- **Answer:** General government gross debt in IND changed by +3.50 percentage points between 2000 and 2029.
+- **Proposed solutions:** (1) See the Discussion section of the paper.
+- **Models:** forecasting = Theta (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
+- **Accuracy:** forecasting 95.50%, explanatory 82.77%; previous study 95.50% as reported, 95.50% on the same test
 
 ### [Impact of Renewable Energy on Economic Growth and Stunting in India and Similar Economies](research/public-health/renewable-energy-economic-growth-stunting/2026-12-08_8c95be)
 

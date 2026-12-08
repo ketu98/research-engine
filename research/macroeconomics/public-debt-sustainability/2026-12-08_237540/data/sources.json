@@ -1,0 +1,47 @@
+[
+  {
+    "indicator": "GGXWDG_NGDP",
+    "label": "General government gross debt",
+    "unit": "% of GDP",
+    "status": "ok",
+    "rows": 6586,
+    "years": [
+      2000,
+      2029
+    ],
+    "source": "IMF DataMapper (WEO)",
+    "url": "https://www.imf.org/external/datamapper/api/v1/GGXWDG_NGDP/IND/BRA/ZAF/IDN/MEX/TUR/CHN",
+    "licence": "IMF terms of use",
+    "retrieved": "2026-12-08T12:28:49"
+  },
+  {
+    "indicator": "NGDP_RPCH",
+    "label": "Real GDP growth",
+    "unit": "%",
+    "status": "ok",
+    "rows": 6764,
+    "years": [
+      2000,
+      2029
+    ],
+    "source": "IMF DataMapper (WEO)",
+    "url": "https://www.imf.org/external/datamapper/api/v1/NGDP_RPCH/IND/BRA/ZAF/IDN/MEX/TUR/CHN",
+    "licence": "IMF terms of use",
+    "retrieved": "2026-12-08T12:28:49"
+  },
+  {
+    "indicator": "PCPIPCH",
+    "label": "Inflation, average consumer prices",
+    "unit": "%",
+    "status": "ok",
+    "rows": 6707,
+    "years": [
+      2000,
+      2029
+    ],
+    "source": "IMF DataMapper (WEO)",
+    "url": "https://www.imf.org/external/datamapper/api/v1/PCPIPCH/IND/BRA/ZAF/IDN/MEX/TUR/CHN",
+    "licence": "IMF terms of use",
+    "retrieved": "2026-12-08T12:28:49"
+  }
+]

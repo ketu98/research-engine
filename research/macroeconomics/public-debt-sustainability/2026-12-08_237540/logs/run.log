@@ -1,0 +1,42 @@
+2026-12-08 12:28:49,056 INFO research_engine.llm: LLM provider 'gemini' not available
+2026-12-08 12:28:49,056 INFO research_engine.llm: LLM provider 'groq' not available
+2026-12-08 12:28:49,211 WARNING research_engine.llm: GitHub Models probe failed: GitHub Models returned non-JSON (text/plain): 'OK\r\n'
+2026-12-08 12:28:49,213 INFO research_engine.llm: LLM provider 'github' not available
+2026-12-08 12:28:49,213 INFO research_engine.llm: LLM provider: ollama (qwen2.5:7b) -> fallbacks template
+2026-12-08 12:28:49,213 INFO research_engine: Study: Growth, Inflation and Public Debt Sustainability in Emerging Markets
+2026-12-08 12:28:49,235 INFO research_engine.sources: Fetched debt              6586 rows from IMF DataMapper (WEO)
+2026-12-08 12:28:49,251 INFO research_engine.sources: Fetched growth            6764 rows from IMF DataMapper (WEO)
+2026-12-08 12:28:49,267 INFO research_engine.sources: Fetched inflation         6707 rows from IMF DataMapper (WEO)
+2026-12-08 12:28:49,477 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-08 12:29:04,593 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-08 12:29:34,867 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-08 12:30:34,990 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'public debt sustainability emerging markets growth interest differential' (HTTPError)
+2026-12-08 12:30:34,993 INFO research_engine: References: 22 (0 curated)
+2026-12-08 13:08:38,987 INFO research_engine: Figures: 4
+2026-12-08 15:09:51,104 WARNING research_engine: Removed 2 sentence(s) with unsupported numbers
+2026-12-08 15:25:09,528 ERROR traitlets: Timeout waiting for execute reply (900s).
+2026-12-08 15:25:11,246 WARNING research_engine.notebook: Notebook execution failed (saved unexecuted): A cell timed out while it was being executed, after 900 seconds.
+The message was: Cell execution timed out.
+Here is a preview of the cell contents:
+-------------------
+scratch = RUN / 'notebook' / '_rerun'
+for sub in ['analysis/tables', 'figures', 'data/processed']:
+    (scratch / sub).mkdir(parents
+2026-12-08 15:26:59,544 INFO phonemizer: initializing backend espeak-1.52.0
+2026-12-08 15:27:04,618 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-08 15:27:07,911 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-08 15:27:17,519 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-08 15:27:37,654 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-08 15:27:42,269 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-08 15:27:46,719 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-08 15:27:50,572 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-08 15:27:56,247 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-08 15:28:07,943 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-08 15:28:13,583 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-08 15:28:19,199 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-08 15:28:21,454 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-08 15:28:25,018 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-08 15:28:37,788 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-08 15:28:40,312 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-08 15:35:36,768 INFO research_engine.explainer: Explainer videos: explainers/macroeconomics/public-debt-sustainability/2026-12-08_237540 (233 s, landscape, portrait)
+2026-12-08 15:35:36,809 INFO research_engine: Done: research/macroeconomics/public-debt-sustainability/2026-12-08_237540
