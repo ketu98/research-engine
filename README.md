@@ -27,7 +27,17 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_17 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_18 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Impact of Renewable Energy on Economic Growth and Stunting in India and Similar Economies](research/public-health/renewable-energy-economic-growth-stunting/2026-12-08_8c95be)
+
+`public-health` · 2026-12-08 · [PDF](research/public-health/renewable-energy-economic-growth-stunting/2026-12-08_8c95be/paper/paper.pdf) · [Word](research/public-health/renewable-energy-economic-growth-stunting/2026-12-08_8c95be/paper/paper.docx) · [Notebook](research/public-health/renewable-energy-economic-growth-stunting/2026-12-08_8c95be/notebook/reproduce.ipynb) · [Explainer video](explainers/public-health/renewable-energy-economic-growth-stunting/2026-12-08_8c95be/README.md) · standards 28/29 · similarity 35.95%
+
+- **Problem:** This study examines how renewable energy affects economic growth and stunting rates in India and similar economies, addressing the relevance of sustainable development goals in these regions.
+- **What it does:** We analyzed data from 2000 to 2023 on renewable energy consumption, economic growth, and stunting rates in India and six other countries, using statistical methods like panel regression and machine learning models.
+- **Answer:** Renewable energy consumption in India and similar economies impacts economic growth and stunting rates.
+- **Proposed solutions:** (1) Increase investment in renewable energy infrastructure to potentially boost economic growth (2) Implement policies to reduce stunting rates by increasing access to renewable energy (3) Promote urbanization to improve living standards and economic opportunities (4) Enhance GDP per capita growth through sustainable energy practices (5) Monitor and adjust renewable energy policies to address negative impacts on GDP growth
+- **Models:** forecasting = None (best of 0); explanation = Random forest (best of 7); writer = ollama (qwen2.5:7b)
 
 ### [Impact of Renewable Energy on Stunting and Child Health in India and Similar Economies](research/public-health/renewable-energy-on-stunting-child-health/2026-12-07_7ccda5)
 

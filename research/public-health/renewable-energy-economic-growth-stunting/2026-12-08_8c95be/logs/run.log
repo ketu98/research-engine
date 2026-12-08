@@ -1,0 +1,33 @@
+2026-12-08 02:07:20,137 INFO research_engine.llm: LLM provider 'gemini' not available
+2026-12-08 02:07:20,137 INFO research_engine.llm: LLM provider 'groq' not available
+2026-12-08 02:07:20,282 WARNING research_engine.llm: GitHub Models probe failed: GitHub Models returned non-JSON (text/plain): 'OK\r\n'
+2026-12-08 02:07:20,283 INFO research_engine.llm: LLM provider 'github' not available
+2026-12-08 02:07:20,283 INFO research_engine.llm: LLM provider: ollama (qwen2.5:7b) -> fallbacks template
+2026-12-08 02:07:20,283 INFO research_engine: Study: Impact of Renewable Energy on Economic Growth and Stunting in India and Similar Economies
+2026-12-08 02:07:20,288 INFO research_engine.sources: Fetched gdp_growth         168 rows from World Bank WDI
+2026-12-08 02:07:20,290 INFO research_engine.sources: Fetched renewable_energy   154 rows from World Bank WDI
+2026-12-08 02:07:20,556 INFO research_engine.sources: Fetched stunting_rate      168 rows from World Bank WDI
+2026-12-08 02:07:20,558 INFO research_engine.sources: Fetched gdp_per_capita     168 rows from World Bank WDI
+2026-12-08 02:07:20,898 INFO research_engine.sources: Fetched urban_population   168 rows from World Bank WDI
+2026-12-08 02:07:22,554 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-08 02:07:37,800 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-08 02:08:07,916 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-08 02:09:08,157 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'renewable energy economic growth India' (HTTPError)
+2026-12-08 02:09:09,590 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-08 02:09:26,340 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-08 02:09:56,530 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-08 02:10:56,665 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'renewable energy and stunting in developing countries' (HTTPError)
+2026-12-08 02:10:58,384 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-08 02:11:14,782 INFO research_engine: References: 25 (0 curated)
+2026-12-08 02:11:22,274 INFO research_engine: Figures: 2
+2026-12-08 03:18:24,233 INFO phonemizer: initializing backend espeak-1.52.0
+2026-12-08 03:18:30,724 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-08 03:18:33,689 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-08 03:19:05,104 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-08 03:19:09,157 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-08 03:19:13,315 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-08 03:19:15,801 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-08 03:19:21,443 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-08 03:19:42,782 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-08 03:25:23,878 INFO research_engine.explainer: Explainer videos: explainers/public-health/renewable-energy-economic-growth-stunting/2026-12-08_8c95be (196 s, landscape, portrait)
+2026-12-08 03:25:23,923 INFO research_engine: Done: research/public-health/renewable-energy-economic-growth-stunting/2026-12-08_8c95be

@@ -1,0 +1,171 @@
+{
+  "similarity_index_pct": 35.95,
+  "largest_single_source_pct": 14.67,
+  "words_checked": 2918,
+  "sources_checked": 43,
+  "per_source": [
+    {
+      "source": "own-paper:economic-development/digital-access-manufacturing-poverty/2026-12-05_a25b5d",
+      "matched_words": 428,
+      "pct": 14.67
+    },
+    {
+      "source": "own-paper:economic-development/digital-access-manufacturing-growth-poverty/2026-12-05_d00230",
+      "matched_words": 395,
+      "pct": 13.54
+    },
+    {
+      "source": "own-paper:agriculture/digital-access-agricultural-growth-stunting/2026-12-07_f107a0",
+      "matched_words": 357,
+      "pct": 12.23
+    },
+    {
+      "source": "own-paper:public-health/renewable-energy-on-stunting-child-health/2026-12-07_7ccda5",
+      "matched_words": 354,
+      "pct": 12.13
+    },
+    {
+      "source": "own-paper:economic-development/digital-access-economic-growth-poverty/2026-12-05_1e56c0",
+      "matched_words": 327,
+      "pct": 11.21
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-06_ceb300",
+      "matched_words": 295,
+      "pct": 10.11
+    },
+    {
+      "source": "own-paper:agriculture-economy/digital-access-agriculture-poverty/2026-12-06_0e1923",
+      "matched_words": 287,
+      "pct": 9.84
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-07_2bbdb7",
+      "matched_words": 275,
+      "pct": 9.42
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "matched_words": 264,
+      "pct": 9.05
+    },
+    {
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-04_fd2b6b",
+      "matched_words": 259,
+      "pct": 8.88
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-02_d2b935",
+      "matched_words": 256,
+      "pct": 8.77
+    },
+    {
+      "source": "own-paper:macroeconomics/public-debt-sustainability/2026-12-04_477d15",
+      "matched_words": 253,
+      "pct": 8.67
+    },
+    {
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-06_3ffe00",
+      "matched_words": 242,
+      "pct": 8.29
+    },
+    {
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-02_e793bd",
+      "matched_words": 224,
+      "pct": 7.68
+    },
+    {
+      "source": "own-paper:economic-development/renewable-energy-economic-growth-poverty-india/2026-12-05_2cf02a",
+      "matched_words": 220,
+      "pct": 7.54
+    }
+  ],
+  "paraphrase_flags": [
+    {
+      "sentence": "specifically examines the influence of agriculture, renewable energy, international trade, and economic growth on India's environmental sustainability.",
+      "source": "ref:raihan2024influence — The Influence of Agriculture, Renewable Energy, International Trade, and Economi",
+      "match": "The Influence of Agriculture, Renewable Energy, International Trade, and Economic Growth on India's Environmental Sustainability.",
+      "cosine": 0.885
+    },
+    {
+      "sentence": "The outcome variable is gdp growth (annual %) (%).",
+      "source": "own-paper:economic-development/digital-access-economic-growth-poverty/2026-12-05_1e56c0",
+      "match": "The outcome variable is gdp growth (annual %) (%).",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "All series were retrieved programmatically from World Bank WDI; Table lists each series, its unit, coverage and source.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "All series were retrieved programmatically from World Bank WDI; Table lists each series, its unit, coverage and source.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Raw downloads, the processed panel and the provenance log are archived with the paper for reproducibility.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "Raw downloads, the processed panel and the provenance log are archived with the paper for reproducibility.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Long-run trends are estimated by ordinary least squares of each country's outcome on calendar year, with heteroskedasticity- and autocorrelation-consistent (HAC) standard errors.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "Long-run trends are estimated by ordinary least squares of each country's outcome on calendar year, with heteroskedasticity- and autocorrelation-consistent (HAC) standard errors.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Because levels of trending series are spuriously correlated, associations between variables are measured on annual growth rates, , or on first differences for percentage shares.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "Because levels of trending series are spuriously correlated, associations between variables are measured on annual growth rates, , or on first differences for percentage shares.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Associations between the outcome and its proximate drivers are estimated with a two-way fixed-effects model on 146 country-year observations (2000--2021):\n\nwhere  and  are country and year effects, continuous drivers enter in logarithms (coefficients are elasticities) and percentage shares enter in levels.",
+      "source": "own-paper:agriculture-economy/digital-access-agriculture-poverty/2026-12-06_0e1923",
+      "match": "Associations between the outcome and its proximate drivers are estimated with a two-way fixed-effects model on 168 country-year observations (2000--2023):\n\nwhere  and  are country and year effects, continuous drivers enter in logarithms (coefficients are elasticities) and percentage shares enter in levels.",
+      "cosine": 0.851
+    },
+    {
+      "sentence": "Standard errors are clustered by country; with few clusters, inference is treated as indicative.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "Standard errors are clustered by country; with few clusters, inference is treated as indicative.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Because no single specification is correct a priori, 7 explanatory models were compared: pooled OLS, country fixed effects, country fixed effects with country-specific trends, first-difference OLS, ridge regression, random forest and gradient boosting.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "Because no single specification is correct a priori, 7 explanatory models were compared: pooled OLS, country fixed effects, country fixed effects with country-specific trends, first-difference OLS, ridge regression, random forest and gradient boosting.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Each was evaluated with blocked time-series cross-validation (3 folds of 4 years: training on earlier years, testing on the following block) by the root-mean-square error of the log outcome, and driver importance was measured by permutation importance.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "Each was evaluated with blocked time-series cross-validation (3 folds of 4 years: training on earlier years, testing on the following block) by the root-mean-square error of the log outcome, and driver importance was measured by permutation importance.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The two-way fixed-effects model is retained for inference on elasticities.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "The two-way fixed-effects model is retained for inference on elasticities.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The urban population has grown from 27.647% in 2000 to 35.068% in 2023, an increase of 7.42 percentage points.",
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-06_ceb300",
+      "match": "The urban population has grown from 27.647% in 2000 to 35.068% in 2023, an increase of 7.42 percentage points.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Table provides a detailed descriptive analysis of the indicators for the countries under study.",
+      "source": "own-paper:agriculture/digital-access-agricultural-growth-stunting/2026-12-07_f107a0",
+      "match": "Table provides a detailed descriptive analysis of the indicators.",
+      "cosine": 0.845
+    },
+    {
+      "sentence": "The regression analysis for Bangladesh, Brazil, China, Indonesia, India, Thailand, and Vietnam reveals varying slopes and significance levels.",
+      "source": "own-paper:economic-development/digital-access-manufacturing-poverty/2026-12-05_a25b5d",
+      "match": "The regression analysis for Bangladesh, Brazil, China, Indonesia, India, Thailand, and Vietnam reveals varying slopes and significance levels.",
+      "cosine": 1.0
+    }
+  ],
+  "verdict": "FAIL",
+  "thresholds": "PASS if overall < 15%, no single source >= 5%, and at most 2 near-identical sentences (common editorial screening levels; each journal sets its own)."
+}

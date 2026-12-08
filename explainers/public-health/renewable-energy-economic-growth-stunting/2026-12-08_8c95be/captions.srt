@@ -1,0 +1,163 @@
+1
+00:00:00,650 --> 00:00:02,378
+Renewable Energy and Growth.
+
+2
+00:00:02,728 --> 00:00:05,843
+Here is the research, explained in plain language.
+
+3
+00:00:07,217 --> 00:00:10,374
+Some countries grow faster with renewable energy.
+
+4
+00:00:10,724 --> 00:00:13,817
+But more energy doesn't always mean more growth.
+
+5
+00:00:14,167 --> 00:00:19,799
+In 2023, GDP growth in India stood at 7.2%.
+
+6
+00:00:20,149 --> 00:00:26,848
+And renewable energy consumption is 34.9% of total final energy consumption.
+
+7
+00:00:28,217 --> 00:00:30,137
+Better health means more workers.
+
+8
+00:00:30,487 --> 00:00:32,961
+Stronger economy means more jobs.
+
+9
+00:00:34,317 --> 00:00:38,882
+India's economy grew faster with more renewable energy, but why?
+
+10
+00:00:39,232 --> 00:00:42,347
+How can we use this to help kids and grow the economy?
+
+11
+00:00:43,717 --> 00:00:46,895
+Here is what the study actually did, step by step.
+
+12
+00:00:47,245 --> 00:00:51,043
+It collected 24 years of official data from the World Bank.
+
+13
+00:00:51,393 --> 00:00:54,486
+It put India side by side with 6 other countries.
+
+14
+00:00:54,836 --> 00:00:59,828
+It measured how fast things changed, and whether the change is real or just noise.
+
+15
+00:01:00,178 --> 00:01:03,805
+It tested which factors move GDP growth up or down.
+
+16
+00:01:05,183 --> 00:01:07,530
+First, a quick guide to what was measured.
+
+17
+00:01:07,880 --> 00:01:11,528
+How fast a country's money-making ability grows each year.
+
+18
+00:01:11,878 --> 00:01:17,638
+Renewable energy consumption is measured in % of total final energy consumption.
+
+19
+00:01:17,988 --> 00:01:22,169
+Prevalence of stunting is measured in % of children under 5.
+
+20
+00:01:23,550 --> 00:01:25,406
+The first finding is the trend.
+
+21
+00:01:25,756 --> 00:01:33,820
+In 2000, GDP growth was 3.8%. By 2023 it was 7.2%.
+
+22
+00:01:34,170 --> 00:01:38,714
+So over 23 years, it rose by 3.4 percentage points.
+
+23
+00:01:40,083 --> 00:01:43,091
+Next, the study compared India with other countries.
+
+24
+00:01:43,441 --> 00:01:47,985
+In 2023, India was the highest of the 7 countries.
+
+25
+00:01:48,335 --> 00:01:54,330
+India was highest at 7.2%, and Thailand was lowest at 2.2%.
+
+26
+00:01:55,683 --> 00:02:00,398
+The study then tested what goes with GDP growth rising or falling.
+
+27
+00:02:00,748 --> 00:02:08,321
+It compared changes inside each country over time, so fixed differences between countries do not distort the picture.
+
+28
+00:02:08,671 --> 00:02:14,517
+When renewable energy consumption rose within a country, GDP growth tended to go down.
+
+29
+00:02:15,883 --> 00:02:18,763
+Renewable energy can help grow the economy.
+
+30
+00:02:19,113 --> 00:02:20,969
+But it might not always do so.
+
+31
+00:02:22,350 --> 00:02:25,785
+Based on these findings, the study proposes solutions.
+
+32
+00:02:26,135 --> 00:02:31,703
+More energy can mean more growth. Build more solar and wind to boost the economy.
+
+33
+00:02:32,053 --> 00:02:36,810
+More energy can reduce stunted growth. Give kids better food and health care.
+
+34
+00:02:37,160 --> 00:02:43,731
+Energy growth isn't always good for growth. Watch and adjust to keep kids healthy and economy strong.
+
+35
+00:02:45,083 --> 00:02:46,534
+A few honest limits.
+
+36
+00:02:46,884 --> 00:02:51,492
+The study finds patterns in the data; it does not prove what causes what.
+
+37
+00:02:51,842 --> 00:02:55,831
+It compares only 7 countries, so some results are uncertain.
+
+38
+00:02:56,181 --> 00:03:01,707
+And forecasts assume the past pattern continues, so new policies can change the outcome.
+
+39
+00:03:03,083 --> 00:03:07,542
+Use renewable energy wisely to grow the economy and help kids.
+
+40
+00:03:07,892 --> 00:03:11,668
+The full paper, with all the data and methods, is in this folder.
+
+41
+00:03:12,018 --> 00:03:15,133
+Research by Aniket Ghosh. Thanks for watching.

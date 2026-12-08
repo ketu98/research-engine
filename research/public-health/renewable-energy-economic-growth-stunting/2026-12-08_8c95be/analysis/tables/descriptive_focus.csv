@@ -1,0 +1,6 @@
+indicator,label,unit,first_year,first_value,last_year,last_value,change_pct,change_pp,cagr_pct,mean,sd,n
+gdp_growth,GDP growth (annual %),%,2000,3.841,2023,7.2102,,3.37,,6.1643,3.0936,24
+renewable_energy,Renewable energy consumption,% of total final energy consumption,2000,46.9,2021,34.9,,-12.0,,38.5045,5.2891,22
+stunting_rate,Prevalence of stunting,% of children under 5,2000,362.0,2023,80.0,,-282.0,,194.0,89.1228,24
+gdp_per_capita,GDP per capita (constant 2015 US$),US$,2000,756.7041,2023,2229.7149,194.7,,4.81,1377.0602,459.5174,24
+urban_population,Urban population,% of total population,2000,27.647,2023,35.0677,,7.42,,31.3392,2.339,24

@@ -1,0 +1,1 @@
+Impact of Renewable Energy on Economic Growth and Stunting in India and Similar Economies: Evidence from 2000 to 2023 [1; 2]

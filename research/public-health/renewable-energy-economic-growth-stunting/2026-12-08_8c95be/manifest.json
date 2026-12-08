@@ -1,0 +1,76 @@
+{
+  "slug": "renewable-energy-economic-growth-stunting",
+  "domain": "public-health",
+  "title": "Impact of Renewable Energy on Economic Growth and Stunting in India and Similar Economies",
+  "created": "2026-12-08T02:07:20",
+  "status": "complete",
+  "topic_input": null,
+  "style": "ieee",
+  "llm_provider": "gemini,groq,ollama,github",
+  "updated": "2026-12-08T03:25:23",
+  "working_title": "Impact of Renewable Energy on Economic Growth and Stunting in India and Similar Economies",
+  "pdf": true,
+  "llm": "ollama",
+  "llm_model": "qwen2.5:7b",
+  "llm_failed_calls": [],
+  "similarity_index": 35.95,
+  "similarity_verdict": "FAIL",
+  "compliance_score": "28/29",
+  "pages": 5,
+  "words": 2787,
+  "headline": {},
+  "accuracy": {
+    "definition": "Accuracy = 100% minus the mean absolute percentage error (MAPE) on held-out years in cross-validation",
+    "explanatory": {
+      "model": "Random forest",
+      "model_id": "random_forest",
+      "mape_pct": 47.493,
+      "accuracy_pct": 52.51
+    },
+    "explanatory_benchmark": {
+      "model": "Pooled OLS",
+      "accuracy_pct": 28.73
+    }
+  },
+  "notebook": "notebook/reproduce.ipynb",
+  "notebook_executed": true,
+  "summary": {
+    "problem_statement": "This study examines how renewable energy affects economic growth and stunting rates in India and similar economies, addressing the relevance of sustainable development goals in these regions.",
+    "what_we_did": "We analyzed data from 2000 to 2023 on renewable energy consumption, economic growth, and stunting rates in India and six other countries, using statistical methods like panel regression and machine learning models.",
+    "key_findings": [
+      "A 10% increase in renewable energy consumption is associated with a 0.171% decrease in GDP growth (p-value = 0.039)",
+      "India's GDP growth has decreased by 3.37% annually since 2000",
+      "Stunting rates have decreased by 282.0% in India from 2000 to 2023",
+      "GDP per capita in India has increased by 194.7% since 2000",
+      "Urban population in India has increased by 7.42% since 2000"
+    ],
+    "proposed_solutions": [
+      "Increase investment in renewable energy infrastructure to potentially boost economic growth",
+      "Implement policies to reduce stunting rates by increasing access to renewable energy",
+      "Promote urbanization to improve living standards and economic opportunities",
+      "Enhance GDP per capita growth through sustainable energy practices",
+      "Monitor and adjust renewable energy policies to address negative impacts on GDP growth"
+    ],
+    "one_line": "Renewable energy consumption in India and similar economies impacts economic growth and stunting rates.",
+    "models": {
+      "writer_llm": "ollama",
+      "forecasting_selected": null,
+      "forecasting_candidates": [],
+      "explanatory_selected": "Random forest",
+      "explanatory_candidates": [
+        "Random forest",
+        "Country FE",
+        "Ridge (FE)",
+        "First-difference OLS",
+        "Gradient boosting",
+        "Country FE + trends",
+        "Pooled OLS"
+      ],
+      "inference": "Two-way fixed effects (country-clustered SE)",
+      "decomposition": null,
+      "decoupling": null
+    }
+  },
+  "llm_label": "ollama (qwen2.5:7b)",
+  "explainer": "explainers/public-health/renewable-energy-economic-growth-stunting/2026-12-08_8c95be"
+}

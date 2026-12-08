@@ -1,0 +1,85 @@
+{
+  "slug": "renewable-energy-economic-growth-stunting",
+  "domain": "public-health",
+  "title": "Impact of Renewable Energy on Economic Growth and Stunting in India and Similar Economies",
+  "question": "How does renewable energy affect economic growth and stunting in India and similar economies?",
+  "hypotheses": [
+    "H1: Higher renewable energy consumption is associated with higher economic growth.",
+    "H2: Higher renewable energy consumption is associated with lower stunting rates."
+  ],
+  "focus_country": "IND",
+  "comparators": [
+    "CHN",
+    "BRA",
+    "IDN",
+    "BGD",
+    "VNM",
+    "THA"
+  ],
+  "years": [
+    2000,
+    2023
+  ],
+  "indicators": [
+    {
+      "id": "gdp_growth",
+      "label": "GDP growth (annual %)",
+      "unit": "%",
+      "source": "worldbank",
+      "code": "NY.GDP.MKTP.KD.ZG",
+      "role": "target"
+    },
+    {
+      "id": "renewable_energy",
+      "label": "Renewable energy consumption",
+      "unit": "% of total final energy consumption",
+      "source": "worldbank",
+      "code": "EG.FEC.RNEW.ZS",
+      "role": "driver"
+    },
+    {
+      "id": "stunting_rate",
+      "label": "Prevalence of stunting",
+      "unit": "% of children under 5",
+      "source": "worldbank",
+      "code": "SH.STA.MMRT",
+      "role": "target"
+    },
+    {
+      "id": "gdp_per_capita",
+      "label": "GDP per capita (constant 2015 US$)",
+      "unit": "US$",
+      "source": "worldbank",
+      "code": "NY.GDP.PCAP.KD",
+      "role": "context"
+    },
+    {
+      "id": "urban_population",
+      "label": "Urban population",
+      "unit": "% of total population",
+      "source": "worldbank",
+      "code": "SP.URB.TOTL.IN.ZS",
+      "role": "context"
+    }
+  ],
+  "analyses": [
+    "descriptive",
+    "trend",
+    "correlation",
+    "panel_regression"
+  ],
+  "keywords": [
+    "renewable energy",
+    "economic growth",
+    "stunting",
+    "India",
+    "similar economies"
+  ],
+  "literature_queries": [
+    "renewable energy economic growth India",
+    "renewable energy and stunting in developing countries",
+    "impact of renewable energy on health outcomes"
+  ],
+  "seed_references": [],
+  "topic_input": "Impact of Renewable Energy on Economic Growth and Stunting in India and Similar Economies (excluding existing studies)"
+}
