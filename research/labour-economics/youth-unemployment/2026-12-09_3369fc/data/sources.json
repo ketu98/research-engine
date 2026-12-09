@@ -1,0 +1,62 @@
+[
+  {
+    "indicator": "SL.UEM.1524.ZS",
+    "label": "Youth unemployment (15-24)",
+    "unit": "% of labour force",
+    "status": "ok",
+    "rows": 210,
+    "years": [
+      1995,
+      2024
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;BRA;ZAF;EGY/indicator/SL.UEM.1524.ZS",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-09T02:04:51"
+  },
+  {
+    "indicator": "NY.GDP.MKTP.KD.ZG",
+    "label": "GDP growth",
+    "unit": "% annual",
+    "status": "ok",
+    "rows": 210,
+    "years": [
+      1995,
+      2024
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;BRA;ZAF;EGY/indicator/NY.GDP.MKTP.KD.ZG",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-09T02:04:51"
+  },
+  {
+    "indicator": "SE.TER.ENRR",
+    "label": "Tertiary school enrolment",
+    "unit": "% gross",
+    "status": "ok",
+    "rows": 158,
+    "years": [
+      1995,
+      2024
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;BRA;ZAF;EGY/indicator/SE.TER.ENRR",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-09T02:04:51"
+  },
+  {
+    "indicator": "SL.TLF.CACT.FE.ZS",
+    "label": "Female labour-force participation",
+    "unit": "% of female pop 15+",
+    "status": "ok",
+    "rows": 210,
+    "years": [
+      1995,
+      2024
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;BRA;ZAF;EGY/indicator/SL.TLF.CACT.FE.ZS",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-09T02:04:51"
+  }
+]

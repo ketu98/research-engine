@@ -27,7 +27,18 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_20 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_21 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Jobless Growth and Youth Unemployment in India and Emerging Economies](research/labour-economics/youth-unemployment/2026-12-09_3369fc)
+
+`labour-economics` · 2026-12-09 · [PDF](research/labour-economics/youth-unemployment/2026-12-09_3369fc/paper/paper.pdf) · [Word](research/labour-economics/youth-unemployment/2026-12-09_3369fc/paper/paper.docx) · [Notebook](research/labour-economics/youth-unemployment/2026-12-09_3369fc/notebook/reproduce.ipynb) · [Explainer video](explainers/labour-economics/youth-unemployment/2026-12-09_3369fc/README.md) · standards 26/32 · similarity 32.25%
+
+- **Problem:** Youth unemployment remains high in India and other emerging economies despite economic growth, a phenomenon known as jobless growth. This study examines the role of tertiary education enrolment and female labour-force participation in this issue.
+- **What it does:** We analyzed data from 1995 to 2024 on youth unemployment, GDP growth, tertiary enrolment, and female labour-force participation across India and six other emerging economies, using statistical methods like panel regression and forecasting models.
+- **Answer:** Youth unemployment in India decreased by 4.46 percentage points from 1995 to 2024, despite weak associations with GDP growth and tertiary enrolment.
+- **Proposed solutions:** (1) Implement policies to ensure that increased tertiary enrolment is accompanied by job creation and training programs. (2) Promote gender equality in the labour market to increase female participation and reduce youth unemployment. (3) Focus on economic growth strategies that directly address job creation, especially for young people. (4) Develop targeted interventions to reduce the mismatch between educational qualifications and job market demands. (5) Enhance forecasting models to better predict and mitigate the impact of jobless growth on youth unemployment.
+- **Models:** forecasting = Theta (best of 9); explanation = Gradient boosting (best of 7); writer = ollama (qwen2.5:7b)
+- **Accuracy:** forecasting 83.49%, explanatory 83.25%; previous study 83.49% as reported, 83.49% on the same test
 
 ### [Impact of Digital Access on Child Health Outcomes in India and Similar Economies](research/public-health/digital-access-child-health/2026-12-09_a344a4)
 
@@ -228,17 +239,6 @@ _20 completed studies. Auto-updated after every run; full list in [research/INDE
 - **Proposed solutions:** (1) Make power-sector decarbonisation the central lever, because carbon intensity of energy is the only Kaya factor that worked against India: set firm coal-transition milestones alongside storage and grid integration for renewables. (2) Sustain and deepen the 2015-2020 efficiency gains, the period with the largest energy-intensity reduction, through industrial standards, efficient appliances and electrified transport. (3) Pair intensity targets with an absolute indicator such as a peaking year or emissions budget, since meeting the 45% target on this metric still means roughly 2,814 Mt in 2030. (4) Publish intensity progress under several metrics (CO2-only and all GHGs; PPP and national-accounts GDP) with an explicit reconciliation. (5) Adopt open, automated monitoring so the decomposition and target gap update with every data release.
 - **Models:** forecasting = Ensemble (top 3) (best of 9); explanation = First-difference OLS (best of 7); writer = Claude (Anthropic), used in manual mode for this demonstration
 - **Accuracy:** forecasting 94.75%, explanatory 98.19%; previous study 89.76% as reported, 93.28% on the same test
-
-### [Out-of-Pocket Health Spending in India and Peer Economies](research/public-health/out-of-pocket-health-spending/2026-12-02_d2b935)
-
-`public-health` · 2026-12-02 · [PDF](research/public-health/out-of-pocket-health-spending/2026-12-02_d2b935/paper/paper.pdf) · [Word](research/public-health/out-of-pocket-health-spending/2026-12-02_d2b935/paper/paper.docx) · [Notebook](research/public-health/out-of-pocket-health-spending/2026-12-02_d2b935/notebook/reproduce.ipynb) · [Explainer video](explainers/public-health/out-of-pocket-health-spending/2026-12-02_d2b935/README.md) · standards 30/32 · similarity 11.34%
-
-- **Problem:** In India, a large share of health care is financed out of pocket, despite global trends showing a decline. This study examines the drivers of out-of-pocket health spending and its trajectory in India and peer economies, to inform policy interventions.
-- **What it does:** We analyzed data on out-of-pocket health spending, current health expenditure as a share of GDP, GDP per capita, urban population, and life expectancy from 2000 to 2023 across India and six peer economies using statistical methods and machine learning models.
-- **Answer:** India's out-of-pocket health spending has significantly declined, but policy measures are needed to further reduce financial burden on households.
-- **Proposed solutions:** (1) Increase current health expenditure as a share of GDP to reduce out-of-pocket spending. (2) Enhance economic growth to boost GDP per capita, which is strongly linked to a lower out-of-pocket share. (3) Promote urbanization, as higher urban populations are associated with lower out-of-pocket health spending. (4) Implement targeted policy interventions to further reduce out-of-pocket spending, especially in rural areas. (5) Monitor and adjust policies based on machine learning forecasts to ensure sustainable health financing.
-- **Models:** forecasting = Ridge autoregression (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
-- **Accuracy:** forecasting 87.44%, explanatory 91.59%; first study of this topic
 
 <!-- STUDIES:END -->
 
