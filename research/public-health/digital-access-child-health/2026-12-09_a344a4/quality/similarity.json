@@ -1,0 +1,165 @@
+{
+  "similarity_index_pct": 24.5,
+  "largest_single_source_pct": 14.79,
+  "words_checked": 2739,
+  "sources_checked": 45,
+  "per_source": [
+    {
+      "source": "own-paper:economic-development/digital-access-manufacturing-growth-poverty/2026-12-05_d00230",
+      "matched_words": 405,
+      "pct": 14.79
+    },
+    {
+      "source": "own-paper:economic-development/digital-access-economic-growth-poverty/2026-12-05_1e56c0",
+      "matched_words": 367,
+      "pct": 13.4
+    },
+    {
+      "source": "own-paper:agriculture/digital-access-agricultural-growth-stunting/2026-12-07_f107a0",
+      "matched_words": 366,
+      "pct": 13.36
+    },
+    {
+      "source": "own-paper:economic-development/digital-access-manufacturing-poverty/2026-12-05_a25b5d",
+      "matched_words": 340,
+      "pct": 12.41
+    },
+    {
+      "source": "own-paper:agriculture-economy/digital-access-agriculture-poverty/2026-12-06_0e1923",
+      "matched_words": 332,
+      "pct": 12.12
+    },
+    {
+      "source": "own-paper:public-health/renewable-energy-economic-growth-stunting/2026-12-08_8c95be",
+      "matched_words": 314,
+      "pct": 11.46
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-02_d2b935",
+      "matched_words": 309,
+      "pct": 11.28
+    },
+    {
+      "source": "own-paper:public-health/renewable-energy-on-stunting-child-health/2026-12-07_7ccda5",
+      "matched_words": 296,
+      "pct": 10.81
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "matched_words": 283,
+      "pct": 10.33
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-06_ceb300",
+      "matched_words": 276,
+      "pct": 10.08
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-07_2bbdb7",
+      "matched_words": 274,
+      "pct": 10.0
+    },
+    {
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-04_fd2b6b",
+      "matched_words": 251,
+      "pct": 9.16
+    },
+    {
+      "source": "own-paper:macroeconomics/public-debt-sustainability/2026-12-08_237540",
+      "matched_words": 249,
+      "pct": 9.09
+    },
+    {
+      "source": "own-paper:macroeconomics/public-debt-sustainability/2026-12-04_477d15",
+      "matched_words": 241,
+      "pct": 8.8
+    },
+    {
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-06_3ffe00",
+      "matched_words": 235,
+      "pct": 8.58
+    }
+  ],
+  "paraphrase_flags": [
+    {
+      "sentence": "The study assembles an annual country panel for India and 6 comparator economies (Bangladesh, Indonesia, Viet Nam, Thailand, Brazil, China) covering 2000--2023.",
+      "source": "own-paper:agriculture-economy/digital-access-agriculture-poverty/2026-12-06_0e1923",
+      "match": "The study assembles an annual country panel for India and 6 comparator economies (Bangladesh, Indonesia, Viet Nam, Thailand, Brazil, China) covering 2000--2023.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "All series were retrieved programmatically from World Bank WDI; Table lists each series, its unit, coverage and source.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "All series were retrieved programmatically from World Bank WDI; Table lists each series, its unit, coverage and source.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Raw downloads, the processed panel and the provenance log are archived with the paper for reproducibility.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "Raw downloads, the processed panel and the provenance log are archived with the paper for reproducibility.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Long-run trends are estimated by ordinary least squares of each country's outcome on calendar year, with heteroskedasticity- and autocorrelation-consistent (HAC) standard errors.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "Long-run trends are estimated by ordinary least squares of each country's outcome on calendar year, with heteroskedasticity- and autocorrelation-consistent (HAC) standard errors.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Because levels of trending series are spuriously correlated, associations between variables are measured on annual growth rates, , or on first differences for percentage shares.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "Because levels of trending series are spuriously correlated, associations between variables are measured on annual growth rates, , or on first differences for percentage shares.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Associations between the outcome and its proximate drivers are estimated with a two-way fixed-effects model on 168 country-year observations (2000--2023):\n\nwhere  and  are country and year effects, continuous drivers enter in logarithms (coefficients are elasticities) and percentage shares enter in levels.",
+      "source": "own-paper:agriculture-economy/digital-access-agriculture-poverty/2026-12-06_0e1923",
+      "match": "Associations between the outcome and its proximate drivers are estimated with a two-way fixed-effects model on 168 country-year observations (2000--2023):\n\nwhere  and  are country and year effects, continuous drivers enter in logarithms (coefficients are elasticities) and percentage shares enter in levels.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Standard errors are clustered by country; with few clusters, inference is treated as indicative.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "Standard errors are clustered by country; with few clusters, inference is treated as indicative.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Because no single specification is correct a priori, 7 explanatory models were compared: pooled OLS, country fixed effects, country fixed effects with country-specific trends, first-difference OLS, ridge regression, random forest and gradient boosting.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "Because no single specification is correct a priori, 7 explanatory models were compared: pooled OLS, country fixed effects, country fixed effects with country-specific trends, first-difference OLS, ridge regression, random forest and gradient boosting.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Each was evaluated with blocked time-series cross-validation (3 folds of 4 years: training on earlier years, testing on the following block) by the root-mean-square error of the log outcome, and driver importance was measured by permutation importance.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "Each was evaluated with blocked time-series cross-validation (3 folds of 4 years: training on earlier years, testing on the following block) by the root-mean-square error of the log outcome, and driver importance was measured by permutation importance.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The two-way fixed-effects model is retained for inference on elasticities.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "The two-way fixed-effects model is retained for inference on elasticities.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Table provides a descriptive analysis of the indicators for the selected countries.",
+      "source": "own-paper:public-health/renewable-energy-on-stunting-child-health/2026-12-07_7ccda5",
+      "match": "Table provides a descriptive analysis of the indicators for the selected countries.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The Pearson correlation analysis of annual log-growth rates, as presented in Fig., revealed significant relationships among the variables.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "The Pearson correlation analysis of annual log-growth rates, as presented in Fig., revealed significant relationships among the variables.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Based on these findings, the following concrete solutions are proposed:\n\n1.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-06_3ffe00",
+      "match": "Based on these findings, the following concrete solutions are proposed:\n\n1.",
+      "cosine": 1.0
+    }
+  ],
+  "verdict": "REVIEW",
+  "thresholds": "PASS if overall < 15%, no single source >= 5%, and at most 2 near-identical sentences (common editorial screening levels; each journal sets its own)."
+}

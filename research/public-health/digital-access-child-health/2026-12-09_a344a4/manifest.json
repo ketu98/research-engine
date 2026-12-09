@@ -1,0 +1,76 @@
+{
+  "slug": "digital-access-child-health",
+  "domain": "public-health",
+  "title": "Impact of Digital Access on Child Health Outcomes in India and Similar Economies",
+  "created": "2026-12-09T00:22:51",
+  "status": "complete",
+  "topic_input": null,
+  "style": "ieee",
+  "llm_provider": "gemini,groq,ollama,github",
+  "updated": "2026-12-09T01:52:47",
+  "working_title": "Impact of Digital Access on Child Health Outcomes in India and Similar Economies",
+  "pdf": true,
+  "llm": "ollama",
+  "llm_model": "qwen2.5:7b",
+  "llm_failed_calls": [],
+  "similarity_index": 24.5,
+  "similarity_verdict": "REVIEW",
+  "compliance_score": "26/29",
+  "pages": 5,
+  "words": 2641,
+  "headline": {},
+  "accuracy": {
+    "definition": "Accuracy = 100% minus the mean absolute percentage error (MAPE) on held-out years in cross-validation",
+    "explanatory": {
+      "model": "First-difference OLS",
+      "model_id": "first_difference_ols",
+      "mape_pct": 7.813,
+      "accuracy_pct": 92.19
+    },
+    "explanatory_benchmark": {
+      "model": "Pooled OLS",
+      "accuracy_pct": 64.48
+    }
+  },
+  "notebook": "notebook/reproduce.ipynb",
+  "notebook_executed": true,
+  "summary": {
+    "problem_statement": "The study investigates how digital access, alongside clean energy and sanitation, impacts child stunting rates in India and similar economies, addressing a critical public health issue.",
+    "what_we_did": "The research analyzed data on digital access, clean energy, sanitation, and economic indicators from 2000 to 2023 across India and six other countries, using statistical methods to identify correlations and causal relationships.",
+    "key_findings": [
+      "Higher internet and mobile subscriptions are associated with lower stunting rates (0.005 and -0.0124, respectively).",
+      "Improved access to clean energy and sanitation services significantly reduces stunting (0.0048 and -0.0283, respectively).",
+      "The prevalence of stunting in India decreased by 12.081 percentage points from 2000 to 2023.",
+      "Indonesia saw the most significant reduction in stunting (66.03 percentage points) and internet access (59.72 percentage points) during the study period.",
+      "The correlation between internet access and stunting is weak (0.202), while sanitation access has a strong negative correlation (-0.393)."
+    ],
+    "proposed_solutions": [
+      "Increase digital access to improve child health outcomes in India and similar economies.",
+      "Enhance clean energy and sanitation services to further reduce stunting rates.",
+      "Implement targeted interventions in countries with high stunting rates, such as India and Indonesia.",
+      "Promote policies that boost internet and mobile subscriptions to support child health.",
+      "Strengthen sanitation infrastructure to complement digital access benefits."
+    ],
+    "one_line": "Higher digital access and improved sanitation significantly reduce child stunting in India and similar economies.",
+    "models": {
+      "writer_llm": "ollama",
+      "forecasting_selected": null,
+      "forecasting_candidates": [],
+      "explanatory_selected": "First-difference OLS",
+      "explanatory_candidates": [
+        "First-difference OLS",
+        "Country FE + trends",
+        "Ridge (FE)",
+        "Country FE",
+        "Gradient boosting",
+        "Random forest",
+        "Pooled OLS"
+      ],
+      "inference": "Two-way fixed effects (country-clustered SE)",
+      "decomposition": null,
+      "decoupling": null
+    }
+  },
+  "llm_label": "ollama (qwen2.5:7b)",
+  "explainer": "explainers/public-health/digital-access-child-health/2026-12-09_a344a4"
+}

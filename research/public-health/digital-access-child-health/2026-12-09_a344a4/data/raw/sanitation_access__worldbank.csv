@@ -1,0 +1,169 @@
+iso3,country,year,value,indicator
+BGD,Bangladesh,2023,65.6304136319171,sanitation_access
+BGD,Bangladesh,2022,63.6502711298232,sanitation_access
+BGD,Bangladesh,2021,61.6770898454809,sanitation_access
+BGD,Bangladesh,2020,59.7111659386902,sanitation_access
+BGD,Bangladesh,2019,57.7528738554199,sanitation_access
+BGD,Bangladesh,2018,55.8026895798661,sanitation_access
+BGD,Bangladesh,2017,53.861024982081,sanitation_access
+BGD,Bangladesh,2016,51.9283001377065,sanitation_access
+BGD,Bangladesh,2015,50.0050245547683,sanitation_access
+BGD,Bangladesh,2014,48.091854377096,sanitation_access
+BGD,Bangladesh,2013,46.1890615570129,sanitation_access
+BGD,Bangladesh,2012,44.2975869340688,sanitation_access
+BGD,Bangladesh,2011,42.417588032588,sanitation_access
+BGD,Bangladesh,2010,40.550092213975,sanitation_access
+BGD,Bangladesh,2009,38.6964226448975,sanitation_access
+BGD,Bangladesh,2008,36.8575848438424,sanitation_access
+BGD,Bangladesh,2007,35.0339772895148,sanitation_access
+BGD,Bangladesh,2006,33.2264398318266,sanitation_access
+BGD,Bangladesh,2005,31.4358349503108,sanitation_access
+BGD,Bangladesh,2004,29.6630423579707,sanitation_access
+BGD,Bangladesh,2003,28.1772949701868,sanitation_access
+BGD,Bangladesh,2002,26.6816894127761,sanitation_access
+BGD,Bangladesh,2001,25.1767692981385,sanitation_access
+BGD,Bangladesh,2000,23.694677075884,sanitation_access
+BRA,Brazil,2023,91.7128476214348,sanitation_access
+BRA,Brazil,2022,91.0196550646128,sanitation_access
+BRA,Brazil,2021,90.3198016289812,sanitation_access
+BRA,Brazil,2020,89.5591441286736,sanitation_access
+BRA,Brazil,2019,88.7943635272571,sanitation_access
+BRA,Brazil,2018,88.0250303307035,sanitation_access
+BRA,Brazil,2017,87.2513460581389,sanitation_access
+BRA,Brazil,2016,86.4725409994878,sanitation_access
+BRA,Brazil,2015,85.6891694067484,sanitation_access
+BRA,Brazil,2014,84.9007604089727,sanitation_access
+BRA,Brazil,2013,84.1075664930758,sanitation_access
+BRA,Brazil,2012,83.3102185091362,sanitation_access
+BRA,Brazil,2011,82.5075308980562,sanitation_access
+BRA,Brazil,2010,81.7001428038359,sanitation_access
+BRA,Brazil,2009,80.8914821354002,sanitation_access
+BRA,Brazil,2008,80.0780747503367,sanitation_access
+BRA,Brazil,2007,79.2590292856141,sanitation_access
+BRA,Brazil,2006,78.4350490232115,sanitation_access
+BRA,Brazil,2005,77.6060442876745,sanitation_access
+BRA,Brazil,2004,76.7719281688316,sanitation_access
+BRA,Brazil,2003,75.9322033943991,sanitation_access
+BRA,Brazil,2002,75.086752161079,sanitation_access
+BRA,Brazil,2001,74.2359273551558,sanitation_access
+BRA,Brazil,2000,73.3661541884085,sanitation_access
+CHN,China,2023,97.2411682339468,sanitation_access
+CHN,China,2022,95.8923648413213,sanitation_access
+CHN,China,2021,94.3857583646751,sanitation_access
+CHN,China,2020,92.8514975328901,sanitation_access
+CHN,China,2019,91.2881339239822,sanitation_access
+CHN,China,2018,89.6942189460529,sanitation_access
+CHN,China,2017,88.0683084431652,sanitation_access
+CHN,China,2016,86.4094766918916,sanitation_access
+CHN,China,2015,84.7193121416501,sanitation_access
+CHN,China,2014,82.9984761523817,sanitation_access
+CHN,China,2013,81.2468005281191,sanitation_access
+CHN,China,2012,79.464667537609,sanitation_access
+CHN,China,2011,77.6512502388913,sanitation_access
+CHN,China,2010,75.8010481056182,sanitation_access
+CHN,China,2009,73.906061649452,sanitation_access
+CHN,China,2008,71.9796237589,sanitation_access
+CHN,China,2007,70.020980914326,sanitation_access
+CHN,China,2006,68.0323487727096,sanitation_access
+CHN,China,2005,66.007414871417,sanitation_access
+CHN,China,2004,63.9406214031558,sanitation_access
+CHN,China,2003,61.8436136467816,sanitation_access
+CHN,China,2002,59.7190918918749,sanitation_access
+CHN,China,2001,57.5684600392291,sanitation_access
+CHN,China,2000,56.8201092570023,sanitation_access
+IDN,Indonesia,2023,86.9363345400971,sanitation_access
+IDN,Indonesia,2022,85.6486611717997,sanitation_access
+IDN,Indonesia,2021,84.339850898343,sanitation_access
+IDN,Indonesia,2020,82.2571090356155,sanitation_access
+IDN,Indonesia,2019,80.1767467592482,sanitation_access
+IDN,Indonesia,2018,78.0995418857349,sanitation_access
+IDN,Indonesia,2017,76.0256805835892,sanitation_access
+IDN,Indonesia,2016,73.9559310852412,sanitation_access
+IDN,Indonesia,2015,71.8904398574445,sanitation_access
+IDN,Indonesia,2014,69.8304612551161,sanitation_access
+IDN,Indonesia,2013,67.7766235595933,sanitation_access
+IDN,Indonesia,2012,65.7302519834107,sanitation_access
+IDN,Indonesia,2011,63.6913657210041,sanitation_access
+IDN,Indonesia,2010,61.6611213279716,sanitation_access
+IDN,Indonesia,2009,59.6133891473514,sanitation_access
+IDN,Indonesia,2008,57.5678736084239,sanitation_access
+IDN,Indonesia,2007,55.5300293728108,sanitation_access
+IDN,Indonesia,2006,53.5018961119134,sanitation_access
+IDN,Indonesia,2005,51.4837806650068,sanitation_access
+IDN,Indonesia,2004,49.4772142680194,sanitation_access
+IDN,Indonesia,2003,47.4821079251045,sanitation_access
+IDN,Indonesia,2002,45.5010531020753,sanitation_access
+IDN,Indonesia,2001,43.534313765172,sanitation_access
+IDN,Indonesia,2000,41.5831787269392,sanitation_access
+IND,India,2023,80.6978943350927,sanitation_access
+IND,India,2022,77.8161883735175,sanitation_access
+IND,India,2021,74.9328568041953,sanitation_access
+IND,India,2020,72.0482326780192,sanitation_access
+IND,India,2019,69.1300220717047,sanitation_access
+IND,India,2018,66.1148742165368,sanitation_access
+IND,India,2017,63.1125583715917,sanitation_access
+IND,India,2016,60.1238284933312,sanitation_access
+IND,India,2015,57.1496392627885,sanitation_access
+IND,India,2014,54.1905506719672,sanitation_access
+IND,India,2013,51.2472926178236,sanitation_access
+IND,India,2012,48.3205923569019,sanitation_access
+IND,India,2011,45.4108795020998,sanitation_access
+IND,India,2010,42.5191116694177,sanitation_access
+IND,India,2009,39.6431708126058,sanitation_access
+IND,India,2008,36.7829765979312,sanitation_access
+IND,India,2007,33.9383850862219,sanitation_access
+IND,India,2006,31.1102746501892,sanitation_access
+IND,India,2005,28.2988919138167,sanitation_access
+IND,India,2004,25.504088846955,sanitation_access
+IND,India,2003,22.7256519741888,sanitation_access
+IND,India,2002,19.9645829063411,sanitation_access
+IND,India,2001,17.2206798996747,sanitation_access
+IND,India,2000,14.6638821125248,sanitation_access
+THA,Thailand,2023,99.0385374392322,sanitation_access
+THA,Thailand,2022,98.7010762721829,sanitation_access
+THA,Thailand,2021,98.3663780543942,sanitation_access
+THA,Thailand,2020,98.0344733663979,sanitation_access
+THA,Thailand,2019,97.705394777576,sanitation_access
+THA,Thailand,2018,97.3791754669481,sanitation_access
+THA,Thailand,2017,97.0558447818026,sanitation_access
+THA,Thailand,2016,96.7354102291453,sanitation_access
+THA,Thailand,2015,96.417885275126,sanitation_access
+THA,Thailand,2014,96.1032346574694,sanitation_access
+THA,Thailand,2013,95.7914583178376,sanitation_access
+THA,Thailand,2012,95.4825472825224,sanitation_access
+THA,Thailand,2011,95.1764985756383,sanitation_access
+THA,Thailand,2010,94.8749317339833,sanitation_access
+THA,Thailand,2009,94.5853633004337,sanitation_access
+THA,Thailand,2008,94.3003992134307,sanitation_access
+THA,Thailand,2007,94.0200504764456,sanitation_access
+THA,Thailand,2006,93.7441160220544,sanitation_access
+THA,Thailand,2005,93.4725323543909,sanitation_access
+THA,Thailand,2004,93.2050846909476,sanitation_access
+THA,Thailand,2003,92.9418411854686,sanitation_access
+THA,Thailand,2002,92.6825085503493,sanitation_access
+THA,Thailand,2001,92.4269815292223,sanitation_access
+THA,Thailand,2000,92.1750602372757,sanitation_access
+VNM,Viet Nam,2023,94.0898634431677,sanitation_access
+VNM,Viet Nam,2022,92.3237168322338,sanitation_access
+VNM,Viet Nam,2021,90.4559668368841,sanitation_access
+VNM,Viet Nam,2020,88.5744092568809,sanitation_access
+VNM,Viet Nam,2019,86.6789932516384,sanitation_access
+VNM,Viet Nam,2018,84.7702960974693,sanitation_access
+VNM,Viet Nam,2017,82.8485783033642,sanitation_access
+VNM,Viet Nam,2016,80.9140981082283,sanitation_access
+VNM,Viet Nam,2015,78.9669212576084,sanitation_access
+VNM,Viet Nam,2014,77.008286684504,sanitation_access
+VNM,Viet Nam,2013,75.0388383321338,sanitation_access
+VNM,Viet Nam,2012,73.0592696760739,sanitation_access
+VNM,Viet Nam,2011,71.0691084361626,sanitation_access
+VNM,Viet Nam,2010,69.0697259411946,sanitation_access
+VNM,Viet Nam,2009,67.0613483120441,sanitation_access
+VNM,Viet Nam,2008,65.0481671536166,sanitation_access
+VNM,Viet Nam,2007,63.0278584517406,sanitation_access
+VNM,Viet Nam,2006,61.0003176611455,sanitation_access
+VNM,Viet Nam,2005,58.966321324654,sanitation_access
+VNM,Viet Nam,2004,56.9263485038899,sanitation_access
+VNM,Viet Nam,2003,55.0019694498601,sanitation_access
+VNM,Viet Nam,2002,53.0643186028264,sanitation_access
+VNM,Viet Nam,2001,51.1126663714229,sanitation_access
+VNM,Viet Nam,2000,49.1489172818795,sanitation_access

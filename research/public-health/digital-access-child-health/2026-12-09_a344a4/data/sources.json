@@ -1,0 +1,92 @@
+[
+  {
+    "indicator": "SH.STA.MMRT",
+    "label": "Prevalence of stunting",
+    "unit": "% of children under 5",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/SH.STA.MMRT",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-09T00:22:51"
+  },
+  {
+    "indicator": "IT.NET.USER.ZS",
+    "label": "Individuals using the Internet",
+    "unit": "% of population",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/IT.NET.USER.ZS",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-09T00:22:51"
+  },
+  {
+    "indicator": "IT.CEL.SETS.P2",
+    "label": "Mobile cellular subscriptions",
+    "unit": "per 100 people",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/IT.CEL.SETS.P2",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-09T00:22:51"
+  },
+  {
+    "indicator": "EG.CFT.ACCS.ZS",
+    "label": "Access to clean fuels and technologies for cooking",
+    "unit": "% of population",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/EG.CFT.ACCS.ZS",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-09T00:22:51"
+  },
+  {
+    "indicator": "SH.STA.BASS.ZS",
+    "label": "People using at least basic sanitation services",
+    "unit": "% of population",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/SH.STA.BASS.ZS",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-09T00:22:54"
+  },
+  {
+    "indicator": "NY.GDP.PCAP.KD",
+    "label": "GDP per capita (constant 2015 US$)",
+    "unit": "US$",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/NY.GDP.PCAP.KD",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-09T00:22:54"
+  }
+]

@@ -1,0 +1,7 @@
+indicator,label,unit,first_year,first_value,last_year,last_value,change_pct,change_pp,cagr_pct,mean,sd,n
+stnt,Prevalence of stunting,% of children under 5,2000,362.0,2023,80.0,,-282.0,,194.0,89.1228,24
+internet_access,Individuals using the Internet,% of population,2000,0.5275,2023,60.2523,,59.72,,16.1468,18.1868,24
+mobile_subscriptions,Mobile cellular subscriptions,per 100 people,2000,0.3381,2023,80.5632,23726.5,,26.87,50.0222,34.2907,24
+clean_energy_access,Access to clean fuels and technologies for cooking,% of population,2000,22.0,2023,78.0,,56.0,,43.625,17.9705,24
+sanitation_access,People using at least basic sanitation services,% of population,2000,14.6639,2023,80.6979,,66.03,,47.1945,20.4536,24
+gdp_per_capita,GDP per capita (constant 2015 US$),US$,2000,756.7041,2023,2229.7149,194.7,,4.81,1377.0602,459.5174,24

@@ -1,0 +1,37 @@
+2026-12-09 00:22:51,354 INFO research_engine.llm: LLM provider 'gemini' not available
+2026-12-09 00:22:51,354 INFO research_engine.llm: LLM provider 'groq' not available
+2026-12-09 00:22:51,397 WARNING research_engine.llm: GitHub Models probe failed: GitHub Models returned non-JSON (text/plain): 'OK\r\n'
+2026-12-09 00:22:51,398 INFO research_engine.llm: LLM provider 'github' not available
+2026-12-09 00:22:51,398 INFO research_engine.llm: LLM provider: ollama (qwen2.5:7b) -> fallbacks template
+2026-12-09 00:22:51,398 INFO research_engine: Study: Impact of Digital Access on Child Health Outcomes in India and Similar Economies
+2026-12-09 00:22:51,405 INFO research_engine.sources: Fetched stnt               168 rows from World Bank WDI
+2026-12-09 00:22:51,408 INFO research_engine.sources: Fetched internet_access    168 rows from World Bank WDI
+2026-12-09 00:22:51,410 INFO research_engine.sources: Fetched mobile_subscriptions   168 rows from World Bank WDI
+2026-12-09 00:22:51,412 INFO research_engine.sources: Fetched clean_energy_access   168 rows from World Bank WDI
+2026-12-09 00:22:54,904 INFO research_engine.sources: Fetched sanitation_access   168 rows from World Bank WDI
+2026-12-09 00:22:54,907 INFO research_engine.sources: Fetched gdp_per_capita     168 rows from World Bank WDI
+2026-12-09 00:22:56,444 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-09 00:23:11,573 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-09 00:23:41,684 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-09 00:24:41,799 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'digital access and stunting in low income countries' (HTTPError)
+2026-12-09 00:24:43,950 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-09 00:24:59,069 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-09 00:25:29,373 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-09 00:26:29,660 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'internet usage and child health outcomes' (HTTPError)
+2026-12-09 00:26:30,047 INFO research_engine.sources: Retrying https://api.openalex.org/works in 15s (HTTPError)
+2026-12-09 00:26:46,261 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-09 00:27:04,041 INFO research_engine: References: 25 (0 curated)
+2026-12-09 00:27:07,136 INFO research_engine: Figures: 2
+2026-12-09 01:41:41,153 WARNING research_engine: Removed 2 sentence(s) with unsupported numbers
+2026-12-09 01:44:22,097 INFO phonemizer: initializing backend espeak-1.52.0
+2026-12-09 01:44:26,616 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-09 01:44:27,988 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-09 01:44:30,332 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-09 01:45:01,377 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-09 01:45:05,144 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-09 01:45:09,428 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-09 01:45:12,072 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-09 01:45:17,417 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-09 01:45:51,090 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-09 01:52:47,542 INFO research_engine.explainer: Explainer videos: explainers/public-health/digital-access-child-health/2026-12-09_a344a4 (212 s, landscape, portrait)
+2026-12-09 01:52:47,595 INFO research_engine: Done: research/public-health/digital-access-child-health/2026-12-09_a344a4

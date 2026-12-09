@@ -1,0 +1,93 @@
+{
+  "slug": "digital-access-child-health",
+  "domain": "public-health",
+  "title": "Impact of Digital Access on Child Health Outcomes in India and Similar Economies",
+  "question": "How does digital access influence stunting and child health outcomes in India and similar economies?",
+  "hypotheses": [
+    "H1: Higher digital access, measured by internet and mobile subscriptions, is associated with lower stunting rates.",
+    "H2: Improved access to clean energy and sanitation services, alongside digital access, significantly reduces stunting and improves child health outcomes."
+  ],
+  "focus_country": "IND",
+  "comparators": [
+    "BGD",
+    "IDN",
+    "VNM",
+    "THA",
+    "BRA",
+    "CHN"
+  ],
+  "years": [
+    2000,
+    2023
+  ],
+  "indicators": [
+    {
+      "id": "stnt",
+      "label": "Prevalence of stunting",
+      "unit": "% of children under 5",
+      "source": "worldbank",
+      "code": "SH.STA.MMRT",
+      "role": "target"
+    },
+    {
+      "id": "internet_access",
+      "label": "Individuals using the Internet",
+      "unit": "% of population",
+      "source": "worldbank",
+      "code": "IT.NET.USER.ZS",
+      "role": "driver"
+    },
+    {
+      "id": "mobile_subscriptions",
+      "label": "Mobile cellular subscriptions",
+      "unit": "per 100 people",
+      "source": "worldbank",
+      "code": "IT.CEL.SETS.P2",
+      "role": "driver"
+    },
+    {
+      "id": "clean_energy_access",
+      "label": "Access to clean fuels and technologies for cooking",
+      "unit": "% of population",
+      "source": "worldbank",
+      "code": "EG.CFT.ACCS.ZS",
+      "role": "driver"
+    },
+    {
+      "id": "sanitation_access",
+      "label": "People using at least basic sanitation services",
+      "unit": "% of population",
+      "source": "worldbank",
+      "code": "SH.STA.BASS.ZS",
+      "role": "driver"
+    },
+    {
+      "id": "gdp_per_capita",
+      "label": "GDP per capita (constant 2015 US$)",
+      "unit": "US$",
+      "source": "worldbank",
+      "code": "NY.GDP.PCAP.KD",
+      "role": "context"
+    }
+  ],
+  "analyses": [
+    "descriptive",
+    "trend",
+    "correlation",
+    "panel_regression"
+  ],
+  "keywords": [
+    "digital access",
+    "stunting",
+    "child health",
+    "India",
+    "similar economies"
+  ],
+  "literature_queries": [
+    "digital access and stunting in low income countries",
+    "internet usage and child health outcomes",
+    "clean energy access and stunting"
+  ],
+  "seed_references": [],
+  "topic_input": "Impact of Digital Access on Stunting and Child Health in India and Similar Economies"
+}

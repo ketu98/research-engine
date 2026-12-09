@@ -27,7 +27,17 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_19 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_20 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Impact of Digital Access on Child Health Outcomes in India and Similar Economies](research/public-health/digital-access-child-health/2026-12-09_a344a4)
+
+`public-health` · 2026-12-09 · [PDF](research/public-health/digital-access-child-health/2026-12-09_a344a4/paper/paper.pdf) · [Word](research/public-health/digital-access-child-health/2026-12-09_a344a4/paper/paper.docx) · [Notebook](research/public-health/digital-access-child-health/2026-12-09_a344a4/notebook/reproduce.ipynb) · [Explainer video](explainers/public-health/digital-access-child-health/2026-12-09_a344a4/README.md) · standards 26/29 · similarity 24.5%
+
+- **Problem:** The study investigates how digital access, alongside clean energy and sanitation, impacts child stunting rates in India and similar economies, addressing a critical public health issue.
+- **What it does:** The research analyzed data on digital access, clean energy, sanitation, and economic indicators from 2000 to 2023 across India and six other countries, using statistical methods to identify correlations and causal relationships.
+- **Answer:** Higher digital access and improved sanitation significantly reduce child stunting in India and similar economies.
+- **Proposed solutions:** (1) Increase digital access to improve child health outcomes in India and similar economies. (2) Enhance clean energy and sanitation services to further reduce stunting rates. (3) Implement targeted interventions in countries with high stunting rates, such as India and Indonesia. (4) Promote policies that boost internet and mobile subscriptions to support child health. (5) Strengthen sanitation infrastructure to complement digital access benefits.
+- **Models:** forecasting = None (best of 0); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
 
 ### [Sustainability of Public Debt in Emerging Markets: Evidence from IND and Trend Analysis](research/macroeconomics/public-debt-sustainability/2026-12-08_237540)
 

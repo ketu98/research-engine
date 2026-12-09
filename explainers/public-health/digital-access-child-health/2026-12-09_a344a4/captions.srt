@@ -1,0 +1,179 @@
+1
+00:00:00,650 --> 00:00:02,762
+Digital Access and Child Health.
+
+2
+00:00:03,112 --> 00:00:06,227
+Here is the research, explained in plain language.
+
+3
+00:00:07,583 --> 00:00:09,866
+Too many children in India are stunted.
+
+4
+00:00:10,216 --> 00:00:12,413
+Needs fixing for a stronger country.
+
+5
+00:00:12,763 --> 00:00:17,030
+In 2023, stunting in India stood at 80%.
+
+6
+00:00:17,380 --> 00:00:22,351
+And individuals using the Internet is 60.3% of population.
+
+7
+00:00:23,717 --> 00:00:26,405
+Understanding this helps make kids healthier.
+
+8
+00:00:26,755 --> 00:00:28,760
+Improves lives of many families.
+
+9
+00:00:30,117 --> 00:00:33,317
+Stunted growth affects millions of children in India.
+
+10
+00:00:33,667 --> 00:00:35,779
+Is better internet access the key? 
+
+11
+00:00:37,150 --> 00:00:40,329
+Here is what the study actually did, step by step.
+
+12
+00:00:40,679 --> 00:00:44,476
+It collected 24 years of official data from the World Bank.
+
+13
+00:00:44,826 --> 00:00:47,919
+It put India side by side with 6 other countries.
+
+14
+00:00:48,269 --> 00:00:53,261
+It measured how fast things changed, and whether the change is real or just noise.
+
+15
+00:00:53,611 --> 00:00:56,513
+It tested which factors move stunting up or down.
+
+16
+00:00:57,883 --> 00:01:00,230
+First, a quick guide to what was measured.
+
+17
+00:01:00,580 --> 00:01:04,292
+Percentage of kids under 5 who are too short for their age.
+
+18
+00:01:04,642 --> 00:01:08,333
+People using the internet as a share of total population.
+
+19
+00:01:08,683 --> 00:01:11,520
+Number of mobile phones per 100 people.
+
+20
+00:01:11,870 --> 00:01:17,545
+Access to clean fuels and technologies for cooking is measured in % of population.
+
+21
+00:01:18,917 --> 00:01:20,773
+The first finding is the trend.
+
+22
+00:01:21,123 --> 00:01:28,419
+In 2000, stunting was 362%. By 2023 it was 80%.
+
+23
+00:01:28,769 --> 00:01:33,590
+So over 23 years, it fell by 282 percentage points.
+
+24
+00:01:34,950 --> 00:01:37,958
+Next, the study compared India with other countries.
+
+25
+00:01:38,308 --> 00:01:43,257
+In 2023, India was the third-highest of the 7 countries.
+
+26
+00:01:43,607 --> 00:01:49,687
+Indonesia was highest at 140%, and China was lowest at 16%.
+
+27
+00:01:51,050 --> 00:01:54,933
+The study then tested what goes with stunting rising or falling.
+
+28
+00:01:55,283 --> 00:02:02,856
+It compared changes inside each country over time, so fixed differences between countries do not distort the picture.
+
+29
+00:02:03,206 --> 00:02:10,801
+For individuals using the Internet, the study found no clear link once each country's own differences were taken into account.
+
+30
+00:02:11,151 --> 00:02:18,852
+For mobile cellular subscriptions, the study found no clear link once each country's own differences were taken into account.
+
+31
+00:02:19,202 --> 00:02:28,290
+For access to clean fuels and technologies for cooking, the study found no clear link once each country's own differences were taken into account.
+
+32
+00:02:28,640 --> 00:02:35,552
+When people using at least basic sanitation services rose within a country, stunting tended to go down.
+
+33
+00:02:36,917 --> 00:02:39,157
+Internet and phones didn't help much.
+
+34
+00:02:39,507 --> 00:02:41,235
+Clean toilets do help, though.
+
+35
+00:02:42,617 --> 00:02:46,051
+Based on these findings, the study proposes solutions.
+
+36
+00:02:46,401 --> 00:02:50,348
+No clear link found. Boost internet and phones to help kids.
+
+37
+00:02:50,698 --> 00:02:54,794
+Clean toilets reduce stunting. Make more clean toilets for kids.
+
+38
+00:02:55,144 --> 00:03:00,499
+India and Indonesia have high rates. Focus on places with most stunted kids.
+
+39
+00:03:01,850 --> 00:03:03,301
+A few honest limits.
+
+40
+00:03:03,651 --> 00:03:08,259
+The study finds patterns in the data; it does not prove what causes what.
+
+41
+00:03:08,609 --> 00:03:12,598
+It compares only 7 countries, so some results are uncertain.
+
+42
+00:03:12,948 --> 00:03:18,473
+And forecasts assume the past pattern continues, so new policies can change the outcome.
+
+43
+00:03:19,850 --> 00:03:24,181
+Clean toilets and better internet can help stop stunted growth in kids.
+
+44
+00:03:24,531 --> 00:03:28,307
+The full paper, with all the data and methods, is in this folder.
+
+45
+00:03:28,657 --> 00:03:31,771
+Research by Aniket Ghosh. Thanks for watching.

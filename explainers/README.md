@@ -2,7 +2,11 @@
 
 Plain-language video explainers of every study in [research/](../research), for readers with no technical background. Each folder has the video (with captions), subtitles, the script and the paper.
 
-_19 explainers. Auto-updated after every run._
+_20 explainers. Auto-updated after every run._
+
+### [Digital Access and Child Health](public-health/digital-access-child-health/2026-12-09_a344a4/README.md)
+
+`public-health` · 2026-12-09 · [Watch](public-health/digital-access-child-health/2026-12-09_a344a4/explainer.mp4) · [Vertical](public-health/digital-access-child-health/2026-12-09_a344a4/explainer_vertical.mp4) · [Captions](public-health/digital-access-child-health/2026-12-09_a344a4/captions.srt) · [Script](public-health/digital-access-child-health/2026-12-09_a344a4/script.md) · [Paper](public-health/digital-access-child-health/2026-12-09_a344a4/paper.pdf)
 
 ### [Debt in Emerging Markets](macroeconomics/public-debt-sustainability/2026-12-08_237540/README.md)
 
