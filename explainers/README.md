@@ -2,7 +2,11 @@
 
 Plain-language video explainers of every study in [research/](../research), for readers with no technical background. Each folder has the video (with captions), subtitles, the script and the paper.
 
-_21 explainers. Auto-updated after every run._
+_22 explainers. Auto-updated after every run._
+
+### [Health Costs in India](public-health/out-of-pocket-health-spending/2026-12-09_737427/README.md)
+
+`public-health` · 2026-12-09 · [Watch](public-health/out-of-pocket-health-spending/2026-12-09_737427/explainer.mp4) · [Vertical](public-health/out-of-pocket-health-spending/2026-12-09_737427/explainer_vertical.mp4) · [Captions](public-health/out-of-pocket-health-spending/2026-12-09_737427/captions.srt) · [Script](public-health/out-of-pocket-health-spending/2026-12-09_737427/script.md) · [Paper](public-health/out-of-pocket-health-spending/2026-12-09_737427/paper.pdf)
 
 ### [Youth Unemployment in India](labour-economics/youth-unemployment/2026-12-09_3369fc/README.md)
 

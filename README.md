@@ -27,7 +27,18 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_21 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_22 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Out-of-Pocket Health Spending in India: Drivers and Policy Implications](research/public-health/out-of-pocket-health-spending/2026-12-09_737427)
+
+`public-health` · 2026-12-09 · [PDF](research/public-health/out-of-pocket-health-spending/2026-12-09_737427/paper/paper.pdf) · [Word](research/public-health/out-of-pocket-health-spending/2026-12-09_737427/paper/paper.docx) · [Notebook](research/public-health/out-of-pocket-health-spending/2026-12-09_737427/notebook/reproduce.ipynb) · [Explainer video](explainers/public-health/out-of-pocket-health-spending/2026-12-09_737427/README.md) · standards 28/32 · similarity 31.98%
+
+- **Problem:** In India, a large share of health care is financed out of pocket, despite global efforts to reduce this burden. This study examines why this share remains high and how public financing can be improved.
+- **What it does:** We analyzed data on out-of-pocket health expenditure, current health expenditure as a share of GDP, GDP per capita, urban population, and life expectancy from 2000 to 2023, using panel regression and machine learning models.
+- **Answer:** India's out-of-pocket health expenditure has significantly decreased, driven by higher GDP per capita and urbanization.
+- **Proposed solutions:** (1) Increase GDP per capita to reduce out-of-pocket health expenditure. (2) Promote urbanization to further lower out-of-pocket health expenditure. (3) Enhance current health expenditure as a share of GDP to support overall health financing. (4) Implement targeted policies to address the remaining 27.82 percentage point reduction in out-of-pocket health expenditure. (5) Focus on the last decade's trends to refine policy interventions for future improvements.
+- **Models:** forecasting = Ridge autoregression (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
+- **Accuracy:** forecasting 87.44%, explanatory 91.59%; previous study 87.44% as reported, 87.44% on the same test
 
 ### [Jobless Growth and Youth Unemployment in India and Emerging Economies](research/labour-economics/youth-unemployment/2026-12-09_3369fc)
 
@@ -228,17 +239,6 @@ _21 completed studies. Auto-updated after every run; full list in [research/INDE
 - **Proposed solutions:** (1) Enhance water productivity to reduce overall water use in agriculture. (2) Implement more efficient irrigation techniques to offset the high agricultural withdrawal. (3) Develop and enforce water management policies to mitigate stress. (4) Promote water-saving technologies and practices in agricultural sectors. (5) Increase investment in water infrastructure to improve water distribution and storage.
 - **Models:** forecasting = Gradient-boosting AR (best of 9); explanation = Country FE + trends (best of 7); writer = ollama (qwen2.5:7b)
 - **Accuracy:** forecasting 99.95%, explanatory 94.42%; first study of this topic
-
-### [India's Growth and CO2 Emissions: Relative Decoupling and the Coal Gap](research/climate-energy/india-growth-emissions-decoupling/2026-12-02_e793bd)
-
-`climate-energy` · 2026-12-02 · [PDF](research/climate-energy/india-growth-emissions-decoupling/2026-12-02_e793bd/paper/paper.pdf) · [Word](research/climate-energy/india-growth-emissions-decoupling/2026-12-02_e793bd/paper/paper.docx) · [Notebook](research/climate-energy/india-growth-emissions-decoupling/2026-12-02_e793bd/notebook/reproduce.ipynb) · [Explainer video](explainers/climate-energy/india-growth-emissions-decoupling/2026-12-02_e793bd/README.md) · standards 35/37 · similarity 8.03%
-
-- **Problem:** India is the world's third-largest emitter of fossil CO2 and one of its fastest-growing major economies. Whether it can keep raising living standards while bending its emissions curve, and whether its emissions-intensity targets (45% by 2030, 47% by 2035, from 2005) are on track, matters for India and for the world's climate goals.
-- **What it does:** We built an annual panel of India and six comparator economies (1990-2025) from Our World in Data, measured decoupling, split emissions growth into population, income, energy-efficiency and fuel-mix effects (Kaya-LMDI), and compared nine forecasting and seven explanatory models by cross-validation before projecting emissions and intensity against the targets.
-- **Answer:** India's growth is only relatively decoupled from CO2: emissions keep rising toward about 4,663 Mt by 2035, and cleaning up coal-heavy energy is the missing lever.
-- **Proposed solutions:** (1) Make power-sector decarbonisation the central lever, because carbon intensity of energy is the only Kaya factor that worked against India: set firm coal-transition milestones alongside storage and grid integration for renewables. (2) Sustain and deepen the 2015-2020 efficiency gains, the period with the largest energy-intensity reduction, through industrial standards, efficient appliances and electrified transport. (3) Pair intensity targets with an absolute indicator such as a peaking year or emissions budget, since meeting the 45% target on this metric still means roughly 2,814 Mt in 2030. (4) Publish intensity progress under several metrics (CO2-only and all GHGs; PPP and national-accounts GDP) with an explicit reconciliation. (5) Adopt open, automated monitoring so the decomposition and target gap update with every data release.
-- **Models:** forecasting = Ensemble (top 3) (best of 9); explanation = First-difference OLS (best of 7); writer = Claude (Anthropic), used in manual mode for this demonstration
-- **Accuracy:** forecasting 94.75%, explanatory 98.19%; previous study 89.76% as reported, 93.28% on the same test
 
 <!-- STUDIES:END -->
 

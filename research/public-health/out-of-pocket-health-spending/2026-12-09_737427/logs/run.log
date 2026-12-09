@@ -1,0 +1,39 @@
+2026-12-09 13:24:29,436 INFO research_engine.llm: LLM provider 'gemini' not available
+2026-12-09 13:24:29,436 INFO research_engine.llm: LLM provider 'groq' not available
+2026-12-09 13:24:29,642 WARNING research_engine.llm: GitHub Models probe failed: GitHub Models returned non-JSON (text/plain): 'OK\r\n'
+2026-12-09 13:24:29,643 INFO research_engine.llm: LLM provider 'github' not available
+2026-12-09 13:24:29,643 INFO research_engine.llm: LLM provider: ollama (qwen2.5:7b) -> fallbacks template
+2026-12-09 13:24:29,643 INFO research_engine: Study: Out-of-Pocket Health Spending in India: Drivers and Policy Levers
+2026-12-09 13:24:29,646 INFO research_engine.sources: Fetched oop_share          168 rows from World Bank WDI
+2026-12-09 13:24:29,648 INFO research_engine.sources: Fetched che_gdp            168 rows from World Bank WDI
+2026-12-09 13:24:29,650 INFO research_engine.sources: Fetched gdp_pc             168 rows from World Bank WDI
+2026-12-09 13:24:29,652 INFO research_engine.sources: Fetched urban              168 rows from World Bank WDI
+2026-12-09 13:24:29,654 INFO research_engine.sources: Fetched life_exp           168 rows from World Bank WDI
+2026-12-09 13:24:29,830 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-09 13:24:44,981 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-09 13:25:15,133 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-09 13:26:16,351 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-09 13:26:31,548 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-09 13:27:01,747 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-09 13:28:01,869 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'government health spending out-of-pocket share low middle income countries' (HTTPError)
+2026-12-09 13:28:01,872 INFO research_engine: References: 25 (0 curated)
+2026-12-09 13:28:09,858 INFO research_engine: Figures: 4
+2026-12-09 14:40:14,656 WARNING research_engine: Removed 2 sentence(s) with unsupported numbers
+2026-12-09 14:42:57,700 INFO phonemizer: initializing backend espeak-1.52.0
+2026-12-09 14:43:01,539 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-09 14:43:04,100 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-09 14:43:23,459 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-09 14:43:28,758 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-09 14:43:32,605 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-09 14:43:35,938 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-09 14:43:38,063 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-09 14:43:42,919 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-09 14:43:53,860 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-09 14:43:57,890 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-09 14:44:02,297 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-09 14:44:04,013 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-09 14:44:06,750 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-09 14:44:16,415 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-09 14:44:19,551 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-09 14:52:02,357 INFO research_engine.explainer: Explainer videos: explainers/public-health/out-of-pocket-health-spending/2026-12-09_737427 (251 s, landscape, portrait)
+2026-12-09 14:52:02,388 INFO research_engine: Done: research/public-health/out-of-pocket-health-spending/2026-12-09_737427
