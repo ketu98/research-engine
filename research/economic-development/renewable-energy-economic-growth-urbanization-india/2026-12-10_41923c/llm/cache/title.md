@@ -1,0 +1,1 @@
+Impact of Renewable Energy on Economic Growth and Urbanization in India and Similar Economies: An Analysis of Economic and Demographic Trends [1,2]

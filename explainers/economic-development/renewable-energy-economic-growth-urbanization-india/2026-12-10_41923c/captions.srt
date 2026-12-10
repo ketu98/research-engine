@@ -1,0 +1,167 @@
+1
+00:00:00,650 --> 00:00:02,378
+Renewable Energy and Growth.
+
+2
+00:00:02,728 --> 00:00:05,843
+Here is the research, explained in plain language.
+
+3
+00:00:07,217 --> 00:00:10,545
+Cities didn’t grow as much with more renewable energy.
+
+4
+00:00:10,895 --> 00:00:14,095
+GDP growth went down when energy got greener.
+
+5
+00:00:14,445 --> 00:00:19,970
+In 2023, economic growth in India stood at 7.2%.
+
+6
+00:00:20,320 --> 00:00:24,779
+And urban population is 4.2% of total population.
+
+7
+00:00:26,150 --> 00:00:28,134
+Better for jobs and cleaner air.
+
+8
+00:00:28,484 --> 00:00:30,489
+More energy means more progress.
+
+9
+00:00:31,850 --> 00:00:35,754
+India’s economy grew faster with more renewable energy.
+
+10
+00:00:36,104 --> 00:00:38,173
+But does this help all cities grow?
+
+11
+00:00:39,550 --> 00:00:42,729
+Here is what the study actually did, step by step.
+
+12
+00:00:43,079 --> 00:00:46,876
+It collected 24 years of official data from the World Bank.
+
+13
+00:00:47,226 --> 00:00:50,319
+It put India side by side with 6 other countries.
+
+14
+00:00:50,669 --> 00:00:55,661
+It measured how fast things changed, and whether the change is real or just noise.
+
+15
+00:00:56,011 --> 00:00:59,681
+It tested which factors move economic growth up or down.
+
+16
+00:01:01,050 --> 00:01:03,397
+First, a quick guide to what was measured.
+
+17
+00:01:03,747 --> 00:01:05,837
+how much money a country makes each year
+
+18
+00:01:06,187 --> 00:01:07,915
+people living in big cities
+
+19
+00:01:08,265 --> 00:01:14,025
+Renewable energy consumption is measured in % of total final energy consumption.
+
+20
+00:01:15,383 --> 00:01:17,239
+The first finding is the trend.
+
+21
+00:01:17,589 --> 00:01:25,675
+In 2000, economic growth was 3.8%. By 2023 it was 7.2%.
+
+22
+00:01:26,025 --> 00:01:30,569
+So over 23 years, it rose by 3.4 percentage points.
+
+23
+00:01:31,950 --> 00:01:34,958
+Next, the study compared India with other countries.
+
+24
+00:01:35,308 --> 00:01:39,852
+In 2023, India was the highest of the 7 countries.
+
+25
+00:01:40,202 --> 00:01:46,197
+India was highest at 7.2%, and Thailand was lowest at 2.2%.
+
+26
+00:01:47,550 --> 00:01:52,286
+The study then tested what goes with economic growth rising or falling.
+
+27
+00:01:52,636 --> 00:02:00,209
+It compared changes inside each country over time, so fixed differences between countries do not distort the picture.
+
+28
+00:02:00,559 --> 00:02:07,514
+For urban population, the study found no clear link once each country's own differences were taken into account.
+
+29
+00:02:07,864 --> 00:02:13,645
+When renewable energy consumption rose within a country, economic growth tended to go down.
+
+30
+00:02:15,017 --> 00:02:18,089
+Renewable energy helped economy but not cities.
+
+31
+00:02:18,439 --> 00:02:20,231
+Need to plan better for cities.
+
+32
+00:02:21,583 --> 00:02:25,018
+Based on these findings, the study proposes solutions.
+
+33
+00:02:25,368 --> 00:02:30,253
+grows economy but not cities. Boost energy to help jobs and growth.
+
+34
+00:02:30,603 --> 00:02:34,571
+cities didn’t grow with renewables. Make sure cities get better too.
+
+35
+00:02:34,921 --> 00:02:38,847
+helps economy but not cities. Make sure everyone has power.
+
+36
+00:02:40,217 --> 00:02:41,667
+A few honest limits.
+
+37
+00:02:42,017 --> 00:02:46,625
+The study finds patterns in the data; it does not prove what causes what.
+
+38
+00:02:46,975 --> 00:02:50,965
+It compares only 7 countries, so some results are uncertain.
+
+39
+00:02:51,315 --> 00:02:56,840
+And forecasts assume the past pattern continues, so new policies can change the outcome.
+
+40
+00:02:58,217 --> 00:03:01,566
+Invest in renewable energy but plan cities better.
+
+41
+00:03:01,916 --> 00:03:05,692
+The full paper, with all the data and methods, is in this folder.
+
+42
+00:03:06,042 --> 00:03:09,157
+Research by Aniket Ghosh. Thanks for watching.

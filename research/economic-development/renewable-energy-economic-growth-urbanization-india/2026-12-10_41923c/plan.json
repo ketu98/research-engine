@@ -1,0 +1,85 @@
+{
+  "slug": "renewable-energy-economic-growth-urbanization-india",
+  "domain": "economic-development",
+  "title": "Impact of Renewable Energy on Economic Growth and Urbanization in India and Similar Economies",
+  "question": "How does renewable energy affect economic growth and urbanization in India and similar economies?",
+  "hypotheses": [
+    "H1: Higher renewable energy consumption is associated with higher economic growth rates.",
+    "H2: Increased renewable energy access is linked to higher urban population growth."
+  ],
+  "focus_country": "IND",
+  "comparators": [
+    "CHN",
+    "BRA",
+    "IDN",
+    "BGD",
+    "VNM",
+    "THA"
+  ],
+  "years": [
+    2000,
+    2023
+  ],
+  "indicators": [
+    {
+      "id": "gdp_growth",
+      "label": "GDP growth",
+      "unit": "%",
+      "source": "worldbank",
+      "code": "NY.GDP.MKTP.KD.ZG",
+      "role": "target"
+    },
+    {
+      "id": "urban_pop",
+      "label": "Urban population",
+      "unit": "% of total population",
+      "source": "worldbank",
+      "code": "SL.UEM.TOTL.ZS",
+      "role": "driver"
+    },
+    {
+      "id": "renewable_energy",
+      "label": "Renewable energy consumption",
+      "unit": "% of total final energy consumption",
+      "source": "worldbank",
+      "code": "EG.FEC.RNEW.ZS",
+      "role": "driver"
+    },
+    {
+      "id": "gdp_per_capita",
+      "label": "GDP per capita",
+      "unit": "constant 2015 US$",
+      "source": "worldbank",
+      "code": "NY.GDP.PCAP.KD",
+      "role": "context"
+    },
+    {
+      "id": "access_to_electricity",
+      "label": "Access to electricity",
+      "unit": "% of population",
+      "source": "worldbank",
+      "code": "EG.ELC.ACCS.ZS",
+      "role": "context"
+    }
+  ],
+  "analyses": [
+    "descriptive",
+    "trend",
+    "correlation",
+    "panel_regression"
+  ],
+  "keywords": [
+    "renewable energy",
+    "economic growth",
+    "urbanization",
+    "India",
+    "similar economies"
+  ],
+  "literature_queries": [
+    "renewable energy impact on economic growth India",
+    "urbanization and renewable energy access",
+    "renewable energy and economic development in Asia"
+  ],
+  "seed_references": [],
+  "topic_input": "Impact of Renewable Energy on Economic Growth and Urbanization in India and Similar Economies"
+}

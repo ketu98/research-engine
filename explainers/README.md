@@ -2,7 +2,11 @@
 
 Plain-language video explainers of every study in [research/](../research), for readers with no technical background. Each folder has the video (with captions), subtitles, the script and the paper.
 
-_24 explainers. Auto-updated after every run._
+_25 explainers. Auto-updated after every run._
+
+### [Renewable Energy and Growth](economic-development/renewable-energy-economic-growth-urbanization-india/2026-12-10_41923c/README.md)
+
+`economic-development` · 2026-12-10 · [Watch](economic-development/renewable-energy-economic-growth-urbanization-india/2026-12-10_41923c/explainer.mp4) · [Vertical](economic-development/renewable-energy-economic-growth-urbanization-india/2026-12-10_41923c/explainer_vertical.mp4) · [Captions](economic-development/renewable-energy-economic-growth-urbanization-india/2026-12-10_41923c/captions.srt) · [Script](economic-development/renewable-energy-economic-growth-urbanization-india/2026-12-10_41923c/script.md) · [Paper](economic-development/renewable-energy-economic-growth-urbanization-india/2026-12-10_41923c/paper.pdf)
 
 ### [India's CO2 and Growth](climate-energy/india-growth-emissions-decoupling/2026-12-10_34f5ca/README.md)
 

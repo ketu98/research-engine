@@ -27,7 +27,17 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_24 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_25 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Impact of Renewable Energy on Economic Growth and Urbanization in India and Similar Economies](research/economic-development/renewable-energy-economic-growth-urbanization-india/2026-12-10_41923c)
+
+`economic-development` · 2026-12-10 · [PDF](research/economic-development/renewable-energy-economic-growth-urbanization-india/2026-12-10_41923c/paper/paper.pdf) · [Word](research/economic-development/renewable-energy-economic-growth-urbanization-india/2026-12-10_41923c/paper/paper.docx) · [Notebook](research/economic-development/renewable-energy-economic-growth-urbanization-india/2026-12-10_41923c/notebook/reproduce.ipynb) · [Explainer video](explainers/economic-development/renewable-energy-economic-growth-urbanization-india/2026-12-10_41923c/README.md) · standards 27/29 · similarity 34.95%
+
+- **Problem:** This study examines how renewable energy influences economic growth and urbanization in India and similar economies, addressing the relevance of these factors in the context of global development.
+- **What it does:** We analyzed data from 2000 to 2023 on GDP growth, urban population, renewable energy consumption, and access to electricity in India and six other countries: China, Brazil, Indonesia, Bangladesh, Vietnam, and Thailand, using statistical methods and machine learning models.
+- **Answer:** Renewable energy consumption is linked to higher economic growth and urban population growth in India and similar economies.
+- **Proposed solutions:** (1) Increase investment in renewable energy to boost economic growth rates. (2) Enhance urban planning to mitigate urban population decline. (3) Promote policies that support renewable energy consumption to improve energy security. (4) Strengthen infrastructure to ensure universal access to electricity. (5) Implement targeted economic strategies to address the decline in GDP per capita.
+- **Models:** forecasting = None (best of 0); explanation = Random forest (best of 7); writer = ollama (qwen2.5:7b)
 
 ### [India's Economic Growth and Fossil CO2 Emissions: Relative Decoupling and the Coal Gap](research/climate-energy/india-growth-emissions-decoupling/2026-12-10_34f5ca)
 
@@ -227,17 +237,6 @@ _24 completed studies. Auto-updated after every run; full list in [research/INDE
 - **Proposed solutions:** (1) Implement policies that align educational programs with job market demands to reduce educated youth unemployment. (2) Increase job creation and training programs to match the growing number of tertiary school graduates. (3) Promote gender equality in the labour market to enhance female participation and reduce gender disparities in employment. (4) Focus on inclusive economic growth strategies that directly address the needs of the youth job market. (5) Develop targeted interventions to improve the employability of tertiary graduates and bridge the skills gap.
 - **Models:** forecasting = Theta (best of 9); explanation = Gradient boosting (best of 7); writer = ollama (qwen2.5:7b)
 - **Accuracy:** forecasting 83.49%, explanatory 83.25%; first study of this topic
-
-### [Growth, Inflation and Public Debt Sustainability in Emerging Markets](research/macroeconomics/public-debt-sustainability/2026-12-04_477d15)
-
-`macroeconomics` · 2026-12-04 · [PDF](research/macroeconomics/public-debt-sustainability/2026-12-04_477d15/paper/paper.pdf) · [Word](research/macroeconomics/public-debt-sustainability/2026-12-04_477d15/paper/paper.docx) · [Notebook](research/macroeconomics/public-debt-sustainability/2026-12-04_477d15/notebook/reproduce.ipynb) · [Explainer video](explainers/macroeconomics/public-debt-sustainability/2026-12-04_477d15/README.md) · standards 24/32 · similarity 12.29%
-
-- **Problem:** Is the general government debt ratio on a sustainable path given growth and inflation dynamics?
-- **What it does:** Open data were analysed with trend, decomposition, regression and forecasting models selected by cross-validation.
-- **Answer:** General government gross debt in IND changed by +3.50 percentage points between 2000 and 2029.
-- **Proposed solutions:** (1) See the Discussion section of the paper.
-- **Models:** forecasting = Theta (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
-- **Accuracy:** forecasting 95.50%, explanatory 82.77%; first study of this topic
 
 <!-- STUDIES:END -->
 

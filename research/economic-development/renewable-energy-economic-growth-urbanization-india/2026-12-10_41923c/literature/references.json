@@ -1,0 +1,437 @@
+[
+  {
+    "title": "Renewable and sustainable clean energy development and impact on social, economic, and environmental health",
+    "authors": [
+      "Krishna Kumar Jaiswal",
+      "Chandrama Roy Chowdhury",
+      "Deepti Yadav",
+      "Ravikant Verma",
+      "Swapnamoy Dutta",
+      "Km Smriti Jaiswal"
+    ],
+    "year": 2022,
+    "venue": "Energy Nexus",
+    "doi": "10.1016/j.nexus.2022.100118",
+    "url": "https://doi.org/10.1016/j.nexus.2022.100118",
+    "abstract": "Clean, renewable, and sustainable energy is required daily to improve social, economic, and environmental health, leading to economic development and productivity. The aim of the work has deliberated on the reoccurrence of renewable energies to assist in the mitigation of climate change and environmental health excellently. This work aims to determine whether renewable energy sources are viable and study how a shift from fossil fuel-based energy sources to renewable energy sources would assist in reducing climate change and its impact. State of the art in biofuels and energy generation from lignocellulosic biomasses has shown that applying advanced technologies such as biorefinery and bioreactors to the chemical transformation process is a sustained strategy. To optimally exploit biorefineries' potential, government policies must favour technological innovations in universities and in an industry that can help produce high-value fuels and products from various biomasses. This work deliberated to light the prospects allied with renewable energy sources; energy security, access to energy, social and economic progress, and climate change mitigation to reduce ecological and health impacts.",
+    "cited_by": 940,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "jaiswal2022renewable"
+  },
+  {
+    "title": "Load Capacity Factor and Financial Globalization in Brazil: The Role of Renewable Energy and Urbanization",
+    "authors": [
+      "Dace Xu",
+      "Sultan Ali Mohammed Salem",
+      "Abraham Ayobamiji Awosusi",
+      "Gulnora Kalandarovna Abdurakhmanova",
+      "Mehmet Altuntaş",
+      "Dokun Iwalewa Oluwajana"
+    ],
+    "year": 2022,
+    "venue": "Frontiers in Environmental Science",
+    "doi": "10.3389/fenvs.2021.823185",
+    "url": "https://doi.org/10.3389/fenvs.2021.823185",
+    "abstract": "To mitigate environmental challenges and fulfill the Sustainable Development Goals, a broader and holistic ecological assessment is required. As a result, this research utilizes the load capacity factor, which is a distinct proxy of environmental deterioration that offers a detailed environmental evaluation measurement by comparing biocapacity and ecological footprint simultaneously. Moreover, the load capacity factor provides the combined attributes of the demand and supply-side of environmental quality. Therefore, this research scrutinized the effect of financial globalization, urbanization, economic growth, and renewable and nonrenewable energy usage on load capacity factor for the period stretching between 1970 and 2017 in Brazil. The bounds testing procedure for cointegration in combination with the critical approximation p -values of Kripfganz and Schneider (2018) disclosed a cointegrating association between load capacity and its regressors. The outcome of the ARDL method uncovered that economic growth, non-renewable and renewable energy reduce the load capacity factor, whereas urbanization has no impact on load capacity factor in Brazil. However, financial globalization has a positive effect on load capacity factor in Brazil. Finally, the study uses the spectral causality test to assess the causality interaction between the observed parameters. The policymakers should take advantage of the opportunity by developing policies that encourage the openness of the economy to foreign investors.",
+    "cited_by": 266,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "xu2022load"
+  },
+  {
+    "title": "Impact of urbanization, industrialization, electrification and renewable energy on the environment in BRICS: fresh evidence from novel CS-ARDL model",
+    "authors": [
+      "Liton Chandra Voumik",
+      "Tasnim Sultana"
+    ],
+    "year": 2022,
+    "venue": "Heliyon",
+    "doi": "10.1016/j.heliyon.2022.e11457",
+    "url": "https://doi.org/10.1016/j.heliyon.2022.e11457",
+    "abstract": "Increased demand for water, energy, infrastructure, and other natural resources has resulted from an increase in anthropocentric activities recently, which has led to climate change, land erosion, pollution growth, and a decline in biodiversity. During the period 1972-2021, the aim of this study is how industrialization, urbanization, and renewable energy affect the environment of five industrialized economies-Brazil, Russia, India, China, and South Africa (BRICS)-implemented. Concerning slope heterogeneity, cross-sectional dependence (CSD), and a mixture of I (0) and I (1) variables, this paper used a fresh panel technique known as cross-sectionally augmented autoregressive distributive lag (CS-ARDL). When it comes to protecting water, land, and forest resources while also lowering carbon emissions, the estimate of energy, urbanization, electrification, and industrialization is favorably substantial. The findings show that rising industrialization, urbanization, income, and electrification can stimulate environmental degradation. On the other hand, renewable energy in industrialized economies may significantly lessen the environmental degradation in the BRICS region. In the BRICS region recently, urbanization is booming, all countries are expanding industrial zones, and consumption of electricity is skyrocketing. So, this research is very important in the BRICS context. The research also applied an augmented mean group (AMG) to get the impact of all variables on the environment in all BRICS countries. Because of their different economic sizes, public policy, industrial policy, population policy, immigration, and trade policy, the magnitude of impacts and signs of impacts are different. There is some evidence to suggest that renewables may be a panacea for BRICS energy security and environmental deterioration; consequently, boosting alternative energy sources, green urbanization, and environmentally-friendly urbanization should be a part of all governments' energy and environmental plans worldwide. Hence, these countries' decision-makers should re-review their population, energy, urbanization, and industrial policies to adopt a sustainable environment.",
+    "cited_by": 259,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "voumik2022impact"
+  },
+  {
+    "title": "The Dynamic Impacts of Economic Growth, Financial Globalization, Fossil Fuel, Renewable Energy, and Urbanization on Load Capacity Factor in Mexico",
+    "authors": [
+      "Asif Raihan",
+      "Mamunur Rashid",
+      "Liton Chandra Voumik",
+      "Salma Akter",
+      "Miguel Angel Esquivias"
+    ],
+    "year": 2023,
+    "venue": "Sustainability",
+    "doi": "10.3390/su151813462",
+    "url": "https://doi.org/10.3390/su151813462",
+    "abstract": "This study explores the interplay among economic growth, financial globalization, urbanization, fossil fuel consumption, and renewable energy usage and their combined impact on the load capacity factor in Mexico. This research employs the load capacity factor as a unique measure of ecological health, facilitating a comprehensive ecosystem assessment by sequentially evaluating biocapacity and ecological effects. Using time series data spanning from 1971 to 2018, this study employs the Autoregressive Distributed Lag (ARDL) method to analyze both long-term and short-term dynamics and cointegration. The findings reveal that economic growth, fossil fuel usage, and urbanization reduce Mexico’s load capacity factor, thereby diminishing environmental quality. In contrast, the adoption of renewable energy sources and the influence of financial globalization exhibit positive effects on the load capacity factor over the long and short term. These outcomes remain consistent even when compared with alternative estimation techniques, including dynamic ordinary least squares (DOLS), fully modified least squares (FMOLS), and canonical cointegrating regression (CCR). As a priority, Mexican policymakers should accelerate the transition to renewable energy sources, encourage sustainable urban development, and foster a more ecologically conscious economic agenda. Furthermore, promoting greener technologies can enhance the load capacity and mitigate environmental degradation. Ultimately, Mexico can establish an environment conducive to expanding sustainable investments by encouraging cross-border investments, enabling global trade in financial services, and cultivating greater integration of capital and financial markets.",
+    "cited_by": 224,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "raihan2023dynamic"
+  },
+  {
+    "title": "The Effect of Renewable Energy Consumption on Sustainable Economic Development: Evidence from Emerging and Developing Economies",
+    "authors": [
+      "Mun Ahmed",
+      "Kōji Shimada"
+    ],
+    "year": 2019,
+    "venue": "Energies",
+    "doi": "10.3390/en12152954",
+    "url": "https://doi.org/10.3390/en12152954",
+    "abstract": "The objective of the paper is to figure out the nexus between renewable energy consumption and sustainable economic development for emerging and developing countries. In this paper, a panel of 30 emerging and developing countries is selected using the World Development Indicators (WDI) of the World Bank, Renewable Energy Country Attractiveness Index (RECAI) by Ernst and Young, and a random selection method based on the current trend of renewable energy consumption for five different regions of the world i.e., Asia, South-Asia, Latin America, Africa and the Caribbean. To achieve the objective, robust panel econometric models such as the Pesaran cross-section dependence (CD) test, second generation panel unit root test, e.g., cross-sectional augmented IPS test (CIPS) proposed by Pesran (2007), panel co-integration test, fully modified ordinary least square (FMOLS) and dynamic ordinary least square (DOLS) are applied to check the cross-sectional dependence, heterogeneity and long-term relationship among variables. The panel is strongly balanced and the findings suggest a significant long-run relationship between renewable energy consumption and economic growth for selected South Asian, Asian and most of the African countries (Ghana, Tunisia, South Africa, Zimbabwe and Cameroon). But for the Latin American and the Caribbean countries, economic growth depends on non-renewable energy consumption. Renewable energy consumption in the selected countries of these two regions are still at the initial stage. In case of the renewable energy consumption and CO 2 emissions nexus, for selected South Asian, Asian, Latin American and African countries both GDP and non-renewable energy consumption cause the increase of CO 2 emissions. For the Caribbean countries only non-renewable energy consumption causes the increase of CO 2 emissions. An important finding regarding renewable energy consumption-economic growth nexus indicates the existence of bi-directional causality. This supports the existence of a feedback hypothesis for the emerging and developing economies. In the case of renewable energy consumption- CO 2 emissions nexus, there exists unidirectional causality. This supports the existence of the conservation hypothesis, where CO 2 emissions necessitates the renewable energy consumptions. Based on the findings, the study proposes possible policy options. The countries, who have passed the take-off stage of renewable energy consumption, can take advanced policy initiatives e.g., feed-in tariff, renewable portfolio standard and green certificate for long-term economic development. Other countries can undertake subsidy, low interest loan and market development to facilitate the renewable energy investments.",
+    "cited_by": 178,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "ahmed2019effect"
+  },
+  {
+    "title": "Exploring the Relationship between Renewable Energy Sources and Economic Growth. The Case of SAARC Countries",
+    "authors": [
+      "Qiucheng Li",
+      "Jacob Poopada Cherian",
+      "Malik Shahzad Shabbir",
+      "Muhammad Safdar Sial",
+      "Jing Li",
+      "Ioana Teodora Meşter"
+    ],
+    "year": 2021,
+    "venue": "Energies",
+    "doi": "10.3390/en14030520",
+    "url": "https://doi.org/10.3390/en14030520",
+    "abstract": "The purpose of this study is to examine the relationship between renewable energy sources and economic growth of the South Asian Association for regional cooperation (SAARC) countries. This study uses three main renewable energy sources, namely geothermal, hydro, and wind. This study collects data set from SAARC countries from 1995 to 2018 and applies a fixed effect test and panel vector error correction model (PVECM) for data analysis. The overall results show that all three renewable energy sources have a positive significant impact on economic development among SAARC countries’ economies. Moreover, hydropower renewable energy has more effects and influences on economic growth as compared to the other two individual sources of renewable energy.",
+    "cited_by": 172,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "li2021exploring"
+  },
+  {
+    "title": "The influence of income, economic policy uncertainty, geopolitical risk, and urbanization on renewable energy investments in G7 countries",
+    "authors": [
+      "Uğur Korkut Pata",
+      "Andrew Adewale Alola",
+      "Sinan Erdoğan",
+      "Mustafa Tevfik Kartal"
+    ],
+    "year": 2023,
+    "venue": "Energy Economics",
+    "doi": "10.1016/j.eneco.2023.107172",
+    "url": "https://doi.org/10.1016/j.eneco.2023.107172",
+    "abstract": "Renewable energy infrastructure development is seen as critical to solving environmental issues. Nevertheless, researchers have not adequately paid attention to how the socioeconomic and geopolitical environment affects renewable energy investments (REINV), which are important for promoting clean energy. In line with this gap, this research aims to analyze the role of economic policy uncertainty (EPU) and geopolitical risk (GPR), as well as controlling economic growth (GDP) and urbanization (URB) in G7 countries by considering their leading role in both economic and political areas. To this end, the study applies the augmented mean group (AMG) approach by constructing three different models for the period 2004–2018. The panel data results reveal that (i) GDP has a significantly increasing effect on REINV; (ii) EPU, GPR, and URB have a decreasing effect on REINV; (iii) the effect of EPU is much stronger than that of GPR; (iv) institutional structure, represented by government efficiency and regulatory quality, has no effect on REINV. Based on the results, the study points out that G7 countries need to promote transmission mechanisms that encourage REINV and take steps to minimize the negative effect of EPU and GPR on clean energy investments.",
+    "cited_by": 153,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "pata2023influence"
+  },
+  {
+    "title": "Rule of Law, Corruption Control, Governance, and Economic Growth in Managing Renewable and Nonrenewable Energy Consumption in South Asia",
+    "authors": [
+      "Haider Mahmood",
+      "Muhammad Tanveer",
+      "Maham Furqan"
+    ],
+    "year": 2021,
+    "venue": "International Journal of Environmental Research and Public Health",
+    "doi": "10.3390/ijerph182010637",
+    "url": "https://doi.org/10.3390/ijerph182010637",
+    "abstract": "Strong governance is vital for developing environmental policies to promote renewable energy consumption and discourage nonrenewable energy sources. The present research explores the effect of economic growth and different governance indicators on renewable and nonrenewable energy consumption in Pakistan, India, Bangladesh, and Sri Lanka using data from 1996 to 2019. For this purpose, the study uses different econometric techniques to find the long-term effects of the rule of law, regulatory quality, corruption control, government effectiveness, political stability, voice and accountability, and economic growth on oil, natural gas, coal, hydroelectricity, and renewable energy consumption. The results show that economic growth has a positive impact on all investigated renewable and nonrenewable energy sources. Additionally, regulatory quality measures also increase all types of renewable and nonrenewable energy consumption. Except for natural gas, the impact of the rule of law is negative, and government effectiveness positively affects all energy sources. Control of corruption has a positive effect on natural gas consumption. Political stability has a negative effect on nonrenewable energy sources and a positive impact on renewable energy sources. The magnitudes of the effects of economic growth and most governance indicators are found to be larger on nonrenewable sources than renewable sources. The testing of the energy consumption and governance nexus is scant in global literature and is missing in South Asian literature. Hence, the study results contribute to how South Asian economies can be more sustainable in energy use by enhancing governance indicators in the economies. Particularly, the results imply that these countries should focus on improving the rule of law, corruption control, governance, regulatory quality, political stability, and economic growth to help maintain a sustainable balance of renewable and nonrenewable energy sources. Moreover, this issue needs further attention in developing countries, as governance indicators would play an effective role in promoting sustainable energy.",
+    "cited_by": 134,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "mahmood2021rule"
+  },
+  {
+    "title": "The Impact of Renewable Energy Development on Economic Growth",
+    "authors": [
+      "Virgilijus Dirma",
+      "Laima Okunevičiūtė Neverauskienė",
+      "Manuela Tvaronavičienė",
+      "Irena Danilevičienė",
+      "Rima Tamošiūnienė"
+    ],
+    "year": 2024,
+    "venue": "Energies",
+    "doi": "10.3390/en17246328",
+    "url": "https://doi.org/10.3390/en17246328",
+    "abstract": "The development of renewable energy resources significantly impacts economic growth, various aspects of which can be assessed. First, the sector contributes to job creation, as new technologies and projects require specialists in various fields, from engineering to installation. Second, investments in renewable energy drive economic growth as the private and public sectors increasingly invest in innovation and infrastructure. In addition, developing renewable energy sources can lower energy prices for consumers, increase market competition, and reduce dependence on imported resources. However, there are also challenges related to initial investment costs, technological barriers and required political support. To ensure the successful development of renewable energy sources, it is necessary to create a favorable legal and regulatory environment, as well as to promote education and training in this area. In conclusion, the development of renewable energy resources can become an important driver of economic growth but requires a balanced approach and strategic planning. This work aims to evaluate the impact of the use of renewable resources on the economy after examining theories of economic growth. The following methods are used: analysis of theoretical and practical statements, comparative analysis, and panel data analysis. The research rejects hypotheses which suggest that transitioning to renewable energy sources slows economic growth. The development and adoption of renewable energy resources are essential for reducing greenhouse gas emissions, improving air quality, and ensuring sustainable development in the European Union. Despite initial costs and the hypothesis that transitioning to renewable energy slows economic growth, research shows that renewable energy sources (RES) do not hinder growth in the long term. Instead, they drive economic growth through technological advancements, job creation, and attracting significant investments, ultimately contributing to environmental protection and energy stability.",
+    "cited_by": 131,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "dirma2024impact"
+  },
+  {
+    "title": "The impact of renewable energy and urbanization on CO2 emissions in Europe – Spatio-temporal approach",
+    "authors": [
+      "Tomasz Grodzicki",
+      "Mateusz Jankiewicz"
+    ],
+    "year": 2022,
+    "venue": "Environmental Development",
+    "doi": "10.1016/j.envdev.2022.100755",
+    "url": "https://doi.org/10.1016/j.envdev.2022.100755",
+    "abstract": "Renewable energy use and urbanization level do have an impact on the air quality that can be expressed by the CO2 emissions. However, it is not evident whether they positively or negatively influence the environment. The logical thinking suggests that generating energy from renewable energy sources shall benefit the air quality. However, none of the energy sources, even those renewable ones, create zero environmental impact. The same applies to the urbanization level as a theoretical factor that should cause more CO2 emissions. Therefore, the aim of this paper is to assess what is the impact of renewable energy use and urbanization level on the CO2 emissions in Europe from 1995 to 2018. Applying a spatio-temporal approach, the results of this paper indicate that the levels of CO2 emissions and urbanization declined towards the East and rose towards the North, whereas the share of renewable energy use increased towards the North. The values of the share of renewable energy use and urbanization increased over time, while the CO2 emissions level had a faster than linear decrease over the years. The analysis proved that an increase in the share of renewable energy use leads to less CO2 emissions, while an increase in the urbanization level harms the air quality.",
+    "cited_by": 122,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "grodzicki2022impact"
+  },
+  {
+    "title": "The Penetration of Renewable and Sustainable Energy in Asia: A State-of-the-Art Review on Net-Metering",
+    "authors": [
+      "Waqas ur Rehman",
+      "Abdul Rauf Bhatti",
+      "Ahmed Bilal Awan",
+      "Intisar Ali Sajjad",
+      "Asad Ali Khan",
+      "Rui Bo"
+    ],
+    "year": 2020,
+    "venue": "IEEE Access",
+    "doi": "10.1109/access.2020.3022738",
+    "url": "https://doi.org/10.1109/access.2020.3022738",
+    "abstract": "Conventional fossil-fuel energy resources are being drastically depleted; thus, the current shift towards renewable energy (RE) resources has become imperative. However, there are many impediments to the adoption of renewable power generation. These impediments can be overcome by enacting policies to encourage the acceptance of sustainable energy resources. For instance, the net-metering policy can provide the necessary incentives to promote the development of local distributed energy sources, primarily solar photovoltaic and wind generators. While there has been significant advancement and development in net-metering in Asia with the increased penetration of RE, at present there is a lack of systematic review in this area. This paper aims to present an in-depth review on net-metering advances and challenges, current RE shares, and future RE targets in the Asian region. Additionally, a case study is performed and an economic analysis of net-metering regulations in an Asian country is carried out. In this study, the monetary benefits of net-metering policies for residential consumers are proved. It is envisaged that the information gathered in this paper will be a valuable one-stop source of information for Asian researchers working on this topic.",
+    "cited_by": 121,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "rehman2020penetration"
+  },
+  {
+    "title": "Impact of Renewable Energy on Economic Growth and CO2 Emissions—Evidence from BRICS Countries",
+    "authors": [
+      "Qinghua Fu",
+      "Susana Álvarez Otero",
+      "Muhammad Safdar Sial",
+      "Ubaldo Comite",
+      "Pengfei Zheng",
+      "Sarminah Samad"
+    ],
+    "year": 2021,
+    "venue": "Processes",
+    "doi": "10.3390/pr9081281",
+    "url": "https://doi.org/10.3390/pr9081281",
+    "abstract": "The global focus on the use of renewable energy resources was mainly reignited by the signing of the Kyoto Protocol Agreement in 1997. Since then, the world has seen a great deal of progress in terms of the production and consumption of renewable energy. This in turn is rapidly powering economic growth and social development around the globe. Contrary to popular belief, the use of renewable energy is not limited to developed countries only. The developing countries are also rapidly endorsing renewable energy as a vital engine of economic growth and societal development. In this regard, even though renewable energy production and consumption are in their infancy in BRICS, these countries are taking concrete steps towards the development of renewable energy resources. The results of previous studies have indicated that with an increase in the GDP of a country its carbon footprint also tends to increase; the Brazil, Russia, India, China, and South Africa (BRICS) countries are no exception in this regard. One of the main challenges in research related to measuring the contribution of renewable energy towards economic growth is the use of a singular model or techniques that may not be appropriate for the generalization of the results. This study intends to overcome this challenge by application of multiple econometric-based models which include the “Cross Dependency” test, the unit root test, and “CIPS” (cross-sectional augmented IPS). Besides these the second generation, stochastic models based upon econometrics, such as the DOLS test (dynamic ordinary least square) and the FMOLS (fully modified ordinary least square) are also applied for verification of the contribution of renewable energy towards the economic growth of the BRICS countries. The novelty of the study mainly stems from fact that these models are seldom applied in tandem and especially in the BRICS countries. The results of the study indicate that the existence of the bi-directional relationship between the use of renewable energy and economic growth is mainly indicated by the increase in GDP, thus lending support to the feedback hypothesis. Moreover, the conservation hypothesis was proven by the existence of a unidirectional causality relationship between the use of renewable energy and CO2 emissions. Alongside these, the study also included sensitivity analysis to gauge the impact of the growth of GDP on the CO2 emissions of BRICS countries, and regression analysis was performed to create an EKC curve which was used to gauge not only the sensitivity but also to help in highlighting the impact of using renewable energy in controlling and reducing CO2 emissions, thus proving the EKC theory. Thus, it can be deduced that increase in CO2 emissions is of major concern for the BRICS countries, which has led them to increase the production of renewable energy. Based upon the findings of the present study it is recommended that policymakers should encourage the use of renewable energy by offering incentives in financial terms, such as interest-free or low-interest loans, subsidies and feed-in tariffs.",
+    "cited_by": 109,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "fu2021impact"
+  },
+  {
+    "title": "Impacts of industrialization, renewable energy and urbanization on the global ecological footprint: A quantile regression approach",
+    "authors": [
+      "Byron Quito",
+      "María de la Cruz del Río‐Rama",
+      "José Álvarez‐García",
+      "Amador Durán‐Sánchez"
+    ],
+    "year": 2022,
+    "venue": "Business Strategy and the Environment",
+    "doi": "10.1002/bse.3203",
+    "url": "https://doi.org/10.1002/bse.3203",
+    "abstract": "Debates on how growth and urbanization affect the environment have been intense, but they lack the global perspective. Therefore, this research examined those relationships, and to a greater extent other forms of global environmental degradation, such as foreign direct investment (FDI). It also explored the relationships between industrialization and technologies. The results, using Westerlund cointegration and quantile regressions over the period 1995–2017, show cointegration and regional heterogeneities in the environmental transmissions of economic development, industrialization, renewable energy, urbanization and FDI. The results show that economic development generates more environmental degradation in all quantiles at a global level, whereas urbanization and renewable energy reduce environmental degradation in all quantiles, with the highest effect being in the upper quantiles. On the other hand, industrialization affects the lower quantiles negatively and significantly but affects the upper quantiles positively. Finally, the empirical analysis supports the paradise haven or pollution halo hypothesis (PHH) for the 40th, 50th, 60th and 80th quantiles. This suggests that FDI inflows have a detrimental effect on the host country for these quantiles. Therefore, among the objectives of the policies are to give priority to more sustainable economic growth processes, which contribute to reducing environmental degradation, and furthermore to reinforce strict environmental laws on investment inflows and to build sustainable urbanization and industrialization processes for countries.",
+    "cited_by": 93,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "quito2022impacts"
+  },
+  {
+    "title": "Asymmetric Role of Economic Growth, Globalization, Green Growth, and Renewable Energy in Achieving Environmental Sustainability",
+    "authors": [
+      "Hung Van Tran"
+    ],
+    "year": 2024,
+    "venue": "Emerging Science Journal",
+    "doi": "10.28991/esj-2024-08-02-05",
+    "url": "https://doi.org/10.28991/esj-2024-08-02-05",
+    "abstract": "This study fills the gap in the literature by applying novel quantile regression and spectral Granger causality frameworks to evaluate the asymmetric effect of GDP, globalization, green growth, and renewable energy consumption on CO2 emissions in India. The results suggest that in all quantiles, green growth, globalization, and renewable energy consumption impact environmental quality negatively, and the effect of economic growth on CO2 emissions is positive in most of the quantiles. In addition, the nexus between the regressors and CO2 emissions is significant across different time horizons. More specifically, the results from the spectral Granger causality test unveil that all the indicators would predict CO2emissions across various time scales. Several policy implications have been proposed based on the research’s findings so that India might move toward achieving sustainable development. Doi: 10.28991/ESJ-2024-08-02-05 Full Text: PDF",
+    "cited_by": 89,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "tran2024asymmetric"
+  },
+  {
+    "title": "Determinants of renewable energy consumption in agrarian Sub-Sahara African economies",
+    "authors": [
+      "Festus Víctor Bekun",
+      "Andrew Adewale Alola"
+    ],
+    "year": 2022,
+    "venue": "Energy Ecology and Environment",
+    "doi": "10.1007/s40974-022-00243-8",
+    "url": "https://doi.org/10.1007/s40974-022-00243-8",
+    "abstract": "The effect of ecological distortions and climate change issues have been at the forefront of the minds of policymakers and energy practitioners in recent decades. This concern is associated with the vision of the seventh and thirteenth Sustainable Development Goals that are centered on access to clean energy sources and mitigating climate change issues, as detailed in Vision 2030. To this end, the present study uses Pesaran’s Pooled Mean Group Auto Regressive Distributed Lag model to investigate the determinants of clean/non-conventional energy in the case of Sub-Saharan Africa. The empirical results show that a 1% increase in economic activity increases the level of renewable energy consumption by 0.128% in the short run. In the long-run, economic growth dampens the consumption of renewable energy by 0.402% over the investigated period. The reason for this peculiar result for the Sub-Saharan African economies could be attributed to the prevalent demand for conventional energy sources and the cost-related factor associated with clean energy technologies even when the economy (herein measured by Gross Domestic Product) is improving. Furthermore, the effect of energy (electricity from fossil fuel) also shows a statistically significant impact when trying to reduce the clean energy consumption. This arises from an expected trade-off effect. Regarding the causality analysis using the heterogeneous panel, the causality results present a one-way causality running from economic growth to renewable energy consumption. We also found there to be a feedback causality relationship between urbanization and renewable energy as well as agricultural value added and economic growth. Based on these findings, several policy decisions were prescribed for Sub-Saharan African economies such as the diversification of Sub-Saharan African economies energy to more renewable energy sources and the adoption of clean energy technologies that are reputed to be cleaner and environmentally friendly.",
+    "cited_by": 84,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "bekun2022determinants"
+  },
+  {
+    "title": "The Influence of Agriculture, Renewable Energy, International Trade, and Economic Growth on India's Environmental Sustainability",
+    "authors": [
+      "Asif Raihan",
+      "Tipon Tanchangya",
+      "Junaid Rahman",
+      "Mohammad Ridwan"
+    ],
+    "year": 2024,
+    "venue": "Journal of Environmental and Energy Economics",
+    "doi": "10.56946/jeee.v3i1.324",
+    "url": "https://doi.org/10.56946/jeee.v3i1.324",
+    "abstract": "Agriculture significantly contributes to the economic growth of many developing nations, while energy policies aimed at combating climate change play a crucial role in bolstering this growth. This paper examines the relationship between agriculture, renewable energy, trade openness, and economic growth on carbon dioxide (CO2) emissions in India from 1965 to 2022. The unit root tests confirmed the stationarity of the data, and the autoregressive distributed lag (ARDL) bound testing confirmed a long-run relationship among variables. The results of the ARDL long-run elasticities indicate that a 1% increase in agriculture productivity and trade openness led to a respective increase in CO2 emissions of 0.42% and 0.20%, respectively. In addition, a slight increase in usage of renewable energy was found to have a positive impact on reducing CO2 emissions, while economic growth also contributed to a small decrease in emissions. The findings confirmed the validity of the environment Kuznets curve (EKC) alongside the pollution haven hypothesis in the context of India. The findings suggest that implementing renewable energy usage, low-carbon economy, and trade reforms, along with robust environmental policies that minimize CO2 emissions, can contribute to the development of the agriculture sector and green economy.",
+    "cited_by": 78,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "raihan2024influence"
+  },
+  {
+    "title": "Renewable and nonrenewable energy consumption and economic growth in India",
+    "authors": [
+      "Ramphul Ohlan"
+    ],
+    "year": 2016,
+    "venue": "Energy Sources Part B Economics Planning and Policy",
+    "doi": "10.1080/15567249.2016.1190801",
+    "url": "https://doi.org/10.1080/15567249.2016.1190801",
+    "abstract": "The present study investigates the impact of renewable and nonrenewable energy use on economic growth in India within the energy consumption–growth framework over the period 1971–2012 using a multivariate model wherein trade openness and financial development are included as additional variables. Empirical evidence confirms the existence of a long-run equilibrium relationship among the competing variables. The results indicate that nonrenewable energy consumption has a long-run significant positive effect on India’s economic growth. In addition, it is shown that a bidirectional causality exists between nonrenewable energy use and economic growth in both the long run and short run. Based on these findings, it is suggested that a nonrenewable energy conservation policy may retard economic growth in India if initiated without due regard to renewable energy sources.",
+    "cited_by": 69,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "ohlan2016renewable"
+  },
+  {
+    "title": "The Role of Renewable Energy in the Transition to Green, Low-Carbon Power Generation in Asia",
+    "authors": [
+      "Jorge Morales Pedraza"
+    ],
+    "year": 2023,
+    "venue": "Green and Low-Carbon Economy",
+    "doi": "10.47852/bonviewglce3202761",
+    "url": "https://doi.org/10.47852/bonviewglce3202761",
+    "abstract": "An essential factor in a nation's economic development is energy. Among the various energy sources, renewable energies have demonstrated that they can replace fossil fuels in electricity production without harming the environment and are a trustworthy and affordable source to meet future energy requirements. Asia is now involved in an energy and economy transition process to move away from a fossil fuel-based energy matrix toward a green economy, where electricity generation will depend on renewable energy. This shift should be carried out and supported by governments and energy industries in different countries. The manuscript aims to provide governments and industry representatives with the latest information they need to guide the energy transaction to a green economy, minimizing the harmful ecological and environmental impact. Received: 15 February 2023 | Revised: 12 April 2023 | Accepted: 18 April 2023 Conflicts of Interest The author declares that he has no conflicts of interest to this work.",
+    "cited_by": 60,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "pedraza2023role"
+  },
+  {
+    "title": "Do Urbanization, Remittances, and Globalization Matter for Energy Consumption in Belt and Road Countries: Evidence From Renewable and Non-Renewable Energy Consumption",
+    "authors": [
+      "Lijin Zhao",
+      "Md. Qamruzzaman"
+    ],
+    "year": 2022,
+    "venue": "Frontiers in Environmental Science",
+    "doi": "10.3389/fenvs.2022.930728",
+    "url": "https://doi.org/10.3389/fenvs.2022.930728",
+    "abstract": "Energy–growth nexus has gained immense interest among researchers, policymakers, and academicians, and with conclusive evidence, it is revealed that sustainable economic growth significantly relies on energy availability and security. Another line of studies postulated that excessive fossil fuel application had created adversity for environmental degradation and ecological imbalance. However, the energy demand from renewable and non-renewable has intensified with the act of several macro-fundaments, and countries have been investing efforts to figure them out in energy policy formulation; thus, BRI (please see Appendix A) are not out of the trend. The motivation of the study was to explore the role of urbanization, remittances, and globalization in energy consumption in BRI nations for the period 2004–2020. A panel of 59 (fifty-nine) BRI nations has been considered a sample countries’ assessment and their selection purely depended on the data availability. Several panel data estimation techniques have been applied, including CIPS and CADF, for panel unit root test, cointegration test with error correction, dynamic seemingly unrelated regression, and Dumitrescu–Hurlin panel heterogeneous causality test. The coefficient of globalization has exposed negative (positive) and statistically significant ties with non-renewable (renewable) energy consumption, whereas remittances and urbanization revealed positive and significant associations with both renewable and non-renewable energy consumption. The directional causality test documented bidirectional causality between globalization and renewable energy consumption and urbanization, globalization, and remittances to non-renewable energy consumption.",
+    "cited_by": 59,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "zhao2022urbanization"
+  },
+  {
+    "title": "Unveiling health dynamics: Exploring the impact of CO2 emissions, urbanization, and renewable energy on life expectancy and infant mortality in SAARC countries (1990–2022)",
+    "authors": [
+      "Aijun Guo",
+      "Obaid Ullah",
+      "Ali Zeb",
+      "Naeem Ud Din",
+      "Shujaat Hussain"
+    ],
+    "year": 2024,
+    "venue": "Natural Resources Forum",
+    "doi": "10.1111/1477-8947.12460",
+    "url": "https://doi.org/10.1111/1477-8947.12460",
+    "abstract": "This study examines the intensifying threat to public health caused by increased CO2 emissions from energy and modern urbanization. In this connection, we focused on SAARC countries from 1990 to 2022. The study explores the dynamic association among urbanization, CO2 emissions, renewable energy, and key health indicators, namely life expectancy and infant mortality. It offers nuanced insights by highlighting the requirement for sustainable policies to meet health challenges associated with CO2 emissions and urban development in SAARC economies. To achieve the study objectives, the authors utilized panel auto regressive distributed lag for assessing short‐term and long‐run effects, and the method of moments quantile regressions to check these effects across different quantiles. The empirical results underscore the positive impact of renewable energy, urbanization, GDP, and industrialization on life expectancy. Conversely, CO2 emissions exhibit a detrimental impact on life expectancy, leading towards numerous diseases in both the short and long term. Notably, in the case of infant mortality, the study discloses that renewable energy, urbanization, GDP, and industrialization negatively affect infant mortality, while CO2 emissions positively impact infant mortality in both short and long‐run scenarios. Fully modified ordinary least squares and dynamic ordinary least squares further fortified our findings, supporting the results derived from panel auto regressive distributed lag and method of moments quantile regressions. The study's policy implications highlight the imperative for governments and policymakers to prioritize renewable energy and sustainable urbanization, mitigating the adverse health effects of CO2 emissions from non‐renewable energy sources. The study's findings further endorse a strategic shift towards renewable energy sources, positioning them as substitutes for conventional forms such as fossil fuels. Additionally, the emphasis is on planned and sustainable urbanization, facilitating improved access to health facilities and overall public health.",
+    "cited_by": 54,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "guo2024unveiling"
+  },
+  {
+    "title": "Enhancing environmental quality and economic growth through potential effects of energy efficiency and renewable energy in Asian economies",
+    "authors": [
+      "Elsadig Musa Ahmed",
+      "Khalid Eltayeb Elfaki"
+    ],
+    "year": 2024,
+    "venue": "Scientific Reports",
+    "doi": "10.1038/s41598-024-73679-z",
+    "url": "https://doi.org/10.1038/s41598-024-73679-z",
+    "abstract": "This study examines the potential impacts of energy efficiency and renewable energy on economic growth proxies by gross domestic product and environmental quality proxies by carbon dioxide emissions across eight selected Asian countries from 2000 to 2020. This study contributes by calculating green total factor productivity and carbon total factor productivity based on the famous Solow's residual via employing a modified extensive growth accounting model that internalized ignored factors such as energy efficiency and renewable energy. The employed panel cointegration techniques confirm that all variables are co-integrated with carbon dioxide emissions and economic growth. The pooled mean group/autoregressive distributed lag model analysis results indicate that energy efficiency is positively associated with both environmental quality and economic growth. Renewable energy hurts economic growth but has a positive effect on environmental quality which suggests the necessity of implementing an effective strategy for renewable energy alongside energy efficiency measures to enhance economic growth and environmental quality in the selected Asian countries. The findings from the fully modified ordinary least squares estimator are consistent with the environmental quality model. The average growth rate of green total factor productivity is positive despite negative contributions from energy efficiency and renewable energy. Similarly, the average growth rate of carbon total factor productivity is negative despite positive contributions from labor and capital. This discrepancy may be attributed to the beneficial effects of labor and capital as input productivity-driven. Embracing renewable energy sources can take significant steps toward improving environmental quality for future generations. Focusing on green technologies that enhance energy efficiency can substantially promote environmental quality and stimulate sustainable economic growth through innovation and climate change integration to achieve Sustainable Development Goals.",
+    "cited_by": 51,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "ahmed2024enhancing"
+  },
+  {
+    "title": "Examining the nexus between carbon dioxide emissions, economic growth, fossil fuel energy use, urbanization and renewable energy towards achieving environmental sustainability in India",
+    "authors": [
+      "Diksha Kumari",
+      "Srijan Shashwat",
+      "Prashant Kumar Verma",
+      "Arun Kumar Giri"
+    ],
+    "year": 2024,
+    "venue": "International Journal of Energy Sector Management",
+    "doi": "10.1108/ijesm-05-2024-0007",
+    "url": "https://doi.org/10.1108/ijesm-05-2024-0007",
+    "abstract": "Purpose Global urbanization has accelerated due to the persistent trend of rural-to-urban migration in search of better prospects and livelihoods, which has had serious negative effects on the environment, especially in rapidly developing economies. Hence, the purpose of the study is to analyse the relationship between urbanization, economic growth, consumption of renewable energy and carbon emissions with careful examination, particularly in the context of India, where urban population growth has skyrocketed. Design/methodology/approach This study uses econometric methods like Granger causality analysis and the ARDL bound tests, to analyse the intricate relationships between the selected time series variables for India from 1970 to 2022. Findings This research highlights the difficult task of striking a balance between economic development and environmental preservation by emphasizing the crucial role that urbanization and economic expansion play in causing carbon emissions. India’s urbanization trajectory presents a significant policy problem that calls for a move towards renewable energy sources to successfully decrease carbon emissions. Moreover, this research indicates a two-way causal relationship between economic growth, urbanization and carbon emissions, pointing to the intricate interactions between these variables during the developmental stage. Research limitations/implications Despite India’s per capita emissions remaining below the global average, this study highlights the mounting policy challenge of balancing economic development with environmental sustainability as urbanization persists. The paper emphasizes the need for India to invest in renewable energy capacity to replace non-renewable sources and mitigate the carbon footprint of its growing energy demands. Collaborative efforts between India and the developed world to facilitate access to clean energy technologies are crucial for India to achieve sustainable growth in the long run. Originality/value To the best of the authors’ knowledge, existing literature predominantly focuses on investigating the relationship between renewable energy and economic growth, with only a limited number of studies exploring the impact on sustainable development to attain carbon neutrality. Furthermore, these studies have not considered the role of urbanization and non-renewable energy in addressing the challenge of sustainability issues in an emerging country like India. Hence, this study is a comprehensive study that addresses the research gap in these directions.",
+    "cited_by": 45,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "kumari2024examining"
+  },
+  {
+    "title": "Renewable Energy in East Asia: Towards a new developmentalism",
+    "authors": [
+      "Christopher M. Dent"
+    ],
+    "year": 2014,
+    "venue": "Routledge eBooks",
+    "doi": "10.4324/9781315751191",
+    "url": "https://doi.org/10.4324/9781315751191",
+    "abstract": "Energy is crucial to the functioning of any human society and central to understanding East Asia’s ‘economic miracle’. The region’s rapid development over the last few decades has been inherently energy-intensive and the impact on global energy security, climate change and the twenty-first-century global system generally is now very significant and will become more so over foreseeable years and decades to come. The region is already the world’s largest energy consumer and greenhouse gas emitter, so establishing cleaner energy systems in East Asia is both a regional and global challenge, and renewable energy has a critically important part to play in meeting it. This book presents a comprehensive study of renewable energy development in East Asia. It begins by examining renewable energy development in global and historic contexts, and situates East Asia’s position in the recent worldwide expansion of renewables. This same approach is applied on sector-specific chapter studies on wind, solar, hydropower, geothermal, ocean (wave and tidal) and bioenergy, and to general trends in renewable energy policy. Governments play a critical role in promoting renewables and their contribution to tackling climate change and other environmental challenges. Christopher M. Dent argues this is particularly relevant to East Asia, where state capacity practice has been increasingly allied to ecological modernisation thinking to form what he calls ‘new developmentalism’, the principal foundation on which renewables have developed in the region as well as how East Asia’s low carbon development is being generally promoted. Renewable Energy in East Asia will be of huge interest to students and scholars of Asian studies, economics, political economy, energy studies, business, development, international relations and environmental studies. It will also appeal to researchers working on the subject matter in government, business, international organisations, think tanks and civil society organisations.",
+    "cited_by": 44,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "dent2014renewable"
+  },
+  {
+    "title": "RENEWABLE ENERGY CONSUMPTION, EDUCATION AND ECONOMIC GROWTH IN BRAZIL, RUSSIA, INDIA, CHINA, SOUTH AFRICA",
+    "authors": [
+      "Kunofiwa Tsaurai",
+      "Lindiwe Ngcobo"
+    ],
+    "year": 2020,
+    "venue": "International Journal of Energy Economics and Policy",
+    "doi": "10.32479/ijeep.8497",
+    "url": "https://doi.org/10.32479/ijeep.8497",
+    "abstract": "The study investigated two aspects, namely, (1) the impact of renewable energy consumption on economic growth in BRICS (Brazil, Russia, India, China, South Africa) and (2) whether education is a channel through which renewable energy consumption affects economic growth in BRICS. Panel data analysis such as fully modified ordinary least squares (FMOLS), pooled ordinary least squares (POLS) and fixed effects methods were used with data ranging from 1994 to 2015. Both models across all the three estimation techniques show that renewable energy consumption had a significant negative effect on economic growth in support of the findings by Silva et al (2012) and Lee and Jung (2018). What is also clear across all the three panel data analysis methods used is that education reduced the size of the negative effect of renewable energy consumption on economic growth in BRICS. In other words, education is a channel through which renewable energy consumption’s influence on economic growth is enhanced, in support of views by Dunn and Mutti (2004), Ozcicek and Agpak (2017) and Lawrence et al. (1991). The implication of the study is that BRICS countries are therefore urged to invest more in education as that is more likely to enhance the impact of renewable energy consumption on economic growth.",
+    "cited_by": 39,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "tsaurai2020renewable"
+  },
+  {
+    "title": "Renewable energy, trade, and economic growth in the Asia-Pacific region",
+    "authors": [
+      "Xuyi Liu",
+      "Shun Zhang",
+      "Junghan Bae"
+    ],
+    "year": 2017,
+    "venue": "Energy Sources Part B Economics Planning and Policy",
+    "doi": "10.1080/15567249.2017.1327994",
+    "url": "https://doi.org/10.1080/15567249.2017.1327994",
+    "abstract": "This paper employs panel multivariate technology to probe the impact of renewable energy and trade (imports and exports) on the output and to study the Granger causality between the mentioned variables with a sample of 15 Asia-Pacific countries for the period of 1994–2014. Short-run causality tests show bidirectional causal relationship between the output and exports and no Granger causal relationship from imports to renewable energy or the output. Moreover, long-run causality tests show bidirectional causality between the output and renewable energy, and unidirectional causality from international trade (imports and exports) to the output and renewable energy. The long-run elasticities indicate that the renewable energy consumption and trade play positive roles in economic growth. This study’s energy policy recommendation is that policy authorities should encourage the development of trade (imports and exports), which not only drives economic growth and prosperity but also accelerates the pace of renewable energy consumption.",
+    "cited_by": 38,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "liu2017renewable"
+  }
+]
