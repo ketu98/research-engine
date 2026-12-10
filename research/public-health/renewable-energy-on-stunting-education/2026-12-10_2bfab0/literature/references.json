@@ -1,0 +1,436 @@
+[
+  {
+    "title": "A Global Assessment: Can Renewable Energy Replace Fossil Fuels by 2050?",
+    "authors": [
+      "Jerry L. Holechek",
+      "Hatim M. E. Geli",
+      "Mohammed N. Sawalhah",
+      "Raul Valdéz"
+    ],
+    "year": 2022,
+    "venue": "Sustainability",
+    "doi": "10.3390/su14084792",
+    "url": "https://doi.org/10.3390/su14084792",
+    "abstract": "Our study evaluated the effectiveness of using eight pathways in combination for a complete to transition from fossil fuels to renewable energy by 2050. These pathways included renewable energy development; improving energy efficiency; increasing energy conservation; carbon taxes; more equitable balancing of human wellbeing and per capita energy use; cap and trade systems; carbon capture, utilization, and storage; and nuclear power development. We used the annual ‘British Petroleum statistical review of world energy 2021’ report as our primary database. Globally, fossil fuels, renewable (primarily hydro, wind and solar), nuclear energy accounted for 83%, 12.6%, and 6.3% of the total energy consumption in 2020. To achieve zero fossil fuel use by 2050, we found that renewable energy production will need to be increased by up to 6-fold or 8-fold if energy demand is held constant at, or increased 50% from, the 2020 energy demand level. Constraining 2050 world energy demand to a 25% increase over the 2020 level, improves the probability of achieving independence from fossil fuels. Improvements in energy efficiency need to accelerate beyond the current rate of ~1.5% per year. Aggressive application of energy conservation policies involving land use and taxation could potentially reduce world energy use by 10% or more by 2050. Our meta-analysis shows that the minimum level of per capita energy consumption that would allow 8 billion people to have a ‘Decent Living Standard’ is on average ~70 GJ per capita per year, which is 93% of the 2020 global average. Developed countries in temperate climates with high vehicle-dependency needed ~120 GJ per capita year−1, whereas equatorial countries with low vehicle-dependency needed 30 GJ per capita year−1. Our meta-analyses indicated replacement of fossil fuels with renewable energy by 2050 may be possible but will require aggressive application of all eight pathways, major lifestyle changes in developed countries, and close cooperation among all countries.",
+    "cited_by": 1861,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "holechek2022global"
+  },
+  {
+    "title": "Towards Sustainable Energy: A Systematic Review of Renewable Energy Sources, Technologies, and Public Opinions",
+    "authors": [
+      "Atika Qazi",
+      "H. Fayaz",
+      "Nasrudin Abd Rahim",
+      "Glenn Hardaker",
+      "Daniyal Alghazzawi",
+      "Khaled Bashir Shaban"
+    ],
+    "year": 2019,
+    "venue": "IEEE Access",
+    "doi": "10.1109/access.2019.2906402",
+    "url": "https://doi.org/10.1109/access.2019.2906402",
+    "abstract": "The use of renewable energy resources, such as solar, wind, and biomass will not diminish their availability. Sunlight being a constant source of energy is used to meet the ever-increasing energy need. This review discusses the world's energy needs, renewable energy technologies for domestic use, and highlights public opinions on renewable energy. A systematic review of the literature was conducted from 2009 to 2018. During this process, more than 300 articles were classified and 42 papers were filtered for critical review. The literature analysis showed that despite serious efforts at all levels to reduce reliance on fossil fuels by promoting renewable energy as its alternative, fossil fuels continue to contribute 73.5% to the worldwide electricity production in 2017. Conversely, renewable sources contributed only 26.5%. Furthermore, this study highlights that the lack of public awareness is a major barrier to the acceptance of renewable energy technologies. The results of this study show that worldwide energy crises can be managed by integrating renewable energy sources in the power generation. Moreover, in order to facilitate the development of renewable energy technologies, this systematic review has highlighted the importance of public opinion and performed a real-time analysis of public tweets. This example of tweet analysis is a relatively novel initiative in a review study that will seek to direct the attention of future researchers and policymakers toward public opinion and recommend the implications to both academia and industries.",
+    "cited_by": 1388,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "qazi2019towards"
+  },
+  {
+    "title": "Role of energy storage systems in energy transition from fossil fuels to renewables",
+    "authors": [
+      "Anam Kalair",
+      "Naeem Abas",
+      "Muhammad Shoaib Saleem",
+      "Ali Raza Kalair",
+      "Nasrullah Khan"
+    ],
+    "year": 2020,
+    "venue": "Energy Storage",
+    "doi": "10.1002/est2.135",
+    "url": "https://doi.org/10.1002/est2.135",
+    "abstract": "We present the role of heat and electricity storage systems on the rapid rise of renewable energy resources and the steady fall of fossil fuels. The upsurge in renewable resources and slump in fossil fuel consumptions is attributed to sustainable energy systems, energy transition, climate change, and clean energy initiatives. The fast growth of renewables brings new design and operational challenges to transition towards 100% renewable energy goal. Energy storage systems can help ride‐through energy transition from hydrocarbon fuels to renewable sources. Nuclear fusion and artificial photosynthesis are the ultimate Holy Grails for permanent clean energy solutions. Plants harvest light and store it in chemical energy to regulate the food supply chain that may be a guideline for an energy transition from fossil fuels to renewables. Heat and electricity storage devices can account for the periodic nature of solar and wind energy sources. Solar thermal systems for water and space heating are also a viable solution for subzero temperature areas. This study presents the transition of world's energy prospect from fossil fuels to renewables and new advances in energy storage systems.",
+    "cited_by": 1068,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "kalair2020role"
+  },
+  {
+    "title": "Renewable Energy in the Sustainable Development of Electrical Power Sector: A Review",
+    "authors": [
+      "Wadim Striełkowski",
+      "Lubomír Civín",
+      "Елена Александровна Тарханова",
+      "Manuela Tvaronavičienė",
+      "Yelena S. Petrenko"
+    ],
+    "year": 2021,
+    "venue": "Energies",
+    "doi": "10.3390/en14248240",
+    "url": "https://doi.org/10.3390/en14248240",
+    "abstract": "The electrical power sector plays an important role in the economic growth and development of every country around the world. Total global demand for electric energy is growing both in developed and developing economies. The commitment to the decarbonization of economies, which would mean replacing fossil fuels with renewable energy sources (RES) as well as the electrification of transport and heating as a means to tackle global warming and dangerous climate change, would lead to a surge in electricity consumption worldwide. Hence, it appears reasonable that the electric power sector should embed the principles of sustainable development into its functioning and operation. In addition, events such as the recent European gas crisis that have emerged as a result of the massive deployment of renewables need to be studied and prevented. This review aims at assessing the role of the renewable energy in the sustainable development of the electrical power sector, focusing on the energy providers and consumers represented both by businesses and households that are gradually becoming prosumers on the market of electric energy. Furthermore, it also focuses on the impact of renewables on the utility side and their benefits for the grid. In addition, it identifies the major factors of the sustainable development of the electrical power sector.",
+    "cited_by": 688,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "striekowski2021renewable"
+  },
+  {
+    "title": "Financing transformative health systems towards achievement of the health Sustainable Development Goals: a model for projected resource needs in 67 low-income and middle-income countries",
+    "authors": [
+      "Karin Stenberg",
+      "Odd Hanssen",
+      "Tessa Tan-Torres Edejer",
+      "Melanie Bertram",
+      "Callum Brindley",
+      "Andreia Meshreky"
+    ],
+    "year": 2017,
+    "venue": "The Lancet Global Health",
+    "doi": "10.1016/s2214-109x(17)30263-2",
+    "url": "https://doi.org/10.1016/s2214-109x(17)30263-2",
+    "abstract": "BACKGROUND: The ambitious development agenda of the Sustainable Development Goals (SDGs) requires substantial investments across several sectors, including for SDG 3 (healthy lives and wellbeing). No estimates of the additional resources needed to strengthen comprehensive health service delivery towards the attainment of SDG 3 and universal health coverage in low-income and middle-income countries have been published. METHODS: We developed a framework for health systems strengthening, within which population-level and individual-level health service coverage is gradually scaled up over time. We developed projections for 67 low-income and middle-income countries from 2016 to 2030, representing 95% of the total population in low-income and middle-income countries. We considered four service delivery platforms, and modelled two scenarios with differing levels of ambition: a progress scenario, in which countries' advancement towards global targets is constrained by their health system's assumed absorptive capacity, and an ambitious scenario, in which most countries attain the global targets. We estimated the associated costs and health effects, including reduced prevalence of illness, lives saved, and increases in life expectancy. We projected available funding by country and year, taking into account economic growth and anticipated allocation towards the health sector, to allow for an analysis of affordability and financial sustainability. FINDINGS: We estimate that an additional $274 billion spending on health is needed per year by 2030 to make progress towards the SDG 3 targets (progress scenario), whereas US$371 billion would be needed to reach health system targets in the ambitious scenario-the equivalent of an additional $41 (range 15-102) or $58 (22-167) per person, respectively, by the final years of scale-up. In the ambitious scenario, total health-care spending would increase to a population-weighted mean of $271 per person (range 74-984) across country contexts, and the share of gross domestic product spent on health would increase to a mean of 7·5% (2·1-20·5). Around 75% of costs are for health systems, with health workforce and infrastructure (including medical equipment) as the main cost drivers. Despite projected increases in health spending, a financing gap of $20-54 billion per year is projected. Should funds be made available and used as planned, the ambitious scenario would save 97 million lives and significantly increase life expectancy by 3·1-8·4 years, depending on the country profile. INTERPRETATION: All countries will need to strengthen investments in health systems to expand service provision in order to reach SDG 3 health targets, but even the poorest can reach some level of universality. In view of anticipated resource constraints, each country will need to prioritise equitably, plan strategically, and cost realistically its own path towards SDG 3 and universal health coverage. FUNDING: WHO.",
+    "cited_by": 622,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "stenberg2017financing"
+  },
+  {
+    "title": "Multiple Threats to Child Health from Fossil Fuel Combustion: Impacts of Air Pollution and Climate Change",
+    "authors": [
+      "Frederica P. Perera"
+    ],
+    "year": 2016,
+    "venue": "Environmental Health Perspectives",
+    "doi": "10.1289/ehp299",
+    "url": "https://doi.org/10.1289/ehp299",
+    "abstract": "BACKGROUND: Approaches to estimating and addressing the risk to children from fossil fuel combustion have been fragmented, tending to focus either on the toxic air emissions or on climate change. Yet developing children, and especially poor children, now bear a disproportionate burden of disease from both environmental pollution and climate change due to fossil fuel combustion. OBJECTIVE: This commentary summarizes the robust scientific evidence regarding the multiple current and projected health impacts of fossil fuel combustion on the young to make the case for a holistic, child-centered energy and climate policy that addresses the full array of physical and psychosocial stressors resulting from fossil fuel pollution. DISCUSSION: The data summarized here show that by sharply reducing our dependence on fossil fuels we would achieve highly significant health and economic benefits for our children and their future. These benefits would occur immediately and also play out over the life course and potentially across generations. CONCLUSION: Going beyond the powerful scientific and economic arguments for urgent action to reduce the burning of fossil fuels is the strong moral imperative to protect our most vulnerable populations. Citation: Perera FP. 2017. Multiple threats to child health from fossil fuel combustion: impacts of air pollution and climate change. Environ Health Perspect 125:141-148; http://dx.doi.org/10.1289/EHP299.",
+    "cited_by": 512,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "perera2016multiple"
+  },
+  {
+    "title": "Reviewing Usage, Potentials, and Limitations of Renewable Energy Sources",
+    "authors": [
+      "George Halkos",
+      "Eleni-Christina Gkampoura"
+    ],
+    "year": 2020,
+    "venue": "Energies",
+    "doi": "10.3390/en13112906",
+    "url": "https://doi.org/10.3390/en13112906",
+    "abstract": "The world’s ever-increasing population, combined with economic and technological growth and a new, modern way of life, has led to high energy demand and consumption. Fossil fuels have been the main energy source for many years, but their use has many negative impacts on the environment. This has made the transition to renewable energy sources necessary in order to address climate change and meet the 1.5 °C goal. This paper is a review of the different types of renewables, their potentials and limitations, and their connection to climate change, economic growth, and human health. It also examines consumers’ willingness to pay for renewables in different countries, based on the existing literature. IEA (International Energy Agency) data are analyzed, concerning renewables’ current use, the evolution of their usage, and forecasts about their future usage. Finally, policies and strategies are recommended in order to address climate change and fully integrate renewables as a sustainable energy source.",
+    "cited_by": 457,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "halkos2020reviewing"
+  },
+  {
+    "title": "The challenges of sustainable energy transition: A focus on renewable energy",
+    "authors": [
+      "Hosam M. Saleh",
+      "Amal I. Hassan"
+    ],
+    "year": 2024,
+    "venue": "Applied Chemical Engineering",
+    "doi": "10.59429/ace.v7i2.2084",
+    "url": "https://doi.org/10.59429/ace.v7i2.2084",
+    "abstract": "Energy is both a fundamental necessity and a driving force behind human activities. Throughout history, energy consumption has steadily risen, evolving from basic needs like food and fire for early humans to complex industrial and technological requirements today. Transitioning to a sustainable energy system requires a policy framework that empowers developing nations to promote green industries, diversify their sectors, and accelerate growth while addressing climate change and related challenges. In response to the urgent need for a global transition towards sustainable energy sources, this research explores the pivotal roles of technology, research, and policy in advancing renewable energy solutions. Motivated by the growing environmental challenges associated with conventional energy sources, the primary goal of this study is to shed light on the multifaceted strategies that facilitate the widespread adoption of renewable energy and contribute to mitigating climate change. Through an extensive analysis of renewable energy technologies, research contributions, and policy frameworks, this research uncovers critical insights. Our findings reveal how technological innovations have revolutionized renewable energy sources, making them more efficient, affordable, and scalable. Furthermore, research efforts have identified new opportunities and addressed technical challenges, while also assessing the environmental and societal impacts of renewable energy adoption. Crucially, this study underscores the indispensable role of policy in driving renewable energy transitions. Governments worldwide play a pivotal role in incentivizing renewable energy development through financial incentives, regulatory mandates, and research and development support. Moreover, these policies aim to promote energy efficiency, conservation, and equitable access to sustainable solutions. The results of this research emphasize that the transition to renewable energy is not only a viable solution to climate change but also an opportunity to create green jobs, enhance energy security, and reduce greenhouse gas emissions. The potential for a sustainable future powered by renewable energy is within reach, and this study serves as a guidepost for realizing this transformative vision.",
+    "cited_by": 351,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "saleh2024challenges"
+  },
+  {
+    "title": "Energy and Human Health",
+    "authors": [
+      "Kirk R. Smith",
+      "Howard Frumkin",
+      "Kalpana Balakrishnan",
+      "Colin David Butler",
+      "Zoë A. Chafe",
+      "Ian Fairlie"
+    ],
+    "year": 2013,
+    "venue": "Annual Review of Public Health",
+    "doi": "10.1146/annurev-publhealth-031912-114404",
+    "url": "https://doi.org/10.1146/annurev-publhealth-031912-114404",
+    "abstract": "Energy use is central to human society and provides many health benefits. But each source of energy entails some health risks. This article reviews the health impacts of each major source of energy, focusing on those with major implications for the burden of disease globally. The biggest health impacts accrue to the harvesting and burning of solid fuels, coal and biomass, mainly in the form of occupational health risks and household and general ambient air pollution. Lack of access to clean fuels and electricity in the world's poor households is a particularly serious risk for health. Although energy efficiency brings many benefits, it also entails some health risks, as do renewable energy systems, if not managed carefully. We do not review health impacts of climate change itself, which are due mostly to climate-altering pollutants from energy systems, but do discuss the potential for achieving near-term health cobenefits by reducing certain climate-related emissions.",
+    "cited_by": 348,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "smith2013energy"
+  },
+  {
+    "title": "Improving adoption of technologies and interventions for increasing supply of quality livestock feed in low- and middle-income countries",
+    "authors": [
+      "Mulubrhan Balehegn",
+      "Alan J. Duncan",
+      "Adugna  Yadeta Tolera",
+      "Augustine Abioye Ayantunde",
+      "Salissou Issa",
+      "Moctar Karimou"
+    ],
+    "year": 2020,
+    "venue": "Global Food Security",
+    "doi": "10.1016/j.gfs.2020.100372",
+    "url": "https://doi.org/10.1016/j.gfs.2020.100372",
+    "abstract": "The global increase in the demand for and production of animal-source foods (four-to five-fold increase between 1960 and 2015), which has been mostly concentrated in low- and middle-income countries (LMIC), provides smallholder livestock producers with an opportunity for improving their livelihoods and food and nutrition security. However, across livestock production systems in many LMIC, limited supplies and high cost of good quality feed severely constrains exploitation of this opportunity. In many of such countries, feeds and feeding-related issues are often ranked as the primary constraint to livestock production and increased consumption of animal-source foods. Here we review the complex biophysical, socio-economic and technological challenges related to improving quality feed supply and the reasons for generally low adoption of apparently proven feed enhancement technologies. We describe also successful interventions and conclude by recommending strategies for improving quality feed supply in LMIC that account for and overcome the prevailing challenges.",
+    "cited_by": 261,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "balehegn2020improving"
+  },
+  {
+    "title": "The state of renewable energy development in South Africa: An overview",
+    "authors": [
+      "Olusola Akinbami",
+      "Samuel Ranti Oke",
+      "Michael Oluwatosin Bodunrin"
+    ],
+    "year": 2021,
+    "venue": "Alexandria Engineering Journal",
+    "doi": "10.1016/j.aej.2021.03.065",
+    "url": "https://doi.org/10.1016/j.aej.2021.03.065",
+    "abstract": "The rising energy demand has started to overwhelm the existing power generating plants in South Africa. Also, the conventional electricity generating plants are largely responsible for the high greenhouse gas emissions recorded in the country. In an attempt to mitigate CO2 emissions and provide reliable electricity for its people, South Africa is gradually developing its renewable energy sector. This review chronicles electricity generation in South Africa from inception to date. It examines the current state of electricity generation and the development of the biomass, wind and solar energy industry in South Africa. Additionally, the growth of renewable energy technologies is discussed and recommendations are suggested on the steps that can further drive the integration of renewable energy technologies into the present energy mix of the country.",
+    "cited_by": 242,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "akinbami2021state"
+  },
+  {
+    "title": "AI in renewable energy: A review of predictive maintenance and energy optimization",
+    "authors": [
+      "Ahmad Hamdan",
+      "Kenneth Ifeanyi Ibekwe",
+      "Valentine Ikenna Ilojianya",
+      "Sedat Sonko",
+      "Emmanuel Augustine Etukudoh"
+    ],
+    "year": 2024,
+    "venue": "International Journal of Science and Research Archive",
+    "doi": "10.30574/ijsra.2024.11.1.0112",
+    "url": "https://doi.org/10.30574/ijsra.2024.11.1.0112",
+    "abstract": "In the dynamic landscape of the burgeoning renewable energy sector, optimizing energy output, ensuring robust infrastructure maintenance, and seamless integration into the grid present formidable challenges. This paper delves into the transformative potential of artificial intelligence (AI) as a solution to these critical issues. The focus of this study is on the current state of AI applications within the renewable energy domain, particularly honing in on its profound impact on predictive maintenance and energy optimization across diverse sources such as solar, wind, and hydro. By examining the underlying AI techniques employed in this context, the research seeks to unravel the intricacies of how AI contributes to enhancing the efficiency and sustainability of renewable energy systems. A critical component of this exploration involves the analysis of successful case studies, illustrating real-world applications where AI has made substantial strides in predictive maintenance and energy optimization. These cases provide tangible evidence of the practical implications of incorporating AI into renewable energy practices. The research explores AI’s role in renewable energy, focusing on emerging trends and future directions. It aims to understand AI’s transformative influence on optimization, sustainability, and energy efficiency, fostering a more resilient and efficient energy landscape. AI is revolutionizing the renewable energy sector, transforming infrastructure maintenance, energy generation optimization, and integrating renewable sources into the grid. Its advanced analytics, predictive capabilities, and optimization are crucial in achieving global renewable energy targets. As AI technology evolves, its impact on the renewable energy landscape will deepen, paving the way for a cleaner, more sustainable future. By harnessing AI’s power, we can accelerate the transition towards a renewable energy future, ensuring a thriving planet for future generations.",
+    "cited_by": 221,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "hamdan2024renewable"
+  },
+  {
+    "title": "Renewable Energy and Sustainable Agriculture: Review of Indicators",
+    "authors": [
+      "Ahmad Bathaei",
+      "Dalia Štreimikienė"
+    ],
+    "year": 2023,
+    "venue": "Sustainability",
+    "doi": "10.3390/su151914307",
+    "url": "https://doi.org/10.3390/su151914307",
+    "abstract": "Sustainable agriculture strives to ensure future food and energy supply while safeguarding natural resources. The interpretation of sustainability varies by context and country, yielding distinct indicators. Researchers have studied sustainable agriculture for the past 25 years and have developed several indicators. Renewable energy holds a vital role in sustainable agriculture, aiding energy needs and mitigating environmental harm tied to agriculture. It curbs fossil fuel dependency and harnesses agricultural waste for energy. However, a consistent update of renewable energy indicators for agricultural sustainability is needed. Employing SALSA (Search, Appraisal, Synthesis, and Analysis) and PRISMA (Preferred Reporting Items for Systematic Reviews and Meta-Analyses) methodologies within the PRISMA protocol, this study extracts 84 indicators from 420 papers via SCOPUS. These indicators span social, environmental, economic, institutional, and technical dimensions. The study refines these indicators based on significance and influence, offering an enriched perspective. Furthermore, the analysis categorizes papers by publication year, continent, and topic, providing insights for stakeholders, policymakers, and researchers. By ensuring periodic indicator updates, this research promotes sustainable agriculture, informs priority areas, and guides strategic decisions. This contributes to global resilience and food security aspirations in a changing world. The future of renewable energy and sustainable agriculture will involve cutting-edge technologies, refined policy frameworks, and inclusive cross-sector collaboration to address pressing global challenges and create a greener, more resilient world.",
+    "cited_by": 202,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "bathaei2023renewable"
+  },
+  {
+    "title": "Reducing the Incidence of Low Birth Weight in Low-Income Countries Has Substantial Economic Benefits",
+    "authors": [
+      "Harold Alderman"
+    ],
+    "year": 2006,
+    "venue": "The World Bank Research Observer",
+    "doi": "10.1093/wbro/lkj001",
+    "url": "https://doi.org/10.1093/wbro/lkj001",
+    "abstract": "Reducing the incidence of low birth weight not only lowers infant mortality rates but also has multiple benefits over the life cycle. This study estimates the economic benefits of reducing the incidence of low birth weight in low-income countries, both through lower mortality rates and medical costs and through increased learning and productivity. The estimated economic benefits, under plausible assumptions, are fairly substantial, at about $510 per infant moved from a low-birth-weight status. The estimated gains are primarily from increases in labor productivity (partially through more education) and secondarily from avoiding costs due to infant illness and death. Thus there may be many interventions to reduce the incidence of low birth weight that are warranted purely on the grounds of saving resources or increasing productivity.",
+    "cited_by": 192,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "alderman2006reducing"
+  },
+  {
+    "title": "The Potential Renewable Energy for Sustainable Development in Tanzania: A Review",
+    "authors": [
+      "Obadia Kyetuza Bishoge",
+      "Lingling Zhang",
+      "Witness Gerald Mushi"
+    ],
+    "year": 2018,
+    "venue": "Clean Technologies",
+    "doi": "10.3390/cleantechnol1010006",
+    "url": "https://doi.org/10.3390/cleantechnol1010006",
+    "abstract": "Currently, renewable energy development is emphasized for sustainable development goals accomplishment and the better realization of sustainable development globally. Tanzania, like other developing countries, is striving to adopt different ways of ensuring affordable and accessible energy supply to its socioeconomic and political sectors to achieve renewable energy development. To secure affordable and accessible energy in the country, renewable energy is termed as an alternative energy source because of it is environmentally friendly. If renewable energy is produced and utilized in a modern and sustainable manner, it will help to eliminate energy problems in Tanzania. Thus, this study aims to review the current potential renewable energy for the achievement of sustainable development in Tanzania. Moreover, challenges of renewable energy development are examined.",
+    "cited_by": 172,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "bishoge2018potential"
+  },
+  {
+    "title": "Mitigation of air pollution and corresponding impacts during a global energy transition towards 100% renewable energy system by 2050",
+    "authors": [
+      "Tansu Galimova",
+      "Manish Ram",
+      "Christian Breyer"
+    ],
+    "year": 2022,
+    "venue": "Energy Reports",
+    "doi": "10.1016/j.egyr.2022.10.343",
+    "url": "https://doi.org/10.1016/j.egyr.2022.10.343",
+    "abstract": "Air pollution from the combustion of fossil fuels has adverse health impacts and is linked to cardiovascular disease, strokes, acute respiratory disease and cancer, predominantly in urban centres around the world. Increasing use of renewables for power generation has been seen to bring about the benefits of cleaner air in regions and countries that have high shares of renewable energy installations. This research aims to estimate current NOx, SOx, PM2.5, and PM10 emissions from the energy sector and identify the trends in development of these emissions during a global energy transition towards 100% renewable energy. In this energy transition, total emissions from the global energy sector are projected to drop by almost 92% in 2050 compared to 2015, with annual premature deaths from energy sector-related air pollution reducing by about 97% from 5.2 million deaths in 2015 to 150 thousand deaths by 2050. Annual damage costs are forecast to drop drastically by 88.5% from about 4600 b€ in 2015 to 529 b€ by 2050. This research shows that defossilisation and a shift to renewable forms of energy enables a massive reduction in air pollutant emissions that are directly harmful to human health, resulting in immense health and economic benefits in terms of avoided fatalities and saved health expenditures across the world.",
+    "cited_by": 168,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "galimova2022mitigation"
+  },
+  {
+    "title": "The rise of Renewable Energy implementation in South Africa",
+    "authors": [
+      "Shilpi Jain",
+      "Pushpendra Kumar Jain"
+    ],
+    "year": 2017,
+    "venue": "Energy Procedia",
+    "doi": "10.1016/j.egypro.2017.12.752",
+    "url": "https://doi.org/10.1016/j.egypro.2017.12.752",
+    "abstract": "As the seventh coal producer in the world, around 77% of South Africa’s electricity is generated from coal resulting in a high level of environmental degradation. South Africa’s per capita greenhouse emissions are the highest in Africa. Besides, centrally generated power is not able to reach the remote areas because of the lack of distribution infrastructure. South Africa has a large potential for both, solar and wind power generation, with smaller potential for biomass, landfill gas and hydropower. Our focus in this paper is the solar and wind energy implementation in South Africa. With an average of 2,500 hours of sunshine per year, and 4.5 to 6.6 kWh/ m2 of radiation level, South Africa is among the top three in the world. The total wind power potential of South Africa is estimated to be 6,7000 GW, and is found to be competitive with the solar potential. The Government of South Africa, Department of Energy, and the National Energy Regulator of South Africa have developed policies and projects for the procurement and implementation of renewable energy to supplement its fossil fuel based production for greater sustainability and diversification in energy sourcing. In turn the provincial and municipal leadership have produced their own strategies to instigate sustainable energy usage. The Renewable Energy Independent Power Producers Procurement Program (REIPPPP) has allocated to over 92 Power Producers to injecting over 6,300MW of power into the power grid, mainly from solar and wind generation. The embracing of green energy has led to reduction in energy production costs, job creation, foreign investment and buy-in from local stakeholders. These projects are often located in rural areas, impacting local communities through job creation, development and improved quality of life. However, a number of impediments still need to be addressed as South Africa assimilates this new industry.",
+    "cited_by": 160,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "jain2017rise"
+  },
+  {
+    "title": "The influences of renewable energy, globalization, technological innovations, and forests on emission reduction in Colombia",
+    "authors": [
+      "Asif Raihan"
+    ],
+    "year": 2023,
+    "venue": "Innovation and Green Development",
+    "doi": "10.1016/j.igd.2023.100071",
+    "url": "https://doi.org/10.1016/j.igd.2023.100071",
+    "abstract": "The utilization of fossil fuels and deforestation are the primary causes of global warming and climate change. Innovation is therefore essential to achieve green energy and sustainable development. As part of the Paris Agreement, Colombia has pledged to cut 51% of its emissions by 2030 and achieve net zero emissions by 2050. Thus, the present study examined the emission reduction potential of economic growth, renewable energy utilization, globalization, technological innovations, and forests in Colombia by employing the Dynamic Ordinary Least Squares (DOLS) technique utilizing time series data from 1990 to 2020. The empirical results revealed that a rise in economic growth is connected with a boost in emissions, while a boost in the consumption of renewable energy, technical innovation, globalization, and forest cover might cut Colombia's carbon emissions in the long run. Furthermore, a credibility test was conducted by utilizing total greenhouse gas emissions as other measurements of emission reduction. The DOLS results are stable while applying the fully modified least squares (FMOLS) and canonical cointegrating regression (CCR) techniques. This article includes policy ideas aiming at a low-carbon economy, promotion of renewable energy, financing technical innovation, globalization, and sustainable forest management to meet Colombia's goal of emission reduction.",
+    "cited_by": 100,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "raihan2023influences"
+  },
+  {
+    "title": "Status of renewable energy in Cameroon",
+    "authors": [
+      "Dieudonné Kaoga Kidmo",
+      "Kodji Deli",
+      "Bachirou Bogno"
+    ],
+    "year": 2021,
+    "venue": "Renewable Energy and Environmental Sustainability",
+    "doi": "10.1051/rees/2021001",
+    "url": "https://doi.org/10.1051/rees/2021001",
+    "abstract": "Globally, the continuous increase of energy consumption coupled with the depletion of the limited fossil fuel sources and their negative impacts on the environment, has shifted focus towards renewables for a sustainable development. For the last fifteen years, the world has enjoyed renewables generation capacity increases in a double-digit Terawatt-hours range. Although renewables consumption is fast developing in Asia Pacific, Europe and North America, significant coordination efforts are required among stakeholders in sub-Saharan Africans countries such as Cameroon. In 2018, the total final energy consumption in Cameroon was 7.41 Mtoe, 74.22% of which was from biomass, 18.48% from fossil fuels and 7.30% from electricity. Furthermore, 6977 GWh of electricity was produced, 78.29% of which from the major electricity operator (ENEO S.A. Cameroon) and 21.71% from independent producers (GLOBELEQ, ALTAAQA Sinohydro China and AGGREKO). More than three quarter of electricity produced were consumed by industry (57.04%) and residential (20.74%) sectors. The country's installed electricity generation capacity rose to 1402 MW, 56.15% of which was from hydropower, 43.84% from fossil fuels (17.55% from natural gas and 26.29% from oil) and 0.01% from solar photovoltaic. The promotion of renewable energy is an important part of Cameroon's plan to increase energy security and provide job opportunities to the country. Yet, the lack of proactive and long-term renewable energy policy and laws, in addition to less attention paid to renewable energy training and research, financing mechanisms, and unaffordable costs of renewable energy technologies to the poor population are amongst present issues hindering the development of renewable energy in the country. Hence, this paper aims to highlight the present status of renewable energy exploitation and development in Cameroon.",
+    "cited_by": 82,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "kidmo2021status"
+  },
+  {
+    "title": "The role of renewable energy technologies in enhancing human development: Empirical evidence from selected countries",
+    "authors": [
+      "Tran Thai Ha Nguyen",
+      "Gia Quyen Phan",
+      "Trung Kien Tran",
+      "Ha Manh Bui"
+    ],
+    "year": 2023,
+    "venue": "Case Studies in Chemical and Environmental Engineering",
+    "doi": "10.1016/j.cscee.2023.100496",
+    "url": "https://doi.org/10.1016/j.cscee.2023.100496",
+    "abstract": "Human development is crucial for a country's prosperity, reflecting its economic growth and social progress. This study examines how using renewable energy can boost human development across 77 countries, including high-income and 33 middle-income, from 2000 to 2019. This paper employs the panel-corrected standard error (PCSE) model to generate appropriate outcomes for the existence of heteroscedasticity, serial correlations, and sectional dependencies (CD). The results reveal a positive link between renewable energy adoption and human development across three dimensions-health, education, and income. This connection holds for various renewable sources like hydropower, solar, and wind energy. Additionally, when the research sample is separated into high- and middle-income nations, we find differing impacts of renewable energy on human development dimensions, such as hydro energy has a negative impact on the income dimension in high-income countries; meanwhile, the solar, wind, and hydro energy are insignificant or less pronounced in middle-income countries. This study highlights the importance of renewable energy for human development but emphasizes the need for tailored approaches considering income levels and specific renewable energy sources. Based on findings, theoretical and practical implications have been proposed to promote the use of renewable energy towards sustainable development goals.",
+    "cited_by": 77,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "nguyen2023role"
+  },
+  {
+    "title": "Renewable energy consumption and health outcomes: Evidence from global panel data analysis",
+    "authors": [
+      "Muhammad Tariq Majeed",
+      "Tania Luni",
+      "Gulreen Zaka"
+    ],
+    "year": 2021,
+    "venue": "Pakistan Journal of Commerce and Social Sciences",
+    "doi": "",
+    "url": "https://openalex.org/W3176636407",
+    "abstract": "Energy consumption is an essential part of our daily lives and is considered the backbone of economic development and human welfare. It is widely admitted that energy security ensures access to health, higher efficiency, education, and economic growth. Energy consumption has a profound impact on human health depending on the source used for energy generation. The current study investigates the link between renewable energy and human health for 155 economies by employing panel techniques including pooled ordinary least squares, random effects, fixed effects, two-stage least squares, and generalized method of moments. Empirical findings support improved health from using renewable energy. Renewable energy increases life expectancy and decreases the mortality rate. The positive relationship between clean energy and human health suggests that clean energy helps to control chronic diseases thus leading to high life expectancy, low mortality, and fewer incidence of tuberculosis. It is further concluded that economic growth, trade, and urbanization also produce better health outcomes. The sensitivity analysis also endorses the robustness of the results. Therefore, countries should promote the use of renewable energy which not only improves health outcomes but also helps in achieving climate goals. This study is novel as previous studies ignored the empirical impact of renewable energy on health outcomes.",
+    "cited_by": 69,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "majeed2021renewable"
+  },
+  {
+    "title": "Assessing Fossil Fuels and Renewables’ Impact on Energy Poverty Conditions in Europe",
+    "authors": [
+      "George Halkos",
+      "Eleni-Christina Gkampoura"
+    ],
+    "year": 2023,
+    "venue": "Energies",
+    "doi": "10.3390/en16010560",
+    "url": "https://doi.org/10.3390/en16010560",
+    "abstract": "The disadvantages of fossil fuels and their impact on the environment have made the transition to renewable energy sources essential to cover our energy needs. However, different energy resources have a different impact on energy poverty conditions in the world, an issue that is important to examine and properly address. This study examines the impact that fossil fuels final energy consumption in households per capita and renewables and biofuels final energy consumption in households per capita have on energy poverty conditions in Europe, using panel data from 28 European countries for the time period 2004–2019 and static and dynamic regression models, while also performing various econometric tests. The findings indicate that GDP per capita and fossil fuels are linked to an inverse relationship to energy poverty conditions. Renewables and biofuels are also linked to an inverse relationship to the inability to keep homes adequately warm and the presence of leaks, damp, or rot in the dwelling, but they could be considered a driver of arrears on utility bills. In addition, a comparative analysis between Sweden, Germany, and Greece and their conditions on energy poverty and energy transition was conducted, highlighting the differences existing between the three European countries. The findings of the research can be useful for governments and policy makers to develop strategies that promote energy transition while protecting energy consumers.",
+    "cited_by": 67,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "halkos2023assessing"
+  },
+  {
+    "title": "Community Voices: Perspectives on Renewable Energy in Nunavut",
+    "authors": [
+      "Nicole C. McDonald",
+      "Joshua M. Pearce"
+    ],
+    "year": 2013,
+    "venue": "ARCTIC",
+    "doi": "10.14430/arctic4269",
+    "url": "https://doi.org/10.14430/arctic4269",
+    "abstract": "Nunavut communities currently depend on imported diesel fuel for virtually all of their energy needs. This dependency not only hinders the ability of communities to be self-sufficient, but also has negative impacts on their environment, health, and social well-being. The current practices waste 65% of the energy created and place a serious economic strain on the society by consuming 20% of the government’s annual budget. Although renewable energy technologies (RETs) could partially offset diesel use, there is a lack of sufficient information to mold appropriate policy. This investigation of community perspectives contributes to information needed to develop sustainable energy policies for Nunavut. Open-ended interviews with approximately 10 members from each of three communities were studied using logical analysis, pattern coding, and content analysis. The respondents’ greatest concerns about energy in Nunavut are the impacts of technology on the environment and the economy and the lack of government initiatives to explore RETs. In identifying these concerns, respondents expressed an overwhelming need to protect their land and wildlife, likely stemming from Nunavut’s dominant Inuit culture. Moreover, Nunavummiut generally supported wind and solar power in their community, but greatly opposed hydropower, though some of these views on hydropower might shift if better information were available to residents. Finally, respondents suggested a variety of community-accepted actions that could be used to increase RET expansion in Nunavut. These actions fit into four categories: policy development, economics, suitable RETs, and capacity and knowledge building.",
+    "cited_by": 54,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "mcdonald2013community"
+  },
+  {
+    "title": "The dual impact of AI and renewable energy in enhancing medicine for better diagnostics, drug discovery, and public health",
+    "authors": [
+      "Idoko Peter Idoko",
+      "Abisinuola David-Olusa",
+      "Sandra Gyamfuaa Badu",
+      "Eke Kalu Okereke",
+      "John Audu Agaba",
+      "Olubunmi Bashiru"
+    ],
+    "year": 2024,
+    "venue": "Magna Scientia Advanced Biology and Pharmacy",
+    "doi": "10.30574/msabp.2024.12.2.0048",
+    "url": "https://doi.org/10.30574/msabp.2024.12.2.0048",
+    "abstract": "This review paper discusses how Artificial Intelligence (AI) and renewable energy are shaping the field of medicine. It focuses on improving accuracy speeding up drug discovery and enhancing health efforts. AI technologies are changing diagnostics by identifying patterns that may be missed by human doctors leading to better clinical decisions and outcomes, for patients. At the time incorporating energy into healthcare facilities is promoting sustainability cutting costs and ensuring a reliable power supply essential for uninterrupted medical operations. The paper also explores how machine learning models are used in drug discovery to streamline target identification improve trials and reduce development timelines and expenses. Additionally, it looks at how AI can enhance health by using analytics for early disease detection and efficient resource allocation while supporting these technologies with renewable energy solutions. By combining the advancements in AI with the benefits of energy this approach presents an sustainable perspective, on medicine that emphasizes innovation and environmental responsibility. It stresses the importance of research and ethical considerations to harness its potential.",
+    "cited_by": 49,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "idoko2024dual"
+  },
+  {
+    "title": "A Survey of Renewable Energy Sources and their Contribution to Sustainable Development",
+    "authors": [
+      "Anandakumar Haldorai"
+    ],
+    "year": 2022,
+    "venue": "Journal of Enterprise and Business Intelligence",
+    "doi": "10.53759/5181/jebi202202021",
+    "url": "https://doi.org/10.53759/5181/jebi202202021",
+    "abstract": "Many nations must undergo economic growth, and this will inevitably lead to a rise in population, both of which will have consequences for the natural environment. This is due to the fact that producing energy (whether for electricity, cooling, heating or power for transportation motors and other applications) is an ecologically inefficient and wasteful activity that contributes to pollution. Considered crucial to the creation of prosperity, energy is widely recognized as an important factor in economic growth. It has a crucial role in alleviating poverty and fostering long-term growth. It has a beneficial impact on social, economic, and environmental development in areas such as livelihoods, water availability, agricultural production, health, population levels, educational equity, and addressing the needs of women and girls. Due to this, energy resources are crucial for every nation on Earth. This paper provides a discussion of the benefits to the economy, environmental effects (including on global warming), pros and cons, and methods for optimal utilization with regards to renewable energy sources and their role in sustainable development.",
+    "cited_by": 43,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "haldorai2022survey"
+  }
+]

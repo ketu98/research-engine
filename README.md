@@ -27,7 +27,17 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_25 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_26 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Renewable Energy and Stunting in India and Similar Economies](research/public-health/renewable-energy-on-stunting-education/2026-12-10_2bfab0)
+
+`public-health` · 2026-12-10 · [PDF](research/public-health/renewable-energy-on-stunting-education/2026-12-10_2bfab0/paper/paper.pdf) · [Word](research/public-health/renewable-energy-on-stunting-education/2026-12-10_2bfab0/paper/paper.docx) · [Notebook](research/public-health/renewable-energy-on-stunting-education/2026-12-10_2bfab0/notebook/reproduce.ipynb) · [Explainer video](explainers/public-health/renewable-energy-on-stunting-education/2026-12-10_2bfab0/README.md) · standards 28/29 · similarity 35.91%
+
+- **Problem:** This study examines whether higher renewable energy consumption correlates with lower stunting rates and improved education outcomes in India and similar economies, addressing the critical health and educational challenges faced by these regions.
+- **What it does:** We analyzed data on renewable energy consumption, stunting rates, and primary school enrollment rates from 2000 to 2023 in India and six other countries, using statistical methods including panel regression and machine learning models.
+- **Answer:** Higher renewable energy consumption correlates with lower stunting rates and improved education outcomes in India and similar economies.
+- **Proposed solutions:** (1) Increase renewable energy consumption to reduce stunting rates. (2) Enhance primary school enrollment rates through policies that support education. (3) Promote sustainable development strategies that integrate renewable energy and education. (4) Invest in health and education programs targeting regions with high stunting rates. (5) Implement policies that encourage the adoption of renewable energy to improve overall well-being.
+- **Models:** forecasting = None (best of 0); explanation = Country FE + trends (best of 7); writer = ollama (qwen2.5:7b)
 
 ### [Impact of Renewable Energy on Economic Growth and Urbanization in India and Similar Economies](research/economic-development/renewable-energy-economic-growth-urbanization-india/2026-12-10_41923c)
 
@@ -226,17 +236,6 @@ _25 completed studies. Auto-updated after every run; full list in [research/INDE
 - **Answer:** Investing in renewable energy significantly boosts GDP growth and reduces poverty in India and similar economies.
 - **Proposed solutions:** (1) Increase investment in renewable energy to boost GDP growth. (2) Enhance access to renewable energy to reduce poverty rates. (3) Promote education by increasing school enrollment rates. (4) Implement policies to support sustainable economic growth. (5) Strengthen infrastructure to support renewable energy adoption.
 - **Models:** forecasting = None (best of 0); explanation = Random forest (best of 7); writer = ollama (qwen2.5:7b)
-
-### [Jobless Growth and Youth Unemployment in India and Emerging Economies](research/labour-economics/youth-unemployment/2026-12-04_fd2b6b)
-
-`labour-economics` · 2026-12-04 · [PDF](research/labour-economics/youth-unemployment/2026-12-04_fd2b6b/paper/paper.pdf) · [Word](research/labour-economics/youth-unemployment/2026-12-04_fd2b6b/paper/paper.docx) · [Notebook](research/labour-economics/youth-unemployment/2026-12-04_fd2b6b/notebook/reproduce.ipynb) · [Explainer video](explainers/labour-economics/youth-unemployment/2026-12-04_fd2b6b/README.md) · standards 30/32 · similarity 17.22%
-
-- **Problem:** Youth unemployment remains high in India and other emerging economies despite economic growth, a phenomenon known as jobless growth. This issue is critical as it affects young people's economic prospects and social stability, especially in countries like India.
-- **What it does:** We analyzed data from 1995 to 2024, focusing on India and six other emerging economies, using World Bank WDI data. We employed statistical methods, including panel regression and machine learning models, to explore the relationship between GDP growth, tertiary school enrolment, and female labour-force participation with youth unemployment.
-- **Answer:** Economic growth alone does not reduce youth unemployment; aligning education with job market demands is crucial.
-- **Proposed solutions:** (1) Implement policies that align educational programs with job market demands to reduce educated youth unemployment. (2) Increase job creation and training programs to match the growing number of tertiary school graduates. (3) Promote gender equality in the labour market to enhance female participation and reduce gender disparities in employment. (4) Focus on inclusive economic growth strategies that directly address the needs of the youth job market. (5) Develop targeted interventions to improve the employability of tertiary graduates and bridge the skills gap.
-- **Models:** forecasting = Theta (best of 9); explanation = Gradient boosting (best of 7); writer = ollama (qwen2.5:7b)
-- **Accuracy:** forecasting 83.49%, explanatory 83.25%; first study of this topic
 
 <!-- STUDIES:END -->
 

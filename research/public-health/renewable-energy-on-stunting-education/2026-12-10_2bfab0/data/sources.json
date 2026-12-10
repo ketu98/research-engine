@@ -1,0 +1,77 @@
+[
+  {
+    "indicator": "SH.STA.MMRT",
+    "label": "Prevalence of stunting",
+    "unit": "% of children under 5",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/SH.STA.MMRT",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-10T15:41:57"
+  },
+  {
+    "indicator": "SE.PRM.ENRR",
+    "label": "Primary school enrollment",
+    "unit": "% gross",
+    "status": "ok",
+    "rows": 134,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/SE.PRM.ENRR",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-10T15:42:07"
+  },
+  {
+    "indicator": "EG.FEC.RNEW.ZS",
+    "label": "Renewable energy consumption",
+    "unit": "% of total final energy consumption",
+    "status": "ok",
+    "rows": 154,
+    "years": [
+      2000,
+      2021
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/EG.FEC.RNEW.ZS",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-10T15:42:07"
+  },
+  {
+    "indicator": "NY.GDP.MKTP.KD.ZG",
+    "label": "GDP growth",
+    "unit": "%",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/NY.GDP.MKTP.KD.ZG",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-10T15:42:07"
+  },
+  {
+    "indicator": "NY.GDP.PCAP.KD",
+    "label": "GDP per capita",
+    "unit": "constant 2015 US$",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/NY.GDP.PCAP.KD",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-10T15:42:07"
+  }
+]

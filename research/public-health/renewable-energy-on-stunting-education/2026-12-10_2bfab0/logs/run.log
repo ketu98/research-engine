@@ -1,0 +1,36 @@
+2026-12-10 15:41:57,713 INFO research_engine.llm: LLM provider 'gemini' not available
+2026-12-10 15:41:57,713 INFO research_engine.llm: LLM provider 'groq' not available
+2026-12-10 15:41:57,832 WARNING research_engine.llm: GitHub Models probe failed: GitHub Models returned non-JSON (text/plain): 'OK\r\n'
+2026-12-10 15:41:57,833 INFO research_engine.llm: LLM provider 'github' not available
+2026-12-10 15:41:57,833 INFO research_engine.llm: LLM provider: ollama (qwen2.5:7b) -> fallbacks template
+2026-12-10 15:41:57,833 INFO research_engine: Study: Renewable Energy and Stunting in India and Similar Economies
+2026-12-10 15:41:57,837 INFO research_engine.sources: Fetched stunting           168 rows from World Bank WDI
+2026-12-10 15:42:07,719 INFO research_engine.sources: Fetched school_enrollment_prm   134 rows from World Bank WDI
+2026-12-10 15:42:07,721 INFO research_engine.sources: Fetched renewable_energy   154 rows from World Bank WDI
+2026-12-10 15:42:07,723 INFO research_engine.sources: Fetched gdp_growth         168 rows from World Bank WDI
+2026-12-10 15:42:07,724 INFO research_engine.sources: Fetched gdp_per_capita     168 rows from World Bank WDI
+2026-12-10 15:42:09,194 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-10 15:42:24,505 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-10 15:42:54,656 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-10 15:43:55,014 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'renewable energy and stunting in low income countries' (HTTPError)
+2026-12-10 15:43:57,452 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-10 15:44:12,571 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-10 15:44:42,721 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-10 15:45:42,863 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'renewable energy and education outcomes' (HTTPError)
+2026-12-10 15:45:44,896 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-10 15:46:00,048 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-10 15:46:30,159 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-10 15:47:30,468 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'impact of renewable energy on child health' (HTTPError)
+2026-12-10 15:47:31,275 INFO research_engine: References: 25 (0 curated)
+2026-12-10 15:47:33,222 INFO research_engine: Figures: 2
+2026-12-10 16:28:38,266 INFO phonemizer: initializing backend espeak-1.52.0
+2026-12-10 16:28:42,965 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-10 16:28:44,810 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-10 16:29:07,881 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-10 16:29:10,894 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-10 16:29:14,393 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-10 16:29:16,565 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-10 16:29:20,858 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-10 16:29:37,555 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-10 16:34:08,207 INFO research_engine.explainer: Explainer videos: explainers/public-health/renewable-energy-on-stunting-education/2026-12-10_2bfab0 (183 s, landscape, portrait)
+2026-12-10 16:34:08,245 INFO research_engine: Done: research/public-health/renewable-energy-on-stunting-education/2026-12-10_2bfab0

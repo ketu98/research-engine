@@ -1,0 +1,169 @@
+iso3,country,year,value,indicator
+BGD,Bangladesh,2023,115,stunting
+BGD,Bangladesh,2022,131,stunting
+BGD,Bangladesh,2021,194,stunting
+BGD,Bangladesh,2020,152,stunting
+BGD,Bangladesh,2019,157,stunting
+BGD,Bangladesh,2018,168,stunting
+BGD,Bangladesh,2017,179,stunting
+BGD,Bangladesh,2016,191,stunting
+BGD,Bangladesh,2015,204,stunting
+BGD,Bangladesh,2014,217,stunting
+BGD,Bangladesh,2013,230,stunting
+BGD,Bangladesh,2012,244,stunting
+BGD,Bangladesh,2011,258,stunting
+BGD,Bangladesh,2010,275,stunting
+BGD,Bangladesh,2009,293,stunting
+BGD,Bangladesh,2008,310,stunting
+BGD,Bangladesh,2007,334,stunting
+BGD,Bangladesh,2006,352,stunting
+BGD,Bangladesh,2005,378,stunting
+BGD,Bangladesh,2004,406,stunting
+BGD,Bangladesh,2003,436,stunting
+BGD,Bangladesh,2002,465,stunting
+BGD,Bangladesh,2001,495,stunting
+BGD,Bangladesh,2000,523,stunting
+BRA,Brazil,2023,67,stunting
+BRA,Brazil,2022,104,stunting
+BRA,Brazil,2021,128,stunting
+BRA,Brazil,2020,85,stunting
+BRA,Brazil,2019,65,stunting
+BRA,Brazil,2018,62,stunting
+BRA,Brazil,2017,61,stunting
+BRA,Brazil,2016,64,stunting
+BRA,Brazil,2015,63,stunting
+BRA,Brazil,2014,63,stunting
+BRA,Brazil,2013,61,stunting
+BRA,Brazil,2012,60,stunting
+BRA,Brazil,2011,62,stunting
+BRA,Brazil,2010,66,stunting
+BRA,Brazil,2009,69,stunting
+BRA,Brazil,2008,71,stunting
+BRA,Brazil,2007,73,stunting
+BRA,Brazil,2006,72,stunting
+BRA,Brazil,2005,71,stunting
+BRA,Brazil,2004,70,stunting
+BRA,Brazil,2003,67,stunting
+BRA,Brazil,2002,66,stunting
+BRA,Brazil,2001,66,stunting
+BRA,Brazil,2000,69,stunting
+CHN,China,2023,16,stunting
+CHN,China,2022,18,stunting
+CHN,China,2021,21,stunting
+CHN,China,2020,20,stunting
+CHN,China,2019,21,stunting
+CHN,China,2018,22,stunting
+CHN,China,2017,24,stunting
+CHN,China,2016,25,stunting
+CHN,China,2015,26,stunting
+CHN,China,2014,28,stunting
+CHN,China,2013,30,stunting
+CHN,China,2012,32,stunting
+CHN,China,2011,33,stunting
+CHN,China,2010,34,stunting
+CHN,China,2009,35,stunting
+CHN,China,2008,38,stunting
+CHN,China,2007,38,stunting
+CHN,China,2006,40,stunting
+CHN,China,2005,42,stunting
+CHN,China,2004,45,stunting
+CHN,China,2003,47,stunting
+CHN,China,2002,50,stunting
+CHN,China,2001,52,stunting
+CHN,China,2000,56,stunting
+IDN,Indonesia,2023,140,stunting
+IDN,Indonesia,2022,148,stunting
+IDN,Indonesia,2021,226,stunting
+IDN,Indonesia,2020,184,stunting
+IDN,Indonesia,2019,161,stunting
+IDN,Indonesia,2018,168,stunting
+IDN,Indonesia,2017,173,stunting
+IDN,Indonesia,2016,182,stunting
+IDN,Indonesia,2015,190,stunting
+IDN,Indonesia,2014,198,stunting
+IDN,Indonesia,2013,208,stunting
+IDN,Indonesia,2012,220,stunting
+IDN,Indonesia,2011,230,stunting
+IDN,Indonesia,2010,242,stunting
+IDN,Indonesia,2009,246,stunting
+IDN,Indonesia,2008,251,stunting
+IDN,Indonesia,2007,257,stunting
+IDN,Indonesia,2006,264,stunting
+IDN,Indonesia,2005,268,stunting
+IDN,Indonesia,2004,283,stunting
+IDN,Indonesia,2003,279,stunting
+IDN,Indonesia,2002,283,stunting
+IDN,Indonesia,2001,300,stunting
+IDN,Indonesia,2000,311,stunting
+IND,India,2023,80,stunting
+IND,India,2022,90,stunting
+IND,India,2021,155,stunting
+IND,India,2020,101,stunting
+IND,India,2019,101,stunting
+IND,India,2018,107,stunting
+IND,India,2017,113,stunting
+IND,India,2016,121,stunting
+IND,India,2015,129,stunting
+IND,India,2014,137,stunting
+IND,India,2013,148,stunting
+IND,India,2012,160,stunting
+IND,India,2011,173,stunting
+IND,India,2010,188,stunting
+IND,India,2009,205,stunting
+IND,India,2008,223,stunting
+IND,India,2007,240,stunting
+IND,India,2006,258,stunting
+IND,India,2005,277,stunting
+IND,India,2004,296,stunting
+IND,India,2003,313,stunting
+IND,India,2002,330,stunting
+IND,India,2001,349,stunting
+IND,India,2000,362,stunting
+THA,Thailand,2023,34,stunting
+THA,Thailand,2022,112,stunting
+THA,Thailand,2021,38,stunting
+THA,Thailand,2020,36,stunting
+THA,Thailand,2019,34,stunting
+THA,Thailand,2018,34,stunting
+THA,Thailand,2017,34,stunting
+THA,Thailand,2016,34,stunting
+THA,Thailand,2015,34,stunting
+THA,Thailand,2014,34,stunting
+THA,Thailand,2013,35,stunting
+THA,Thailand,2012,36,stunting
+THA,Thailand,2011,37,stunting
+THA,Thailand,2010,37,stunting
+THA,Thailand,2009,37,stunting
+THA,Thailand,2008,37,stunting
+THA,Thailand,2007,38,stunting
+THA,Thailand,2006,38,stunting
+THA,Thailand,2005,40,stunting
+THA,Thailand,2004,44,stunting
+THA,Thailand,2003,42,stunting
+THA,Thailand,2002,44,stunting
+THA,Thailand,2001,47,stunting
+THA,Thailand,2000,49,stunting
+VNM,Viet Nam,2023,48,stunting
+VNM,Viet Nam,2022,49,stunting
+VNM,Viet Nam,2021,52,stunting
+VNM,Viet Nam,2020,51,stunting
+VNM,Viet Nam,2019,52,stunting
+VNM,Viet Nam,2018,53,stunting
+VNM,Viet Nam,2017,55,stunting
+VNM,Viet Nam,2016,56,stunting
+VNM,Viet Nam,2015,58,stunting
+VNM,Viet Nam,2014,59,stunting
+VNM,Viet Nam,2013,60,stunting
+VNM,Viet Nam,2012,60,stunting
+VNM,Viet Nam,2011,61,stunting
+VNM,Viet Nam,2010,62,stunting
+VNM,Viet Nam,2009,64,stunting
+VNM,Viet Nam,2008,65,stunting
+VNM,Viet Nam,2007,66,stunting
+VNM,Viet Nam,2006,67,stunting
+VNM,Viet Nam,2005,69,stunting
+VNM,Viet Nam,2004,72,stunting
+VNM,Viet Nam,2003,71,stunting
+VNM,Viet Nam,2002,74,stunting
+VNM,Viet Nam,2001,78,stunting
+VNM,Viet Nam,2000,83,stunting

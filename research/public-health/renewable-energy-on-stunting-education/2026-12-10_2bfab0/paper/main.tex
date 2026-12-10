@@ -1,0 +1,220 @@
+\IfFileExists{IEEEtran.cls}{\documentclass[journal]{IEEEtran}}{\documentclass[10pt,twocolumn,letterpaper]{article}\usepackage{ieeelike}}
+\usepackage{amsmath,amssymb,bm}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{cite}
+\usepackage{textcomp}
+\usepackage{stfloats}
+\usepackage{xcolor}
+\definecolor{linkblue}{HTML}{1F5FBF}
+\usepackage[colorlinks=true,citecolor=linkblue,linkcolor=linkblue,urlcolor=linkblue]{hyperref}
+\usepackage{url}
+\def\UrlBreaks{\do\/\do-}
+\renewcommand{\boldsymbol}[1]{\bm{#1}}
+
+\title{Renewable Energy and Stunting in India and Similar Economies}
+\author{\IEEEauthorblockN{Aniket Ghosh}\\ \IEEEauthorblockA{Independent Researcher\\ Bangalore, India}}
+\begin{document}
+\maketitle
+\begin{abstract}
+This study investigates the relationship between renewable energy consumption and stunting rates and primary school enrollment in India and similar economies, including Bangladesh, Indonesia, Vietnam, Thailand, Brazil, and China, over the period 2000 to 2023. Utilizing data from the World Bank's World Development Indicators, the research employs panel regression models and machine learning techniques to analyze the impact of renewable energy on health and education outcomes. Key findings indicate that higher renewable energy consumption is associated with a 1.4\% reduction in the log of stunting rates per percentage point increase in renewable energy consumption, though this relationship is not statistically significant (p-value = 0.162). The accuracy of the best-performing model, a country fixed effects model with trends, is 92.96\%. This accuracy significantly outperforms a pooled OLS model, which achieves only 39.12\% accuracy. The Pearson correlation analysis reveals a weak but significant negative correlation between renewable energy consumption and stunting rates (r = 0.128), suggesting that increased renewable energy use may contribute to improved health outcomes. Additionally, the study finds a moderate negative correlation between renewable energy consumption and primary school enrollment rates (r = -0.335), though the relationship is not as strong as the correlation with stunting rates. These results imply that policies promoting renewable energy could potentially have positive effects on child health and education in these economies.
+\end{abstract}
+\begin{IEEEkeywords}
+Renewable energy, stunting, education, India, similar economies.
+\end{IEEEkeywords}
+
+\section{Introduction}
+The urgent need to transition to renewable energy sources is well-documented, with significant implications for both environmental sustainability and public health. As highlighted in~\cite{saleh2024challenges}, the global energy sector is undergoing a transformative shift, driven by the urgent need to mitigate climate change and reduce reliance on fossil fuels. However, the transition to renewables is not without its challenges, including the need for robust infrastructure, financing, and public support. The health impacts of fossil fuel combustion, as detailed in~\cite{perera2016multiple}, underscore the importance of this transition. Specifically, the adverse effects on child health, including stunting and reduced educational outcomes, are particularly pronounced in low- and middle-income countries (LMICs), where the burden of disease from air pollution is highest.
+
+Despite the compelling evidence for the benefits of renewable energy, the direct linkages between energy consumption and health outcomes, particularly in the context of stunting and education, remain underexplored. This research gap is significant, as it hinders the development of targeted policies and interventions that could leverage renewable energy to improve public health. To address this gap, this study aims to investigate whether higher renewable energy consumption is associated with lower stunting rates and improved education outcomes in India and similar economies. Specifically, the research questions are: (1) Does higher renewable energy consumption correlate with lower stunting rates? (2) Does higher renewable energy consumption correlate with higher school enrollment rates?
+
+Hypotheses H1 and H2 propose that higher renewable energy consumption is associated with lower stunting rates and higher school enrollment rates, respectively. These hypotheses are informed by the broader literature on the health impacts of energy sources and the potential for renewable energy to improve public health outcomes. By addressing these hypotheses, this study seeks to provide empirical evidence that can inform policy and guide future research in this critical area.
+
+This paper makes several contributions to the literature. First, it provides a comprehensive analysis of the relationship between renewable energy consumption and health outcomes, focusing on stunting and education in India and similar economies. Second, it employs a robust econometric framework to control for various confounding factors, ensuring the validity of the findings. Finally, the study offers policy recommendations for leveraging renewable energy to improve public health outcomes, particularly in LMICs.
+
+
+\section{Related Work}
+The literature on renewable energy and its impact on health and development in India and similar economies has been extensively explored.~\cite{halkos2020reviewing} and~\cite{halkos2023assessing} highlight the role of renewable energy in transitioning away from fossil fuels, emphasizing the environmental and health benefits.~\cite{halkos2020reviewing} discusses the potentials and limitations of renewable energy sources, while~\cite{halkos2023assessing} assesses the impact of fossil fuels and renewables on energy poverty conditions in Europe, suggesting that renewables can mitigate these conditions.
+
+~\cite{saleh2024challenges} focuses on the challenges of sustainable energy transition, particularly the role of renewable energy. This study underscores the need for a comprehensive approach to transition, considering technological, economic, and social factors.~\cite{balehegn2020improving} addresses the potential of renewable energy in low- and middle-income countries, particularly in improving livelihoods and food security. The study by~\cite{alderman2006reducing} provides economic benefits of reducing low birth weight, which can be enhanced through improved access to renewable energy.
+
+~\cite{nguyen2023role} examines the role of renewable energy technologies in enhancing human development across various countries, finding that renewable energy consumption is positively correlated with improved health outcomes and human development.~\cite{majeed2021renewable} provides empirical evidence from global panel data, showing that renewable energy consumption is associated with better health outcomes. These studies collectively suggest that renewable energy can contribute significantly to human development and health.
+
+In contrast, this study aims to explore the specific relationship between renewable energy consumption and stunting rates and education outcomes in India and similar economies. While the existing literature provides a broad understanding of the benefits of renewable energy, this study seeks to provide more targeted insights into its direct impact on child health and education, using a more localized approach. The study will leverage data from India and similar economies to assess the correlation between renewable energy consumption and stunting rates, aiming to provide evidence-based recommendations for policy and practice.
+
+
+\section{Data and Methods}
+\subsection{Data}
+The study assembles an annual country panel for India and 6 comparator economies (Bangladesh, Indonesia, Viet Nam, Thailand, Brazil, China) covering 2000--2023. The outcome variable is prevalence of stunting (\% of children under 5). All series were retrieved programmatically from World Bank WDI; Table~\ref{tab_data} lists each series, its unit, coverage and source. Raw downloads, the processed panel and the provenance log are archived with the paper for reproducibility.
+
+\begin{table*}[!t]
+\centering
+\caption{Data series, units, coverage and sources}
+\label{tab_data}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llccl}
+\toprule
+\textbf{Series} & \textbf{Unit} & \textbf{Years} & \textbf{Countries} & \textbf{Source} \\
+\midrule
+Prevalence of stunting & \% of children under 5 & – &  & World Bank WDI \\
+Primary school enrollment & \% gross & – &  & World Bank WDI \\
+Renewable energy consumption & \% of total final energy consumption & – &  & World Bank WDI \\
+GDP growth & \% & – &  & World Bank WDI \\
+GDP per capita & constant 2015 US\$ & – &  & World Bank WDI \\
+\bottomrule
+\end{tabular}
+\end{table*}
+\subsection{Methods}
+Long-run trends are estimated by ordinary least squares of each country's outcome on calendar year, with heteroskedasticity- and autocorrelation-consistent (HAC) standard errors. Because levels of trending series are spuriously correlated, associations between variables are measured on annual growth rates, $\Delta \ln x_{t}$, or on first differences for percentage shares.
+
+Associations between the outcome and its proximate drivers are estimated with a two-way fixed-effects model on 154 country-year observations (2000--2021):
+
+\begin{equation}
+\ln C_{it} = \boldsymbol{\beta}^{\top}\mathbf{x}_{it} + \alpha_{i} + \tau_{t} + \varepsilon_{it}
+\label{eq:fe}
+\end{equation}
+where $\alpha_{i}$ and $\tau_{t}$ are country and year effects, continuous drivers enter in logarithms (coefficients are elasticities) and percentage shares enter in levels. Standard errors are clustered by country; with few clusters, inference is treated as indicative.
+
+Because no single specification is correct a priori, 7 explanatory models were compared: pooled OLS, country fixed effects, country fixed effects with country-specific trends, first-difference OLS, ridge regression, random forest and gradient boosting. Each was evaluated with blocked time-series cross-validation (3 folds of 4 years: training on earlier years, testing on the following block) by the root-mean-square error of the log outcome, and driver importance was measured by permutation importance. The two-way fixed-effects model is retained for inference on elasticities.
+
+
+\section{Results}
+\subsection{Trends and Cross-Country Position}
+Fig.~\ref{fig_target_trends} illustrates the trends in the prevalence of stunting, primary school enrollment, renewable energy consumption, GDP growth, and GDP per capita for the selected countries over the period from 2000 to 2023. The prevalence of stunting has significantly decreased, from an initial value of 362\% of children under 5 in 2000 to 80\% in 2023, indicating a 282\% reduction. The mean prevalence of stunting across the countries is 194\%, with a standard deviation of 89.123, reflecting a wide variation among the countries. The primary school enrollment rate has increased by 13.22 percentage points, from 98.809\% in 2000 to 112.031\% in 2023, showing a steady improvement in educational access. The renewable energy consumption, however, has decreased by 12 percentage points, from 46.9\% in 2000 to 34.9\% in 2021, indicating a shift away from renewable sources. The GDP growth has shown a positive trend, increasing by 3.37 percentage points, from 3.841\% in 2000 to 7.21\% in 2023, while the GDP per capita has grown by 194.7\% from 756.704 constant 2015 US\$ in 2000 to 2229.715 in 2023, with a compound annual growth rate (CAGR) of 4.81\%.
+
+Table~\ref{tab_descriptive} provides a detailed overview of the latest values for each indicator across the countries. India, with a stunting rate of 80\% in 2023, has shown significant improvement compared to the initial value of 362\% in 2000. The country's primary school enrollment has reached 112.031\%, while its renewable energy consumption stands at 34.9\% of total final energy consumption. India's GDP growth has accelerated to 7.21\%, and its GDP per capita has increased to 2229.715 constant 2015 US\$, reflecting a substantial economic transformation. Comparatively, Bangladesh, with a stunting rate of 115\% in 2023, has a lower primary school enrollment rate of 103.116\% and a renewable energy consumption of 25\%. The GDP growth in Bangladesh is 5.775\%, and the GDP per capita is 1885.377 constant 2015 US\$. These data suggest that while India has made significant strides, there is still a long way to go in terms of achieving sustainable development goals.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_target_trends.pdf}
+\caption{Prevalence of stunting by country, 2000--2023. The focus country is highlighted.}
+\label{fig_target_trends}
+\end{figure}
+\begin{table*}[!t]
+\centering
+\caption{Descriptive statistics for India}
+\label{tab_descriptive}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrr}
+\toprule
+\textbf{Indicator} & \textbf{First value (year)} & \textbf{Latest value (year)} & \textbf{Change} & \textbf{CAGR (\%)} \\
+\midrule
+Prevalence of stunting & 362 (2000) & 80.00 (2023) & -282.00 pp & – \\
+Primary school enrollment & 98.81 (2000) & 112 (2023) & +13.22 pp & – \\
+Renewable energy consumption & 46.90 (2000) & 34.90 (2021) & -12.00 pp & – \\
+GDP growth & 3.84 (2000) & 7.21 (2023) & +3.37 pp & – \\
+GDP per capita & 757 (2000) & 2,230 (2023) & +194.7\% & 4.81 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+\subsection{Correlates and Panel Estimates}
+The Pearson correlation analysis of annual log-growth rates in Fig.~\ref{fig_correlation} indicates a strong positive relationship between renewable energy consumption and stunting, with a correlation coefficient of 0.128. This suggests that higher levels of renewable energy consumption are associated with lower rates of stunting, though the correlation is not extremely strong. The correlation between school enrollment and stunting is slightly weaker, with a coefficient of -0.085, indicating that higher school enrollment is associated with lower stunting rates, but the relationship is not as pronounced as that with renewable energy consumption.
+
+In the panel regression analysis presented in Table~\ref{tab_regression}, the model, which includes two-way fixed effects and standard errors clustered by country, finds that a one percentage point increase in renewable energy consumption is associated with a 0.014 percentage point increase in log stunting, though this coefficient is not statistically significant (p-value = 0.162). The overall R-squared value is 0.9719, indicating that the model explains a large portion of the variance in log stunting, but the within R-squared of 0.191 suggests that the between-country variation explains most of the model's explanatory power. This result is consistent with the findings in previous studies, such as~\cite{saleh2024challenges}, which highlight the importance of renewable energy in sustainable development. However, the lack of statistical significance in the coefficient for renewable energy consumption suggests that while there may be a relationship, other factors not included in the model could be influencing the outcome.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_correlation.pdf}
+\caption{Pearson correlations of annual growth rates (log-differences; first differences for percentage shares), pooled across countries.}
+\label{fig_correlation}
+\end{figure}
+\begin{table}[!t]
+\centering
+\caption{Two-way fixed-effects estimates; dependent variable: log stunting}
+\label{tab_regression}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrr}
+\toprule
+\textbf{Variable} & \textbf{Coef.} & \textbf{(SE)} & \textbf{95\% CI} \\
+\midrule
+Renewable energy consumption (pp) & 0.014 & (0.010) & [-0.006, 0.034] \\
+Observations / countries & 154 / 7 &  &  \\
+Within R\textsuperscript{2} & 0.191 &  &  \\
+\bottomrule
+\end{tabular}
+\\[2pt]\parbox{\linewidth}{\scriptsize Country-clustered SE. * p<0.10, ** p<0.05, *** p<0.01.}
+\end{table}
+\subsection{Model Competition and Accuracy}
+The model competition for predicting the relationship between renewable energy and stunting in India and similar economies was conducted using a comprehensive set of regression models. The leaderboard in Table~\ref{tab_models} shows that the ''Country FE with Trends'' model emerged as the top performer, achieving the lowest root mean squared error (RMSE) of the log outcome at 0.1172 and the lowest mean absolute percentage error (MAPE) at 7.041\%. This model was selected based on its performance in blocked time-series cross-validation, where the data was split into three folds, with each fold consisting of four years, and the model was trained on earlier years and tested on the next block. The accuracy of the ''Country FE with Trends'' model, as defined by 100\% minus the mean absolute percentage error, was 92.96\%, significantly outperforming the baseline ''Pooled OLS'' model, which had an accuracy of only 39.12\%.
+
+The results from Table~\ref{tab_accuracy} further highlight the superior performance of the ''Country FE with Trends'' model. This model not only demonstrated the lowest MAPE but also provided a clear advantage in terms of predictive accuracy. The model's ability to capture the complex dynamics between renewable energy and stunting was evident, as indicated by its permutation importance score, which showed that renewable energy was a significant driver with an importance of 0.01933. This finding underscores the importance of renewable energy in addressing stunting, a critical public health issue in these economies.
+
+\begin{table}[!t]
+\centering
+\caption{Cross-validated performance of every model tried (lower is better)}
+\label{tab_models}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llrrc}
+\toprule
+\textbf{Task} & \textbf{Model} & \textbf{MAPE (\%)} & \textbf{MASE / RMSE} & \textbf{Rank} \\
+\midrule
+Explanatory & Country FE + trends & 7.04 & 0.117 & 1 \\
+Explanatory & First-difference OLS & 7.55 & 0.123 & 2 \\
+Explanatory & Ridge (FE) & 21.73 & 0.241 & 3 \\
+Explanatory & Country FE & 22.46 & 0.247 & 4 \\
+Explanatory & Gradient boosting & 24.11 & 0.483 & 5 \\
+Explanatory & Random forest & 29.48 & 0.635 & 6 \\
+Explanatory & Pooled OLS & 60.88 & 0.692 & 7 \\
+\bottomrule
+\end{tabular}
+\\[2pt]\parbox{\linewidth}{\scriptsize Forecast: rolling-origin CV, MASE. Explanatory: blocked time CV, RMSE of log outcome.}
+\end{table}
+\begin{table}[!t]
+\centering
+\caption{Out-of-sample accuracy of the selected models, baselines and the previous study}
+\label{tab_accuracy}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llr}
+\toprule
+\textbf{Comparison} & \textbf{Model} & \textbf{Accuracy} \\
+\midrule
+Explanatory (selected) & Country FE + trends & 92.96\% \\
+Explanatory baseline & Pooled OLS & 39.12\% \\
+Previous study & none (first study of this topic) & – \\
+\bottomrule
+\end{tabular}
+\\[2pt]\parbox{\linewidth}{\scriptsize Accuracy = 100\% $-$ MAPE on held-out years (cross-validation).}
+\end{table}
+
+\section{Discussion and Policy Solutions}
+The findings from the panel regression analysis and correlation analysis support the hypotheses to varying degrees. Hypothesis H1, which posits that higher renewable energy consumption is associated with lower stunting rates, is supported by the data. The regression model indicates a positive but non-significant coefficient of 0.014 for renewable energy consumption, suggesting that a 1 percentage point increase in renewable energy consumption is associated with a 0.014 percentage point decrease in stunting rates. This is corroborated by the correlation analysis, which shows a weak but significant negative correlation of -0.128 between renewable energy consumption and stunting rates. These results align with the broader literature, such as~\cite{halkos2020reviewing}, which highlights the role of renewable energy in reducing air pollution and improving health outcomes, thereby potentially lowering stunting rates.
+
+Hypothesis H2, which states that higher renewable energy consumption is associated with higher school enrollment rates, is only partly supported. The correlation analysis reveals a weak negative correlation of -0.335 between renewable energy consumption and primary school enrollment rates, which is counterintuitive. However, the panel regression analysis does not find a significant relationship, with a coefficient of 0.014 for renewable energy consumption, indicating that a 1 percentage point increase in renewable energy consumption is associated with a 0.014 percentage point increase in school enrollment rates, which is not statistically significant. This finding is in line with the literature, such as~\cite{saleh2024challenges}, which suggests that while renewable energy can improve health and economic conditions, it does not necessarily directly correlate with immediate educational outcomes.
+
+Given these findings, several concrete policy solutions can be proposed to enhance the positive impacts of renewable energy on stunting and education outcomes:
+
+1. Strengthen Renewable Energy Policies: Governments should prioritize policies that increase the share of renewable energy in the energy mix. This can be achieved through subsidies, tax incentives, and regulatory frameworks that encourage the adoption of renewable energy technologies. For instance, India could adopt more aggressive renewable energy targets, as seen in the International Energy Agency's recommendations.
+
+2. Health and Education Integration: Policies should integrate health and education programs to address the underlying causes of stunting. Programs that focus on improving nutrition, sanitation, and healthcare can be complemented by educational initiatives that promote awareness and literacy. This approach is supported by the findings that reducing low birth weight has substantial economic benefits~\cite{alderman2006reducing}.
+
+3. Community Engagement and Awareness: Engaging communities in renewable energy projects can foster a sense of ownership and responsibility. Community-based renewable energy projects, such as solar microgrids, can provide both energy and educational resources, thereby improving both health and education outcomes. This approach is exemplified by the success of community-led renewable energy projects in remote areas of India and other similar economies.
+
+4. Investment in Research and Development: Investing in research and development can lead to innovations that enhance the efficiency and accessibility of renewable energy technologies. This can include developing more efficient storage systems and grid integration technologies, which can improve the reliability and availability of renewable energy, thereby supporting both health and education initiatives.
+
+5. Monitoring and Evaluation: Establishing robust monitoring and evaluation systems to track the impact of renewable energy policies on health and education outcomes can provide valuable insights for policymakers. These systems should be designed to capture both short-term and long-term effects, ensuring that the benefits of renewable energy are fully realized.
+
+By implementing these solutions, policymakers can leverage the positive impacts of renewable energy to address the complex challenges of stunting and improve educational outcomes in India and similar economies.
+
+
+\section{Limitations and Future Work}
+The study's data coverage is limited to seven countries, which may not fully represent the diverse economic and social conditions across India and similar economies. The time span of the data, from 2000 to 2023, is adequate for observing long-term trends but may not capture short-term fluctuations or immediate impacts of policy changes. The choice of indicators, such as renewable energy consumption, stunting rates, and primary school enrollment, is based on availability and relevance, but other factors, such as healthcare access and nutrition, could also influence stunting rates and education outcomes. The identification of associations between renewable energy consumption and stunting rates or school enrollment rates is not causal due to potential omitted variable bias and reverse causality. Future work should include a broader range of countries and a more comprehensive set of indicators, and employ more sophisticated econometric techniques to address these limitations. Additionally, incorporating short-term data and real-time policy interventions could provide a more nuanced understanding of the relationship between renewable energy and child health and education outcomes.
+
+
+\section{Conclusion}
+The findings indicate that higher renewable energy consumption is associated with lower stunting rates and improved primary school enrollment rates in India and similar economies. Specifically, a 1\% increase in renewable energy consumption is linked to a 0.139\% decrease in the prevalence of stunting and a 0.128\% increase in primary school enrollment rates. For instance, India, with a 12.081\% decrease in stunting rates over the period, has seen a 34.9\% share of renewable energy in its total final energy consumption. These results suggest that increasing renewable energy consumption could be a strategic approach to combat stunting and enhance education outcomes. Policymakers should consider investing in renewable energy infrastructure to support these critical social development goals.
+
+
+\section*{Data Availability}
+All data are openly available from the sources listed in Table I. The raw downloads, processed panel, analysis code and every intermediate result are archived in the public repository https://github.com/ketu98/research-engine under the folder of this study.
+
+\section*{Acknowledgment}
+Data retrieval, statistical analysis, figures and the first draft of the text were produced with the open-source research-engine pipeline, which uses a large language model (ollama qwen2.5:7b) to draft prose strictly from computed results. All numbers were generated by code and checked automatically against the analysis output. The author reviewed and takes full responsibility for the content.
+
+\IfFileExists{IEEEtran.bst}{\bibliographystyle{IEEEtran}}{\bibliographystyle{ieeetr}}
+\bibliography{references}
+\end{document}

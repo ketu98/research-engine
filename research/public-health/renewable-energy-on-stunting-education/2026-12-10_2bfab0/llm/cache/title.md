@@ -1,0 +1,1 @@
+Renewable Energy Consumption and Health-Education Outcomes in India and Similar Economies: A Panel Regression Analysis {fig:fig_kaya_lmdi}

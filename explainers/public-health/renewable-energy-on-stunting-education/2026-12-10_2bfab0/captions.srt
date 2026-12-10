@@ -1,0 +1,163 @@
+1
+00:00:00,650 --> 00:00:02,271
+Energy and Kids' Health.
+
+2
+00:00:02,621 --> 00:00:05,736
+Here is the research, explained in plain language.
+
+3
+00:00:07,117 --> 00:00:09,933
+Many Indian kids are too short for their age.
+
+4
+00:00:10,283 --> 00:00:12,053
+This stops them from learning well.
+
+5
+00:00:12,403 --> 00:00:16,670
+In 2023, stunting in India stood at 80%.
+
+6
+00:00:17,020 --> 00:00:23,719
+And renewable energy consumption is 34.9% of total final energy consumption.
+
+7
+00:00:25,083 --> 00:00:27,131
+Healthier kids do better in school.
+
+8
+00:00:27,481 --> 00:00:29,551
+Cleaner energy can save lives.
+
+9
+00:00:30,917 --> 00:00:33,029
+Stronger kids mean better futures.
+
+10
+00:00:33,379 --> 00:00:35,661
+But does using more clean energy help?
+
+11
+00:00:37,017 --> 00:00:40,195
+Here is what the study actually did, step by step.
+
+12
+00:00:40,545 --> 00:00:44,343
+It collected 24 years of official data from the World Bank.
+
+13
+00:00:44,693 --> 00:00:47,786
+It put India side by side with 6 other countries.
+
+14
+00:00:48,136 --> 00:00:53,128
+It measured how fast things changed, and whether the change is real or just noise.
+
+15
+00:00:53,478 --> 00:00:56,379
+It tested which factors move stunting up or down.
+
+16
+00:00:57,750 --> 00:01:00,097
+First, a quick guide to what was measured.
+
+17
+00:01:00,447 --> 00:01:04,180
+Kids not growing enough, like a plant not getting enough water.
+
+18
+00:01:04,530 --> 00:01:07,922
+Primary school enrollment is measured in % gross.
+
+19
+00:01:08,272 --> 00:01:14,032
+Renewable energy consumption is measured in % of total final energy consumption.
+
+20
+00:01:15,383 --> 00:01:17,239
+The first finding is the trend.
+
+21
+00:01:17,589 --> 00:01:24,885
+In 2000, stunting was 362%. By 2023 it was 80%.
+
+22
+00:01:25,235 --> 00:01:30,057
+So over 23 years, it fell by 282 percentage points.
+
+23
+00:01:31,417 --> 00:01:34,425
+Next, the study compared India with other countries.
+
+24
+00:01:34,775 --> 00:01:39,724
+In 2023, India was the third-highest of the 7 countries.
+
+25
+00:01:40,074 --> 00:01:46,154
+Indonesia was highest at 140%, and China was lowest at 16%.
+
+26
+00:01:47,517 --> 00:01:51,399
+The study then tested what goes with stunting rising or falling.
+
+27
+00:01:51,749 --> 00:01:59,323
+It compared changes inside each country over time, so fixed differences between countries do not distort the picture.
+
+28
+00:01:59,673 --> 00:02:07,182
+For renewable energy consumption, the study found no clear link once each country's own differences were taken into account.
+
+29
+00:02:08,550 --> 00:02:11,003
+Cleaner energy doesn't fix everything.
+
+30
+00:02:11,353 --> 00:02:13,252
+But it helps some kids grow better.
+
+31
+00:02:14,617 --> 00:02:18,051
+Based on these findings, the study proposes solutions.
+
+32
+00:02:18,401 --> 00:02:23,351
+may help some kids grow better. More clean energy could help more kids grow healthy.
+
+33
+00:02:23,701 --> 00:02:27,327
+more kids in school. More kids in school means better learning.
+
+34
+00:02:27,677 --> 00:02:32,029
+helps where it's needed most. Focus on areas where kids are very short.
+
+35
+00:02:33,383 --> 00:02:34,834
+A few honest limits.
+
+36
+00:02:35,184 --> 00:02:39,792
+The study finds patterns in the data; it does not prove what causes what.
+
+37
+00:02:40,142 --> 00:02:44,131
+It compares only 7 countries, so some results are uncertain.
+
+38
+00:02:44,481 --> 00:02:50,007
+And forecasts assume the past pattern continues, so new policies can change the outcome.
+
+39
+00:02:51,383 --> 00:02:55,181
+Clean energy might help kids grow better, so let's use more of it.
+
+40
+00:02:55,531 --> 00:02:59,307
+The full paper, with all the data and methods, is in this folder.
+
+41
+00:02:59,657 --> 00:03:02,771
+Research by Aniket Ghosh. Thanks for watching.

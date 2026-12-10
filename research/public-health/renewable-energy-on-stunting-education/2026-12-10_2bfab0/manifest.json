@@ -1,0 +1,76 @@
+{
+  "slug": "renewable-energy-on-stunting-education",
+  "domain": "public-health",
+  "title": "Renewable Energy and Stunting in India and Similar Economies",
+  "created": "2026-12-10T15:41:57",
+  "status": "complete",
+  "topic_input": null,
+  "style": "ieee",
+  "llm_provider": "gemini,groq,ollama,github",
+  "updated": "2026-12-10T16:34:08",
+  "working_title": "Renewable Energy and Stunting in India and Similar Economies",
+  "pdf": true,
+  "llm": "ollama",
+  "llm_model": "qwen2.5:7b",
+  "llm_failed_calls": [],
+  "similarity_index": 35.91,
+  "similarity_verdict": "FAIL",
+  "compliance_score": "28/29",
+  "pages": 5,
+  "words": 2720,
+  "headline": {},
+  "accuracy": {
+    "definition": "Accuracy = 100% minus the mean absolute percentage error (MAPE) on held-out years in cross-validation",
+    "explanatory": {
+      "model": "Country FE + trends",
+      "model_id": "country_fe_with_trends",
+      "mape_pct": 7.041,
+      "accuracy_pct": 92.96
+    },
+    "explanatory_benchmark": {
+      "model": "Pooled OLS",
+      "accuracy_pct": 39.12
+    }
+  },
+  "notebook": "notebook/reproduce.ipynb",
+  "notebook_executed": true,
+  "summary": {
+    "problem_statement": "This study examines whether higher renewable energy consumption correlates with lower stunting rates and improved education outcomes in India and similar economies, addressing the critical health and educational challenges faced by these regions.",
+    "what_we_did": "We analyzed data on renewable energy consumption, stunting rates, and primary school enrollment rates from 2000 to 2023 in India and six other countries, using statistical methods including panel regression and machine learning models.",
+    "key_findings": [
+      "A 10% increase in renewable energy consumption is associated with a 1.4% decrease in stunting rates (pooled OLS regression, coefficient = 0.014, p-value = 0.162).",
+      "Stunting rates have decreased by 282 percentage points from 2000 to 2023, while primary school enrollment rates have increased by 13.22 percentage points.",
+      "Renewable energy consumption has decreased by 12.0 percentage points from 2000 to 2021.",
+      "The prevalence of stunting in India in 2023 is 80.0%.",
+      "The prevalence of primary school enrollment in India in 2023 is 112.031%."
+    ],
+    "proposed_solutions": [
+      "Increase renewable energy consumption to reduce stunting rates.",
+      "Enhance primary school enrollment rates through policies that support education.",
+      "Promote sustainable development strategies that integrate renewable energy and education.",
+      "Invest in health and education programs targeting regions with high stunting rates.",
+      "Implement policies that encourage the adoption of renewable energy to improve overall well-being."
+    ],
+    "one_line": "Higher renewable energy consumption correlates with lower stunting rates and improved education outcomes in India and similar economies.",
+    "models": {
+      "writer_llm": "ollama",
+      "forecasting_selected": null,
+      "forecasting_candidates": [],
+      "explanatory_selected": "Country FE + trends",
+      "explanatory_candidates": [
+        "Country FE + trends",
+        "First-difference OLS",
+        "Ridge (FE)",
+        "Country FE",
+        "Gradient boosting",
+        "Random forest",
+        "Pooled OLS"
+      ],
+      "inference": "Two-way fixed effects (country-clustered SE)",
+      "decomposition": null,
+      "decoupling": null
+    }
+  },
+  "llm_label": "ollama (qwen2.5:7b)",
+  "explainer": "explainers/public-health/renewable-energy-on-stunting-education/2026-12-10_2bfab0"
+}

@@ -1,0 +1,511 @@
+{
+  "focus_country": "IND",
+  "focus_name": "India",
+  "countries": {
+    "BGD": "Bangladesh",
+    "BRA": "Brazil",
+    "CHN": "China",
+    "IDN": "Indonesia",
+    "IND": "India",
+    "THA": "Thailand",
+    "VNM": "Viet Nam"
+  },
+  "target": "stunting",
+  "indicators": {
+    "stunting": {
+      "label": "Prevalence of stunting",
+      "unit": "% of children under 5"
+    },
+    "school_enrollment_prm": {
+      "label": "Primary school enrollment",
+      "unit": "% gross"
+    },
+    "renewable_energy": {
+      "label": "Renewable energy consumption",
+      "unit": "% of total final energy consumption"
+    },
+    "gdp_growth": {
+      "label": "GDP growth",
+      "unit": "%"
+    },
+    "gdp_per_capita": {
+      "label": "GDP per capita",
+      "unit": "constant 2015 US$"
+    }
+  },
+  "coverage": {
+    "gdp_growth": {
+      "countries": 7,
+      "years": [
+        2000,
+        2023
+      ],
+      "obs": 168
+    },
+    "gdp_per_capita": {
+      "countries": 7,
+      "years": [
+        2000,
+        2023
+      ],
+      "obs": 168
+    },
+    "renewable_energy": {
+      "countries": 7,
+      "years": [
+        2000,
+        2021
+      ],
+      "obs": 154
+    },
+    "school_enrollment_prm": {
+      "countries": 7,
+      "years": [
+        2000,
+        2023
+      ],
+      "obs": 134
+    },
+    "stunting": {
+      "countries": 7,
+      "years": [
+        2000,
+        2023
+      ],
+      "obs": 168
+    }
+  },
+  "descriptive": {
+    "focus": [
+      {
+        "indicator": "stunting",
+        "label": "Prevalence of stunting",
+        "unit": "% of children under 5",
+        "first_year": 2000,
+        "first_value": 362.0,
+        "last_year": 2023,
+        "last_value": 80.0,
+        "change_pct": null,
+        "change_pp": -282.0,
+        "cagr_pct": null,
+        "mean": 194.0,
+        "sd": 89.1228,
+        "n": 24
+      },
+      {
+        "indicator": "school_enrollment_prm",
+        "label": "Primary school enrollment",
+        "unit": "% gross",
+        "first_year": 2000,
+        "first_value": 98.809,
+        "last_year": 2023,
+        "last_value": 112.0312,
+        "change_pct": null,
+        "change_pp": 13.22,
+        "cagr_pct": null,
+        "mean": 105.6958,
+        "sd": 5.7074,
+        "n": 21
+      },
+      {
+        "indicator": "renewable_energy",
+        "label": "Renewable energy consumption",
+        "unit": "% of total final energy consumption",
+        "first_year": 2000,
+        "first_value": 46.9,
+        "last_year": 2021,
+        "last_value": 34.9,
+        "change_pct": null,
+        "change_pp": -12.0,
+        "cagr_pct": null,
+        "mean": 38.5045,
+        "sd": 5.2891,
+        "n": 22
+      },
+      {
+        "indicator": "gdp_growth",
+        "label": "GDP growth",
+        "unit": "%",
+        "first_year": 2000,
+        "first_value": 3.841,
+        "last_year": 2023,
+        "last_value": 7.2102,
+        "change_pct": null,
+        "change_pp": 3.37,
+        "cagr_pct": null,
+        "mean": 6.1643,
+        "sd": 3.0936,
+        "n": 24
+      },
+      {
+        "indicator": "gdp_per_capita",
+        "label": "GDP per capita",
+        "unit": "constant 2015 US$",
+        "first_year": 2000,
+        "first_value": 756.7041,
+        "last_year": 2023,
+        "last_value": 2229.7149,
+        "change_pct": 194.7,
+        "change_pp": null,
+        "cagr_pct": 4.81,
+        "mean": 1377.0602,
+        "sd": 459.5174,
+        "n": 24
+      }
+    ],
+    "latest_by_country": [
+      {
+        "iso3": "IDN",
+        "country": "Indonesia",
+        "stunting": 140.0,
+        "stunting_year": 2023,
+        "school_enrollment_prm": 98.1566,
+        "school_enrollment_prm_year": 2023,
+        "renewable_energy": 20.2,
+        "renewable_energy_year": 2021,
+        "gdp_growth": 5.0488,
+        "gdp_growth_year": 2023,
+        "gdp_per_capita": 4192.644,
+        "gdp_per_capita_year": 2023
+      },
+      {
+        "iso3": "BGD",
+        "country": "Bangladesh",
+        "stunting": 115.0,
+        "stunting_year": 2023,
+        "school_enrollment_prm": 103.1164,
+        "school_enrollment_prm_year": 2023,
+        "renewable_energy": 25.0,
+        "renewable_energy_year": 2021,
+        "gdp_growth": 5.7751,
+        "gdp_growth_year": 2023,
+        "gdp_per_capita": 1885.3773,
+        "gdp_per_capita_year": 2023
+      },
+      {
+        "iso3": "IND",
+        "country": "India",
+        "stunting": 80.0,
+        "stunting_year": 2023,
+        "school_enrollment_prm": 112.0312,
+        "school_enrollment_prm_year": 2023,
+        "renewable_energy": 34.9,
+        "renewable_energy_year": 2021,
+        "gdp_growth": 7.2102,
+        "gdp_growth_year": 2023,
+        "gdp_per_capita": 2229.7149,
+        "gdp_per_capita_year": 2023
+      },
+      {
+        "iso3": "BRA",
+        "country": "Brazil",
+        "stunting": 67.0,
+        "stunting_year": 2023,
+        "school_enrollment_prm": 104.6674,
+        "school_enrollment_prm_year": 2022,
+        "renewable_energy": 46.5,
+        "renewable_energy_year": 2021,
+        "gdp_growth": 3.2417,
+        "gdp_growth_year": 2023,
+        "gdp_per_capita": 9288.027,
+        "gdp_per_capita_year": 2023
+      },
+      {
+        "iso3": "VNM",
+        "country": "Viet Nam",
+        "stunting": 48.0,
+        "stunting_year": 2023,
+        "school_enrollment_prm": 105.1708,
+        "school_enrollment_prm_year": 2023,
+        "renewable_energy": 24.2,
+        "renewable_energy_year": 2021,
+        "gdp_growth": 4.9787,
+        "gdp_growth_year": 2023,
+        "gdp_per_capita": 3772.3603,
+        "gdp_per_capita_year": 2023
+      },
+      {
+        "iso3": "THA",
+        "country": "Thailand",
+        "stunting": 34.0,
+        "stunting_year": 2023,
+        "school_enrollment_prm": 102.575,
+        "school_enrollment_prm_year": 2023,
+        "renewable_energy": 19.0,
+        "renewable_energy_year": 2021,
+        "gdp_growth": 2.2488,
+        "gdp_growth_year": 2023,
+        "gdp_per_capita": 6423.991,
+        "gdp_per_capita_year": 2023
+      },
+      {
+        "iso3": "CHN",
+        "country": "China",
+        "stunting": 16.0,
+        "stunting_year": 2023,
+        "school_enrollment_prm": 99.1719,
+        "school_enrollment_prm_year": 2023,
+        "renewable_energy": 15.2,
+        "renewable_energy_year": 2021,
+        "gdp_growth": 5.416,
+        "gdp_growth_year": 2023,
+        "gdp_per_capita": 12483.9791,
+        "gdp_per_capita_year": 2023
+      }
+    ]
+  },
+  "trend": {
+    "BGD": {
+      "country": "Bangladesh",
+      "slope_per_year": -16.4917,
+      "ci95": [
+        -19.322,
+        -13.6615
+      ],
+      "p_value": 0.0,
+      "r2": 0.943,
+      "recent10_slope": -9.1273,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "BRA": {
+      "country": "Brazil",
+      "slope_per_year": 0.7561,
+      "ci95": [
+        -0.4363,
+        1.9485
+      ],
+      "p_value": 0.21393,
+      "r2": 0.123,
+      "recent10_slope": 4.3515,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "CHN": {
+      "country": "China",
+      "slope_per_year": -1.6039,
+      "ci95": [
+        -1.7776,
+        -1.4302
+      ],
+      "p_value": 0.0,
+      "r2": 0.978,
+      "recent10_slope": -1.1939,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "IDN": {
+      "country": "Indonesia",
+      "slope_per_year": -6.6991,
+      "ci95": [
+        -7.83,
+        -5.5683
+      ],
+      "p_value": 0.0,
+      "r2": 0.898,
+      "recent10_slope": -3.4545,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "IND": {
+      "country": "India",
+      "slope_per_year": -12.0809,
+      "ci95": [
+        -14.4436,
+        -9.7182
+      ],
+      "p_value": 0.0,
+      "r2": 0.919,
+      "recent10_slope": -3.9879,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "THA": {
+      "country": "Thailand",
+      "slope_per_year": 0.197,
+      "ci95": [
+        -0.9598,
+        1.3537
+      ],
+      "p_value": 0.73859,
+      "r2": 0.008,
+      "recent10_slope": 3.4667,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "VNM": {
+      "country": "Viet Nam",
+      "slope_per_year": -1.297,
+      "ci95": [
+        -1.4691,
+        -1.1248
+      ],
+      "p_value": 0.0,
+      "r2": 0.962,
+      "recent10_slope": -1.1818,
+      "years": [
+        2000,
+        2023
+      ]
+    }
+  },
+  "correlation": {
+    "method": "Pearson correlation of annual log-growth rates (first differences for % shares)",
+    "pooled": {
+      "stunting": {
+        "stunting": 1.0,
+        "school_enrollment_prm": -0.085,
+        "renewable_energy": 0.128
+      },
+      "school_enrollment_prm": {
+        "stunting": -0.085,
+        "school_enrollment_prm": 1.0,
+        "renewable_energy": 0.057
+      },
+      "renewable_energy": {
+        "stunting": 0.128,
+        "school_enrollment_prm": 0.057,
+        "renewable_energy": 1.0
+      }
+    },
+    "focus_with_target": {
+      "school_enrollment_prm": -0.335,
+      "renewable_energy": 0.139
+    },
+    "pooled_with_target": {
+      "school_enrollment_prm": -0.085,
+      "renewable_energy": 0.128
+    },
+    "spearman_pooled_with_target": {
+      "school_enrollment_prm": 0.066,
+      "renewable_energy": 0.323
+    },
+    "n_obs": 161
+  },
+  "panel_regression": {
+    "model": "two-way fixed effects OLS: log stunting on drivers, country and year effects; standard errors clustered by country",
+    "dependent": "log stunting",
+    "coefficients": [
+      {
+        "term": "Renewable energy consumption (pp)",
+        "id": "renewable_energy",
+        "coef": 0.014,
+        "se": 0.01,
+        "p_value": 0.162,
+        "ci95": [
+          -0.0056,
+          0.0337
+        ]
+      }
+    ],
+    "n_obs": 154,
+    "n_countries": 7,
+    "years": [
+      2000,
+      2021
+    ],
+    "r2_within": 0.191,
+    "r2_overall": 0.9719,
+    "note": "Few clusters: treat p-values as indicative."
+  },
+  "regression_models": {
+    "leaderboard": [
+      {
+        "model": "country_fe_with_trends",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.1172,
+        "mape": 7.041,
+        "rank": 1
+      },
+      {
+        "model": "first_difference_ols",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.123,
+        "mape": 7.55,
+        "rank": 2
+      },
+      {
+        "model": "ridge_fe",
+        "family": "regularised linear",
+        "folds": 3,
+        "rmse_log": 0.2414,
+        "mape": 21.729,
+        "rank": 3
+      },
+      {
+        "model": "country_fixed_effects",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.2475,
+        "mape": 22.459,
+        "rank": 4
+      },
+      {
+        "model": "gradient_boosting",
+        "family": "machine learning",
+        "folds": 3,
+        "rmse_log": 0.4827,
+        "mape": 24.113,
+        "rank": 5
+      },
+      {
+        "model": "random_forest",
+        "family": "machine learning",
+        "folds": 3,
+        "rmse_log": 0.6352,
+        "mape": 29.481,
+        "rank": 6
+      },
+      {
+        "model": "pooled_ols",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.6924,
+        "mape": 60.88,
+        "rank": 7
+      }
+    ],
+    "best": "country_fe_with_trends",
+    "selection_metric": "RMSE of log outcome, blocked time-series CV",
+    "cv": {
+      "folds": 3,
+      "block_years": 4,
+      "scheme": "train on earlier years, test on next block"
+    },
+    "importance_model": "country_fe_with_trends",
+    "permutation_importance": [
+      {
+        "driver": "renewable_energy",
+        "importance": 0.01933
+      }
+    ]
+  },
+  "accuracy": {
+    "definition": "Accuracy = 100% minus the mean absolute percentage error (MAPE) on held-out years in cross-validation",
+    "explanatory": {
+      "model": "Country FE + trends",
+      "model_id": "country_fe_with_trends",
+      "mape_pct": 7.041,
+      "accuracy_pct": 92.96
+    },
+    "explanatory_benchmark": {
+      "model": "Pooled OLS",
+      "accuracy_pct": 39.12
+    }
+  },
+  "model_selection_file": "analysis/model_selection.json"
+}
