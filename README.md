@@ -27,7 +27,17 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_22 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_23 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Impact of Renewable Energy on Stunting and Education in India and Similar Economies](research/public-health/renewable-energy-on-stunting-and-education/2026-12-10_7a4ac2)
+
+`public-health` · 2026-12-10 · [PDF](research/public-health/renewable-energy-on-stunting-and-education/2026-12-10_7a4ac2/paper/paper.pdf) · [Word](research/public-health/renewable-energy-on-stunting-and-education/2026-12-10_7a4ac2/paper/paper.docx) · [Notebook](research/public-health/renewable-energy-on-stunting-and-education/2026-12-10_7a4ac2/notebook/reproduce.ipynb) · [Explainer video](explainers/public-health/renewable-energy-on-stunting-and-education/2026-12-10_7a4ac2/README.md) · standards 27/29 · similarity 30.97%
+
+- **Problem:** This study investigates whether increased renewable energy consumption can reduce stunting rates and improve educational outcomes in India and similar economies, addressing the critical health and education challenges in these regions.
+- **What it does:** We analyzed data from 2000 to 2023 on renewable energy consumption, stunting rates, school enrollment, and GDP growth across India and six similar economies, using statistical methods like panel regression and machine learning models.
+- **Answer:** Increased renewable energy consumption correlates with reduced stunting and improved education in India and similar economies.
+- **Proposed solutions:** (1) Increase investment in renewable energy infrastructure to reduce stunting rates. (2) Promote policies that enhance primary school enrollment through renewable energy. (3) Target countries with higher renewable energy consumption for more effective interventions. (4) Integrate renewable energy into broader health and education strategies. (5) Use machine learning models to forecast and optimize stunting reduction efforts.
+- **Models:** forecasting = None (best of 0); explanation = Country FE + trends (best of 7); writer = ollama (qwen2.5:7b)
 
 ### [Out-of-Pocket Health Spending in India: Drivers and Policy Implications](research/public-health/out-of-pocket-health-spending/2026-12-09_737427)
 
@@ -228,17 +238,6 @@ _22 completed studies. Auto-updated after every run; full list in [research/INDE
 - **Proposed solutions:** (1) Increase sanitation infrastructure to reduce stunting by 0.47 percentage points for every 100 percentage point increase in sanitation services. (2) Implement targeted nutrition programs to address the 0.253 correlation between undernourishment and stunting. (3) Promote economic growth to reduce stunting, given the 0.235 correlation with GDP per capita. (4) Focus on countries with the most significant improvements, such as Bangladesh, Ethiopia, and Indonesia, to learn best practices. (5) Use gradient-boosting autoregression models for accurate forecasting and planning.
 - **Models:** forecasting = Gradient-boosting AR (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
 - **Accuracy:** forecasting 99.27%, explanatory 97.27%; first study of this topic
-
-### [Evolution of Water Stress in India: Role of Agricultural Withdrawal and Productivity Improvement](research/water/water-stress-agriculture/2026-12-03_f431b1)
-
-`water` · 2026-12-03 · [PDF](research/water/water-stress-agriculture/2026-12-03_f431b1/paper/paper.pdf) · [Word](research/water/water-stress-agriculture/2026-12-03_f431b1/paper/paper.docx) · [Notebook](research/water/water-stress-agriculture/2026-12-03_f431b1/notebook/reproduce.ipynb) · [Explainer video](explainers/water/water-stress-agriculture/2026-12-03_f431b1/README.md) · standards 32/32 · similarity 3.1%
-
-- **Problem:** India faces increasing freshwater stress, with agricultural water withdrawal contributing significantly. Understanding this trend is crucial for sustainable water management and policy-making.
-- **What it does:** The study analyzed agricultural water withdrawal and its impact on water stress in India and compared it with other countries over 28 years, using World Bank WDI data.
-- **Answer:** India's water stress has risen, driven by high agricultural water withdrawal, but improved productivity is insufficient.
-- **Proposed solutions:** (1) Enhance water productivity to reduce overall water use in agriculture. (2) Implement more efficient irrigation techniques to offset the high agricultural withdrawal. (3) Develop and enforce water management policies to mitigate stress. (4) Promote water-saving technologies and practices in agricultural sectors. (5) Increase investment in water infrastructure to improve water distribution and storage.
-- **Models:** forecasting = Gradient-boosting AR (best of 9); explanation = Country FE + trends (best of 7); writer = ollama (qwen2.5:7b)
-- **Accuracy:** forecasting 99.95%, explanatory 94.42%; first study of this topic
 
 <!-- STUDIES:END -->
 

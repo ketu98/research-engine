@@ -1,0 +1,159 @@
+{
+  "similarity_index_pct": 30.97,
+  "largest_single_source_pct": 19.6,
+  "words_checked": 2622,
+  "sources_checked": 48,
+  "per_source": [
+    {
+      "source": "own-paper:public-health/renewable-energy-economic-growth-stunting/2026-12-08_8c95be",
+      "matched_words": 514,
+      "pct": 19.6
+    },
+    {
+      "source": "own-paper:public-health/renewable-energy-on-stunting-child-health/2026-12-07_7ccda5",
+      "matched_words": 321,
+      "pct": 12.24
+    },
+    {
+      "source": "own-paper:economic-development/digital-access-economic-growth-poverty/2026-12-05_1e56c0",
+      "matched_words": 313,
+      "pct": 11.94
+    },
+    {
+      "source": "own-paper:public-health/digital-access-child-health/2026-12-09_a344a4",
+      "matched_words": 298,
+      "pct": 11.37
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "matched_words": 291,
+      "pct": 11.1
+    },
+    {
+      "source": "own-paper:economic-development/digital-access-manufacturing-growth-poverty/2026-12-05_d00230",
+      "matched_words": 289,
+      "pct": 11.02
+    },
+    {
+      "source": "own-paper:economic-development/digital-access-manufacturing-poverty/2026-12-05_a25b5d",
+      "matched_words": 289,
+      "pct": 11.02
+    },
+    {
+      "source": "own-paper:agriculture/digital-access-agricultural-growth-stunting/2026-12-07_f107a0",
+      "matched_words": 285,
+      "pct": 10.87
+    },
+    {
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-09_3369fc",
+      "matched_words": 273,
+      "pct": 10.41
+    },
+    {
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-04_fd2b6b",
+      "matched_words": 265,
+      "pct": 10.11
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-09_737427",
+      "matched_words": 258,
+      "pct": 9.84
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-07_2bbdb7",
+      "matched_words": 257,
+      "pct": 9.8
+    },
+    {
+      "source": "own-paper:agriculture-economy/digital-access-agriculture-poverty/2026-12-06_0e1923",
+      "matched_words": 256,
+      "pct": 9.76
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-02_d2b935",
+      "matched_words": 254,
+      "pct": 9.69
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-06_ceb300",
+      "matched_words": 254,
+      "pct": 9.69
+    }
+  ],
+  "paraphrase_flags": [
+    {
+      "sentence": "The study assembles an annual country panel for India and 6 comparator economies (China, Brazil, Indonesia, Bangladesh, Viet Nam, Thailand) covering 2000--2023.",
+      "source": "own-paper:public-health/renewable-energy-economic-growth-stunting/2026-12-08_8c95be",
+      "match": "The study assembles an annual country panel for India and 6 comparator economies (China, Brazil, Indonesia, Bangladesh, Viet Nam, Thailand) covering 2000--2023.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The outcome variable is prevalence of stunting, height for age (% of children under 5).",
+      "source": "own-paper:public-health/renewable-energy-on-stunting-child-health/2026-12-07_7ccda5",
+      "match": "The outcome variable is prevalence of stunting, height for age (% of children under 5).",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "All series were retrieved programmatically from World Bank WDI; Table lists each series, its unit, coverage and source.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "All series were retrieved programmatically from World Bank WDI; Table lists each series, its unit, coverage and source.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Raw downloads, the processed panel and the provenance log are archived with the paper for reproducibility.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "Raw downloads, the processed panel and the provenance log are archived with the paper for reproducibility.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Long-run trends are estimated by ordinary least squares of each country's outcome on calendar year, with heteroskedasticity- and autocorrelation-consistent (HAC) standard errors.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "Long-run trends are estimated by ordinary least squares of each country's outcome on calendar year, with heteroskedasticity- and autocorrelation-consistent (HAC) standard errors.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Because levels of trending series are spuriously correlated, associations between variables are measured on annual growth rates, , or on first differences for percentage shares.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "Because levels of trending series are spuriously correlated, associations between variables are measured on annual growth rates, , or on first differences for percentage shares.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Associations between the outcome and its proximate drivers are estimated with a two-way fixed-effects model on 154 country-year observations (2000--2021):\n\nwhere  and  are country and year effects, continuous drivers enter in logarithms (coefficients are elasticities) and percentage shares enter in levels.",
+      "source": "own-paper:public-health/renewable-energy-economic-growth-stunting/2026-12-08_8c95be",
+      "match": "Associations between the outcome and its proximate drivers are estimated with a two-way fixed-effects model on 146 country-year observations (2000--2021):\n\nwhere  and  are country and year effects, continuous drivers enter in logarithms (coefficients are elasticities) and percentage shares enter in levels.",
+      "cosine": 0.9
+    },
+    {
+      "sentence": "Standard errors are clustered by country; with few clusters, inference is treated as indicative.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "Standard errors are clustered by country; with few clusters, inference is treated as indicative.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Because no single specification is correct a priori, 7 explanatory models were compared: pooled OLS, country fixed effects, country fixed effects with country-specific trends, first-difference OLS, ridge regression, random forest and gradient boosting.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "Because no single specification is correct a priori, 7 explanatory models were compared: pooled OLS, country fixed effects, country fixed effects with country-specific trends, first-difference OLS, ridge regression, random forest and gradient boosting.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Each was evaluated with blocked time-series cross-validation (3 folds of 4 years: training on earlier years, testing on the following block) by the root-mean-square error of the log outcome, and driver importance was measured by permutation importance.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "Each was evaluated with blocked time-series cross-validation (3 folds of 4 years: training on earlier years, testing on the following block) by the root-mean-square error of the log outcome, and driver importance was measured by permutation importance.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The two-way fixed-effects model is retained for inference on elasticities.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "The two-way fixed-effects model is retained for inference on elasticities.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Table provides a descriptive analysis of the key indicators for the countries under study.",
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-09_3369fc",
+      "match": "Table provides a descriptive analysis of the key indicators.",
+      "cosine": 0.849
+    }
+  ],
+  "verdict": "FAIL",
+  "thresholds": "PASS if overall < 15%, no single source >= 5%, and at most 2 near-identical sentences (common editorial screening levels; each journal sets its own)."
+}

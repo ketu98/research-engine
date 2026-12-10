@@ -1,0 +1,86 @@
+{
+  "forecasting": {
+    "model": null,
+    "selection": null,
+    "cv": null,
+    "pi_method": null,
+    "leaderboard": null,
+    "arima_order": null
+  },
+  "regression": {
+    "leaderboard": [
+      {
+        "model": "country_fe_with_trends",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.1172,
+        "mape": 7.041,
+        "rank": 1
+      },
+      {
+        "model": "first_difference_ols",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.123,
+        "mape": 7.55,
+        "rank": 2
+      },
+      {
+        "model": "ridge_fe",
+        "family": "regularised linear",
+        "folds": 3,
+        "rmse_log": 0.2414,
+        "mape": 21.729,
+        "rank": 3
+      },
+      {
+        "model": "country_fixed_effects",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.2475,
+        "mape": 22.459,
+        "rank": 4
+      },
+      {
+        "model": "gradient_boosting",
+        "family": "machine learning",
+        "folds": 3,
+        "rmse_log": 0.4827,
+        "mape": 24.113,
+        "rank": 5
+      },
+      {
+        "model": "random_forest",
+        "family": "machine learning",
+        "folds": 3,
+        "rmse_log": 0.6352,
+        "mape": 29.481,
+        "rank": 6
+      },
+      {
+        "model": "pooled_ols",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.6924,
+        "mape": 60.88,
+        "rank": 7
+      }
+    ],
+    "best": "country_fe_with_trends",
+    "selection_metric": "RMSE of log outcome, blocked time-series CV",
+    "cv": {
+      "folds": 3,
+      "block_years": 4,
+      "scheme": "train on earlier years, test on next block"
+    },
+    "importance_model": "country_fe_with_trends",
+    "permutation_importance": [
+      {
+        "driver": "eg_fec_rnew_zs",
+        "importance": 0.01933
+      }
+    ]
+  },
+  "inference_model": "two-way fixed effects OLS: log sh_sta_stnt_me_zs on drivers, country and year effects; standard errors clustered by country",
+  "goal_projection": []
+}

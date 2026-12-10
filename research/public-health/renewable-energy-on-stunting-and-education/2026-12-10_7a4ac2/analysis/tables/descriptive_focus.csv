@@ -1,0 +1,6 @@
+indicator,label,unit,first_year,first_value,last_year,last_value,change_pct,change_pp,cagr_pct,mean,sd,n
+sh_sta_stnt_me_zs,"Prevalence of stunting, height for age",% of children under 5,2000,362.0,2023,80.0,,-282.0,,194.0,89.1228,24
+se_prm_enrr,"School enrollment, primary",% gross,2000,98.809,2023,112.0312,,13.22,,105.6958,5.7074,21
+eg_fec_rnew_zs,Renewable energy consumption,% of total final energy consumption,2000,46.9,2021,34.9,,-12.0,,38.5045,5.2891,22
+sh_xpd_chex_gd_zs,Current health expenditure,% of GDP,2000,4.1057,2023,3.3394,,-0.77,,3.569,0.4022,24
+ny_gdp_mktp_kd_zg,GDP growth,%,2000,3.841,2023,7.2102,,3.37,,6.1643,3.0936,24

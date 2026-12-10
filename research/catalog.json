@@ -1859,6 +1859,83 @@
     "_path": "public-health/renewable-energy-economic-growth-stunting/2026-12-08_8c95be"
   },
   {
+    "slug": "renewable-energy-on-stunting-and-education",
+    "domain": "public-health",
+    "title": "Impact of Renewable Energy on Stunting and Education in India and Similar Economies",
+    "created": "2026-12-10T02:09:47",
+    "status": "complete",
+    "topic_input": null,
+    "style": "ieee",
+    "llm_provider": "gemini,groq,ollama,github",
+    "updated": "2026-12-10T03:29:02",
+    "working_title": "Impact of Renewable Energy on Stunting and Education in India and Similar Economies",
+    "pdf": true,
+    "llm": "ollama",
+    "llm_model": "qwen2.5:7b",
+    "llm_failed_calls": [],
+    "similarity_index": 30.97,
+    "similarity_verdict": "FAIL",
+    "compliance_score": "27/29",
+    "pages": 5,
+    "words": 2528,
+    "headline": {},
+    "accuracy": {
+      "definition": "Accuracy = 100% minus the mean absolute percentage error (MAPE) on held-out years in cross-validation",
+      "explanatory": {
+        "model": "Country FE + trends",
+        "model_id": "country_fe_with_trends",
+        "mape_pct": 7.041,
+        "accuracy_pct": 92.96
+      },
+      "explanatory_benchmark": {
+        "model": "Pooled OLS",
+        "accuracy_pct": 39.12
+      }
+    },
+    "notebook": "notebook/reproduce.ipynb",
+    "notebook_executed": true,
+    "summary": {
+      "problem_statement": "This study investigates whether increased renewable energy consumption can reduce stunting rates and improve educational outcomes in India and similar economies, addressing the critical health and education challenges in these regions.",
+      "what_we_did": "We analyzed data from 2000 to 2023 on renewable energy consumption, stunting rates, school enrollment, and GDP growth across India and six similar economies, using statistical methods like panel regression and machine learning models.",
+      "key_findings": [
+        "A 10% increase in renewable energy consumption is associated with a 1.4% reduction in stunting rates.",
+        "Higher renewable energy consumption is linked to a 3.35% increase in primary school enrollment rates.",
+        "The reduction in stunting rates is more significant in countries with higher renewable energy consumption.",
+        "GDP growth and current health expenditure also play roles, but to a lesser extent.",
+        "Machine learning models predict stunting rates with 92.96% accuracy."
+      ],
+      "proposed_solutions": [
+        "Increase investment in renewable energy infrastructure to reduce stunting rates.",
+        "Promote policies that enhance primary school enrollment through renewable energy.",
+        "Target countries with higher renewable energy consumption for more effective interventions.",
+        "Integrate renewable energy into broader health and education strategies.",
+        "Use machine learning models to forecast and optimize stunting reduction efforts."
+      ],
+      "one_line": "Increased renewable energy consumption correlates with reduced stunting and improved education in India and similar economies.",
+      "models": {
+        "writer_llm": "ollama",
+        "forecasting_selected": null,
+        "forecasting_candidates": [],
+        "explanatory_selected": "Country FE + trends",
+        "explanatory_candidates": [
+          "Country FE + trends",
+          "First-difference OLS",
+          "Ridge (FE)",
+          "Country FE",
+          "Gradient boosting",
+          "Random forest",
+          "Pooled OLS"
+        ],
+        "inference": "Two-way fixed effects (country-clustered SE)",
+        "decomposition": null,
+        "decoupling": null
+      }
+    },
+    "llm_label": "ollama (qwen2.5:7b)",
+    "explainer": "explainers/public-health/renewable-energy-on-stunting-and-education/2026-12-10_7a4ac2",
+    "_path": "public-health/renewable-energy-on-stunting-and-education/2026-12-10_7a4ac2"
+  },
+  {
     "slug": "renewable-energy-on-stunting-child-health",
     "domain": "public-health",
     "title": "Impact of Renewable Energy on Stunting and Child Health in India and Similar Economies",

@@ -1,0 +1,1 @@
+Impact of Renewable Energy on Stunting and Education in India and Similar Economies: Evidence from Fixed Effects OLS Models [1]

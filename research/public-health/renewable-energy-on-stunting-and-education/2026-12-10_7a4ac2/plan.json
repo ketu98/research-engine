@@ -1,0 +1,85 @@
+{
+  "slug": "renewable-energy-on-stunting-and-education",
+  "domain": "public-health",
+  "title": "Impact of Renewable Energy on Stunting and Education in India and Similar Economies",
+  "question": "Does increased renewable energy consumption correlate with reduced stunting rates and improved educational outcomes in India and similar economies?",
+  "hypotheses": [
+    "H1: Increased renewable energy consumption is associated with lower stunting rates.",
+    "H2: Higher renewable energy consumption is linked to higher school enrollment rates."
+  ],
+  "focus_country": "IND",
+  "comparators": [
+    "CHN",
+    "BRA",
+    "IDN",
+    "BGD",
+    "VNM",
+    "THA"
+  ],
+  "years": [
+    2000,
+    2023
+  ],
+  "indicators": [
+    {
+      "id": "sh_sta_stnt_me_zs",
+      "label": "Prevalence of stunting, height for age",
+      "unit": "% of children under 5",
+      "source": "worldbank",
+      "code": "SH.STA.MMRT",
+      "role": "target"
+    },
+    {
+      "id": "se_prm_enrr",
+      "label": "School enrollment, primary",
+      "unit": "% gross",
+      "source": "worldbank",
+      "code": "SE.PRM.ENRR",
+      "role": "target"
+    },
+    {
+      "id": "eg_fec_rnew_zs",
+      "label": "Renewable energy consumption",
+      "unit": "% of total final energy consumption",
+      "source": "worldbank",
+      "code": "EG.FEC.RNEW.ZS",
+      "role": "driver"
+    },
+    {
+      "id": "sh_xpd_chex_gd_zs",
+      "label": "Current health expenditure",
+      "unit": "% of GDP",
+      "source": "worldbank",
+      "code": "SH.XPD.CHEX.GD.ZS",
+      "role": "context"
+    },
+    {
+      "id": "ny_gdp_mktp_kd_zg",
+      "label": "GDP growth",
+      "unit": "%",
+      "source": "worldbank",
+      "code": "NY.GDP.MKTP.KD.ZG",
+      "role": "context"
+    }
+  ],
+  "analyses": [
+    "descriptive",
+    "trend",
+    "correlation",
+    "panel_regression"
+  ],
+  "keywords": [
+    "renewable energy",
+    "stunting",
+    "education",
+    "India",
+    "public health"
+  ],
+  "literature_queries": [
+    "renewable energy and stunting",
+    "renewable energy and education",
+    "India renewable energy impact"
+  ],
+  "seed_references": [],
+  "topic_input": "Impact of Renewable Energy on Stunting and Education in India and Similar Economies"
+}
