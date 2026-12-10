@@ -27,7 +27,18 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_23 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_24 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [India's Economic Growth and Fossil CO2 Emissions: Relative Decoupling and the Coal Gap](research/climate-energy/india-growth-emissions-decoupling/2026-12-10_34f5ca)
+
+`climate-energy` · 2026-12-10 · [PDF](research/climate-energy/india-growth-emissions-decoupling/2026-12-10_34f5ca/paper/paper.pdf) · [Word](research/climate-energy/india-growth-emissions-decoupling/2026-12-10_34f5ca/paper/paper.docx) · [Notebook](research/climate-energy/india-growth-emissions-decoupling/2026-12-10_34f5ca/notebook/reproduce.ipynb) · [Explainer video](explainers/climate-energy/india-growth-emissions-decoupling/2026-12-10_34f5ca/README.md) · standards 31/37 · similarity 37.58%
+
+- **Problem:** India's economic growth has been accompanied by rising CO2 emissions, challenging the country's goal of reducing emissions intensity by 45% by 2030 and 47% by 2035. Understanding the drivers of this trend is crucial to inform policy decisions.
+- **What it does:** We analyzed India's CO2 emissions, GDP, population, energy consumption, and other factors from 1990 to 2025, using panel regression and decomposition methods to identify key drivers of the emissions-GDP relationship.
+- **Answer:** India's CO2 emissions have grown faster than GDP, requiring urgent action to meet emissions intensity targets.
+- **Proposed solutions:** (1) Increase the share of low-carbon energy sources to reduce carbon intensity of energy. (2) Implement policies to improve energy efficiency and reduce energy intensity of GDP. (3) Promote sustainable urban development and public transportation to decrease reliance on coal. (4) Enhance renewable energy infrastructure to meet the 2030 and 2035 targets. (5) Strengthen enforcement of existing environmental regulations and introduce new ones to curb emissions growth.
+- **Models:** forecasting = Theta (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
+- **Accuracy:** forecasting 94.45%, explanatory 98.19%; previous study 94.75% as reported, 93.92% on the same test
 
 ### [Impact of Renewable Energy on Stunting and Education in India and Similar Economies](research/public-health/renewable-energy-on-stunting-and-education/2026-12-10_7a4ac2)
 
@@ -227,17 +238,6 @@ _23 completed studies. Auto-updated after every run; full list in [research/INDE
 - **Proposed solutions:** (1) See the Discussion section of the paper.
 - **Models:** forecasting = Theta (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
 - **Accuracy:** forecasting 95.50%, explanatory 82.77%; first study of this topic
-
-### [Sanitation Access and Income: Their Impact on Child Stunting in South Asia](research/food-security/child-stunting-food-security/2026-12-03_8a95dd)
-
-`food-security` · 2026-12-03 · [PDF](research/food-security/child-stunting-food-security/2026-12-03_8a95dd/paper/paper.pdf) · [Word](research/food-security/child-stunting-food-security/2026-12-03_8a95dd/paper/paper.docx) · [Notebook](research/food-security/child-stunting-food-security/2026-12-03_8a95dd/notebook/reproduce.ipynb) · [Explainer video](explainers/food-security/child-stunting-food-security/2026-12-03_8a95dd/README.md) · standards 28/32 · similarity 15.22%
-
-- **Problem:** Child stunting remains a significant public health issue in South Asia, particularly in countries like India, where 32.8% of under-5 children are stunted. This study investigates the factors driving stunting, including sanitation, income, and undernourishment, to inform targeted interventions.
-- **What it does:** We analyzed data on stunting, undernourishment, sanitation, and GDP per capita from 2000 to 2023 across seven South Asian countries using panel regression and machine learning models.
-- **Answer:** Improving sanitation access is the most effective strategy to reduce child stunting in South Asia.
-- **Proposed solutions:** (1) Increase sanitation infrastructure to reduce stunting by 0.47 percentage points for every 100 percentage point increase in sanitation services. (2) Implement targeted nutrition programs to address the 0.253 correlation between undernourishment and stunting. (3) Promote economic growth to reduce stunting, given the 0.235 correlation with GDP per capita. (4) Focus on countries with the most significant improvements, such as Bangladesh, Ethiopia, and Indonesia, to learn best practices. (5) Use gradient-boosting autoregression models for accurate forecasting and planning.
-- **Models:** forecasting = Gradient-boosting AR (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
-- **Accuracy:** forecasting 99.27%, explanatory 97.27%; first study of this topic
 
 <!-- STUDIES:END -->
 
