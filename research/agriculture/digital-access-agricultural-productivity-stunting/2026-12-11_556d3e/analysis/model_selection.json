@@ -1,0 +1,90 @@
+{
+  "forecasting": {
+    "model": null,
+    "selection": null,
+    "cv": null,
+    "pi_method": null,
+    "leaderboard": null,
+    "arima_order": null
+  },
+  "regression": {
+    "leaderboard": [
+      {
+        "model": "first_difference_ols",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.0576,
+        "mape": 4.12,
+        "rank": 1
+      },
+      {
+        "model": "country_fe_with_trends",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.0617,
+        "mape": 4.327,
+        "rank": 2
+      },
+      {
+        "model": "gradient_boosting",
+        "family": "machine learning",
+        "folds": 3,
+        "rmse_log": 0.0633,
+        "mape": 4.618,
+        "rank": 3
+      },
+      {
+        "model": "random_forest",
+        "family": "machine learning",
+        "folds": 3,
+        "rmse_log": 0.0742,
+        "mape": 5.397,
+        "rank": 4
+      },
+      {
+        "model": "ridge_fe",
+        "family": "regularised linear",
+        "folds": 3,
+        "rmse_log": 0.1048,
+        "mape": 8.206,
+        "rank": 5
+      },
+      {
+        "model": "country_fixed_effects",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.1054,
+        "mape": 8.416,
+        "rank": 6
+      },
+      {
+        "model": "pooled_ols",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.2505,
+        "mape": 22.565,
+        "rank": 7
+      }
+    ],
+    "best": "first_difference_ols",
+    "selection_metric": "RMSE of log outcome, blocked time-series CV",
+    "cv": {
+      "folds": 3,
+      "block_years": 4,
+      "scheme": "train on earlier years, test on next block"
+    },
+    "importance_model": "country_fe_with_trends",
+    "permutation_importance": [
+      {
+        "driver": "it_cel_sets_p2",
+        "importance": 0.00156
+      },
+      {
+        "driver": "it_net_user_zs",
+        "importance": 0.0002
+      }
+    ]
+  },
+  "inference_model": "two-way fixed effects OLS: log ag_yld_crel_kg on drivers, country and year effects; standard errors clustered by country",
+  "goal_projection": []
+}

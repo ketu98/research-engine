@@ -1,0 +1,579 @@
+{
+  "focus_country": "IND",
+  "focus_name": "India",
+  "countries": {
+    "BGD": "Bangladesh",
+    "BRA": "Brazil",
+    "CHN": "China",
+    "IDN": "Indonesia",
+    "IND": "India",
+    "THA": "Thailand",
+    "VNM": "Viet Nam"
+  },
+  "target": "ag_yld_crel_kg",
+  "indicators": {
+    "ag_yld_crel_kg": {
+      "label": "Cereal yield",
+      "unit": "kg per hectare"
+    },
+    "sh_sta_stnt_ms_zs": {
+      "label": "Prevalence of stunting",
+      "unit": "% of children under 5"
+    },
+    "it_net_user_zs": {
+      "label": "Individuals using the Internet",
+      "unit": "% of population"
+    },
+    "it_cel_sets_p2": {
+      "label": "Mobile cellular subscriptions",
+      "unit": "per 100 people"
+    },
+    "ag_prd_food_xd": {
+      "label": "Food production index",
+      "unit": ""
+    },
+    "sh_xpd_chex_gd_zs": {
+      "label": "Current health expenditure",
+      "unit": "% of GDP"
+    }
+  },
+  "coverage": {
+    "ag_prd_food_xd": {
+      "countries": 7,
+      "years": [
+        2000,
+        2023
+      ],
+      "obs": 168
+    },
+    "ag_yld_crel_kg": {
+      "countries": 7,
+      "years": [
+        2000,
+        2023
+      ],
+      "obs": 168
+    },
+    "it_cel_sets_p2": {
+      "countries": 7,
+      "years": [
+        2000,
+        2023
+      ],
+      "obs": 168
+    },
+    "it_net_user_zs": {
+      "countries": 7,
+      "years": [
+        2000,
+        2023
+      ],
+      "obs": 168
+    },
+    "sh_sta_stnt_ms_zs": {
+      "countries": 7,
+      "years": [
+        2000,
+        2023
+      ],
+      "obs": 168
+    },
+    "sh_xpd_chex_gd_zs": {
+      "countries": 7,
+      "years": [
+        2000,
+        2023
+      ],
+      "obs": 168
+    }
+  },
+  "descriptive": {
+    "focus": [
+      {
+        "indicator": "ag_yld_crel_kg",
+        "label": "Cereal yield",
+        "unit": "kg per hectare",
+        "first_year": 2000,
+        "first_value": 2287.0,
+        "last_year": 2023,
+        "last_value": 3602.0,
+        "change_pct": 57.5,
+        "change_pp": null,
+        "cagr_pct": 1.99,
+        "mean": 2857.6125,
+        "sd": 439.6405,
+        "n": 24
+      },
+      {
+        "indicator": "sh_sta_stnt_ms_zs",
+        "label": "Prevalence of stunting",
+        "unit": "% of children under 5",
+        "first_year": 2000,
+        "first_value": 50.0,
+        "last_year": 2023,
+        "last_value": 32.8,
+        "change_pct": null,
+        "change_pp": -17.2,
+        "cagr_pct": null,
+        "mean": 41.7667,
+        "sd": 6.0209,
+        "n": 24
+      },
+      {
+        "indicator": "it_net_user_zs",
+        "label": "Individuals using the Internet",
+        "unit": "% of population",
+        "first_year": 2000,
+        "first_value": 0.5275,
+        "last_year": 2023,
+        "last_value": 60.2523,
+        "change_pct": null,
+        "change_pp": 59.72,
+        "cagr_pct": null,
+        "mean": 16.1468,
+        "sd": 18.1868,
+        "n": 24
+      },
+      {
+        "indicator": "it_cel_sets_p2",
+        "label": "Mobile cellular subscriptions",
+        "unit": "per 100 people",
+        "first_year": 2000,
+        "first_value": 0.3381,
+        "last_year": 2023,
+        "last_value": 80.5632,
+        "change_pct": 23726.5,
+        "change_pp": null,
+        "cagr_pct": 26.87,
+        "mean": 50.0222,
+        "sd": 34.2907,
+        "n": 24
+      },
+      {
+        "indicator": "ag_prd_food_xd",
+        "label": "Food production index",
+        "unit": "",
+        "first_year": 2000,
+        "first_value": 61.8,
+        "last_year": 2023,
+        "last_value": 135.86,
+        "change_pct": 119.8,
+        "change_pp": null,
+        "cagr_pct": 3.48,
+        "mean": 91.7492,
+        "sd": 23.6801,
+        "n": 24
+      },
+      {
+        "indicator": "sh_xpd_chex_gd_zs",
+        "label": "Current health expenditure",
+        "unit": "% of GDP",
+        "first_year": 2000,
+        "first_value": 4.1057,
+        "last_year": 2023,
+        "last_value": 3.3394,
+        "change_pct": null,
+        "change_pp": -0.77,
+        "cagr_pct": null,
+        "mean": 3.569,
+        "sd": 0.4022,
+        "n": 24
+      }
+    ],
+    "latest_by_country": [
+      {
+        "iso3": "CHN",
+        "country": "China",
+        "ag_yld_crel_kg": 6424.4,
+        "ag_yld_crel_kg_year": 2023,
+        "sh_sta_stnt_ms_zs": 4.6,
+        "sh_sta_stnt_ms_zs_year": 2023,
+        "it_net_user_zs": 90.6,
+        "it_net_user_zs_year": 2023,
+        "it_cel_sets_p2": 128.247,
+        "it_cel_sets_p2_year": 2023,
+        "ag_prd_food_xd": 114.13,
+        "ag_prd_food_xd_year": 2023,
+        "sh_xpd_chex_gd_zs": 5.9439,
+        "sh_xpd_chex_gd_zs_year": 2023
+      },
+      {
+        "iso3": "VNM",
+        "country": "Viet Nam",
+        "ag_yld_crel_kg": 5995.3,
+        "ag_yld_crel_kg_year": 2023,
+        "sh_sta_stnt_ms_zs": 19.7,
+        "sh_sta_stnt_ms_zs_year": 2023,
+        "it_net_user_zs": 78.08,
+        "it_net_user_zs_year": 2023,
+        "it_cel_sets_p2": 130.9914,
+        "it_cel_sets_p2_year": 2023,
+        "ag_prd_food_xd": 117.69,
+        "ag_prd_food_xd_year": 2023,
+        "sh_xpd_chex_gd_zs": 4.5611,
+        "sh_xpd_chex_gd_zs_year": 2023
+      },
+      {
+        "iso3": "IDN",
+        "country": "Indonesia",
+        "ag_yld_crel_kg": 5418.2,
+        "ag_yld_crel_kg_year": 2023,
+        "sh_sta_stnt_ms_zs": 23.1,
+        "sh_sta_stnt_ms_zs_year": 2023,
+        "it_net_user_zs": 69.2084,
+        "it_net_user_zs_year": 2023,
+        "it_cel_sets_p2": 125.2382,
+        "it_cel_sets_p2_year": 2023,
+        "ag_prd_food_xd": 116.01,
+        "ag_prd_food_xd_year": 2023,
+        "sh_xpd_chex_gd_zs": 2.7024,
+        "sh_xpd_chex_gd_zs_year": 2023
+      },
+      {
+        "iso3": "BRA",
+        "country": "Brazil",
+        "ag_yld_crel_kg": 5336.5,
+        "ag_yld_crel_kg_year": 2023,
+        "sh_sta_stnt_ms_zs": 8.7,
+        "sh_sta_stnt_ms_zs_year": 2023,
+        "it_net_user_zs": 84.1506,
+        "it_net_user_zs_year": 2023,
+        "it_cel_sets_p2": 101.0203,
+        "it_cel_sets_p2_year": 2023,
+        "ag_prd_food_xd": 126.25,
+        "ag_prd_food_xd_year": 2023,
+        "sh_xpd_chex_gd_zs": 9.7309,
+        "sh_xpd_chex_gd_zs_year": 2023
+      },
+      {
+        "iso3": "BGD",
+        "country": "Bangladesh",
+        "ag_yld_crel_kg": 5320.9,
+        "ag_yld_crel_kg_year": 2023,
+        "sh_sta_stnt_ms_zs": 25.5,
+        "sh_sta_stnt_ms_zs_year": 2023,
+        "it_net_user_zs": 44.5027,
+        "it_net_user_zs_year": 2023,
+        "it_cel_sets_p2": 111.2809,
+        "it_cel_sets_p2_year": 2023,
+        "ag_prd_food_xd": 131.99,
+        "ag_prd_food_xd_year": 2023,
+        "sh_xpd_chex_gd_zs": 2.1701,
+        "sh_xpd_chex_gd_zs_year": 2023
+      },
+      {
+        "iso3": "IND",
+        "country": "India",
+        "ag_yld_crel_kg": 3602.0,
+        "ag_yld_crel_kg_year": 2023,
+        "sh_sta_stnt_ms_zs": 32.8,
+        "sh_sta_stnt_ms_zs_year": 2023,
+        "it_net_user_zs": 60.2523,
+        "it_net_user_zs_year": 2023,
+        "it_cel_sets_p2": 80.5632,
+        "it_cel_sets_p2_year": 2023,
+        "ag_prd_food_xd": 135.86,
+        "ag_prd_food_xd_year": 2023,
+        "sh_xpd_chex_gd_zs": 3.3394,
+        "sh_xpd_chex_gd_zs_year": 2023
+      },
+      {
+        "iso3": "THA",
+        "country": "Thailand",
+        "ag_yld_crel_kg": 3087.6,
+        "ag_yld_crel_kg_year": 2023,
+        "sh_sta_stnt_ms_zs": 12.3,
+        "sh_sta_stnt_ms_zs_year": 2023,
+        "it_net_user_zs": 89.5353,
+        "it_net_user_zs_year": 2023,
+        "it_cel_sets_p2": 168.6428,
+        "it_cel_sets_p2_year": 2023,
+        "ag_prd_food_xd": 101.91,
+        "ag_prd_food_xd_year": 2023,
+        "sh_xpd_chex_gd_zs": 4.5379,
+        "sh_xpd_chex_gd_zs_year": 2023
+      }
+    ]
+  },
+  "trend": {
+    "BGD": {
+      "country": "Bangladesh",
+      "slope_per_year": 85.6363,
+      "ci95": [
+        79.6538,
+        91.6188
+      ],
+      "p_value": 0.0,
+      "r2": 0.976,
+      "recent10_slope": 77.2879,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "BRA": {
+      "country": "Brazil",
+      "slope_per_year": 114.7267,
+      "ci95": [
+        94.5749,
+        134.8784
+      ],
+      "p_value": 0.0,
+      "r2": 0.852,
+      "recent10_slope": 46.9794,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "CHN": {
+      "country": "China",
+      "slope_per_year": 75.3564,
+      "ci95": [
+        69.157,
+        81.5559
+      ],
+      "p_value": 0.0,
+      "r2": 0.979,
+      "recent10_slope": 59.3594,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "IDN": {
+      "country": "Indonesia",
+      "slope_per_year": 64.4694,
+      "ci95": [
+        55.6059,
+        73.3329
+      ],
+      "p_value": 0.0,
+      "r2": 0.93,
+      "recent10_slope": 27.6485,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "IND": {
+      "country": "India",
+      "slope_per_year": 60.6576,
+      "ci95": [
+        53.5598,
+        67.7554
+      ],
+      "p_value": 0.0,
+      "r2": 0.952,
+      "recent10_slope": 84.497,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "THA": {
+      "country": "Thailand",
+      "slope_per_year": 8.7962,
+      "ci95": [
+        1.2335,
+        16.3589
+      ],
+      "p_value": 0.02263,
+      "r2": 0.262,
+      "recent10_slope": -1.3109,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "VNM": {
+      "country": "Viet Nam",
+      "slope_per_year": 77.9555,
+      "ci95": [
+        69.2085,
+        86.7026
+      ],
+      "p_value": 0.0,
+      "r2": 0.952,
+      "recent10_slope": 57.7333,
+      "years": [
+        2000,
+        2023
+      ]
+    }
+  },
+  "correlation": {
+    "method": "Pearson correlation of annual log-growth rates (first differences for % shares)",
+    "pooled": {
+      "ag_yld_crel_kg": {
+        "ag_yld_crel_kg": 1.0,
+        "sh_sta_stnt_ms_zs": -0.041,
+        "it_net_user_zs": -0.055,
+        "it_cel_sets_p2": 0.072
+      },
+      "sh_sta_stnt_ms_zs": {
+        "ag_yld_crel_kg": -0.041,
+        "sh_sta_stnt_ms_zs": 1.0,
+        "it_net_user_zs": 0.115,
+        "it_cel_sets_p2": -0.215
+      },
+      "it_net_user_zs": {
+        "ag_yld_crel_kg": -0.055,
+        "sh_sta_stnt_ms_zs": 0.115,
+        "it_net_user_zs": 1.0,
+        "it_cel_sets_p2": -0.368
+      },
+      "it_cel_sets_p2": {
+        "ag_yld_crel_kg": 0.072,
+        "sh_sta_stnt_ms_zs": -0.215,
+        "it_net_user_zs": -0.368,
+        "it_cel_sets_p2": 1.0
+      }
+    },
+    "focus_with_target": {
+      "sh_sta_stnt_ms_zs": -0.181,
+      "it_net_user_zs": -0.021,
+      "it_cel_sets_p2": -0.03
+    },
+    "pooled_with_target": {
+      "sh_sta_stnt_ms_zs": -0.041,
+      "it_net_user_zs": -0.055,
+      "it_cel_sets_p2": 0.072
+    },
+    "spearman_pooled_with_target": {
+      "sh_sta_stnt_ms_zs": -0.077,
+      "it_net_user_zs": -0.136,
+      "it_cel_sets_p2": 0.12
+    },
+    "n_obs": 161
+  },
+  "panel_regression": {
+    "model": "two-way fixed effects OLS: log ag_yld_crel_kg on drivers, country and year effects; standard errors clustered by country",
+    "dependent": "log ag_yld_crel_kg",
+    "coefficients": [
+      {
+        "term": "Individuals using the Internet (pp)",
+        "id": "it_net_user_zs",
+        "coef": -0.002,
+        "se": 0.001,
+        "p_value": 0.0366,
+        "ci95": [
+          -0.0038,
+          -0.0001
+        ]
+      },
+      {
+        "term": "log Mobile cellular subscriptions",
+        "id": "it_cel_sets_p2",
+        "coef": -0.0096,
+        "se": 0.0408,
+        "p_value": 0.814,
+        "ci95": [
+          -0.0896,
+          0.0704
+        ]
+      }
+    ],
+    "n_obs": 168,
+    "n_countries": 7,
+    "years": [
+      2000,
+      2023
+    ],
+    "r2_within": 0.032,
+    "r2_overall": 0.9519,
+    "note": "Few clusters: treat p-values as indicative."
+  },
+  "regression_models": {
+    "leaderboard": [
+      {
+        "model": "first_difference_ols",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.0576,
+        "mape": 4.12,
+        "rank": 1
+      },
+      {
+        "model": "country_fe_with_trends",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.0617,
+        "mape": 4.327,
+        "rank": 2
+      },
+      {
+        "model": "gradient_boosting",
+        "family": "machine learning",
+        "folds": 3,
+        "rmse_log": 0.0633,
+        "mape": 4.618,
+        "rank": 3
+      },
+      {
+        "model": "random_forest",
+        "family": "machine learning",
+        "folds": 3,
+        "rmse_log": 0.0742,
+        "mape": 5.397,
+        "rank": 4
+      },
+      {
+        "model": "ridge_fe",
+        "family": "regularised linear",
+        "folds": 3,
+        "rmse_log": 0.1048,
+        "mape": 8.206,
+        "rank": 5
+      },
+      {
+        "model": "country_fixed_effects",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.1054,
+        "mape": 8.416,
+        "rank": 6
+      },
+      {
+        "model": "pooled_ols",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.2505,
+        "mape": 22.565,
+        "rank": 7
+      }
+    ],
+    "best": "first_difference_ols",
+    "selection_metric": "RMSE of log outcome, blocked time-series CV",
+    "cv": {
+      "folds": 3,
+      "block_years": 4,
+      "scheme": "train on earlier years, test on next block"
+    },
+    "importance_model": "country_fe_with_trends",
+    "permutation_importance": [
+      {
+        "driver": "it_cel_sets_p2",
+        "importance": 0.00156
+      },
+      {
+        "driver": "it_net_user_zs",
+        "importance": 0.0002
+      }
+    ]
+  },
+  "accuracy": {
+    "definition": "Accuracy = 100% minus the mean absolute percentage error (MAPE) on held-out years in cross-validation",
+    "explanatory": {
+      "model": "First-difference OLS",
+      "model_id": "first_difference_ols",
+      "mape_pct": 4.12,
+      "accuracy_pct": 95.88
+    },
+    "explanatory_benchmark": {
+      "model": "Pooled OLS",
+      "accuracy_pct": 77.44
+    }
+  },
+  "model_selection_file": "analysis/model_selection.json"
+}

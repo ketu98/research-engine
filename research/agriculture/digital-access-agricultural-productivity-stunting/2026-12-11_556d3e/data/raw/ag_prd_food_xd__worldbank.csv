@@ -1,0 +1,169 @@
+iso3,country,year,value,indicator
+BGD,Bangladesh,2023,131.99,ag_prd_food_xd
+BGD,Bangladesh,2022,127.12,ag_prd_food_xd
+BGD,Bangladesh,2021,123.39,ag_prd_food_xd
+BGD,Bangladesh,2020,116.94,ag_prd_food_xd
+BGD,Bangladesh,2019,112.97,ag_prd_food_xd
+BGD,Bangladesh,2018,110.35,ag_prd_food_xd
+BGD,Bangladesh,2017,108.05,ag_prd_food_xd
+BGD,Bangladesh,2016,102.53,ag_prd_food_xd
+BGD,Bangladesh,2015,100.45,ag_prd_food_xd
+BGD,Bangladesh,2014,97.02,ag_prd_food_xd
+BGD,Bangladesh,2013,92.95,ag_prd_food_xd
+BGD,Bangladesh,2012,89.55,ag_prd_food_xd
+BGD,Bangladesh,2011,87.74,ag_prd_food_xd
+BGD,Bangladesh,2010,83.55,ag_prd_food_xd
+BGD,Bangladesh,2009,78.84,ag_prd_food_xd
+BGD,Bangladesh,2008,79.7,ag_prd_food_xd
+BGD,Bangladesh,2007,69.83,ag_prd_food_xd
+BGD,Bangladesh,2006,68.54,ag_prd_food_xd
+BGD,Bangladesh,2005,67.58,ag_prd_food_xd
+BGD,Bangladesh,2004,60.44,ag_prd_food_xd
+BGD,Bangladesh,2003,61.61,ag_prd_food_xd
+BGD,Bangladesh,2002,59.52,ag_prd_food_xd
+BGD,Bangladesh,2001,58.77,ag_prd_food_xd
+BGD,Bangladesh,2000,57.99,ag_prd_food_xd
+BRA,Brazil,2023,126.25,ag_prd_food_xd
+BRA,Brazil,2022,113.82,ag_prd_food_xd
+BRA,Brazil,2021,111.83,ag_prd_food_xd
+BRA,Brazil,2020,113.55,ag_prd_food_xd
+BRA,Brazil,2019,107.41,ag_prd_food_xd
+BRA,Brazil,2018,106.17,ag_prd_food_xd
+BRA,Brazil,2017,105.62,ag_prd_food_xd
+BRA,Brazil,2016,97.71,ag_prd_food_xd
+BRA,Brazil,2015,101.08,ag_prd_food_xd
+BRA,Brazil,2014,101.2,ag_prd_food_xd
+BRA,Brazil,2013,96.99,ag_prd_food_xd
+BRA,Brazil,2012,89.12,ag_prd_food_xd
+BRA,Brazil,2011,89.06,ag_prd_food_xd
+BRA,Brazil,2010,85.88,ag_prd_food_xd
+BRA,Brazil,2009,80.13,ag_prd_food_xd
+BRA,Brazil,2008,80.97,ag_prd_food_xd
+BRA,Brazil,2007,75.72,ag_prd_food_xd
+BRA,Brazil,2006,71.21,ag_prd_food_xd
+BRA,Brazil,2005,66.86,ag_prd_food_xd
+BRA,Brazil,2004,70.21,ag_prd_food_xd
+BRA,Brazil,2003,66.02,ag_prd_food_xd
+BRA,Brazil,2002,60.92,ag_prd_food_xd
+BRA,Brazil,2001,56.48,ag_prd_food_xd
+BRA,Brazil,2000,53.88,ag_prd_food_xd
+CHN,China,2023,114.13,ag_prd_food_xd
+CHN,China,2022,111.55,ag_prd_food_xd
+CHN,China,2021,109.46,ag_prd_food_xd
+CHN,China,2020,104.82,ag_prd_food_xd
+CHN,China,2019,103.57,ag_prd_food_xd
+CHN,China,2018,103.41,ag_prd_food_xd
+CHN,China,2017,102.38,ag_prd_food_xd
+CHN,China,2016,101.06,ag_prd_food_xd
+CHN,China,2015,101.32,ag_prd_food_xd
+CHN,China,2014,97.62,ag_prd_food_xd
+CHN,China,2013,95.76,ag_prd_food_xd
+CHN,China,2012,93.75,ag_prd_food_xd
+CHN,China,2011,90.97,ag_prd_food_xd
+CHN,China,2010,87.79,ag_prd_food_xd
+CHN,China,2009,85.11,ag_prd_food_xd
+CHN,China,2008,82.67,ag_prd_food_xd
+CHN,China,2007,78.01,ag_prd_food_xd
+CHN,China,2006,76.15,ag_prd_food_xd
+CHN,China,2005,74.58,ag_prd_food_xd
+CHN,China,2004,71.68,ag_prd_food_xd
+CHN,China,2003,68.09,ag_prd_food_xd
+CHN,China,2002,67.12,ag_prd_food_xd
+CHN,China,2001,64.45,ag_prd_food_xd
+CHN,China,2000,63.37,ag_prd_food_xd
+IDN,Indonesia,2023,116.01,ag_prd_food_xd
+IDN,Indonesia,2022,117.92,ag_prd_food_xd
+IDN,Indonesia,2021,112.65,ag_prd_food_xd
+IDN,Indonesia,2020,110.09,ag_prd_food_xd
+IDN,Indonesia,2019,109.44,ag_prd_food_xd
+IDN,Indonesia,2018,112.01,ag_prd_food_xd
+IDN,Indonesia,2017,108.83,ag_prd_food_xd
+IDN,Indonesia,2016,98.66,ag_prd_food_xd
+IDN,Indonesia,2015,101.74,ag_prd_food_xd
+IDN,Indonesia,2014,99.6,ag_prd_food_xd
+IDN,Indonesia,2013,100.07,ag_prd_food_xd
+IDN,Indonesia,2012,101.01,ag_prd_food_xd
+IDN,Indonesia,2011,95.63,ag_prd_food_xd
+IDN,Indonesia,2010,95.0,ag_prd_food_xd
+IDN,Indonesia,2009,96.05,ag_prd_food_xd
+IDN,Indonesia,2008,92.85,ag_prd_food_xd
+IDN,Indonesia,2007,88.35,ag_prd_food_xd
+IDN,Indonesia,2006,87.91,ag_prd_food_xd
+IDN,Indonesia,2005,85.43,ag_prd_food_xd
+IDN,Indonesia,2004,84.88,ag_prd_food_xd
+IDN,Indonesia,2003,81.68,ag_prd_food_xd
+IDN,Indonesia,2002,76.92,ag_prd_food_xd
+IDN,Indonesia,2001,73.06,ag_prd_food_xd
+IDN,Indonesia,2000,72.03,ag_prd_food_xd
+IND,India,2023,135.86,ag_prd_food_xd
+IND,India,2022,131.05,ag_prd_food_xd
+IND,India,2021,126.79,ag_prd_food_xd
+IND,India,2020,120.55,ag_prd_food_xd
+IND,India,2019,116.64,ag_prd_food_xd
+IND,India,2018,113.51,ag_prd_food_xd
+IND,India,2017,108.06,ag_prd_food_xd
+IND,India,2016,103.25,ag_prd_food_xd
+IND,India,2015,98.45,ag_prd_food_xd
+IND,India,2014,98.3,ag_prd_food_xd
+IND,India,2013,95.49,ag_prd_food_xd
+IND,India,2012,91.48,ag_prd_food_xd
+IND,India,2011,89.25,ag_prd_food_xd
+IND,India,2010,83.73,ag_prd_food_xd
+IND,India,2009,78.26,ag_prd_food_xd
+IND,India,2008,79.43,ag_prd_food_xd
+IND,India,2007,77.93,ag_prd_food_xd
+IND,India,2006,71.99,ag_prd_food_xd
+IND,India,2005,68.03,ag_prd_food_xd
+IND,India,2004,64.49,ag_prd_food_xd
+IND,India,2003,64.08,ag_prd_food_xd
+IND,India,2002,60.04,ag_prd_food_xd
+IND,India,2001,63.52,ag_prd_food_xd
+IND,India,2000,61.8,ag_prd_food_xd
+THA,Thailand,2023,101.91,ag_prd_food_xd
+THA,Thailand,2022,102.5,ag_prd_food_xd
+THA,Thailand,2021,99.2,ag_prd_food_xd
+THA,Thailand,2020,94.49,ag_prd_food_xd
+THA,Thailand,2019,102.34,ag_prd_food_xd
+THA,Thailand,2018,104.12,ag_prd_food_xd
+THA,Thailand,2017,100.13,ag_prd_food_xd
+THA,Thailand,2016,96.32,ag_prd_food_xd
+THA,Thailand,2015,97.99,ag_prd_food_xd
+THA,Thailand,2014,105.69,ag_prd_food_xd
+THA,Thailand,2013,105.48,ag_prd_food_xd
+THA,Thailand,2012,107.04,ag_prd_food_xd
+THA,Thailand,2011,98.09,ag_prd_food_xd
+THA,Thailand,2010,92.89,ag_prd_food_xd
+THA,Thailand,2009,92.45,ag_prd_food_xd
+THA,Thailand,2008,91.34,ag_prd_food_xd
+THA,Thailand,2007,90.9,ag_prd_food_xd
+THA,Thailand,2006,83.97,ag_prd_food_xd
+THA,Thailand,2005,80.84,ag_prd_food_xd
+THA,Thailand,2004,82.96,ag_prd_food_xd
+THA,Thailand,2003,85.73,ag_prd_food_xd
+THA,Thailand,2002,80.35,ag_prd_food_xd
+THA,Thailand,2001,79.67,ag_prd_food_xd
+THA,Thailand,2000,76.55,ag_prd_food_xd
+VNM,Viet Nam,2023,117.69,ag_prd_food_xd
+VNM,Viet Nam,2022,114.58,ag_prd_food_xd
+VNM,Viet Nam,2021,112.28,ag_prd_food_xd
+VNM,Viet Nam,2020,107.72,ag_prd_food_xd
+VNM,Viet Nam,2019,106.56,ag_prd_food_xd
+VNM,Viet Nam,2018,107.5,ag_prd_food_xd
+VNM,Viet Nam,2017,103.95,ag_prd_food_xd
+VNM,Viet Nam,2016,101.96,ag_prd_food_xd
+VNM,Viet Nam,2015,100.87,ag_prd_food_xd
+VNM,Viet Nam,2014,97.17,ag_prd_food_xd
+VNM,Viet Nam,2013,94.17,ag_prd_food_xd
+VNM,Viet Nam,2012,92.28,ag_prd_food_xd
+VNM,Viet Nam,2011,86.14,ag_prd_food_xd
+VNM,Viet Nam,2010,82.21,ag_prd_food_xd
+VNM,Viet Nam,2009,80.16,ag_prd_food_xd
+VNM,Viet Nam,2008,78.93,ag_prd_food_xd
+VNM,Viet Nam,2007,75.26,ag_prd_food_xd
+VNM,Viet Nam,2006,72.05,ag_prd_food_xd
+VNM,Viet Nam,2005,69.25,ag_prd_food_xd
+VNM,Viet Nam,2004,67.65,ag_prd_food_xd
+VNM,Viet Nam,2003,64.13,ag_prd_food_xd
+VNM,Viet Nam,2002,61.49,ag_prd_food_xd
+VNM,Viet Nam,2001,57.35,ag_prd_food_xd
+VNM,Viet Nam,2000,55.67,ag_prd_food_xd

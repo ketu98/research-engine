@@ -2,7 +2,11 @@
 
 Plain-language video explainers of every study in [research/](../research), for readers with no technical background. Each folder has the video (with captions), subtitles, the script and the paper.
 
-_27 explainers. Auto-updated after every run._
+_28 explainers. Auto-updated after every run._
+
+### [Digital Access and Farming](agriculture/digital-access-agricultural-productivity-stunting/2026-12-11_556d3e/README.md)
+
+`agriculture` · 2026-12-11 · [Watch](agriculture/digital-access-agricultural-productivity-stunting/2026-12-11_556d3e/explainer.mp4) · [Vertical](agriculture/digital-access-agricultural-productivity-stunting/2026-12-11_556d3e/explainer_vertical.mp4) · [Captions](agriculture/digital-access-agricultural-productivity-stunting/2026-12-11_556d3e/captions.srt) · [Script](agriculture/digital-access-agricultural-productivity-stunting/2026-12-11_556d3e/script.md) · [Paper](agriculture/digital-access-agricultural-productivity-stunting/2026-12-11_556d3e/paper.pdf)
 
 ### [Water Stress in India](water/water-stress-agriculture/2026-12-11_2c360f/README.md)
 

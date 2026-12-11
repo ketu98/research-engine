@@ -1,0 +1,453 @@
+[
+  {
+    "title": "An Overview of Internet of Things (IoT) and Data Analytics in Agriculture: Benefits and Challenges",
+    "authors": [
+      "Olakunle Elijah",
+      "Tharek Abdul Rahman",
+      "Igbafe Orikumhi",
+      "Chee Yen Leow",
+      "M. H. D. Nour Hindia"
+    ],
+    "year": 2018,
+    "venue": "IEEE Internet of Things Journal",
+    "doi": "10.1109/jiot.2018.2844296",
+    "url": "https://doi.org/10.1109/jiot.2018.2844296",
+    "abstract": "The surge in global population is compelling a shift toward smart agriculture practices. This coupled with the diminishing natural resources, limited availability of arable land, increase in unpredictable weather conditions makes food security a major concern for most countries. As a result, the use of Internet of Things (IoT) and data analytics (DA) are employed to enhance the operational efficiency and productivity in the agriculture sector. There is a paradigm shift from use of wireless sensor network (WSN) as a major driver of smart agriculture to the use of IoT and DA. The IoT integrates several existing technologies, such as WSN, radio frequency identification, cloud computing, middleware systems, and end-user applications. In this paper, several benefits and challenges of IoT have been identified. We present the IoT ecosystem and how the combination of IoT and DA is enabling smart agriculture. Furthermore, we provide future trends and opportunities which are categorized into technological innovations, application scenarios, business, and marketability.",
+    "cited_by": 1918,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "elijah2018overview"
+  },
+  {
+    "title": "Automation and digitization of agriculture using artificial intelligence and internet of things",
+    "authors": [
+      "Anakkallan Subeesh",
+      "Champat Raj Mehta"
+    ],
+    "year": 2021,
+    "venue": "Artificial Intelligence in Agriculture",
+    "doi": "10.1016/j.aiia.2021.11.004",
+    "url": "https://doi.org/10.1016/j.aiia.2021.11.004",
+    "abstract": "The growing population and effect of climate change have put a huge responsibility on the agriculture sector to increase food-grain production and productivity. In most of the countries where the expansion of cropland is merely impossible, agriculture automation has become the only option and is the need of the hour. Internet of things and Artificial intelligence have already started capitalizing across all the industries including agriculture. Advancement in these digital technologies has made revolutionary changes in agriculture by providing smart systems that can monitor, control, and visualize various farm operations in real-time and with comparable intelligence of human experts. The potential applications of IoT and AI in the development of smart farm machinery, irrigation systems, weed and pest control, fertilizer application, greenhouse cultivation, storage structures, drones for plant protection, crop health monitoring, etc. are discussed in the paper. The main objective of the paper is to provide an overview of recent research in the area of digital technology-driven agriculture and identification of the most prominent applications in the field of agriculture engineering using artificial intelligence and internet of things. The research work done in the areas during the last 10 years has been reviewed from the scientific databases including PubMed, Web of Science, and Scopus. It has been observed that the digitization of agriculture using AI and IoT has matured from their nascent conceptual stage and reached the execution phase. The technical details of artificial intelligence, IoT, and challenges related to the adoption of these digital technologies are also discussed. This will help in understanding how digital technologies can be integrated into agriculture practices and pave the way for the implementation of AI and IoT-based solutions in the farms.",
+    "cited_by": 638,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "subeesh2021automation"
+  },
+  {
+    "title": "Application of digital technologies for ensuring agricultural productivity",
+    "authors": [
+      "Rambod Abiri",
+      "Nastaran Rizan",
+      "Siva K. Balasundram",
+      "Arash Bayat Shahbazi",
+      "Hazandy Abdul Hamid"
+    ],
+    "year": 2023,
+    "venue": "Heliyon",
+    "doi": "10.1016/j.heliyon.2023.e22601",
+    "url": "https://doi.org/10.1016/j.heliyon.2023.e22601",
+    "abstract": "Over the decades, agri-food security has become one of the most critical concerns in the world. Sustainable agri-food production technologies have been reliable in mitigating poverty caused by high demands for food. Recently, the applications of agri-food system technologies have been meaningfully changing the worldwide scene due to both external strengths and internal forces. Digital agriculture (DA) is a pioneering technology helping to meet the growing global demand for sustainable food production. Integrating different sub-branches of DA technologies such as artificial intelligence, automation and robotics, sensors, Internet of Things (IoT) and data analytics into agriculture practices to reduce waste, optimize farming inputs and enhance crop production. This can help shift from tedious operations to continuously automated processes, resulting in increasing agricultural production by enabling the traceability of products and processes. The application of DA provides agri-food producers with accurate and real-time observations regarding different features influencing their productivity, such as plant health, soil quality, weather conditions, and pest and disease pressure. Analyzing the results achieved by DA can help agricultural producers and scholars make better decisions to increase yields, improve efficiency, reduce costs, and manage resources. The core focus of the current work is to clarify the benefits of some sub-branches of DA in increasing agricultural production efficiency, discuss the challenges of practical DA in the field, and highlight the future perspectives of DA. This review paper can open new directions to speed up the DA application on the farm and link traditional agriculture with modern farming technologies.",
+    "cited_by": 563,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "abiri2023application"
+  },
+  {
+    "title": "Determinants of stunting and severe stunting among under-fives in Tanzania: evidence from the 2010 cross-sectional household survey",
+    "authors": [
+      "Lulu Chirande",
+      "Deborah Donald Charwe",
+      "Hadijah Ally Mbwana",
+      "Rose Victor",
+      "Sabas Kimboka",
+      "Abukari Ibrahim Issaka"
+    ],
+    "year": 2015,
+    "venue": "BMC Pediatrics",
+    "doi": "10.1186/s12887-015-0482-9",
+    "url": "https://doi.org/10.1186/s12887-015-0482-9",
+    "abstract": "BACKGROUND: Stunting is one of the main public health problems in Tanzania. It is caused mainly by malnutrition among children aged less than 5 years. Identifying the determinants of stunting and severe stunting among such children would help public health planners to reshape and redesign new interventions to reduce this health hazard. This study aimed to identify factors associated with stunting and severe stunting among children aged less than five years in Tanzania. METHODS: The sample is made up of 7324 children aged 0-59 months, from the Tanzania Demographic and Health Surveys 2010. Analysis in this study was restricted to children who lived with the respondent (women aged 15-49 years). Stunting and severe stunting were examined against a set of individual-, household- and community-level factors using simple and multiple logistic regression analyses. RESULTS: The prevalence of stunting and severe stunting were 35.5% [95% Confidence interval (CI): 33.3-37.7] and 14.4% (95 % CI: 12.9-16.1) for children aged 0-23 months and 41.6% (95 % CI: 39.8-43.3) and 16.1% (95 % CI: 14.8-17.5) for children aged 0-59 months, respectively. Multivariable analyses showed that the most consistent significant risk factors for stunted and severely-stunted children aged 0-23 and 0-59 months were: mothers with no schooling, male children, babies perceived to be of small or average size at birth by their mothers and unsafe sources of drinking water [adjusted odds ratio (AOR) for stunted children aged 0-23 months = 1.37; 95% CI: (1.07, 1.75)]; [AOR for severely stunted children aged 0-23 months = 1.50; 95% CI: (1.05, 2.14)], [AOR for stunted children aged 0-59 months = 1.42; 95% CI: (1.13, 1.79)] and [AOR for severely stunted children aged 0-59 months = 1.26; 95% CI: (1.09, 1.46)]. CONCLUSIONS: Community-based interventions are needed to reduce the occurrence of stunting and severe stunting in Tanzania. These interventions should target mothers with low levels of education, male children, small- or average-size babies and households with unsafe drinking water.",
+    "cited_by": 326,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "chirande2015determinants"
+  },
+  {
+    "title": "Enhancing Smart Agriculture by Implementing Digital Twins: A Comprehensive Review",
+    "authors": [
+      "Nikolaos Peladarinos",
+      "Dimitrios D. Piromalis",
+      "Vasileios Cheimaras",
+      "Efthymios Tserepas",
+      "Radu Adrian Munteanu",
+      "Panagiotis G. Papageorgas"
+    ],
+    "year": 2023,
+    "venue": "Sensors",
+    "doi": "10.3390/s23167128",
+    "url": "https://doi.org/10.3390/s23167128",
+    "abstract": "Digital Twins serve as virtual counterparts, replicating the characteristics and functionalities of tangible objects, processes, or systems within the digital space, leveraging their capability to simulate and forecast real-world behavior. They have found valuable applications in smart farming, facilitating a comprehensive virtual replica of a farm that encompasses vital aspects such as crop cultivation, soil composition, and prevailing weather conditions. By amalgamating data from diverse sources, including soil, plants condition, environmental sensor networks, meteorological predictions, and high-resolution UAV and Satellite imagery, farmers gain access to dynamic and up-to-date visualization of their agricultural domains empowering them to make well-informed and timely choices concerning critical aspects like efficient irrigation plans, optimal fertilization methods, and effective pest management strategies, enhancing overall farm productivity and sustainability. This research paper aims to present a comprehensive overview of the contemporary state of research on digital twins in smart farming, including crop modelling, precision agriculture, and associated technologies, while exploring their potential applications and their impact on agricultural practices, addressing the challenges and limitations such as data privacy concerns, the need for high-quality data for accurate simulations and predictions, and the complexity of integrating multiple data sources. Lastly, the paper explores the prospects of digital twins in agriculture, highlighting potential avenues for future research and advancement in this domain.",
+    "cited_by": 323,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "peladarinos2023enhancing"
+  },
+  {
+    "title": "Determinants of stunting and severe stunting among under-fives: evidence from the 2011 Nepal Demographic and Health Survey",
+    "authors": [
+      "Rina Tiwari",
+      "Lynne M. Ausman",
+      "Kingsley Agho"
+    ],
+    "year": 2014,
+    "venue": "BMC Pediatrics",
+    "doi": "10.1186/1471-2431-14-239",
+    "url": "https://doi.org/10.1186/1471-2431-14-239",
+    "abstract": "BACKGROUND: Stunting remains a major public health concern in Nepal as it increases the risk of illness, irreversible body damage and mortality in children. Public health planners can reshape and redesign new interventions to reduce stunting and severe stunting among children aged less than 5 years in this country by examining their determinants. Hence, this study identifies factors associated with stunting and severe stunting among children aged less than five years in Nepal. METHODS: The sample is made up of 2380 children aged 0 to 59 months with complete anthropometric measurements from the 2011 Nepal Demographic and Health Survey (NDHS). Simple and multiple logistic regression analyses were used to examine stunting and severe stunting against a set of variables. RESULTS: The prevalences of stunting and severe stunting were 26.3% [95% confidence Interval (CI): 22.8, 30.1] and 10.2% (95%CI: 7.9, 13.1) for children aged 0-23 months, respectively, and 40.6 (95%CI: 37.3, 43.2) and 15.9% (95%CI: 13.9, 18.3) for those aged 0-59 months, respectively. After adjusting for potential confounding factors, multivariable analyses showed that the most consistent significant risk factors for stunted and severely stunted children aged 0-23 and 0-59 months were household wealth index (poorest household), perceived size of baby (small babies) and breastfeeding for more than 12 months (adjusted odds ratio (AOR) for stunted children aged 0-23 months = 2.60 [95% CI: (1.87, 4.02)]; AOR for severely stunted children aged 0-23 months = 2.87 [95% CI: (1.54, 5.34)]; AOR for stunted children aged 0-59 months = 3.54 [95% CI: (2.41, 5.19)] and AOR for severely stunted children aged 0-59 months = 4.15 [95% CI: (2.45, 6.93)]. CONCLUSIONS: This study suggests that poorest households and prolonged breastfeeding (more than 12 months) led to increased risk of stunting and severe stunting among Nepalese children. However, community-based education intervention are needed to reduce preventable deaths triggered by malnutrition in Nepal and should target children born to mothers of low socioeconomic status.",
+    "cited_by": 319,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "tiwari2014determinants"
+  },
+  {
+    "title": "Water, Sanitation, and Hygiene: Linkages with Stunting in Rural Ethiopia",
+    "authors": [
+      "Corina Shika Kwami",
+      "Samuel Godfrey",
+      "Hippolyte Gavilan",
+      "Monica Lakhanpaul",
+      "Priti Parikh"
+    ],
+    "year": 2019,
+    "venue": "International Journal of Environmental Research and Public Health",
+    "doi": "10.3390/ijerph16203793",
+    "url": "https://doi.org/10.3390/ijerph16203793",
+    "abstract": "Stunting is a global burden affecting nearly 160 million children younger than five years of age. Whilst the linkages between nutrition and stunting are well recognized, there is a need to explore environmental factors such as water and sanitation, which may influence feeding practices and result in potential infection pathways. This paper explores the linkages between stunting and water, sanitation and hygiene (WASH) factors in Ethiopia, which is a relatively understudied context. The research draws upon baseline data for children under the age of five from 3200 households across four regions in Ethiopia as part of a wider study and integrated program led by the United Nations Children's Fund (UNICEF). Using World Health Organization (WHO) z-scoring, the average stunting rate in the sample is 47.5%. This paper also takes into account demographic and social behavioural factors such as the age, gender of children, and gender of the primary caregiver, in addition to handwashing behaviour and drinking water facilities. The evidence recommends efforts to improve handwashing behaviour for mothers and children with a focus on access to clean water. Higher stunting rates with an increase in the age of children highlight the need for continued interventions, as efforts to improve nutrition and WASH behaviours are most effective early on in promoting long-term health outcomes for children.",
+    "cited_by": 275,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "kwami2019water"
+  },
+  {
+    "title": "Impact of early and concurrent stunting on cognition",
+    "authors": [
+      "Benjamin T. Crookston",
+      "Kirk A. Dearden",
+      "Stephen Craig Alder",
+      "Christina A. Porucznik",
+      "Joseph B. Stanford",
+      "Ray M. Merrill"
+    ],
+    "year": 2010,
+    "venue": "Maternal and Child Nutrition",
+    "doi": "10.1111/j.1740-8709.2010.00255.x",
+    "url": "https://doi.org/10.1111/j.1740-8709.2010.00255.x",
+    "abstract": "Undernutrition is associated with poor cognitive development, late entry into school, decreased years of schooling, reduced productivity and smaller adult stature. We use longitudinal data from 1674 Peruvian children participating in the Young Lives study to assess the relative impact of early stunting (stunted at 6-18 months of age) and concurrent stunting (stunted at 4.5-6 years of age) on cognitive ability. Anthropometric data were longitudinally collected for children at 6-18 months of age and 4.5-6 years of age at which time verbal and quantitative ability were also assessed. We estimate that an increase in concurrent height-for-age z-scores (HAZ) by one standard deviation was associated with an increase in a child's score on the Peabody Picture Vocabulary Test (PPVT) by 2.35 points [confidence interval (CI): 1.55-3.15] and a 0.16 point increase on the cognitive development assessment (CDA) (CI: 0.05-0.27). Furthermore, we report that the estimate for concurrent HAZ and PPVT is significantly higher than the estimate for early stunting and PPVT. We found no significant difference between early and concurrent estimates for HAZ and CDA. Children from older mothers, children whose mothers had higher education levels, children living in urban areas, children who attended pre-school, children with fewer siblings and children from wealthier backgrounds scored higher on both assessments. Cognitive skills of children entering school were associated with early stunting but the strongest association was found with concurrent stunting suggesting that interventions preventing linear growth faltering should not only focus on the under 2s but include children up to 5 years of age.",
+    "cited_by": 224,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "crookston2010impact"
+  },
+  {
+    "title": "Correlates of stunting among children in Ghana",
+    "authors": [
+      "Eugene Kofuor Maafo Darteh",
+      "Evelyn Acquah",
+      "Akwasi Kumi-Kyereme"
+    ],
+    "year": 2014,
+    "venue": "BMC Public Health",
+    "doi": "10.1186/1471-2458-14-504",
+    "url": "https://doi.org/10.1186/1471-2458-14-504",
+    "abstract": "BACKGROUND: Stunting, is a linear growth retardation, which results from inadequate intake of food over a long period of time that may be worsened by chronic illness. Over a long period of time, inadequate nutrition or its effects could result in stunting. This paper examines the correlates of stunting among children in Ghana using data from the 2008 Ghana Demographic and Health Survey (GDHS). METHODS: The paper uses data from the children recode file of the 2008 Demographic and Health Survey (DHS), a nationally representative cross sectional survey conducted in Ghana. A total of 2379 children under five years who had valid anthropometric data were used for the study. Data on the stunting of children were collected by measuring the height of all children under six years of age. A measuring board produced by Shorr Productions was used to obtain the height of the children. Children under 2 years of age were measured lying down on the board while those above 2 years were measured standing. In the DHS data, a z-score is given for the child's height relative to the age. Both bi-variate and multi-variate statistics are used to examine the correlates of stunting. RESULTS: Stunting was common among males than females. Age of child was a significant determinant of stunting with the highest odd of stunting been among children aged 36-47 months. Region was significantly related to stunting. Children from the Eastern Region were more likely to be stunted than children from the Western Region which is the reference group (OR = 1.7 at p < 0.05). Number of children in household was significantly related to stunting. Children in households with 5-8 children were 1.3 times more likely to be stunted compared to those with 1-4 children (p < .05). Mother's age was a significant predictor of stunting with children whose mothers were aged 35-44 years being more likely to be stunted. CONCLUSION: Culturally appropriate interventions and policies should be put in place to minimise the effects of the distal, proximal and intermediate factors on stunting among under 5 children in Ghana.",
+    "cited_by": 180,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "darteh2014correlates"
+  },
+  {
+    "title": "Research on the Impact of Digital Agriculture Development on Agricultural Green Total Factor Productivity",
+    "authors": [
+      "Xinxin Zhou",
+      "Tong Chen",
+      "Bangbang Zhang"
+    ],
+    "year": 2023,
+    "venue": "Land",
+    "doi": "10.3390/land12010195",
+    "url": "https://doi.org/10.3390/land12010195",
+    "abstract": "In this study, to discover how the growth of digital agriculture has impacted agricultural green total factor productivity (AGTFP), we take panel data from 2011 to 2019 for 30 Chinese provinces as the research object, measure the growth of AGTFP and digital agriculture development using the SBM-ML and entropy method, and use a fixed effect model to analyze the effects of digital agriculture development on AGTFP. The results demonstrate that (1) from the time-series characteristics, digital agriculture presented a steady growth state from 2011 to 2019; (2) during the study period, the technical efficiency index was slightly lower than the technological progress index in the AGTFP index, meaning that there is room for further development; (3) the relationship between the growth of digital agriculture and AGTFP presents an inverted U-shaped curve, with human capital playing a moderating role. Finally, corresponding countermeasures are proposed in four aspects: strengthening the construction of organizational mechanisms, building a standardized base for digital agriculture output, enhancing the traceability and certification of agricultural products, and improving social services in the agricultural industry.",
+    "cited_by": 130,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "zhou2023research"
+  },
+  {
+    "title": "Impact of Digital Technologies in Agricultural Extension",
+    "authors": [
+      "Nishant Kumar Singh",
+      "N. H. Sunitha",
+      "Gagan Tripathi",
+      "D. R. K. Saikanth",
+      "Akanksha Sharma",
+      "Asha Elizabeth Jose"
+    ],
+    "year": 2023,
+    "venue": "Asian Journal of Agricultural Extension Economics & Sociology",
+    "doi": "10.9734/ajaees/2023/v41i92127",
+    "url": "https://doi.org/10.9734/ajaees/2023/v41i92127",
+    "abstract": "The emergence and widespread adoption of digital technologies have reshaped the landscape of agriculture extension services, fostering increased efficiency, accessibility, and sustainability. The proliferation of digital technologies such as smartphones, the internet, data analytics, and sensor-based devices has ushered in a new era of agriculture extension services. These technologies have enabled real-time communication, data-driven decision-making, and access to a vast repository of agricultural information. Farmers, extension agents, and policymakers now have a wealth of tools and applications at their disposal, empowering them to make informed choices for increased agricultural productivity and sustainability. Digital tools have profoundly impacted agricultural extension services, revolutionizing how information is disseminated and accessed by farmers. Some analysis of how mobile apps, web platforms, and data analytics have transformed agricultural extension, empowering farmers and increasing productivity. Mobile applications and web-based platforms have facilitated the dissemination of agricultural knowledge, empowering farmers with up-to-date practices. By reducing the digital divide, ICT-based extension services promote equitable access to information, leading to enhanced agricultural productivity and sustainability. By bridging the information gap, digital technologies enhance agricultural productivity, profitability, and sustainability. Local language support ensures farmers from various linguistic backgrounds can easily understand and benefit from the information provided, enhancing the tool's usability and impact. Tailoring agricultural information to specific regions addresses diverse farming practices and challenges, enhancing relevance and adoption. By promoting language and regional adaptation, digital technologies can bridge the digital divide and empower farmers with valuable insights for sustainable agricultural development.",
+    "cited_by": 109,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "singh2023impact"
+  },
+  {
+    "title": "Is digital transformation the key to agricultural strength? A novel approach to productivity and supply chain resilience",
+    "authors": [
+      "Ghulam Raza Sargani",
+      "Bowen Wang",
+      "Shah Jahan Leghari",
+      "Junhu Ruan"
+    ],
+    "year": 2025,
+    "venue": "Smart Agricultural Technology",
+    "doi": "10.1016/j.atech.2025.100838",
+    "url": "https://doi.org/10.1016/j.atech.2025.100838",
+    "abstract": "This study addresses the critical gap in understanding how digital technology adoption influences supply chain resilience and agricultural productivity within China's evolving agrarian sector. While digital technologies promise transformative benefits, their specific impacts on key factors such as infrastructure, market access, government policies, and environmental conditions remain underexplored. Our research aims to uncover the interrelationships between Digital Technology Adoption Rates (DTAR), Agricultural Infrastructure (AI), Market Access (MA), Government Support (GS), and Environmental Factors (EF) to provide actionable insights for enhancing Agricultural Productivity (AP) and Supply Chain Resilience (SCR) in regional contexts. We employed SEM path analysis modeling to evaluate data from agricultural stakeholders across five Chinese provinces (Shaanxi, Sichuan, Anhui, Hubei, and Hunan), representing diverse age groups, farm sizes, and practices. The model assessed hypotheses linking DTAR, AI, MA, GS, and EF to AP and SCR, enabling a systematic assessment of direct and indirect effects. DTAR and AI emerged as pivotal drivers of AP (68% variance explained), which subsequently strengthened MA (73% variance) and SCR (62% variance). GS and EF were also critical, directly enhancing SCR and underscoring the role of policy and environmental stability. Regional disparities were evident: Shaanxi (24.95%), Sichuan (20.79%), and Hubei (19.75%) exhibited higher contributions, attributed to varying technology adoption rates, farm sizes, and production scales, signaling the need for region-specific digital strategies. This study is among the first to apply SEM in analyzing digital agriculture's role in supply chain resilience, offering a holistic framework that integrates technological, infrastructural, policy, and environmental dimensions. It advances theory by elucidating how digital integration mediates productivity and resilience, while practical contributions include targeted recommendations for scaling digital infrastructure and tailoring policies to regional conditions. Policymakers and stakeholders can leverage these insights to fortify supply chains against global and local disruptions, fostering sustainable agricultural transformation.",
+    "cited_by": 93,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "sargani2025digital"
+  },
+  {
+    "title": "Internet use and agricultural productivity in rural Vietnam",
+    "authors": [
+      "Thanh‐Tung Nguyen",
+      "Trung Thành Nguyễn",
+      "Ulrike Grote"
+    ],
+    "year": 2023,
+    "venue": "Review of Development Economics",
+    "doi": "10.1111/rode.12990",
+    "url": "https://doi.org/10.1111/rode.12990",
+    "abstract": "The use of the internet is growing rapidly and has become an engine for economic development. However, few studies have examined the impact of internet use on agricultural production, and the results are not yet conclusive. Employing a dataset of more than 2000 observations in rural Vietnam, our study analyses the impact of internet use on agricultural productivity using the heteroscedasticity‐based instrument approach suggested by Lewbel, Journal of Business and Economic Statistics, 2012, 30, 67–80 and examines the heterogeneity and distribution of the impact using quantile regressions. Our results show that internet use has significant and positive effects on agricultural productivity. However, these effects are heterogeneous across population groups. The positive effects of internet use are stronger for households with a lower level of education, with a young and female head, and from ethnic minorities. The benefits are also found to be skewed towards the group of farmers at the bottom of the productivity distribution. Therefore, we propose facilitating the diffusion of the internet, since it not only boosts agricultural productivity, but also reduces productivity inequality. In addition, we recommend promoting rural education, supporting local markets, investing more in irrigation systems, and facilitating farm mechanisation as these factors are found to contribute to increasing agricultural productivity.",
+    "cited_by": 71,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "nguyen2023internet"
+  },
+  {
+    "title": "Increasing productivity of rice plants based on IoT (Internet Of Things) to realize Smart Agriculture using System Thinking approach",
+    "authors": [
+      "Muhammad Galang Satrio Wicaksono",
+      "Erma Suryani",
+      "Rully Agus Hendrawan"
+    ],
+    "year": 2022,
+    "venue": "Procedia Computer Science",
+    "doi": "10.1016/j.procs.2021.12.179",
+    "url": "https://doi.org/10.1016/j.procs.2021.12.179",
+    "abstract": "Internet of Things is the use of new technology to increase the land productivity. One of the features of the internet of things is that it can determine temperature, soil quality (pH), rainfall, pests and humidity. The current problem is the difficulty of farmers in determining planting and pest control. In this study, an IoT will be designed to develop smart agriculture by using a system thinking to increase agricultural land productivity. The result of this research is a causal loop diagram of internet-based system thinking that can be used as a recommendation for increasing land productivity.",
+    "cited_by": 59,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "wicaksono2022increasing"
+  },
+  {
+    "title": "The Impact of Environmental Regulation on Agricultural Productivity: From the Perspective of Digital Transformation",
+    "authors": [
+      "Zhou Zhi-qiang",
+      "Wenyan Liu",
+      "Huilin Wang",
+      "Jingyu Yang"
+    ],
+    "year": 2022,
+    "venue": "International Journal of Environmental Research and Public Health",
+    "doi": "10.3390/ijerph191710794",
+    "url": "https://doi.org/10.3390/ijerph191710794",
+    "abstract": "China's goal of becoming a strong agricultural country cannot be achieved without the modernization and digital transformation of the agricultural sector. Presently, China's agriculture has ushered in the era of digital economy transformation. The digital transformation of agriculture has played a huge role in improving agricultural productivity, promoting sustainable development of China's agricultural economy, and achieving sustainable development goals. The deep integration of digital economy and agricultural economy has become an important issue of The Times. This study uses a two-way fixed-effects model and an instrumental variable method to examine the impact of environmental regulation on agricultural total factor productivity. Using the method of mechanism analysis, the conduction path of improving agricultural productivity under the means of environmental regulation is discussed. Therefore, the visualization analysis results based on the panel data of Chinese agricultural enterprises from 2011 to 2019 show that the distribution of digital transformation and productivity level of enterprises is uneven and tends to be stable in space. The empirical analysis results show that there is a direct and significant positive relationship between voluntary environmental regulation and agricultural total factor productivity. The results of mechanism analysis show that, under the means of environmental regulation, digital transformation plays an indirect role in improving agricultural productivity. On the basis of enriching and deepening the theoretical extension of the \"Porter Hypothesis\", this study subtly incorporates environmental regulation, digital transformation, and agricultural productivity into a unified framework, expanding existing research.",
+    "cited_by": 56,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "zhiqiang2022impact"
+  },
+  {
+    "title": "Stunting-Related Knowledge: Exploring Sources of and Factors Associated with Accessing Stunting-Related Knowledge among Mothers in Rural Indonesia",
+    "authors": [
+      "Joshua H. West",
+      "Ahmad Syafiq",
+      "Benjamin T. Crookston",
+      "Cudjoe Bennett",
+      "Muhamad R. Hasan",
+      "Kirk A. Dearden"
+    ],
+    "year": 2018,
+    "venue": "Health",
+    "doi": "10.4236/health.2018.109096",
+    "url": "https://doi.org/10.4236/health.2018.109096",
+    "abstract": "Background: Stunting in young children continues to be a major concern in developing country settings, including middle income countries like Indonesia. Early intervention is critical to prevent increased morbidity and mortality, lower cognitive functioning, and diminished productivity in adulthood. Mothers may benefit from knowledge and information related to stunting causes and effects. Indonesia has readily adopted a variety of platforms, which are now being used to disseminate health information. The purpose of this study was to address two related research questions: 1) What are the primary sources of Indonesian mothers’ stunting-related knowledge? 2) What factors are associated with using these various platforms to access stunting-related information? Method: Mothers (n = 745) responded to questions about demographics and the source of stunting knowledge, which included hospitals, the Internet, midwives, posyandu (community health posts), and puskesmas (public health centers). Multivariate logistic regression was used to identify factors associated with mothers’ reported use of the three most common sources to acquire information about stunting, including posyandu, puskesmas and the Internet. Results: Eighty percent of mothers in this study sample used posyandu, 31.7% puskesmas, and 16.9% used the Internet as a source for stunting-related knowledge. For the three most common sources, factors associated with each included not accessing the other sources. Conclusions: Indonesian mothers are using a variety of platforms and services to acquire information about stunting. These sources are different one from another and each may be an important resource for disseminating health information, especially outside of urban centers. Results from this study may help to identify characteristics of Indonesian mothers who could benefit from acquiring stunting-related information in these formats. Each of these sources of information appears to be utilized by different groups of mothers. This is an important finding as it suggests that each may continue to be a resource for mothers that might not otherwise access stunting information. The Indonesian health system in rural settings has a history of support for posyandu and puskesmas. Moving forward, the Internet may also be used to improve outcomes for children of mothers that do not access information through these more traditional means.",
+    "cited_by": 52,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "west2018stunting"
+  },
+  {
+    "title": "Harnessing digital technology to improve agricultural productivity?",
+    "authors": [
+      "Arjunan Subramanian"
+    ],
+    "year": 2021,
+    "venue": "PLoS ONE",
+    "doi": "10.1371/journal.pone.0253377",
+    "url": "https://doi.org/10.1371/journal.pone.0253377",
+    "abstract": "Can improving access to mobile extension improve agricultural productivity? Recent evidence suggests both significant and insignificant ways in which SMS-based agricultural information could affect farming outcomes. It is unclear if variations in the programs' design or the methodological challenges in evaluating the programs cause wide-ranging impacts. Extension hotline services provide rapid, unambiguous information by agricultural experts over the phone, tailored to time- and crop-specific shocks. Using methods from experimental economics, we randomly distributed the hotline number to generate exogenous variation in the access to farming information. We conducted our study among 300 farmers in the South Indian state of Karnataka. Our results show that eliminating informational inefficiencies increases farmers' average yields for a high-stakes pigeon pea crop that faced adverse aggregate shock. The impact on the yield is through the adoption of cost-effective and improved farming practices. However, we do not observe any effect on the crops that were not affected by the shock. Our findings reveal that advisory recommendations customized to time- and crop-specific shocks are associated with a greater impact on agricultural productivity.",
+    "cited_by": 42,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "subramanian2021harnessing"
+  },
+  {
+    "title": "INTERNET OF THINGS (IOT) FOR SMART PRECISION FARMING AND AGRICULTURAL SYSTEMS PRODUCTIVITY: A REVIEW",
+    "authors": [
+      "Lalit Kumar",
+      "Prasant Ahlawat",
+      "Pradeep Rajput",
+      "Rahul Indar Navsare",
+      "Pradeep Kumar Singh"
+    ],
+    "year": 2021,
+    "venue": "International Journal of Engineering Applied Sciences and Technology",
+    "doi": "10.33564/ijeast.2021.v05i09.022",
+    "url": "https://doi.org/10.33564/ijeast.2021.v05i09.022",
+    "abstract": "The Internet of Things (IoT) is a promising technology which offers effective and reliable solutions for multi-domain modernization. In order to automatically manage and track agricultural farms with minimal human intervention, IoT-based solutions are being created. There are several aspects of innovations involved in the field of IoT in agriculture in the review paper. It describes the key components of precision farming based on IoT. A detailed discussion on network technologies used in IoT-based agriculture, including network architecture and layers, network topologies and protocols, was presented. In addition, the relation of agricultural systems based on IoT with related technologies like cloud computing, storage of big data and analytics was also presented. Furthermore, protection concerns have been illustrated in IoT agriculture. A list of applications based on smart phones and sensors built for various aspects of farm management has also been presented. In addition, the introduction of precise agriculture, which is an alternative to future agriculture, allows for the prediction of supply and demand by means of convergence technology; real-time monitoring and quality maintenance over the life cycle of agricultural products. To increase the productivity of their day-to-day jobs, farmers have already begun to employ some high-tech farming techniques and technologies. Sensors installed in fields, for instance, allow farmers to obtain detailed maps of both the area's topography and resources, as well as variables such as soil acidity and temperature. To predict weather conditions in the coming days and weeks, they can also access climate forecasts. Farmers can remotely track their equipment, crops, and livestock using their smart phones, as well as collect stats on their feeding and producing livestock. They can also use this technology for their crops and livestock to run statistical predictions. And drones have become an invaluable instrument for farmers to sur",
+    "cited_by": 38,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "kumar2021internet"
+  },
+  {
+    "title": "Female leadership, internet use, and performance of agricultural cooperatives in Vietnam",
+    "authors": [
+      "Trung Thành Nguyễn",
+      "Manh Hung",
+      "Dil Bahadur Rahut",
+      "Viet Hung Nguyen",
+      "Panharoth Chhay"
+    ],
+    "year": 2023,
+    "venue": "Annals of Public and Cooperative Economics",
+    "doi": "10.1111/apce.12434",
+    "url": "https://doi.org/10.1111/apce.12434",
+    "abstract": "Supporting agricultural cooperatives might contribute to the livelihood improvement of many small‐scale farmers in developing countries. This research examines the factors affecting the internet use of agricultural cooperatives with a focus on female leadership, its effects on cooperatives’ economic, social, and innovative performance, and the distributional effects of internet use on economic performance. Our analysis relied on the data of 3,512 agricultural cooperatives collected in 2021 from Vietnam. We addressed the endogeneity issue of internet use in impact assessment by employing an instrumental variable approach. Our results show that female leadership was positively and significantly associated with internet use and that internet use had a positive and significant effect on returns on assets, returns on equity, labor productivity, payment per laborer, contribution to labor union and insurance per laborer, and innovation in products of agricultural cooperatives. In addition, unconditional quantile regressions show that internet use in agricultural cooperatives exacerbated income inequality. Enhancing female leadership and promoting rural education were recommended to improve agricultural cooperatives’ performance.",
+    "cited_by": 34,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "nguyn2023female"
+  },
+  {
+    "title": "Strengthen or weaken? Research on the influence of internet use on agricultural green production efficiency",
+    "authors": [
+      "Hao Yu",
+      "Xiuguang Bai",
+      "Han Zhang"
+    ],
+    "year": 2022,
+    "venue": "Frontiers in Environmental Science",
+    "doi": "10.3389/fenvs.2022.1018540",
+    "url": "https://doi.org/10.3389/fenvs.2022.1018540",
+    "abstract": "With the rise of “Internet + Agriculture”, existing related research has focused on the impact of Internet use on agricultural productivity. However, few studies have considered the impact on agricultural green production efficiency. This paper employed the SBM model to calculate the agricultural green production efficiency using the observation data of 459 farmers in Shaanxi, Shanxi, and Henan provinces. Further, the influencing factors, their nonlinear impact, and even the effect of using the internet on agricultural green production efficiency were analyzed. The results show that corn’s average agricultural green production efficiency is 0.44, with the main peak distributed in a low-level range. The impact of the Internet use on agricultural green production efficiency is positively moderated by rural infrastructure, household assets, and educational attainment. Age and arable land area significantly impact agricultural green production efficiency. The endogenous switching regression model (ESR) shows that the agricultural green production efficiency of farmers who do not use the internet will increase by 41.45% if they use the internet. Internet use has a “U-shaped” impact on agricultural green production efficiency, and the threshold value of the farmers’ expenditure to income ratio is 0.0886. The policy aimed at improving agricultural green production efficiency and popularizing Internet use should, therefore, focus on strengthening the emphasis on increasing agricultural green production, increasing investment in rural human capital, providing green production subsidies and green production skills training, improving infrastructure construction in rural areas, integrating and enriching agricultural-related information on the Internet.",
+    "cited_by": 28,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "yu2022strengthen"
+  },
+  {
+    "title": "Assessing the impact of digital financial inclusion on agricultural total factor productivity in China",
+    "authors": [
+      "Shixian Zhai",
+      "Chao Peng",
+      "Yu Sheng"
+    ],
+    "year": 2023,
+    "venue": "The International Food and Agribusiness Management Review",
+    "doi": "10.22434/ifamr2022.0132",
+    "url": "https://doi.org/10.22434/ifamr2022.0132",
+    "abstract": "Based on panel data from the National rural fixed point survey from 2011 to 2018 and the Peking University digital financial inclusion (DFI) index data, this article uses the dynamic panel fixed effect model to analyze the effect of access to digital inclusive financing platforms on agricultural total factor productivity (TFP) and its contributing factors at the household level. The results show that DFI have a significant hysteresis positive impact on agricultural TFP and its two components, agricultural technical progress and agricultural technical efficiency change. And the usage depth of financial services has the greatest effect in three dimensions of DFI index.",
+    "cited_by": 26,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "zhai2023assessing"
+  },
+  {
+    "title": "Digital Onboarding in Agricultural Platforms and its Impact on Agricultural Productivity",
+    "authors": [
+      "Richard Andre Sunarjo",
+      "Tri Pujiati",
+      "Dwi Apriliasari",
+      "Marviola Hardini"
+    ],
+    "year": 2025,
+    "venue": "IAIC Transactions on Sustainable Digital Innovation (ITSDI)",
+    "doi": "10.34306/itsdi.v6i2.688",
+    "url": "https://doi.org/10.34306/itsdi.v6i2.688",
+    "abstract": "This study explores the transformative role of digital onboarding in the agricultural sector, emphasizing its potential to bridge the digital divide, enhance productivity, and promote sustainability. By integrating advanced technologies such as Artificial Intelligence (AI), blockchain, and the Internet of Things (IoT), digital onboarding provides a pathway for stakeholders to adopt precision agriculture. It also helps overcome key obstacles such as limited digital skills and unequal access to tools or infrastructure. The research extends digital ecosystem theory by framing onboarding as a practical pathway for building inclusive and resilient farming systems. It highlights the importance of integrating technological innovations with policy frameworks and capacity building initiatives to ensure equitable benefits for smallholder farmers and marginalized groups. A qualitative and analytical approach was employed, synthesizing insights from scientific literature, case studies, and expert reviews. The study examines global agricultural digital platforms such as Estagrx to evaluate the effectiveness of digital onboarding strategies in diverse geographical and socio- economic contexts. Findings reveal that digital onboarding strengthens agricultural system robustness by enhancing stakeholder engagement, improving supply chain transparency, and optimizing resource utilization. Additionally, it supports sustainable agricultural practices through precision techniques that reduce wastage and conserve resources. The study concludes that addressing barriers such as cultural resistance and socioeconomic disparities requires collaborative efforts among governments, private sectors, and international organizations to scale digital solutions for agriculture effectively.",
+    "cited_by": 24,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "sunarjo2025digital"
+  },
+  {
+    "title": "Re-defining stunting in Indonesia 2022: A comprehensive review",
+    "authors": [
+      "Mochamad Kevin Romadhona",
+      "Siti Uswatun Khasanah",
+      "Septi Ariadi",
+      "Sri Endah Kinasih",
+      "Aktieva Tri Tjitrawati"
+    ],
+    "year": 2023,
+    "venue": "Jurnal Inovasi Ilmu Sosial dan Politik (JISoP)",
+    "doi": "10.33474/jisop.v5i1.19741",
+    "url": "https://doi.org/10.33474/jisop.v5i1.19741",
+    "abstract": "Stunting is a condition of failure to thrive in toddlers due to chronic malnutrition, especially in the first 1000 days of pregnancy, in rural families, there is no term-stunting even mothers with toddlers stunting have different meanings to the condition of toddlers stunting this is motivated by the meaning obtained from the stock of knowledge. Stunting itself is divided into 2 namely short toddlers(stunted) namely short and very short toddlers(severely stunted) namely toddlers with body length (PB/U) or height (TB/U) based on age with a comparison of WHO-MGRS standards (Multicentre Growth Reference Study) 2006. In this study uses the type or research literature approach to analys and described stunting in Indonesia. Conditions of stunting measured by height or body length that is minus two standard deviations of the median standard of toddler growth from WHO. The focus of this study is to look at the meaning of mothers with toddlers stunting and the actions of mothers with toddlers stunting. According to data from the Ministry of Health of the Republic of Indonesia, approximately 9 million toddlers experience it stunting with a prevalence of 37% in 2013. To the Ministry of Health's Basic Health Research in 2018, one of the factors for the high stunting seen directly is the low intake of nutrition and health. Decline stunting is considered important, therefore a multi-sectoral approach is planned through the synchronization of national, local, and community programs at the central and regional levels.",
+    "cited_by": 24,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "romadhona2023defining"
+  },
+  {
+    "title": "THE IMPORTANCE OF MICRONUTRIENT INTAKE IN STUNTING PREVENTION: A CRITICAL ANALYSIS",
+    "authors": [
+      "Dewi Setiyawati",
+      "Sri Wahyuni",
+      "Nita Andriani Lubis"
+    ],
+    "year": 2024,
+    "venue": "Proceeding International Conference On Health Science",
+    "doi": "",
+    "url": "https://openalex.org/W7220149320",
+    "abstract": "The importance of micronutrient intake in preventing stunting is the main focus in this critical analysis. Stunting, as a global child health issue, requires a holistic approach that not only involves nutritional aspects, but also socio-economic factors. This analysis looks at the prevalence of stunting in Indonesia, highlighting regional inequalities and socio-economic factors as significant contributors. The long-term impact of stunting on economic productivity drives the urgency of investing in prevention. The main aim of this research is to provide an in-depth analysis of the role of micronutrients, such as iron, vitamin A and zinc, in the context of stunting prevention. The research method involved a literature review to explore the complex relationship between micronutrients and child growth. The results suggest that a deep understanding of the role of micronutrients is key to designing effective interventions. This research contributes to a deeper understanding of the impact of micronutrients on child growth, motivates further discussion, and provides the basis for more effective stunting prevention policies.",
+    "cited_by": 23,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "setiyawati2024importance"
+  },
+  {
+    "title": "Internet usage among agro-based entrepreneur: can it affect productivity?",
+    "authors": [
+      "Md. Salleh Hassan",
+      "Hayrol Azril Mohamed Shaffril"
+    ],
+    "year": 2009,
+    "venue": "Universiti Putra Malaysia Institutional Repository (Universiti Putra Malaysia)",
+    "doi": "",
+    "url": "https://openalex.org/W1565984002",
+    "abstract": "This study was conducted to evaluate the impact of internet usage on agro-business productivity and factors affecting it. A total of 164 respondents were involved in the study representing agro-based entrepreneurs in Peninsular Malaysia. The respondents involved in agro-business such as food processing, plantation, animal rearing, farming, fisheries and non-food processing. Respondents were chosen based on the list of agro-based entrepreneurs provided by the Department of Agriculture (DOA), Farmers Organization Authority (FOA) and Agriculture Bank of Malaysia. A survey using a questionnaire developed for the study was used to collect data. Mean, percentage, frequency and independent t-test were generated to describe the general trend of the data. From the results obtained, the level of internet applications usage was at moderate level, while all of the eight internet applications listed in the study showed significant difference in term of internet potential contribution to agro-based productivity comparing between the users and non-users of the listed internet applications.",
+    "cited_by": 17,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "hassan2009internet"
+  }
+]

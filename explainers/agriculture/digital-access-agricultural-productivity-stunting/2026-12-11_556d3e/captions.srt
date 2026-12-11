@@ -1,0 +1,175 @@
+1
+00:00:00,650 --> 00:00:02,485
+Digital Access and Farming.
+
+2
+00:00:02,835 --> 00:00:05,949
+Here is the research, explained in plain language.
+
+3
+00:00:07,317 --> 00:00:09,045
+Farmers need better tools.
+
+4
+00:00:09,395 --> 00:00:11,080
+Kids need good nutrition.
+
+5
+00:00:11,430 --> 00:00:18,534
+In 2023, cereal yield in India stood at 3,602 kg per hectare.
+
+6
+00:00:18,884 --> 00:00:23,855
+And individuals using the Internet is 60.3% of population.
+
+7
+00:00:25,217 --> 00:00:26,987
+More food means less hunger.
+
+8
+00:00:27,337 --> 00:00:28,937
+Healthy kids grow better.
+
+9
+00:00:30,317 --> 00:00:33,943
+Better farming means more food, but too much tech might hurt it.
+
+10
+00:00:34,293 --> 00:00:36,789
+How can we help farmers and kids stay healthy?
+
+11
+00:00:38,150 --> 00:00:41,329
+Here is what the study actually did, step by step.
+
+12
+00:00:41,679 --> 00:00:45,476
+It collected 24 years of official data from the World Bank.
+
+13
+00:00:45,826 --> 00:00:48,919
+It put India side by side with 6 other countries.
+
+14
+00:00:49,269 --> 00:00:54,261
+It measured how fast things changed, and whether the change is real or just noise.
+
+15
+00:00:54,611 --> 00:00:57,918
+It tested which factors move cereal yield up or down.
+
+16
+00:00:59,283 --> 00:01:01,630
+First, a quick guide to what was measured.
+
+17
+00:01:01,980 --> 00:01:03,751
+how much food a farm can grow
+
+18
+00:01:04,101 --> 00:01:06,341
+how many kids are too short for their age
+
+19
+00:01:06,691 --> 00:01:11,107
+Individuals using the Internet is measured in % of population.
+
+20
+00:01:11,457 --> 00:01:15,787
+Mobile cellular subscriptions is measured in per 100 people.
+
+21
+00:01:17,150 --> 00:01:19,006
+The first finding is the trend.
+
+22
+00:01:19,356 --> 00:01:30,663
+In 2000, cereal yield was 2,287 kg per hectare. By 2023 it was 3,602 kg per hectare.
+
+23
+00:01:31,013 --> 00:01:35,493
+So over 23 years, it rose by 57.5%.
+
+24
+00:01:36,850 --> 00:01:39,858
+Next, the study compared India with other countries.
+
+25
+00:01:40,208 --> 00:01:45,221
+In 2023, India was the 6th-highest of the 7 countries.
+
+26
+00:01:45,571 --> 00:01:54,937
+China was highest at 6,424 kg per hectare, and Thailand was lowest at 3,088 kg per hectare.
+
+27
+00:01:56,317 --> 00:02:00,669
+The study then tested what goes with cereal yield rising or falling.
+
+28
+00:02:01,019 --> 00:02:08,592
+It compared changes inside each country over time, so fixed differences between countries do not distort the picture.
+
+29
+00:02:08,942 --> 00:02:14,595
+When individuals using the Internet rose within a country, cereal yield tended to go down.
+
+30
+00:02:14,945 --> 00:02:22,647
+For mobile cellular subscriptions, the study found no clear link once each country's own differences were taken into account.
+
+31
+00:02:24,017 --> 00:02:26,833
+Internet use can make farming better or worse.
+
+32
+00:02:27,183 --> 00:02:29,849
+Mobile phones don't always help farming.
+
+33
+00:02:31,217 --> 00:02:34,651
+Based on these findings, the study proposes solutions.
+
+34
+00:02:35,001 --> 00:02:38,841
+internet affects farming. Build more internet to help farmers.
+
+35
+00:02:39,191 --> 00:02:43,010
+internet affects farming. Teach people how to use the internet.
+
+36
+00:02:43,360 --> 00:02:46,837
+phones don't always help. Make sure everyone has a phone.
+
+37
+00:02:47,187 --> 00:02:51,006
+internet affects farming. Use phones to teach healthy habits.
+
+38
+00:02:52,383 --> 00:02:53,834
+A few honest limits.
+
+39
+00:02:54,184 --> 00:02:58,792
+The study finds patterns in the data; it does not prove what causes what.
+
+40
+00:02:59,142 --> 00:03:03,131
+It compares only 7 countries, so some results are uncertain.
+
+41
+00:03:03,481 --> 00:03:09,007
+And forecasts assume the past pattern continues, so new policies can change the outcome.
+
+42
+00:03:10,383 --> 00:03:14,117
+More tech can help farming and kids, but we need to use it right.
+
+43
+00:03:14,467 --> 00:03:18,243
+The full paper, with all the data and methods, is in this folder.
+
+44
+00:03:18,593 --> 00:03:21,707
+Research by Aniket Ghosh. Thanks for watching.

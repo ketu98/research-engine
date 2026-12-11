@@ -1,0 +1,7 @@
+indicator,label,unit,first_year,first_value,last_year,last_value,change_pct,change_pp,cagr_pct,mean,sd,n
+ag_yld_crel_kg,Cereal yield,kg per hectare,2000,2287.0,2023,3602.0,57.5,,1.99,2857.6125,439.6405,24
+sh_sta_stnt_ms_zs,Prevalence of stunting,% of children under 5,2000,50.0,2023,32.8,,-17.2,,41.7667,6.0209,24
+it_net_user_zs,Individuals using the Internet,% of population,2000,0.5275,2023,60.2523,,59.72,,16.1468,18.1868,24
+it_cel_sets_p2,Mobile cellular subscriptions,per 100 people,2000,0.3381,2023,80.5632,23726.5,,26.87,50.0222,34.2907,24
+ag_prd_food_xd,Food production index,,2000,61.8,2023,135.86,119.8,,3.48,91.7492,23.6801,24
+sh_xpd_chex_gd_zs,Current health expenditure,% of GDP,2000,4.1057,2023,3.3394,,-0.77,,3.569,0.4022,24

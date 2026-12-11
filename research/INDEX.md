@@ -6,6 +6,7 @@ Every study produced by research-engine, grouped by domain. Regenerated after ea
 
 | Date | Title | Status | Similarity | Standards | Files |
 |---|---|---|---|---|---|
+| 2026-12-11 | Impact of Digital Access on Agricultural Productivity and Stunting in India and Similar Economies | complete | 30.4% | 28/29 | [PDF](agriculture/digital-access-agricultural-productivity-stunting/2026-12-11_556d3e/paper/paper.pdf) · [Word](agriculture/digital-access-agricultural-productivity-stunting/2026-12-11_556d3e/paper/paper.docx) · [folder](agriculture/digital-access-agricultural-productivity-stunting/2026-12-11_556d3e) |
 | 2026-12-07 | Impact of Digital Access on Agricultural Growth and Stunting in India and Similar Economies | complete | 23.8% | 27/29 | [PDF](agriculture/digital-access-agricultural-growth-stunting/2026-12-07_f107a0/paper/paper.pdf) · [Word](agriculture/digital-access-agricultural-growth-stunting/2026-12-07_f107a0/paper/paper.docx) · [folder](agriculture/digital-access-agricultural-growth-stunting/2026-12-07_f107a0) |
 
 ## Agriculture Economy

@@ -27,7 +27,17 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_27 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_28 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Impact of Digital Access on Agricultural Productivity and Stunting in India and Similar Economies](research/agriculture/digital-access-agricultural-productivity-stunting/2026-12-11_556d3e)
+
+`agriculture` · 2026-12-11 · [PDF](research/agriculture/digital-access-agricultural-productivity-stunting/2026-12-11_556d3e/paper/paper.pdf) · [Word](research/agriculture/digital-access-agricultural-productivity-stunting/2026-12-11_556d3e/paper/paper.docx) · [Notebook](research/agriculture/digital-access-agricultural-productivity-stunting/2026-12-11_556d3e/notebook/reproduce.ipynb) · [Explainer video](explainers/agriculture/digital-access-agricultural-productivity-stunting/2026-12-11_556d3e/README.md) · standards 28/29 · similarity 30.4%
+
+- **Problem:** This study investigates how digital access impacts agricultural productivity and stunting in India and similar economies, addressing the relevance of digital infrastructure in development.
+- **What it does:** The research analyzed data on digital access, agricultural productivity, and health indicators from 2000 to 2023 across India and six other countries, using statistical models to assess correlations and impacts.
+- **Answer:** Digital access significantly boosts agricultural productivity and reduces stunting in India and similar economies.
+- **Proposed solutions:** (1) Increase investment in digital infrastructure to enhance agricultural productivity. (2) Promote digital literacy programs to improve Internet usage and its benefits. (3) Implement policies to boost mobile subscription rates for better connectivity. (4) Monitor and support the growth of agricultural technology to leverage digital tools. (5) Integrate digital health interventions to reduce stunting rates.
+- **Models:** forecasting = None (best of 0); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
 
 ### [Rising Water Stress in India: Drivers and Productivity Gains in Agricultural Water Use](research/water/water-stress-agriculture/2026-12-11_2c360f)
 
@@ -227,16 +237,6 @@ _27 completed studies. Auto-updated after every run; full list in [research/INDE
 - **Answer:** Higher digital access correlates with increased manufacturing growth and reduced poverty in India and similar economies.
 - **Proposed solutions:** (1) Increase digital infrastructure to boost manufacturing growth and poverty reduction. (2) Implement targeted policies to enhance mobile subscriptions in rural areas. (3) Monitor and adjust policies based on the performance of machine learning models. (4) Focus on improving manufacturing growth through other means, as digital access does not significantly impact it. (5) Use random forest models for more accurate predictions of economic growth.
 - **Models:** forecasting = None (best of 0); explanation = Random forest (best of 7); writer = ollama (qwen2.5:7b)
-
-### [Impact of Digital Access on Economic Growth and Poverty in India and Similar Economies](research/economic-development/digital-access-economic-growth-poverty/2026-12-05_1e56c0)
-
-`economic-development` · 2026-12-05 · [PDF](research/economic-development/digital-access-economic-growth-poverty/2026-12-05_1e56c0/paper/paper.pdf) · [Word](research/economic-development/digital-access-economic-growth-poverty/2026-12-05_1e56c0/paper/paper.docx) · [Notebook](research/economic-development/digital-access-economic-growth-poverty/2026-12-05_1e56c0/notebook/reproduce.ipynb) · [Explainer video](explainers/economic-development/digital-access-economic-growth-poverty/2026-12-05_1e56c0/README.md) · standards 27/29 · similarity 19.09%
-
-- **Problem:** The study examines how digital access, such as mobile subscriptions and internet usage, impacts economic growth and poverty in India and similar economies, addressing the relevance of digital infrastructure in development.
-- **What it does:** The research analyzed data on digital access and economic indicators from 2000 to 2023 across India and six comparator countries, using statistical models to assess the relationship between digital access and economic growth and poverty reduction.
-- **Answer:** Digital access significantly impacts economic growth and poverty reduction in India and similar economies.
-- **Proposed solutions:** (1) Increase investment in mobile infrastructure to boost GDP growth (2) Implement policies to enhance internet access, particularly in rural areas, to mitigate its negative impact on GDP growth (3) Promote digital literacy programs to maximize the benefits of increased digital access (4) Target poverty reduction strategies towards regions with lower internet penetration (5) Encourage innovation and entrepreneurship through improved digital connectivity
-- **Models:** forecasting = None (best of 0); explanation = Ridge (FE) (best of 7); writer = ollama (qwen2.5:7b)
 
 <!-- STUDIES:END -->
 

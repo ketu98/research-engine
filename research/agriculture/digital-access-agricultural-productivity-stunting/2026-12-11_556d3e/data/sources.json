@@ -1,0 +1,92 @@
+[
+  {
+    "indicator": "AG.YLD.CREL.KG",
+    "label": "Cereal yield",
+    "unit": "kg per hectare",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/AG.YLD.CREL.KG",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-11T06:49:56"
+  },
+  {
+    "indicator": "SH.STA.STNT.ME.ZS",
+    "label": "Prevalence of stunting",
+    "unit": "% of children under 5",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/SH.STA.STNT.ME.ZS",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-11T06:49:56"
+  },
+  {
+    "indicator": "IT.NET.USER.ZS",
+    "label": "Individuals using the Internet",
+    "unit": "% of population",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/IT.NET.USER.ZS",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-11T06:49:56"
+  },
+  {
+    "indicator": "IT.CEL.SETS.P2",
+    "label": "Mobile cellular subscriptions",
+    "unit": "per 100 people",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/IT.CEL.SETS.P2",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-11T06:49:56"
+  },
+  {
+    "indicator": "AG.PRD.FOOD.XD",
+    "label": "Food production index",
+    "unit": "",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/AG.PRD.FOOD.XD",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-11T06:50:10"
+  },
+  {
+    "indicator": "SH.XPD.CHEX.GD.ZS",
+    "label": "Current health expenditure",
+    "unit": "% of GDP",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/SH.XPD.CHEX.GD.ZS",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-11T06:50:10"
+  }
+]

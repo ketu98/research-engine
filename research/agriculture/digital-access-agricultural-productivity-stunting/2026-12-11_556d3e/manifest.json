@@ -1,0 +1,76 @@
+{
+  "slug": "digital-access-agricultural-productivity-stunting",
+  "domain": "agriculture",
+  "title": "Impact of Digital Access on Agricultural Productivity and Stunting in India and Similar Economies",
+  "created": "2026-12-11T06:49:41",
+  "status": "complete",
+  "topic_input": null,
+  "style": "ieee",
+  "llm_provider": "gemini,groq,ollama,github",
+  "updated": "2026-12-11T07:45:29",
+  "working_title": "Impact of Digital Access on Agricultural Productivity and Stunting in India and Similar Economies",
+  "pdf": true,
+  "llm": "ollama",
+  "llm_model": "qwen2.5:7b",
+  "llm_failed_calls": [],
+  "similarity_index": 30.4,
+  "similarity_verdict": "FAIL",
+  "compliance_score": "28/29",
+  "pages": 5,
+  "words": 2725,
+  "headline": {},
+  "accuracy": {
+    "definition": "Accuracy = 100% minus the mean absolute percentage error (MAPE) on held-out years in cross-validation",
+    "explanatory": {
+      "model": "First-difference OLS",
+      "model_id": "first_difference_ols",
+      "mape_pct": 4.12,
+      "accuracy_pct": 95.88
+    },
+    "explanatory_benchmark": {
+      "model": "Pooled OLS",
+      "accuracy_pct": 77.44
+    }
+  },
+  "notebook": "notebook/reproduce.ipynb",
+  "notebook_executed": true,
+  "summary": {
+    "problem_statement": "This study investigates how digital access impacts agricultural productivity and stunting in India and similar economies, addressing the relevance of digital infrastructure in development.",
+    "what_we_did": "The research analyzed data on digital access, agricultural productivity, and health indicators from 2000 to 2023 across India and six other countries, using statistical models to assess correlations and impacts.",
+    "key_findings": [
+      "India experienced a 57.5% increase in cereal yield from 2000 to 2023.",
+      "The prevalence of stunting decreased by 17.2 percentage points from 2000 to 2023 in India.",
+      "Internet usage increased by 59.72 percentage points from 2000 to 2023 in India.",
+      "Mobile subscriptions grew by 23,726.5% from 2000 to 2023 in India.",
+      "Agricultural productivity index rose by 119.8% from 2000 to 2023 in India."
+    ],
+    "proposed_solutions": [
+      "Increase investment in digital infrastructure to enhance agricultural productivity.",
+      "Promote digital literacy programs to improve Internet usage and its benefits.",
+      "Implement policies to boost mobile subscription rates for better connectivity.",
+      "Monitor and support the growth of agricultural technology to leverage digital tools.",
+      "Integrate digital health interventions to reduce stunting rates."
+    ],
+    "one_line": "Digital access significantly boosts agricultural productivity and reduces stunting in India and similar economies.",
+    "models": {
+      "writer_llm": "ollama",
+      "forecasting_selected": null,
+      "forecasting_candidates": [],
+      "explanatory_selected": "First-difference OLS",
+      "explanatory_candidates": [
+        "First-difference OLS",
+        "Country FE + trends",
+        "Gradient boosting",
+        "Random forest",
+        "Ridge (FE)",
+        "Country FE",
+        "Pooled OLS"
+      ],
+      "inference": "Two-way fixed effects (country-clustered SE)",
+      "decomposition": null,
+      "decoupling": null
+    }
+  },
+  "llm_label": "ollama (qwen2.5:7b)",
+  "explainer": "explainers/agriculture/digital-access-agricultural-productivity-stunting/2026-12-11_556d3e"
+}

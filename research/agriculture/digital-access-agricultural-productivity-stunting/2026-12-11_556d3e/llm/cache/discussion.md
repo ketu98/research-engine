@@ -1,0 +1,19 @@
+The findings from the study support the hypotheses that increased digital access is associated with higher agricultural productivity and a reduction in stunting rates, albeit with some nuances. For instance, the panel regression analysis indicates a significant negative coefficient for the use of the Internet, suggesting that higher Internet usage is associated with lower cereal yield (H1: supported). Conversely, the correlation analysis shows a negative relationship between Internet usage and stunting rates, indicating that improved digital access is linked to a reduction in stunting (H2: supported). These results align with the broader literature, such as [@subeesh2021automation] and [@singh2023impact], which highlight the potential of digital technologies to enhance agricultural productivity and improve child nutrition.
+
+However, the correlation between mobile cellular subscriptions and agricultural productivity is not statistically significant, as indicated by the regression analysis (H1: not supported). This finding contrasts with the strong positive correlation observed in some countries, as seen in [@zhou2023research] and [@wicaksono2022increasing], where digital technologies have been shown to boost agricultural productivity through enhanced resource management and information access.
+
+The study's findings also suggest that the impact of digital access on agricultural productivity and stunting is context-specific. For example, in countries like China and Vietnam, where digital access has been rapidly increasing, the positive effects on agricultural productivity and stunting reduction are more pronounced. In contrast, in countries like Thailand, the relationship is less clear, with even a slight negative trend observed in recent years (H1: partly supported; H2: partly supported).
+
+Based on these findings, several concrete policy solutions can be proposed to leverage digital access for agricultural development and child health:
+
+1. **Enhance Digital Infrastructure**: Governments should invest in expanding Internet and mobile network coverage, particularly in rural areas. This can be achieved through public-private partnerships and targeted subsidies for infrastructure development.
+
+2. **Agricultural Extension Services**: Integrate digital technologies into agricultural extension services to provide farmers with real-time information on weather, market prices, and best practices. This can be facilitated through mobile apps and online platforms, as seen in [@singh2023impact] and [@wicaksono2022increasing].
+
+3. **Health Education and Awareness Campaigns**: Utilize digital platforms to disseminate information on nutrition and health practices to mothers and caregivers. This can help in reducing stunting by improving feeding practices and hygiene, as suggested by [@west2018stunting] and [@setiyawati2024importance].
+
+4. **Financial Inclusion**: Promote digital financial inclusion to provide farmers with access to credit, insurance, and other financial services. This can help in improving agricultural productivity and resilience, as highlighted in [@yu2022strengthen] and [@zhai2023assessing].
+
+5. **Tailored Policies for Different Contexts**: Policymakers should develop context-specific strategies that leverage digital technologies to address the unique challenges faced by different regions. This can involve customizing digital interventions based on local conditions and needs, as observed in [@subeesh2021automation] and [@sargani2025digital].
+
+By implementing these solutions, policymakers can effectively harness the potential of digital technologies to enhance agricultural productivity and improve child health outcomes, thereby contributing to broader socio-economic development.

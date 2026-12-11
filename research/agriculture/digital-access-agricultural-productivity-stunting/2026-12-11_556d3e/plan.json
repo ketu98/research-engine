@@ -1,0 +1,93 @@
+{
+  "slug": "digital-access-agricultural-productivity-stunting",
+  "domain": "agriculture",
+  "title": "Impact of Digital Access on Agricultural Productivity and Stunting in India and Similar Economies",
+  "question": "How does digital access influence agricultural productivity and stunting in India and similar economies?",
+  "hypotheses": [
+    "H1: Increased digital access is associated with higher agricultural productivity.",
+    "H2: Improved digital access is linked to a reduction in stunting rates."
+  ],
+  "focus_country": "IND",
+  "comparators": [
+    "BGD",
+    "IDN",
+    "VNM",
+    "THA",
+    "BRA",
+    "CHN"
+  ],
+  "years": [
+    2000,
+    2023
+  ],
+  "indicators": [
+    {
+      "id": "ag_yld_crel_kg",
+      "label": "Cereal yield",
+      "unit": "kg per hectare",
+      "source": "worldbank",
+      "code": "AG.YLD.CREL.KG",
+      "role": "target"
+    },
+    {
+      "id": "sh_sta_stnt_ms_zs",
+      "label": "Prevalence of stunting",
+      "unit": "% of children under 5",
+      "source": "worldbank",
+      "code": "SH.STA.STNT.ME.ZS",
+      "role": "target"
+    },
+    {
+      "id": "it_net_user_zs",
+      "label": "Individuals using the Internet",
+      "unit": "% of population",
+      "source": "worldbank",
+      "code": "IT.NET.USER.ZS",
+      "role": "driver"
+    },
+    {
+      "id": "it_cel_sets_p2",
+      "label": "Mobile cellular subscriptions",
+      "unit": "per 100 people",
+      "source": "worldbank",
+      "code": "IT.CEL.SETS.P2",
+      "role": "driver"
+    },
+    {
+      "id": "ag_prd_food_xd",
+      "label": "Food production index",
+      "unit": "",
+      "source": "worldbank",
+      "code": "AG.PRD.FOOD.XD",
+      "role": "context"
+    },
+    {
+      "id": "sh_xpd_chex_gd_zs",
+      "label": "Current health expenditure",
+      "unit": "% of GDP",
+      "source": "worldbank",
+      "code": "SH.XPD.CHEX.GD.ZS",
+      "role": "context"
+    }
+  ],
+  "analyses": [
+    "descriptive",
+    "trend",
+    "correlation",
+    "panel_regression"
+  ],
+  "keywords": [
+    "digital access",
+    "agricultural productivity",
+    "stunting",
+    "India",
+    "similar economies"
+  ],
+  "literature_queries": [
+    "digital access impact on agricultural productivity",
+    "digital access and stunting rates",
+    "internet use and agricultural productivity"
+  ],
+  "seed_references": [],
+  "topic_input": "Impact of Digital Access on Agricultural Productivity and Stunting in India and Similar Economies"
+}

@@ -1,0 +1,418 @@
+{
+ "title": "Digital Access and Farming",
+ "paper_title": "Impact of Digital Access on Agricultural Productivity and Stunting in India and Similar Economies",
+ "domain": "agriculture",
+ "country": "India",
+ "author": "Aniket Ghosh",
+ "framing_by_ai": true,
+ "findings": {
+  "target": "ag_yld_crel_kg",
+  "label": "Cereal yield",
+  "label_l": "cereal yield",
+  "unit": "kg per hectare",
+  "country": "India",
+  "trend": {
+   "indicator": "ag_yld_crel_kg",
+   "label": "Cereal yield",
+   "unit": "kg per hectare",
+   "first_year": 2000,
+   "first_value": 2287.0,
+   "last_year": 2023,
+   "last_value": 3602.0,
+   "change_pct": 57.5,
+   "change_pp": null,
+   "cagr_pct": 1.99,
+   "mean": 2857.6125,
+   "sd": 439.6405,
+   "n": 24,
+   "first": "2,287 kg per hectare",
+   "last": "3,602 kg per hectare",
+   "change": "rose by 57.5%"
+  },
+  "compare": {
+   "rows": [
+    [
+     "China",
+     6424.4,
+     false
+    ],
+    [
+     "Vietnam",
+     5995.3,
+     false
+    ],
+    [
+     "Indonesia",
+     5418.2,
+     false
+    ],
+    [
+     "Brazil",
+     5336.5,
+     false
+    ],
+    [
+     "Bangladesh",
+     5320.9,
+     false
+    ],
+    [
+     "India",
+     3602.0,
+     true
+    ],
+    [
+     "Thailand",
+     3087.6,
+     false
+    ]
+   ],
+   "year": 2023,
+   "rank": 6,
+   "n": 7,
+   "top": [
+    "China",
+    "6,424 kg per hectare"
+   ],
+   "bottom": [
+    "Thailand",
+    "3,088 kg per hectare"
+   ]
+  },
+  "drivers": {
+   "items": [
+    {
+     "name": "Individuals using the Internet",
+     "clear": true,
+     "up": false,
+     "say": "When individuals using the Internet rose within a country, cereal yield tended to go down."
+    },
+    {
+     "name": "Mobile cellular subscriptions",
+     "clear": false,
+     "say": "For mobile cellular subscriptions, the study found no clear link once each country's own differences were taken into account."
+    }
+   ],
+   "n_countries": 7
+  }
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "heading": "Digital Access and Farming",
+   "sub": "How does internet use affect farming and kids' health?",
+   "say": [
+    "Digital Access and Farming.",
+    "Here is the research, explained in plain language."
+   ],
+   "id": "s01"
+  },
+  {
+   "kind": "stats",
+   "kicker": "The problem",
+   "heading": "The problem",
+   "stats": [
+    {
+     "value": 3602.0,
+     "unit": "kg per hectare",
+     "label": "Cereal yield in India, 2023",
+     "icon": null,
+     "say": "In 2023, cereal yield in India stood at 3,602 kg per hectare."
+    },
+    {
+     "value": 60.2523,
+     "unit": "%",
+     "label": "Individuals using the Internet (of population), 2023",
+     "icon": null,
+     "say": "And individuals using the Internet is 60.3% of population."
+    }
+   ],
+   "say": [
+    "Farmers need better tools.",
+    "Kids need good nutrition.",
+    "In 2023, cereal yield in India stood at 3,602 kg per hectare.",
+    "And individuals using the Internet is 60.3% of population."
+   ],
+   "id": "s02"
+  },
+  {
+   "kind": "points",
+   "kicker": "Why it matters",
+   "heading": "Why should you care?",
+   "points": [
+    "less hunger",
+    "better growth"
+   ],
+   "say": [
+    "More food means less hunger.",
+    "Healthy kids grow better."
+   ],
+   "reveal": [
+    1,
+    2
+   ],
+   "id": "s03"
+  },
+  {
+   "kind": "statement",
+   "kicker": "The research question",
+   "heading": "How does internet use affect farming and kids' health?",
+   "say": [
+    "Better farming means more food, but too much tech might hurt it.",
+    "How can we help farmers and kids stay healthy?"
+   ],
+   "id": "s04"
+  },
+  {
+   "kind": "flow",
+   "kicker": "How the study worked",
+   "heading": "What the study did",
+   "steps": [
+    {
+     "icon": "database",
+     "label": "24 years of official data",
+     "say": "It collected 24 years of official data from the World Bank."
+    },
+    {
+     "icon": "globe",
+     "label": "India + 6 countries",
+     "say": "It put India side by side with 6 other countries."
+    },
+    {
+     "icon": "chart-line",
+     "label": "Measured the trend",
+     "say": "It measured how fast things changed, and whether the change is real or just noise."
+    },
+    {
+     "icon": "search",
+     "label": "Tested what moves it",
+     "say": "It tested which factors move cereal yield up or down."
+    }
+   ],
+   "say": [
+    "Here is what the study actually did, step by step.",
+    "It collected 24 years of official data from the World Bank.",
+    "It put India side by side with 6 other countries.",
+    "It measured how fast things changed, and whether the change is real or just noise.",
+    "It tested which factors move cereal yield up or down."
+   ],
+   "id": "s05"
+  },
+  {
+   "kind": "points",
+   "kicker": "Key terms",
+   "heading": "What the numbers mean",
+   "points": [
+    "Cereal yield",
+    "Prevalence of stunting",
+    "Individuals using the Internet",
+    "Mobile cellular subscriptions"
+   ],
+   "say": [
+    "First, a quick guide to what was measured.",
+    "how much food a farm can grow",
+    "how many kids are too short for their age",
+    "Individuals using the Internet is measured in % of population.",
+    "Mobile cellular subscriptions is measured in per 100 people."
+   ],
+   "reveal": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "id": "s06"
+  },
+  {
+   "kind": "chart",
+   "chart": "trend",
+   "kicker": "Finding 1: the trend",
+   "heading": "Cereal yield in India",
+   "say": [
+    "The first finding is the trend.",
+    "In 2000, cereal yield was 2,287 kg per hectare. By 2023 it was 3,602 kg per hectare.",
+    "So over 23 years, it rose by 57.5%."
+   ],
+   "id": "s07"
+  },
+  {
+   "kind": "chart",
+   "chart": "compare",
+   "kicker": "Finding 2: compared with others",
+   "heading": "Where India stands (2023)",
+   "say": [
+    "Next, the study compared India with other countries.",
+    "In 2023, India was the 6th-highest of the 7 countries.",
+    "China was highest at 6,424 kg per hectare, and Thailand was lowest at 3,088 kg per hectare."
+   ],
+   "id": "s08"
+  },
+  {
+   "kind": "drivers",
+   "kicker": "Finding 3: what is linked to it",
+   "heading": "What moves cereal yield?",
+   "items": [
+    {
+     "name": "Individuals using the Internet",
+     "clear": true,
+     "up": false,
+     "say": "When individuals using the Internet rose within a country, cereal yield tended to go down."
+    },
+    {
+     "name": "Mobile cellular subscriptions",
+     "clear": false,
+     "say": "For mobile cellular subscriptions, the study found no clear link once each country's own differences were taken into account."
+    }
+   ],
+   "say": [
+    "The study then tested what goes with cereal yield rising or falling.",
+    "It compared changes inside each country over time, so fixed differences between countries do not distort the picture.",
+    "When individuals using the Internet rose within a country, cereal yield tended to go down.",
+    "For mobile cellular subscriptions, the study found no clear link once each country's own differences were taken into account."
+   ],
+   "id": "s09"
+  },
+  {
+   "kind": "points",
+   "kicker": "What it means",
+   "heading": "So what does this tell us?",
+   "points": [
+    "internet affects farming",
+    "phones don't always help"
+   ],
+   "say": [
+    "Internet use can make farming better or worse.",
+    "Mobile phones don't always help farming."
+   ],
+   "reveal": [
+    1,
+    2
+   ],
+   "id": "s10"
+  },
+  {
+   "kind": "solutions",
+   "kicker": "The solutions",
+   "heading": "How the study suggests fixing it",
+   "items": [
+    {
+     "short": "Invest in tech",
+     "because": "internet affects farming",
+     "say": "Build more internet to help farmers."
+    },
+    {
+     "short": "Teach digital skills",
+     "because": "internet affects farming",
+     "say": "Teach people how to use the internet."
+    },
+    {
+     "short": "Support mobile growth",
+     "because": "phones don't always help",
+     "say": "Make sure everyone has a phone."
+    },
+    {
+     "short": "Use tech for health",
+     "because": "internet affects farming",
+     "say": "Use phones to teach healthy habits."
+    }
+   ],
+   "say": [
+    "Based on these findings, the study proposes solutions.",
+    "internet affects farming. Build more internet to help farmers.",
+    "internet affects farming. Teach people how to use the internet.",
+    "phones don't always help. Make sure everyone has a phone.",
+    "internet affects farming. Use phones to teach healthy habits."
+   ],
+   "id": "s11"
+  },
+  {
+   "kind": "points",
+   "kicker": "Keep in mind",
+   "heading": "The limits of this study",
+   "points": [
+    "Links, not proof of cause",
+    "Only 7 countries compared",
+    "Forecasts assume the past continues"
+   ],
+   "say": [
+    "A few honest limits.",
+    "The study finds patterns in the data; it does not prove what causes what.",
+    "It compares only 7 countries, so some results are uncertain.",
+    "And forecasts assume the past pattern continues, so new policies can change the outcome."
+   ],
+   "reveal": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "id": "s12"
+  },
+  {
+   "kind": "end",
+   "kicker": "The takeaway",
+   "heading": "More tech can help farming and kids, but we need to use it right.",
+   "say": [
+    "More tech can help farming and kids, but we need to use it right.",
+    "The full paper, with all the data and methods, is in this folder.",
+    "Research by Aniket Ghosh. Thanks for watching."
+   ],
+   "id": "s13"
+  }
+ ],
+ "series": {
+  "years": [
+   2000,
+   2001,
+   2002,
+   2003,
+   2004,
+   2005,
+   2006,
+   2007,
+   2008,
+   2009,
+   2010,
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023
+  ],
+  "values": [
+   2287.0,
+   2425.7,
+   2225.6,
+   2386.1,
+   2336.7,
+   2399.8,
+   2449.4,
+   2581.8,
+   2644.0,
+   2563.4,
+   2666.4,
+   2885.2,
+   2998.1,
+   2969.9,
+   2990.6,
+   2852.4,
+   3012.9,
+   3127.6,
+   3301.1,
+   3394.1,
+   3391.0,
+   3527.9,
+   3564.0,
+   3602.0
+  ]
+ }
+}

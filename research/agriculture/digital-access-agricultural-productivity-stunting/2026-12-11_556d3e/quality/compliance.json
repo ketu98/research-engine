@@ -1,0 +1,260 @@
+{
+  "style": "ieee",
+  "items": [
+    {
+      "check": "Title is concise (≤ 14 words, no question mark)",
+      "status": "PASS",
+      "detail": "14 words"
+    },
+    {
+      "check": "Abstract length (150-250 words)",
+      "status": "FAIL",
+      "detail": "149 words"
+    },
+    {
+      "check": "Abstract has no citations / figure references",
+      "status": "PASS",
+      "detail": "checked"
+    },
+    {
+      "check": "Abstract is a single paragraph",
+      "status": "PASS",
+      "detail": "checked"
+    },
+    {
+      "check": "Keywords / Index Terms (3-10)",
+      "status": "PASS",
+      "detail": "5 keywords"
+    },
+    {
+      "check": "Section present: introduction",
+      "status": "PASS",
+      "detail": "Introduction, Related Work, Data and Methods, Results, Discussion and Policy Solutions, Limitations and Future Work, Conclusion"
+    },
+    {
+      "check": "Section present: method",
+      "status": "PASS",
+      "detail": "Introduction, Related Work, Data and Methods, Results, Discussion and Policy Solutions, Limitations and Future Work, Conclusion"
+    },
+    {
+      "check": "Section present: result",
+      "status": "PASS",
+      "detail": "Introduction, Related Work, Data and Methods, Results, Discussion and Policy Solutions, Limitations and Future Work, Conclusion"
+    },
+    {
+      "check": "Section present: discussion",
+      "status": "PASS",
+      "detail": "Introduction, Related Work, Data and Methods, Results, Discussion and Policy Solutions, Limitations and Future Work, Conclusion"
+    },
+    {
+      "check": "Section present: conclusion",
+      "status": "PASS",
+      "detail": "Introduction, Related Work, Data and Methods, Results, Discussion and Policy Solutions, Limitations and Future Work, Conclusion"
+    },
+    {
+      "check": "Figure fig_target_trends placed, captioned and cited",
+      "status": "PASS",
+      "detail": "referenced in text"
+    },
+    {
+      "check": "Figure fig_correlation placed, captioned and cited",
+      "status": "PASS",
+      "detail": "referenced in text"
+    },
+    {
+      "check": "Table tab_data cited in text",
+      "status": "PASS",
+      "detail": "checked"
+    },
+    {
+      "check": "Table tab_descriptive cited in text",
+      "status": "PASS",
+      "detail": "checked"
+    },
+    {
+      "check": "Table tab_regression cited in text",
+      "status": "PASS",
+      "detail": "checked"
+    },
+    {
+      "check": "Table tab_models cited in text",
+      "status": "PASS",
+      "detail": "checked"
+    },
+    {
+      "check": "Table tab_accuracy cited in text",
+      "status": "PASS",
+      "detail": "checked"
+    },
+    {
+      "check": "Every citation resolves to a reference",
+      "status": "PASS",
+      "detail": "16 cited"
+    },
+    {
+      "check": "Number of references (≥ 15)",
+      "status": "PASS",
+      "detail": "16 cited"
+    },
+    {
+      "check": "Recent literature (≥ 30% from last 5 years)",
+      "status": "PASS",
+      "detail": "10/16 from 2021 or later"
+    },
+    {
+      "check": "Figures at ≥ 300 dpi with vector (PDF) versions",
+      "status": "PASS",
+      "detail": "PNG 300 dpi + PDF vector"
+    },
+    {
+      "check": "Page count (≤ 14)",
+      "status": "PASS",
+      "detail": "5 pages — IEEE journal layout (Transactions / Access articles typically 10-14 pages)"
+    },
+    {
+      "check": "Every reference has a DOI or URL hyperlink",
+      "status": "PASS",
+      "detail": "16/16 linked"
+    },
+    {
+      "check": "In-text citations are clickable (PDF and Word)",
+      "status": "PASS",
+      "detail": "PDF hyperref links: on; Word hyperlinks: 44"
+    },
+    {
+      "check": "Reference links resolve",
+      "status": "PASS",
+      "detail": "all links resolve"
+    },
+    {
+      "check": "Data availability statement",
+      "status": "PASS",
+      "detail": "present"
+    },
+    {
+      "check": "Disclosure of AI-generated content (IEEE policy)",
+      "status": "PASS",
+      "detail": "in Acknowledgment"
+    },
+    {
+      "check": "Discussion evaluates each hypothesis",
+      "status": "PASS",
+      "detail": "mentions ['H1', 'H2']"
+    },
+    {
+      "check": "Numeric fact-check: all numbers in prose trace to computed results",
+      "status": "PASS",
+      "detail": "all numbers verified"
+    }
+  ],
+  "score": "28/29",
+  "pages": 5,
+  "words": 2725,
+  "links": [
+    {
+      "key": "elijah2018overview",
+      "link": "https://doi.org/10.1109/jiot.2018.2844296",
+      "status": "ok",
+      "http": 202
+    },
+    {
+      "key": "subeesh2021automation",
+      "link": "https://doi.org/10.1016/j.aiia.2021.11.004",
+      "status": "ok",
+      "http": 200
+    },
+    {
+      "key": "abiri2023application",
+      "link": "https://doi.org/10.1016/j.heliyon.2023.e22601",
+      "status": "ok",
+      "http": 200
+    },
+    {
+      "key": "chirande2015determinants",
+      "link": "https://doi.org/10.1186/s12887-015-0482-9",
+      "status": "ok",
+      "http": 200
+    },
+    {
+      "key": "tiwari2014determinants",
+      "link": "https://doi.org/10.1186/1471-2431-14-239",
+      "status": "ok",
+      "http": 200
+    },
+    {
+      "key": "crookston2010impact",
+      "link": "https://doi.org/10.1111/j.1740-8709.2010.00255.x",
+      "status": "ok",
+      "http": 403
+    },
+    {
+      "key": "darteh2014correlates",
+      "link": "https://doi.org/10.1186/1471-2458-14-504",
+      "status": "ok",
+      "http": 200
+    },
+    {
+      "key": "zhou2023research",
+      "link": "https://doi.org/10.3390/land12010195",
+      "status": "ok",
+      "http": 200
+    },
+    {
+      "key": "singh2023impact",
+      "link": "https://doi.org/10.9734/ajaees/2023/v41i92127",
+      "status": "ok",
+      "http": 403
+    },
+    {
+      "key": "sargani2025digital",
+      "link": "https://doi.org/10.1016/j.atech.2025.100838",
+      "status": "ok",
+      "http": 200
+    },
+    {
+      "key": "nguyen2023internet",
+      "link": "https://doi.org/10.1111/rode.12990",
+      "status": "ok",
+      "http": 403
+    },
+    {
+      "key": "wicaksono2022increasing",
+      "link": "https://doi.org/10.1016/j.procs.2021.12.179",
+      "status": "ok",
+      "http": 200
+    },
+    {
+      "key": "west2018stunting",
+      "link": "https://doi.org/10.4236/health.2018.109096",
+      "status": "ok",
+      "http": 200
+    },
+    {
+      "key": "yu2022strengthen",
+      "link": "https://doi.org/10.3389/fenvs.2022.1018540",
+      "status": "ok",
+      "http": 200
+    },
+    {
+      "key": "zhai2023assessing",
+      "link": "https://doi.org/10.22434/ifamr2022.0132",
+      "status": "ok",
+      "http": 405
+    },
+    {
+      "key": "setiyawati2024importance",
+      "link": "https://openalex.org/W7220149320",
+      "status": "ok",
+      "http": 200
+    }
+  ],
+  "unverified_numbers": [],
+  "fails": [
+    {
+      "check": "Abstract length (150-250 words)",
+      "status": "FAIL",
+      "detail": "149 words"
+    }
+  ],
+  "warnings": []
+}

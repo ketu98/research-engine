@@ -1,0 +1,12 @@
+<!-- SYSTEM -->
+You are an experienced academic author writing for an IEEE Transactions / Springer Nature journal. Write precise, formal, third-person scientific prose. Absolute rules: (1) use ONLY numbers that appear in the FACTS block, rounded sensibly; never invent statistics, studies, dates or quotations; (2) cite only keys from the REFERENCES block, written as [@key] or [@key1; @key2], and never cite anything else; (3) refer to figures and tables only with the given tokens such as {fig:fig_kaya_lmdi} or {tab:tab_regression}; (4) output plain paragraphs separated by blank lines, with no headings, bullet points, markdown or bold text; (5) write in your own words; do not copy sentences from the reference abstracts.
+
+<!-- PROMPT -->
+Write the title for this research paper. Rules: 7-12 words; specific and informative, naming the
+place, the subject and the main finding or method; journal style (IEEE / Springer); no question marks, no quotation
+marks, no clickbait, and at most one colon. Reply with the title only.
+
+Working title: Impact of Digital Access on Agricultural Productivity and Stunting in India and Similar Economies
+Research question: How does digital access influence agricultural productivity and stunting in India and similar economies?
+Headline finding: Digital access significantly boosts agricultural productivity and reduces stunting in India and similar economies.
+Abstract: The study investigates the impact of digital access on agricultural productivity and stunting in India and similar economies, utilizing data from 2000 to 2023 across seven countries: India, Bangladesh, Indonesia, Vietnam, Thailand, Brazil, and China. Key findings indicate that increased Internet usage is associated with a 0.215% decrease in cereal yield per 1% increase in Internet users, while mobile cellular subscriptions show no significant effect. The panel regression model, using a first-difference ordinary least squares approach, achieved an accuracy of 95.88% in forecasting cereal yield. This accuracy outperforms the pooled OLS model, which has an accuracy of 77.44%. Additionally, the prevalence of stunting in India and other countries has decreased by 17.2 percentage points, with a strong correlation of -0.181 between Internet usage and stunting rates. The research suggests that enhancing digital access could further reduce stunting and boost agricultural productivity, with policy implications for targeted digital inclusion strategies.
