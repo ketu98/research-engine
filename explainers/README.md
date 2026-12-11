@@ -2,7 +2,11 @@
 
 Plain-language video explainers of every study in [research/](../research), for readers with no technical background. Each folder has the video (with captions), subtitles, the script and the paper.
 
-_26 explainers. Auto-updated after every run._
+_27 explainers. Auto-updated after every run._
+
+### [Water Stress in India](water/water-stress-agriculture/2026-12-11_2c360f/README.md)
+
+`water` · 2026-12-11 · [Watch](water/water-stress-agriculture/2026-12-11_2c360f/explainer.mp4) · [Vertical](water/water-stress-agriculture/2026-12-11_2c360f/explainer_vertical.mp4) · [Captions](water/water-stress-agriculture/2026-12-11_2c360f/captions.srt) · [Script](water/water-stress-agriculture/2026-12-11_2c360f/script.md) · [Paper](water/water-stress-agriculture/2026-12-11_2c360f/paper.pdf)
 
 ### [Energy and Kids' Health](public-health/renewable-energy-on-stunting-education/2026-12-10_2bfab0/README.md)
 

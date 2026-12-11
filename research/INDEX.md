@@ -70,5 +70,6 @@ Every study produced by research-engine, grouped by domain. Regenerated after ea
 
 | Date | Title | Status | Similarity | Standards | Files |
 |---|---|---|---|---|---|
+| 2026-12-11 | Rising Water Stress in India: Drivers and Productivity Gains in Agricultural Water Use | complete | 28.6% | 31/32 | [PDF](water/water-stress-agriculture/2026-12-11_2c360f/paper/paper.pdf) · [Word](water/water-stress-agriculture/2026-12-11_2c360f/paper/paper.docx) · [folder](water/water-stress-agriculture/2026-12-11_2c360f) |
 | 2026-12-06 | Evolution of Water Stress and Agricultural Withdrawal in India: 1995 to 2022 | complete | 27.4% | 30/32 | [PDF](water/water-stress-agriculture/2026-12-06_2b1e79/paper/paper.pdf) · [Word](water/water-stress-agriculture/2026-12-06_2b1e79/paper/paper.docx) · [folder](water/water-stress-agriculture/2026-12-06_2b1e79) |
 | 2026-12-03 | Evolution of Water Stress in India: Role of Agricultural Withdrawal and Productivity Improvement | complete | 3.1% | 32/32 | [PDF](water/water-stress-agriculture/2026-12-03_f431b1/paper/paper.pdf) · [Word](water/water-stress-agriculture/2026-12-03_f431b1/paper/paper.docx) · [folder](water/water-stress-agriculture/2026-12-03_f431b1) |

@@ -27,7 +27,18 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_26 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_27 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Rising Water Stress in India: Drivers and Productivity Gains in Agricultural Water Use](research/water/water-stress-agriculture/2026-12-11_2c360f)
+
+`water` · 2026-12-11 · [PDF](research/water/water-stress-agriculture/2026-12-11_2c360f/paper/paper.pdf) · [Word](research/water/water-stress-agriculture/2026-12-11_2c360f/paper/paper.docx) · [Notebook](research/water/water-stress-agriculture/2026-12-11_2c360f/notebook/reproduce.ipynb) · [Explainer video](explainers/water/water-stress-agriculture/2026-12-11_2c360f/README.md) · standards 31/32 · similarity 28.62%
+
+- **Problem:** India faces increasing freshwater stress, with agricultural water withdrawal contributing significantly. This study analyzes trends and drivers of water stress in India and other countries, highlighting the need for sustainable water management practices.
+- **What it does:** We used data from 1995 to 2022, including agricultural water withdrawal, water productivity, and population, to model and forecast water stress levels using machine learning and econometric methods.
+- **Answer:** India's water stress is projected to rise slightly, driven by agricultural water use and population growth.
+- **Proposed solutions:** (1) Implement water-saving irrigation techniques to reduce agricultural water withdrawal. (2) Enhance water productivity through technological and management innovations. (3) Develop policies to balance agricultural water use with environmental and social needs. (4) Strengthen water management and governance to ensure sustainable use. (5) Promote water-efficient crops and practices to adapt to increasing stress.
+- **Models:** forecasting = Gradient-boosting AR (best of 9); explanation = Country FE + trends (best of 7); writer = ollama (qwen2.5:7b)
+- **Accuracy:** forecasting 99.95%, explanatory 94.42%; previous study 99.95% as reported, 99.95% on the same test
 
 ### [Renewable Energy and Stunting in India and Similar Economies](research/public-health/renewable-energy-on-stunting-education/2026-12-10_2bfab0)
 
@@ -226,16 +237,6 @@ _26 completed studies. Auto-updated after every run; full list in [research/INDE
 - **Answer:** Digital access significantly impacts economic growth and poverty reduction in India and similar economies.
 - **Proposed solutions:** (1) Increase investment in mobile infrastructure to boost GDP growth (2) Implement policies to enhance internet access, particularly in rural areas, to mitigate its negative impact on GDP growth (3) Promote digital literacy programs to maximize the benefits of increased digital access (4) Target poverty reduction strategies towards regions with lower internet penetration (5) Encourage innovation and entrepreneurship through improved digital connectivity
 - **Models:** forecasting = None (best of 0); explanation = Ridge (FE) (best of 7); writer = ollama (qwen2.5:7b)
-
-### [Impact of Renewable Energy on Economic Growth and Poverty in India and Similar Economies](research/economic-development/renewable-energy-economic-growth-poverty-india/2026-12-05_2cf02a)
-
-`economic-development` · 2026-12-05 · [PDF](research/economic-development/renewable-energy-economic-growth-poverty-india/2026-12-05_2cf02a/paper/paper.pdf) · [Word](research/economic-development/renewable-energy-economic-growth-poverty-india/2026-12-05_2cf02a/paper/paper.docx) · [Notebook](research/economic-development/renewable-energy-economic-growth-poverty-india/2026-12-05_2cf02a/notebook/reproduce.ipynb) · [Explainer video](explainers/economic-development/renewable-energy-economic-growth-poverty-india/2026-12-05_2cf02a/README.md) · standards 27/29 · similarity 8.84%
-
-- **Problem:** This study examines how renewable energy investment affects economic growth and poverty reduction in India and similar economies, addressing the relevance of sustainable development in emerging markets.
-- **What it does:** The research analyzed data from 2000 to 2023 on GDP growth, renewable energy consumption, poverty rates, and other indicators across India and six other countries using statistical and machine learning methods.
-- **Answer:** Investing in renewable energy significantly boosts GDP growth and reduces poverty in India and similar economies.
-- **Proposed solutions:** (1) Increase investment in renewable energy to boost GDP growth. (2) Enhance access to renewable energy to reduce poverty rates. (3) Promote education by increasing school enrollment rates. (4) Implement policies to support sustainable economic growth. (5) Strengthen infrastructure to support renewable energy adoption.
-- **Models:** forecasting = None (best of 0); explanation = Random forest (best of 7); writer = ollama (qwen2.5:7b)
 
 <!-- STUDIES:END -->
 

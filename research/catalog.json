@@ -2496,5 +2496,122 @@
     "llm_label": "ollama (qwen2.5:7b)",
     "explainer": "explainers/water/water-stress-agriculture/2026-12-06_2b1e79",
     "_path": "water/water-stress-agriculture/2026-12-06_2b1e79"
+  },
+  {
+    "slug": "water-stress-agriculture",
+    "domain": "water",
+    "title": "Rising Water Stress in India: Drivers and Productivity Gains in Agricultural Water Use",
+    "created": "2026-12-11T02:10:07",
+    "status": "complete",
+    "topic_input": null,
+    "style": "ieee",
+    "llm_provider": "gemini,groq,ollama,github",
+    "updated": "2026-12-11T03:22:03",
+    "working_title": "Agricultural Water Withdrawal and Rising Freshwater Stress in India",
+    "pdf": true,
+    "llm": "ollama",
+    "llm_model": "qwen2.5:7b",
+    "llm_failed_calls": [],
+    "similarity_index": 28.62,
+    "similarity_verdict": "FAIL",
+    "compliance_score": "31/32",
+    "pages": 6,
+    "words": 826,
+    "headline": {
+      "forecast_end": {
+        "year": 2032,
+        "mean": 66.53,
+        "lo95": 66.4,
+        "hi95": 66.65
+      }
+    },
+    "accuracy": {
+      "definition": "Accuracy = 100% minus the mean absolute percentage error (MAPE) on held-out years in cross-validation",
+      "forecast": {
+        "model": "Gradient-boosting AR",
+        "model_id": "gradient_boosting_autoregression",
+        "mape_pct": 0.046,
+        "accuracy_pct": 99.95
+      },
+      "forecast_benchmark": {
+        "model": "Naive drift",
+        "accuracy_pct": 97.58
+      },
+      "forecast_gain_over_benchmark_pp": 2.37,
+      "explanatory": {
+        "model": "Country FE + trends",
+        "model_id": "country_fe_with_trends",
+        "mape_pct": 5.585,
+        "accuracy_pct": 94.42
+      },
+      "explanatory_benchmark": {
+        "model": "Pooled OLS",
+        "accuracy_pct": 65.69
+      },
+      "previous_study": {
+        "date": "2026-12-06",
+        "model": "Gradient-boosting AR",
+        "model_id": "gradient_boosting_autoregression",
+        "reported_accuracy_pct": 99.95,
+        "reported_method": "rolling-origin cross-validation",
+        "note": null,
+        "same_test_accuracy_pct": 99.95,
+        "improvement_same_test_pp": 0.0,
+        "improvement_vs_reported_pp": 0.0
+      }
+    },
+    "notebook": "notebook/reproduce.ipynb",
+    "notebook_executed": true,
+    "summary": {
+      "problem_statement": "India faces increasing freshwater stress, with agricultural water withdrawal contributing significantly. This study analyzes trends and drivers of water stress in India and other countries, highlighting the need for sustainable water management practices.",
+      "what_we_did": "We used data from 1995 to 2022, including agricultural water withdrawal, water productivity, and population, to model and forecast water stress levels using machine learning and econometric methods.",
+      "key_findings": [
+        "Water stress in India increased by 9.48 percentage points from 1995 to 2022.",
+        "Agricultural water withdrawal has declined by 1.31 percentage points over the same period.",
+        "Water productivity has improved by 330.2% from 1995 to 2022.",
+        "The level of water stress in India in 2022 was 66.49%.",
+        "Water stress in India is correlated with agricultural water withdrawal and inversely with water productivity.",
+        "Forecast models predict a slight increase in water stress to 66.53% by 2032."
+      ],
+      "proposed_solutions": [
+        "Implement water-saving irrigation techniques to reduce agricultural water withdrawal.",
+        "Enhance water productivity through technological and management innovations.",
+        "Develop policies to balance agricultural water use with environmental and social needs.",
+        "Strengthen water management and governance to ensure sustainable use.",
+        "Promote water-efficient crops and practices to adapt to increasing stress."
+      ],
+      "one_line": "India's water stress is projected to rise slightly, driven by agricultural water use and population growth.",
+      "models": {
+        "writer_llm": "ollama",
+        "forecasting_selected": "Gradient-boosting AR",
+        "forecasting_candidates": [
+          "Gradient-boosting AR",
+          "Damped ETS(A,Ad,N)",
+          "Ensemble (top 3)",
+          "Theta",
+          "Ridge autoregression",
+          "Auto-ARIMA",
+          "Naive drift",
+          "Holt ETS(A,A,N)",
+          "Log-linear trend"
+        ],
+        "explanatory_selected": "Country FE + trends",
+        "explanatory_candidates": [
+          "Country FE + trends",
+          "First-difference OLS",
+          "Country FE",
+          "Ridge (FE)",
+          "Gradient boosting",
+          "Random forest",
+          "Pooled OLS"
+        ],
+        "inference": "Two-way fixed effects (country-clustered SE)",
+        "decomposition": null,
+        "decoupling": null
+      }
+    },
+    "llm_label": "ollama (qwen2.5:7b)",
+    "explainer": "explainers/water/water-stress-agriculture/2026-12-11_2c360f",
+    "_path": "water/water-stress-agriculture/2026-12-11_2c360f"
   }
 ]

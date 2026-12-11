@@ -1,0 +1,105 @@
+{
+  "similarity_index_pct": 28.62,
+  "largest_single_source_pct": 22.99,
+  "words_checked": 870,
+  "sources_checked": 52,
+  "per_source": [
+    {
+      "source": "own-paper:water/water-stress-agriculture/2026-12-03_f431b1",
+      "matched_words": 200,
+      "pct": 22.99
+    },
+    {
+      "source": "own-paper:water/water-stress-agriculture/2026-12-06_2b1e79",
+      "matched_words": 178,
+      "pct": 20.46
+    },
+    {
+      "source": "own-paper:economic-development/renewable-energy-economic-growth-poverty-india/2026-12-05_2cf02a",
+      "matched_words": 28,
+      "pct": 3.22
+    },
+    {
+      "source": "own-paper:economic-development/digital-access-economic-growth-poverty/2026-12-05_1e56c0",
+      "matched_words": 19,
+      "pct": 2.18
+    },
+    {
+      "source": "own-paper:economic-development/digital-access-manufacturing-growth-poverty/2026-12-05_d00230",
+      "matched_words": 14,
+      "pct": 1.61
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "matched_words": 13,
+      "pct": 1.49
+    },
+    {
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-10_34f5ca",
+      "matched_words": 12,
+      "pct": 1.38
+    },
+    {
+      "source": "own-paper:public-health/renewable-energy-on-stunting-child-health/2026-12-07_7ccda5",
+      "matched_words": 12,
+      "pct": 1.38
+    },
+    {
+      "source": "own-paper:economic-development/digital-access-manufacturing-poverty/2026-12-05_a25b5d",
+      "matched_words": 11,
+      "pct": 1.26
+    },
+    {
+      "source": "own-paper:public-health/renewable-energy-economic-growth-stunting/2026-12-08_8c95be",
+      "matched_words": 11,
+      "pct": 1.26
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-06_ceb300",
+      "matched_words": 11,
+      "pct": 1.26
+    },
+    {
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-09_3369fc",
+      "matched_words": 10,
+      "pct": 1.15
+    },
+    {
+      "source": "own-paper:public-health/renewable-energy-on-stunting-education/2026-12-10_2bfab0",
+      "matched_words": 10,
+      "pct": 1.15
+    },
+    {
+      "source": "own-paper:economic-development/renewable-energy-economic-growth-urbanization-india/2026-12-10_41923c",
+      "matched_words": 9,
+      "pct": 1.03
+    },
+    {
+      "source": "own-paper:public-health/renewable-energy-on-stunting-and-education/2026-12-10_7a4ac2",
+      "matched_words": 9,
+      "pct": 1.03
+    }
+  ],
+  "paraphrase_flags": [
+    {
+      "sentence": "Water productivity, measured as constant 2015 US\\Delta \\ln x_{t}\\alpha_{i}\\tau_{t} GDP per m³, improved significantly, increasing by 330.2% from 1.074 in 1995 to 4.619 in 2022, with a compound annual growth rate (CAGR) of 5.55%.",
+      "source": "own-paper:water/water-stress-agriculture/2026-12-03_f431b1",
+      "match": "Water productivity improved significantly, increasing by 330.2% from 1.074 constant 2015 US\\Delta \\ln x_{t}\\alpha_{i}\\tau_{t} GDP per m3, increased from 1.074 in 1995 to 4.619 in 2022, with a compound annual growth rate (CAGR) of 5.55%.",
+      "cosine": 0.835
+    },
+    {
+      "sentence": "Based on these findings, several concrete policy solutions can be proposed to address the rising water stress in India:\n\n1.",
+      "source": "own-paper:water/water-stress-agriculture/2026-12-03_f431b1",
+      "match": "Based on these findings, several concrete policy solutions can be proposed to address the rising water stress in India:\n\n1.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The level of water stress in India has increased from 57.014% in 1995 to 66.492% in 2022, a rise of 9.48 percentage points.",
+      "source": "own-paper:water/water-stress-agriculture/2026-12-06_2b1e79",
+      "match": "The level of water stress in India has increased from 57.014% in 1995 to 66.492% in 2022, a rise of 9.48 percentage points, which is consistent with the global trend observed in the data.",
+      "cosine": 0.844
+    }
+  ],
+  "verdict": "FAIL",
+  "thresholds": "PASS if overall < 15%, no single source >= 5%, and at most 2 near-identical sentences (common editorial screening levels; each journal sets its own)."
+}
