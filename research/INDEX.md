@@ -37,6 +37,7 @@ Every study produced by research-engine, grouped by domain. Regenerated after ea
 
 | Date | Title | Status | Similarity | Standards | Files |
 |---|---|---|---|---|---|
+| 2026-12-11 | Sanitation, Income and Child Stunting in South Asia | complete | 36.7% | 30/32 | [PDF](food-security/child-stunting-food-security/2026-12-11_1eed74/paper/paper.pdf) · [Word](food-security/child-stunting-food-security/2026-12-11_1eed74/paper/paper.docx) · [folder](food-security/child-stunting-food-security/2026-12-11_1eed74) |
 | 2026-12-07 | Sanitation, Income and Child Stunting in South Asia | complete | 26.8% | 27/32 | [PDF](food-security/child-stunting-food-security/2026-12-07_2bbdb7/paper/paper.pdf) · [Word](food-security/child-stunting-food-security/2026-12-07_2bbdb7/paper/paper.docx) · [folder](food-security/child-stunting-food-security/2026-12-07_2bbdb7) |
 | 2026-12-03 | Sanitation Access and Income: Their Impact on Child Stunting in South Asia | complete | 15.2% | 28/32 | [PDF](food-security/child-stunting-food-security/2026-12-03_8a95dd/paper/paper.pdf) · [Word](food-security/child-stunting-food-security/2026-12-03_8a95dd/paper/paper.docx) · [folder](food-security/child-stunting-food-security/2026-12-03_8a95dd) |
 

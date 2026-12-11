@@ -1,0 +1,207 @@
+1
+00:00:00,650 --> 00:00:02,335
+Child Stunting in India.
+
+2
+00:00:02,685 --> 00:00:05,800
+Here is the research, explained in plain language.
+
+3
+00:00:07,150 --> 00:00:10,713
+In 2000, 50% of Indian kids were shorter.
+
+4
+00:00:11,063 --> 00:00:13,943
+Now it’s 33%, but still too high.
+
+5
+00:00:14,293 --> 00:00:19,797
+In 2023, child growth in India stood at 32.8%.
+
+6
+00:00:20,147 --> 00:00:25,011
+And prevalence of undernourishment is 11.5% of population.
+
+7
+00:00:26,383 --> 00:00:28,922
+Better health and money help kids grow taller.
+
+8
+00:00:29,272 --> 00:00:31,277
+Cleaner toilets and food matter too.
+
+9
+00:00:32,650 --> 00:00:35,594
+Many Indian kids are shorter than they should be.
+
+10
+00:00:35,944 --> 00:00:38,440
+Why is this happening, and can we fix it?
+
+11
+00:00:39,817 --> 00:00:42,995
+Here is what the study actually did, step by step.
+
+12
+00:00:43,345 --> 00:00:47,143
+It collected 24 years of official data from the World Bank.
+
+13
+00:00:47,493 --> 00:00:50,586
+It put India side by side with 6 other countries.
+
+14
+00:00:50,936 --> 00:00:55,928
+It measured how fast things changed, and whether the change is real or just noise.
+
+15
+00:00:56,278 --> 00:00:59,478
+It tested which factors move child growth up or down.
+
+16
+00:00:59,828 --> 00:01:05,161
+And it made 9 forecasting models compete, then used the most accurate one to look ahead.
+
+17
+00:01:06,517 --> 00:01:08,863
+First, a quick guide to what was measured.
+
+18
+00:01:09,213 --> 00:01:11,347
+Kids not growing as tall as they should.
+
+19
+00:01:11,697 --> 00:01:15,921
+Prevalence of undernourishment is measured in % of population.
+
+20
+00:01:16,271 --> 00:01:18,041
+Having clean toilets to use.
+
+21
+00:01:18,391 --> 00:01:24,834
+GDP per capita (constant 2015 US$) is measured in US$.
+
+22
+00:01:26,217 --> 00:01:28,073
+The first finding is the trend.
+
+23
+00:01:28,423 --> 00:01:35,932
+In 2000, child growth was 50%. By 2023 it was 32.8%.
+
+24
+00:01:36,282 --> 00:01:40,890
+So over 23 years, it fell by 17.2 percentage points.
+
+25
+00:01:42,250 --> 00:01:45,258
+Next, the study compared India with other countries.
+
+26
+00:01:45,608 --> 00:01:50,557
+In 2023, India was the 4th-highest of the 7 countries.
+
+27
+00:01:50,907 --> 00:01:58,438
+Ethiopia was highest at 35.6%, and Indonesia was lowest at 23.1%.
+
+28
+00:01:59,817 --> 00:02:03,934
+The study then tested what goes with child growth rising or falling.
+
+29
+00:02:04,284 --> 00:02:11,857
+It compared changes inside each country over time, so fixed differences between countries do not distort the picture.
+
+30
+00:02:12,207 --> 00:02:19,631
+For prevalence of undernourishment, the study found no clear link once each country's own differences were taken into account.
+
+31
+00:02:19,981 --> 00:02:27,576
+For basic sanitation services, the study found no clear link once each country's own differences were taken into account.
+
+32
+00:02:27,926 --> 00:02:35,222
+For GDP per capita, the study found no clear link once each country's own differences were taken into account.
+
+33
+00:02:36,583 --> 00:02:38,631
+Finally, the study looked ahead.
+
+34
+00:02:38,981 --> 00:02:48,923
+Its best model expects about 28.7% by 2033, lower than the 32.8% of 2023.
+
+35
+00:02:49,273 --> 00:02:54,649
+The likely range is between 27.2% and 30.2%.
+
+36
+00:02:56,017 --> 00:03:01,222
+How reliable is that forecast? The study made 9 forecasting methods compete.
+
+37
+00:03:01,572 --> 00:03:05,583
+Each had to predict years it had not seen, like a practice exam.
+
+38
+00:03:05,933 --> 00:03:13,335
+The winner, a machine-learning model (gradient boosting), was off by about 0.73% on average.
+
+39
+00:03:13,685 --> 00:03:18,165
+Simply extending the past trend was off by about 2.4%.
+
+40
+00:03:19,517 --> 00:03:20,989
+We found ways to help.
+
+41
+00:03:21,339 --> 00:03:23,003
+Cleaner toilets help a lot.
+
+42
+00:03:24,383 --> 00:03:27,818
+Based on these findings, the study proposes solutions.
+
+43
+00:03:28,168 --> 00:03:31,645
+reduce stunting. More toilets help kids grow taller.
+
+44
+00:03:31,995 --> 00:03:35,302
+reduce stunting. More food helps kids grow better.
+
+45
+00:03:35,652 --> 00:03:39,087
+reduce stunting. Richer countries have healthier kids.
+
+46
+00:03:40,450 --> 00:03:41,901
+A few honest limits.
+
+47
+00:03:42,251 --> 00:03:46,859
+The study finds patterns in the data; it does not prove what causes what.
+
+48
+00:03:47,209 --> 00:03:51,198
+It compares only 7 countries, so some results are uncertain.
+
+49
+00:03:51,548 --> 00:03:57,073
+And forecasts assume the past pattern continues, so new policies can change the outcome.
+
+50
+00:03:58,450 --> 00:04:01,991
+Cleaner toilets and better food can help kids grow taller.
+
+51
+00:04:02,341 --> 00:04:06,117
+The full paper, with all the data and methods, is in this folder.
+
+52
+00:04:06,467 --> 00:04:09,582
+Research by Aniket Ghosh. Thanks for watching.

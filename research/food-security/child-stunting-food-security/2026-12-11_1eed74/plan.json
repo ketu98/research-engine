@@ -1,0 +1,81 @@
+{
+  "slug": "child-stunting-food-security",
+  "domain": "food-security",
+  "urgency": 4,
+  "sdg": [
+    2,
+    3
+  ],
+  "title": "Sanitation, Income and Child Stunting in South Asia",
+  "question": "Which factors best explain differences in child stunting across countries and over time?",
+  "hypotheses": [
+    "H1: Sanitation access explains stunting beyond income.",
+    "H2: Undernourishment declines faster than stunting."
+  ],
+  "focus_country": "IND",
+  "comparators": [
+    "BGD",
+    "PAK",
+    "NPL",
+    "IDN",
+    "NGA",
+    "ETH"
+  ],
+  "years": [
+    2000,
+    2023
+  ],
+  "indicators": [
+    {
+      "id": "stunting",
+      "label": "Stunting prevalence (under-5, modeled estimate)",
+      "unit": "%",
+      "source": "worldbank",
+      "code": "SH.STA.STNT.ME.ZS",
+      "role": "target"
+    },
+    {
+      "id": "undernourish",
+      "label": "Prevalence of undernourishment",
+      "unit": "% of population",
+      "source": "worldbank",
+      "code": "SN.ITK.DEFC.ZS",
+      "role": "driver"
+    },
+    {
+      "id": "sanitation",
+      "label": "Basic sanitation services",
+      "unit": "% of population",
+      "source": "worldbank",
+      "code": "SH.STA.BASS.ZS",
+      "role": "driver"
+    },
+    {
+      "id": "gdp_pc",
+      "label": "GDP per capita (constant 2015 US$)",
+      "unit": "US$",
+      "source": "worldbank",
+      "code": "NY.GDP.PCAP.KD",
+      "role": "driver"
+    }
+  ],
+  "analyses": [
+    "descriptive",
+    "trend",
+    "correlation",
+    "panel_regression",
+    "forecast"
+  ],
+  "keywords": [
+    "stunting",
+    "nutrition",
+    "sanitation",
+    "food security"
+  ],
+  "literature_queries": [
+    "child stunting sanitation income cross-country",
+    "India stunting determinants"
+  ],
+  "seed_references": [],
+  "topic_input": "Sanitation, Income and Child Stunting in South Asia"
+}

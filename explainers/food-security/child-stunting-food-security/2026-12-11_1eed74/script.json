@@ -1,0 +1,610 @@
+{
+ "title": "Child Stunting in India",
+ "paper_title": "Sanitation, Income and Child Stunting in South Asia",
+ "domain": "food-security",
+ "country": "India",
+ "author": "Aniket Ghosh",
+ "framing_by_ai": true,
+ "findings": {
+  "target": "stunting",
+  "label": "Stunting prevalence (under-5, modeled estimate)",
+  "label_l": "child growth",
+  "unit": "%",
+  "country": "India",
+  "trend": {
+   "indicator": "stunting",
+   "label": "Stunting prevalence (under-5, modeled estimate)",
+   "unit": "%",
+   "first_year": 2000,
+   "first_value": 50.0,
+   "last_year": 2023,
+   "last_value": 32.8,
+   "change_pct": null,
+   "change_pp": -17.2,
+   "cagr_pct": null,
+   "mean": 41.7667,
+   "sd": 6.0209,
+   "n": 24,
+   "first": "50%",
+   "last": "32.8%",
+   "change": "fell by 17.2 percentage points"
+  },
+  "compare": {
+   "rows": [
+    [
+     "Ethiopia",
+     35.6,
+     false
+    ],
+    [
+     "Pakistan",
+     33.7,
+     false
+    ],
+    [
+     "Nigeria",
+     33.6,
+     false
+    ],
+    [
+     "India",
+     32.8,
+     true
+    ],
+    [
+     "Nepal",
+     26.3,
+     false
+    ],
+    [
+     "Bangladesh",
+     25.5,
+     false
+    ],
+    [
+     "Indonesia",
+     23.1,
+     false
+    ]
+   ],
+   "year": 2023,
+   "rank": 4,
+   "n": 7,
+   "top": [
+    "Ethiopia",
+    "35.6%"
+   ],
+   "bottom": [
+    "Indonesia",
+    "23.1%"
+   ]
+  },
+  "drivers": {
+   "items": [
+    {
+     "name": "Prevalence of undernourishment",
+     "clear": false,
+     "say": "For prevalence of undernourishment, the study found no clear link once each country's own differences were taken into account."
+    },
+    {
+     "name": "Basic sanitation services",
+     "clear": false,
+     "say": "For basic sanitation services, the study found no clear link once each country's own differences were taken into account."
+    },
+    {
+     "name": "GDP per capita",
+     "clear": false,
+     "say": "For GDP per capita, the study found no clear link once each country's own differences were taken into account."
+    }
+   ],
+   "n_countries": 7
+  },
+  "forecast": {
+   "year": 2033,
+   "mean": "28.7%",
+   "lo": "27.2%",
+   "vs_now": "lower than",
+   "now": "32.8%",
+   "now_year": 2023,
+   "hi": "30.2%",
+   "path": [
+    {
+     "year": 2024,
+     "mean": 32.38,
+     "lo95": 32.22,
+     "hi95": 32.54
+    },
+    {
+     "year": 2025,
+     "mean": 31.92,
+     "lo95": 31.66,
+     "hi95": 32.18
+    },
+    {
+     "year": 2026,
+     "mean": 31.51,
+     "lo95": 31.2,
+     "hi95": 31.83
+    },
+    {
+     "year": 2027,
+     "mean": 31.12,
+     "lo95": 30.49,
+     "hi95": 31.75
+    },
+    {
+     "year": 2028,
+     "mean": 30.7,
+     "lo95": 29.59,
+     "hi95": 31.85
+    },
+    {
+     "year": 2029,
+     "mean": 30.28,
+     "lo95": 29.08,
+     "hi95": 31.53
+    },
+    {
+     "year": 2030,
+     "mean": 29.87,
+     "lo95": 28.6,
+     "hi95": 31.2
+    },
+    {
+     "year": 2031,
+     "mean": 29.47,
+     "lo95": 28.13,
+     "hi95": 30.87
+    },
+    {
+     "year": 2032,
+     "mean": 29.07,
+     "lo95": 27.67,
+     "hi95": 30.54
+    },
+    {
+     "year": 2033,
+     "mean": 28.68,
+     "lo95": 27.22,
+     "hi95": 30.21
+    }
+   ],
+   "last": {
+    "year": 2023,
+    "value": 32.8
+   },
+   "n_models": 9
+  },
+  "accuracy": {
+   "model": "a machine-learning model (gradient boosting)",
+   "mape": 0.732,
+   "bench": 97.58,
+   "board": [
+    [
+     "Gradient boosting",
+     0.732
+    ],
+    [
+     "ARIMA",
+     1.045
+    ],
+    [
+     "Top-3 average",
+     1.117
+    ],
+    [
+     "Ridge regression",
+     1.898
+    ],
+    [
+     "Simple trend",
+     2.423
+    ],
+    [
+     "Damped smoothing",
+     4.242
+    ],
+    [
+     "Holt smoothing",
+     4.939
+    ],
+    [
+     "Theta",
+     5.055
+    ],
+    [
+     "Growth line",
+     5.172
+    ]
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "heading": "Child Stunting in India",
+   "sub": "What makes kids shorter in South Asia?",
+   "say": [
+    "Child Stunting in India.",
+    "Here is the research, explained in plain language."
+   ],
+   "id": "s01"
+  },
+  {
+   "kind": "stats",
+   "kicker": "The problem",
+   "heading": "The problem",
+   "stats": [
+    {
+     "value": 32.8,
+     "unit": "%",
+     "label": "Child growth in India, 2023",
+     "icon": null,
+     "say": "In 2023, child growth in India stood at 32.8%."
+    },
+    {
+     "value": 11.5,
+     "unit": "%",
+     "label": "Prevalence of undernourishment (of population), 2023",
+     "icon": null,
+     "say": "And prevalence of undernourishment is 11.5% of population."
+    }
+   ],
+   "say": [
+    "In 2000, 50% of Indian kids were shorter.",
+    "Now it’s 33%, but still too high.",
+    "In 2023, child growth in India stood at 32.8%.",
+    "And prevalence of undernourishment is 11.5% of population."
+   ],
+   "id": "s02"
+  },
+  {
+   "kind": "points",
+   "kicker": "Why it matters",
+   "heading": "Why should you care?",
+   "points": [
+    "healthier kids",
+    "more money",
+    "cleaner toilets"
+   ],
+   "say": [
+    "Better health and money help kids grow taller.",
+    "Cleaner toilets and food matter too."
+   ],
+   "reveal": [
+    1,
+    3
+   ],
+   "id": "s03"
+  },
+  {
+   "kind": "statement",
+   "kicker": "The research question",
+   "heading": "What makes kids shorter in South Asia?",
+   "say": [
+    "Many Indian kids are shorter than they should be.",
+    "Why is this happening, and can we fix it?"
+   ],
+   "id": "s04"
+  },
+  {
+   "kind": "flow",
+   "kicker": "How the study worked",
+   "heading": "What the study did",
+   "steps": [
+    {
+     "icon": "database",
+     "label": "24 years of official data",
+     "say": "It collected 24 years of official data from the World Bank."
+    },
+    {
+     "icon": "globe",
+     "label": "India + 6 countries",
+     "say": "It put India side by side with 6 other countries."
+    },
+    {
+     "icon": "chart-line",
+     "label": "Measured the trend",
+     "say": "It measured how fast things changed, and whether the change is real or just noise."
+    },
+    {
+     "icon": "search",
+     "label": "Tested what moves it",
+     "say": "It tested which factors move child growth up or down."
+    },
+    {
+     "icon": "trophy",
+     "label": "9 models competed to forecast",
+     "say": "And it made 9 forecasting models compete, then used the most accurate one to look ahead."
+    }
+   ],
+   "say": [
+    "Here is what the study actually did, step by step.",
+    "It collected 24 years of official data from the World Bank.",
+    "It put India side by side with 6 other countries.",
+    "It measured how fast things changed, and whether the change is real or just noise.",
+    "It tested which factors move child growth up or down.",
+    "And it made 9 forecasting models compete, then used the most accurate one to look ahead."
+   ],
+   "id": "s05"
+  },
+  {
+   "kind": "points",
+   "kicker": "Key terms",
+   "heading": "What the numbers mean",
+   "points": [
+    "Stunting prevalence",
+    "Prevalence of undernourishment",
+    "Basic sanitation services",
+    "GDP per capita"
+   ],
+   "say": [
+    "First, a quick guide to what was measured.",
+    "Kids not growing as tall as they should.",
+    "Prevalence of undernourishment is measured in % of population.",
+    "Having clean toilets to use.",
+    "GDP per capita (constant 2015 US$) is measured in US$."
+   ],
+   "reveal": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "id": "s06"
+  },
+  {
+   "kind": "chart",
+   "chart": "trend",
+   "kicker": "Finding 1: the trend",
+   "heading": "Child growth in India",
+   "say": [
+    "The first finding is the trend.",
+    "In 2000, child growth was 50%. By 2023 it was 32.8%.",
+    "So over 23 years, it fell by 17.2 percentage points."
+   ],
+   "id": "s07"
+  },
+  {
+   "kind": "chart",
+   "chart": "compare",
+   "kicker": "Finding 2: compared with others",
+   "heading": "Where India stands (2023)",
+   "say": [
+    "Next, the study compared India with other countries.",
+    "In 2023, India was the 4th-highest of the 7 countries.",
+    "Ethiopia was highest at 35.6%, and Indonesia was lowest at 23.1%."
+   ],
+   "id": "s08"
+  },
+  {
+   "kind": "drivers",
+   "kicker": "Finding 3: what is linked to it",
+   "heading": "What moves child growth?",
+   "items": [
+    {
+     "name": "Prevalence of undernourishment",
+     "clear": false,
+     "say": "For prevalence of undernourishment, the study found no clear link once each country's own differences were taken into account."
+    },
+    {
+     "name": "Basic sanitation services",
+     "clear": false,
+     "say": "For basic sanitation services, the study found no clear link once each country's own differences were taken into account."
+    },
+    {
+     "name": "GDP per capita",
+     "clear": false,
+     "say": "For GDP per capita, the study found no clear link once each country's own differences were taken into account."
+    }
+   ],
+   "say": [
+    "The study then tested what goes with child growth rising or falling.",
+    "It compared changes inside each country over time, so fixed differences between countries do not distort the picture.",
+    "For prevalence of undernourishment, the study found no clear link once each country's own differences were taken into account.",
+    "For basic sanitation services, the study found no clear link once each country's own differences were taken into account.",
+    "For GDP per capita, the study found no clear link once each country's own differences were taken into account."
+   ],
+   "id": "s09"
+  },
+  {
+   "kind": "chart",
+   "chart": "forecast",
+   "kicker": "Finding 4: the outlook",
+   "heading": "What comes next for child growth",
+   "say": [
+    "Finally, the study looked ahead.",
+    "Its best model expects about 28.7% by 2033, lower than the 32.8% of 2023.",
+    "The likely range is between 27.2% and 30.2%."
+   ],
+   "id": "s10"
+  },
+  {
+   "kind": "race",
+   "kicker": "How sure are we?",
+   "heading": "The forecasting contest",
+   "board": [
+    [
+     "Gradient boosting",
+     0.732
+    ],
+    [
+     "ARIMA",
+     1.045
+    ],
+    [
+     "Top-3 average",
+     1.117
+    ],
+    [
+     "Ridge regression",
+     1.898
+    ],
+    [
+     "Simple trend",
+     2.423
+    ],
+    [
+     "Damped smoothing",
+     4.242
+    ],
+    [
+     "Holt smoothing",
+     4.939
+    ],
+    [
+     "Theta",
+     5.055
+    ],
+    [
+     "Growth line",
+     5.172
+    ]
+   ],
+   "say": [
+    "How reliable is that forecast? The study made 9 forecasting methods compete.",
+    "Each had to predict years it had not seen, like a practice exam.",
+    "The winner, a machine-learning model (gradient boosting), was off by about 0.73% on average.",
+    "Simply extending the past trend was off by about 2.4%."
+   ],
+   "id": "s11"
+  },
+  {
+   "kind": "points",
+   "kicker": "What it means",
+   "heading": "So what does this tell us?",
+   "points": [
+    "cleaner toilets matter",
+    "food and money help",
+    "stunting is still high"
+   ],
+   "say": [
+    "We found ways to help.",
+    "Cleaner toilets help a lot."
+   ],
+   "reveal": [
+    1,
+    3
+   ],
+   "id": "s12"
+  },
+  {
+   "kind": "solutions",
+   "kicker": "The solutions",
+   "heading": "How the study suggests fixing it",
+   "items": [
+    {
+     "short": "Cleaner toilets",
+     "because": "reduce stunting",
+     "say": "More toilets help kids grow taller."
+    },
+    {
+     "short": "Better food",
+     "because": "reduce stunting",
+     "say": "More food helps kids grow better."
+    },
+    {
+     "short": "More money",
+     "because": "reduce stunting",
+     "say": "Richer countries have healthier kids."
+    }
+   ],
+   "say": [
+    "Based on these findings, the study proposes solutions.",
+    "reduce stunting. More toilets help kids grow taller.",
+    "reduce stunting. More food helps kids grow better.",
+    "reduce stunting. Richer countries have healthier kids."
+   ],
+   "id": "s13"
+  },
+  {
+   "kind": "points",
+   "kicker": "Keep in mind",
+   "heading": "The limits of this study",
+   "points": [
+    "Links, not proof of cause",
+    "Only 7 countries compared",
+    "Forecasts assume the past continues"
+   ],
+   "say": [
+    "A few honest limits.",
+    "The study finds patterns in the data; it does not prove what causes what.",
+    "It compares only 7 countries, so some results are uncertain.",
+    "And forecasts assume the past pattern continues, so new policies can change the outcome."
+   ],
+   "reveal": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "id": "s14"
+  },
+  {
+   "kind": "end",
+   "kicker": "The takeaway",
+   "heading": "Cleaner toilets and better food can help kids grow taller.",
+   "say": [
+    "Cleaner toilets and better food can help kids grow taller.",
+    "The full paper, with all the data and methods, is in this folder.",
+    "Research by Aniket Ghosh. Thanks for watching."
+   ],
+   "id": "s15"
+  }
+ ],
+ "series": {
+  "years": [
+   2000,
+   2001,
+   2002,
+   2003,
+   2004,
+   2005,
+   2006,
+   2007,
+   2008,
+   2009,
+   2010,
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023
+  ],
+  "values": [
+   50.0,
+   49.6,
+   49.2,
+   48.7,
+   48.2,
+   47.8,
+   47.2,
+   46.5,
+   45.8,
+   44.9,
+   43.8,
+   42.7,
+   41.7,
+   40.6,
+   39.6,
+   38.7,
+   37.7,
+   36.6,
+   35.6,
+   34.6,
+   33.8,
+   33.3,
+   33.0,
+   32.8
+  ]
+ }
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "indicator": "SH.STA.STNT.ME.ZS",
+    "label": "Stunting prevalence (under-5, modeled estimate)",
+    "unit": "%",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;PAK;NPL;IDN;NGA;ETH/indicator/SH.STA.STNT.ME.ZS",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-11T14:12:43"
+  },
+  {
+    "indicator": "SN.ITK.DEFC.ZS",
+    "label": "Prevalence of undernourishment",
+    "unit": "% of population",
+    "status": "ok",
+    "rows": 161,
+    "years": [
+      2001,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;PAK;NPL;IDN;NGA;ETH/indicator/SN.ITK.DEFC.ZS",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-11T14:12:46"
+  },
+  {
+    "indicator": "SH.STA.BASS.ZS",
+    "label": "Basic sanitation services",
+    "unit": "% of population",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;PAK;NPL;IDN;NGA;ETH/indicator/SH.STA.BASS.ZS",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-11T14:12:50"
+  },
+  {
+    "indicator": "NY.GDP.PCAP.KD",
+    "label": "GDP per capita (constant 2015 US$)",
+    "unit": "US$",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;PAK;NPL;IDN;NGA;ETH/indicator/NY.GDP.PCAP.KD",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-11T14:12:52"
+  }
+]

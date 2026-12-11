@@ -1,0 +1,115 @@
+{
+  "slug": "child-stunting-food-security",
+  "domain": "food-security",
+  "title": "Sanitation, Income and Child Stunting in South Asia",
+  "created": "2026-12-11T14:10:50",
+  "status": "complete",
+  "topic_input": null,
+  "style": "ieee",
+  "llm_provider": "gemini,groq,ollama,github",
+  "updated": "2026-12-11T15:53:35",
+  "working_title": "Sanitation, Income and Child Stunting in South Asia",
+  "pdf": true,
+  "llm": "ollama",
+  "llm_model": "qwen2.5:7b",
+  "llm_failed_calls": [],
+  "similarity_index": 36.72,
+  "similarity_verdict": "FAIL",
+  "compliance_score": "30/32",
+  "pages": 6,
+  "words": 2850,
+  "headline": {
+    "forecast_end": {
+      "year": 2033,
+      "mean": 28.68,
+      "lo95": 27.22,
+      "hi95": 30.21
+    }
+  },
+  "accuracy": {
+    "definition": "Accuracy = 100% minus the mean absolute percentage error (MAPE) on held-out years in cross-validation",
+    "forecast": {
+      "model": "Gradient-boosting AR",
+      "model_id": "gradient_boosting_autoregression",
+      "mape_pct": 0.732,
+      "accuracy_pct": 99.27
+    },
+    "forecast_benchmark": {
+      "model": "Naive drift",
+      "accuracy_pct": 97.58
+    },
+    "forecast_gain_over_benchmark_pp": 1.69,
+    "explanatory": {
+      "model": "First-difference OLS",
+      "model_id": "first_difference_ols",
+      "mape_pct": 2.733,
+      "accuracy_pct": 97.27
+    },
+    "explanatory_benchmark": {
+      "model": "Pooled OLS",
+      "accuracy_pct": 82.07
+    },
+    "previous_study": {
+      "date": "2026-12-07",
+      "model": "Gradient-boosting AR",
+      "model_id": "gradient_boosting_autoregression",
+      "reported_accuracy_pct": 99.27,
+      "reported_method": "rolling-origin cross-validation",
+      "note": null,
+      "same_test_accuracy_pct": 99.27,
+      "improvement_same_test_pp": 0.0,
+      "improvement_vs_reported_pp": 0.0
+    }
+  },
+  "notebook": "notebook/reproduce.ipynb",
+  "notebook_executed": true,
+  "summary": {
+    "problem_statement": "Child stunting remains a significant public health issue in South Asia, particularly in India, with a prevalence of 32.8% among under-5s in 2023. This study investigates the factors driving stunting, focusing on sanitation access, undernourishment, and income levels across multiple countries.",
+    "what_we_did": "We analyzed data from 2000 to 2023 on seven South Asian countries, using panel regression and machine learning models to understand the impact of sanitation, undernourishment, and income on stunting prevalence.",
+    "key_findings": [
+      "Sanitation services have a significant negative impact on stunting, with each 1% increase in sanitation access associated with a 0.47% decrease in stunting prevalence.",
+      "Undernourishment has a minor positive impact on stunting, with each 1% increase in undernourishment associated with a 0.29% increase in stunting prevalence.",
+      "GDP per capita has a weak negative impact on stunting, with each 1% increase in GDP per capita associated with a 0.29% decrease in stunting prevalence.",
+      "The prevalence of undernourishment declines faster than stunting, with undernourishment decreasing by 6.6% while stunting decreases by 17.2% over the study period.",
+      "Bangladesh, Ethiopia, and Indonesia have shown the most significant improvements in reducing stunting, with annual declines of -1.37%, -1.02%, and -0.83% per year, respectively."
+    ],
+    "proposed_solutions": [
+      "Increase sanitation access to reduce stunting by 0.47% for every 1% increase in sanitation services.",
+      "Address undernourishment more effectively to reduce stunting, given its stronger impact on stunting prevalence.",
+      "Boost economic growth to further reduce stunting, as higher GDP per capita is associated with a 0.29% decrease in stunting prevalence.",
+      "Implement targeted interventions to reduce undernourishment, as it declines faster than stunting.",
+      "Focus on countries like Bangladesh, Ethiopia, and Indonesia, which have shown significant improvements in reducing stunting."
+    ],
+    "one_line": "Improving sanitation access is the most effective way to reduce child stunting in South Asia.",
+    "models": {
+      "writer_llm": "ollama",
+      "forecasting_selected": "Gradient-boosting AR",
+      "forecasting_candidates": [
+        "Gradient-boosting AR",
+        "Auto-ARIMA",
+        "Ensemble (top 3)",
+        "Ridge autoregression",
+        "Naive drift",
+        "Damped ETS(A,Ad,N)",
+        "Holt ETS(A,A,N)",
+        "Theta",
+        "Log-linear trend"
+      ],
+      "explanatory_selected": "First-difference OLS",
+      "explanatory_candidates": [
+        "First-difference OLS",
+        "Country FE + trends",
+        "Gradient boosting",
+        "Country FE",
+        "Ridge (FE)",
+        "Random forest",
+        "Pooled OLS"
+      ],
+      "inference": "Two-way fixed effects (country-clustered SE)",
+      "decomposition": null,
+      "decoupling": null
+    }
+  },
+  "llm_label": "ollama (qwen2.5:7b)",
+  "explainer": "explainers/food-security/child-stunting-food-security/2026-12-11_1eed74"
+}

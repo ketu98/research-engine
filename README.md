@@ -27,7 +27,18 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_28 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_29 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Sanitation, Income and Child Stunting in South Asia](research/food-security/child-stunting-food-security/2026-12-11_1eed74)
+
+`food-security` · 2026-12-11 · [PDF](research/food-security/child-stunting-food-security/2026-12-11_1eed74/paper/paper.pdf) · [Word](research/food-security/child-stunting-food-security/2026-12-11_1eed74/paper/paper.docx) · [Notebook](research/food-security/child-stunting-food-security/2026-12-11_1eed74/notebook/reproduce.ipynb) · [Explainer video](explainers/food-security/child-stunting-food-security/2026-12-11_1eed74/README.md) · standards 30/32 · similarity 36.72%
+
+- **Problem:** Child stunting remains a significant public health issue in South Asia, particularly in India, with a prevalence of 32.8% among under-5s in 2023. This study investigates the factors driving stunting, focusing on sanitation access, undernourishment, and income levels across multiple countries.
+- **What it does:** We analyzed data from 2000 to 2023 on seven South Asian countries, using panel regression and machine learning models to understand the impact of sanitation, undernourishment, and income on stunting prevalence.
+- **Answer:** Improving sanitation access is the most effective way to reduce child stunting in South Asia.
+- **Proposed solutions:** (1) Increase sanitation access to reduce stunting by 0.47% for every 1% increase in sanitation services. (2) Address undernourishment more effectively to reduce stunting, given its stronger impact on stunting prevalence. (3) Boost economic growth to further reduce stunting, as higher GDP per capita is associated with a 0.29% decrease in stunting prevalence. (4) Implement targeted interventions to reduce undernourishment, as it declines faster than stunting. (5) Focus on countries like Bangladesh, Ethiopia, and Indonesia, which have shown significant improvements in reducing stunting.
+- **Models:** forecasting = Gradient-boosting AR (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
+- **Accuracy:** forecasting 99.27%, explanatory 97.27%; previous study 99.27% as reported, 99.27% on the same test
 
 ### [Impact of Digital Access on Agricultural Productivity and Stunting in India and Similar Economies](research/agriculture/digital-access-agricultural-productivity-stunting/2026-12-11_556d3e)
 
@@ -226,16 +237,6 @@ _28 completed studies. Auto-updated after every run; full list in [research/INDE
 - **What it does:** We analyzed data from 2000 to 2023 on digital access, manufacturing growth, and poverty rates across India and six comparator countries, using panel regression and machine learning models.
 - **Answer:** Digital access significantly boosts GDP growth and reduces poverty in India and similar economies.
 - **Proposed solutions:** (1) Enhance digital infrastructure to boost GDP growth by 21.2%. (2) Implement policies to increase digital access to reduce poverty by 2.64%. (3) Promote manufacturing growth to support GDP growth, though the effect is weak.
-- **Models:** forecasting = None (best of 0); explanation = Random forest (best of 7); writer = ollama (qwen2.5:7b)
-
-### [Impact of Digital Access on Manufacturing Growth and Poverty in India and Similar Economies](research/economic-development/digital-access-manufacturing-growth-poverty/2026-12-05_d00230)
-
-`economic-development` · 2026-12-05 · [PDF](research/economic-development/digital-access-manufacturing-growth-poverty/2026-12-05_d00230/paper/paper.pdf) · [Word](research/economic-development/digital-access-manufacturing-growth-poverty/2026-12-05_d00230/paper/paper.docx) · [Notebook](research/economic-development/digital-access-manufacturing-growth-poverty/2026-12-05_d00230/notebook/reproduce.ipynb) · [Explainer video](explainers/economic-development/digital-access-manufacturing-growth-poverty/2026-12-05_d00230/README.md) · standards 27/29 · similarity 23.87%
-
-- **Problem:** The study examines how digital access influences manufacturing growth and poverty levels in India and similar economies, addressing the relevance of digital infrastructure in economic development.
-- **What it does:** The research analyzed data on digital access, manufacturing growth, and poverty rates from 2000 to 2023 across India and six comparator countries, using panel regression and machine learning models.
-- **Answer:** Higher digital access correlates with increased manufacturing growth and reduced poverty in India and similar economies.
-- **Proposed solutions:** (1) Increase digital infrastructure to boost manufacturing growth and poverty reduction. (2) Implement targeted policies to enhance mobile subscriptions in rural areas. (3) Monitor and adjust policies based on the performance of machine learning models. (4) Focus on improving manufacturing growth through other means, as digital access does not significantly impact it. (5) Use random forest models for more accurate predictions of economic growth.
 - **Models:** forecasting = None (best of 0); explanation = Random forest (best of 7); writer = ollama (qwen2.5:7b)
 
 <!-- STUDIES:END -->
