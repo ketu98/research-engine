@@ -1,0 +1,44 @@
+2026-12-11 16:38:52,169 INFO research_engine.llm: LLM provider 'gemini' not available
+2026-12-11 16:38:52,169 INFO research_engine.llm: LLM provider 'groq' not available
+2026-12-11 16:38:52,335 WARNING research_engine.llm: GitHub Models probe failed: GitHub Models returned non-JSON (text/plain): 'OK\r\n'
+2026-12-11 16:38:52,336 INFO research_engine.llm: LLM provider 'github' not available
+2026-12-11 16:38:52,336 INFO research_engine.llm: LLM provider: ollama (qwen2.5:7b) -> fallbacks template
+2026-12-11 16:38:52,336 INFO research_engine: Study: Growth, Inflation and Public Debt Sustainability in Emerging Markets
+2026-12-11 16:38:52,348 INFO research_engine.sources: Fetched debt              6586 rows from IMF DataMapper (WEO)
+2026-12-11 16:38:52,357 INFO research_engine.sources: Fetched growth            6764 rows from IMF DataMapper (WEO)
+2026-12-11 16:38:52,367 INFO research_engine.sources: Fetched inflation         6707 rows from IMF DataMapper (WEO)
+2026-12-11 16:38:52,539 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-11 16:39:07,715 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-11 16:39:37,844 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-11 16:40:38,112 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'public debt sustainability emerging markets growth interest differential' (HTTPError)
+2026-12-11 16:40:38,114 INFO research_engine: References: 22 (0 curated)
+2026-12-11 17:04:40,097 INFO research_engine: Figures: 4
+2026-12-11 17:54:12,125 WARNING research_engine: Removed 1 sentence(s) with unsupported numbers
+2026-12-11 18:09:19,980 ERROR traitlets: Timeout waiting for execute reply (900s).
+2026-12-11 18:09:21,195 WARNING research_engine.notebook: Notebook execution failed (saved unexecuted): A cell timed out while it was being executed, after 900 seconds.
+The message was: Cell execution timed out.
+Here is a preview of the cell contents:
+-------------------
+scratch = RUN / 'notebook' / '_rerun'
+for sub in ['analysis/tables', 'figures', 'data/processed']:
+    (scratch / sub).mkdir(parents
+2026-12-11 18:10:24,500 INFO phonemizer: initializing backend espeak-1.52.0
+2026-12-11 18:10:26,867 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-11 18:10:28,110 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-11 18:10:32,075 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-11 18:10:39,375 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-11 18:10:41,172 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-11 18:10:42,819 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-11 18:10:44,287 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-11 18:10:46,478 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-11 18:10:51,081 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-11 18:10:53,253 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-11 18:10:55,441 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-11 18:10:56,289 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-11 18:10:57,696 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-11 18:10:59,208 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-11 18:11:01,662 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-11 18:11:02,943 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-11 18:11:03,910 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-11 18:15:19,754 INFO research_engine.explainer: Explainer videos: explainers/macroeconomics/public-debt-sustainability/2026-12-11_8ad571 (239 s, landscape, portrait)
+2026-12-11 18:15:19,789 INFO research_engine: Done: research/macroeconomics/public-debt-sustainability/2026-12-11_8ad571

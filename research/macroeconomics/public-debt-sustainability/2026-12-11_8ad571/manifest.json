@@ -1,0 +1,108 @@
+{
+  "slug": "public-debt-sustainability",
+  "domain": "macroeconomics",
+  "title": "Sustainability of General Government Debt in Emerging Markets: Evidence from Growth and Inflation Dynamics",
+  "created": "2026-12-11T16:38:52",
+  "status": "complete",
+  "topic_input": null,
+  "style": "ieee",
+  "llm_provider": "gemini,groq,ollama,github",
+  "updated": "2026-12-11T18:15:19",
+  "working_title": "Growth, Inflation and Public Debt Sustainability in Emerging Markets",
+  "pdf": true,
+  "llm": "ollama",
+  "llm_model": "qwen2.5:7b",
+  "llm_failed_calls": [],
+  "similarity_index": 29.35,
+  "similarity_verdict": "FAIL",
+  "compliance_score": "24/32",
+  "pages": 8,
+  "words": 4025,
+  "headline": {
+    "forecast_end": {
+      "year": 2039,
+      "mean": 79.19,
+      "lo95": 60.67,
+      "hi95": 103.36
+    }
+  },
+  "accuracy": {
+    "definition": "Accuracy = 100% minus the mean absolute percentage error (MAPE) on held-out years in cross-validation",
+    "forecast": {
+      "model": "Theta",
+      "model_id": "theta",
+      "mape_pct": 4.503,
+      "accuracy_pct": 95.5
+    },
+    "forecast_benchmark": {
+      "model": "Naive drift",
+      "accuracy_pct": 93.91
+    },
+    "forecast_gain_over_benchmark_pp": 1.59,
+    "explanatory": {
+      "model": "First-difference OLS",
+      "model_id": "first_difference_ols",
+      "mape_pct": 17.23,
+      "accuracy_pct": 82.77
+    },
+    "explanatory_benchmark": {
+      "model": "Pooled OLS",
+      "accuracy_pct": -37.3
+    },
+    "previous_study": {
+      "date": "2026-12-08",
+      "model": "Theta",
+      "model_id": "theta",
+      "reported_accuracy_pct": 95.5,
+      "reported_method": "rolling-origin cross-validation",
+      "note": null,
+      "same_test_accuracy_pct": 95.5,
+      "improvement_same_test_pp": 0.0,
+      "improvement_vs_reported_pp": 0.0
+    }
+  },
+  "notebook": "notebook/reproduce.ipynb",
+  "notebook_executed": false,
+  "summary": {
+    "problem_statement": "Is the general government debt ratio on a sustainable path given growth and inflation dynamics?",
+    "what_we_did": "Open data were analysed with trend, decomposition, regression and forecasting models selected by cross-validation.",
+    "key_findings": [
+      "General government gross debt in IND changed by +3.50 percentage points between 2000 and 2029.",
+      "The best forecasting model projects about 79 by 2039."
+    ],
+    "proposed_solutions": [
+      "See the Discussion section of the paper."
+    ],
+    "one_line": "General government gross debt in IND changed by +3.50 percentage points between 2000 and 2029.",
+    "models": {
+      "writer_llm": "ollama",
+      "forecasting_selected": "Theta",
+      "forecasting_candidates": [
+        "Theta",
+        "Ridge autoregression",
+        "Ensemble (top 3)",
+        "Naive drift",
+        "Damped ETS(A,Ad,N)",
+        "Holt ETS(A,A,N)",
+        "Auto-ARIMA",
+        "Log-linear trend",
+        "Gradient-boosting AR"
+      ],
+      "explanatory_selected": "First-difference OLS",
+      "explanatory_candidates": [
+        "First-difference OLS",
+        "Random forest",
+        "Gradient boosting",
+        "Ridge (FE)",
+        "Country FE + trends",
+        "Pooled OLS",
+        "Country FE"
+      ],
+      "inference": "Two-way fixed effects (country-clustered SE)",
+      "decomposition": null,
+      "decoupling": null
+    }
+  },
+  "llm_label": "ollama (qwen2.5:7b)",
+  "explainer": "explainers/macroeconomics/public-debt-sustainability/2026-12-11_8ad571"
+}

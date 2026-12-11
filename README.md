@@ -27,7 +27,18 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_29 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_30 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Sustainability of General Government Debt in Emerging Markets: Evidence from Growth and Inflation Dynamics](research/macroeconomics/public-debt-sustainability/2026-12-11_8ad571)
+
+`macroeconomics` · 2026-12-11 · [PDF](research/macroeconomics/public-debt-sustainability/2026-12-11_8ad571/paper/paper.pdf) · [Word](research/macroeconomics/public-debt-sustainability/2026-12-11_8ad571/paper/paper.docx) · [Notebook](research/macroeconomics/public-debt-sustainability/2026-12-11_8ad571/notebook/reproduce.ipynb) · [Explainer video](explainers/macroeconomics/public-debt-sustainability/2026-12-11_8ad571/README.md) · standards 24/32 · similarity 29.35%
+
+- **Problem:** Is the general government debt ratio on a sustainable path given growth and inflation dynamics?
+- **What it does:** Open data were analysed with trend, decomposition, regression and forecasting models selected by cross-validation.
+- **Answer:** General government gross debt in IND changed by +3.50 percentage points between 2000 and 2029.
+- **Proposed solutions:** (1) See the Discussion section of the paper.
+- **Models:** forecasting = Theta (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
+- **Accuracy:** forecasting 95.50%, explanatory 82.77%; previous study 95.50% as reported, 95.50% on the same test
 
 ### [Sanitation, Income and Child Stunting in South Asia](research/food-security/child-stunting-food-security/2026-12-11_1eed74)
 
@@ -228,16 +239,6 @@ _29 completed studies. Auto-updated after every run; full list in [research/INDE
 - **Answer:** Digital access significantly impacts agricultural growth and poverty in India and similar economies.
 - **Proposed solutions:** (1) Increase digital infrastructure to support agricultural innovation and market access. (2) Implement policies to enhance digital literacy and usage among rural populations. (3) Develop targeted interventions to mitigate the negative impact of digital access on agricultural growth. (4) Monitor and adjust poverty alleviation strategies based on digital access trends. (5) Invest in robust data collection and analysis to refine predictive models and inform policy.
 - **Models:** forecasting = None (best of 0); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
-
-### [Impact of Digital Access on Manufacturing Growth and Poverty in India and Similar Economies](research/economic-development/digital-access-manufacturing-poverty/2026-12-05_a25b5d)
-
-`economic-development` · 2026-12-05 · [PDF](research/economic-development/digital-access-manufacturing-poverty/2026-12-05_a25b5d/paper/paper.pdf) · [Word](research/economic-development/digital-access-manufacturing-poverty/2026-12-05_a25b5d/paper/paper.docx) · [Notebook](research/economic-development/digital-access-manufacturing-poverty/2026-12-05_a25b5d/notebook/reproduce.ipynb) · [Explainer video](explainers/economic-development/digital-access-manufacturing-poverty/2026-12-05_a25b5d/README.md) · standards 27/29 · similarity 30.38%
-
-- **Problem:** This study examines how digital access impacts manufacturing growth and poverty levels in India and similar economies, addressing the relevance of digital infrastructure in economic development.
-- **What it does:** We analyzed data from 2000 to 2023 on digital access, manufacturing growth, and poverty rates across India and six comparator countries, using panel regression and machine learning models.
-- **Answer:** Digital access significantly boosts GDP growth and reduces poverty in India and similar economies.
-- **Proposed solutions:** (1) Enhance digital infrastructure to boost GDP growth by 21.2%. (2) Implement policies to increase digital access to reduce poverty by 2.64%. (3) Promote manufacturing growth to support GDP growth, though the effect is weak.
-- **Models:** forecasting = None (best of 0); explanation = Random forest (best of 7); writer = ollama (qwen2.5:7b)
 
 <!-- STUDIES:END -->
 
