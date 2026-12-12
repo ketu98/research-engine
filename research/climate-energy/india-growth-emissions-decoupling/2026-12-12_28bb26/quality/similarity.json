@@ -1,0 +1,225 @@
+{
+  "similarity_index_pct": 36.68,
+  "largest_single_source_pct": 29.23,
+  "words_checked": 3383,
+  "sources_checked": 58,
+  "per_source": [
+    {
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-06_3ffe00",
+      "matched_words": 989,
+      "pct": 29.23
+    },
+    {
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-10_34f5ca",
+      "matched_words": 882,
+      "pct": 26.07
+    },
+    {
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-02_e793bd",
+      "matched_words": 623,
+      "pct": 18.42
+    },
+    {
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-12_9840ec",
+      "matched_words": 409,
+      "pct": 12.09
+    },
+    {
+      "source": "own-paper:macroeconomics/public-debt-sustainability/2026-12-11_8ad571",
+      "matched_words": 409,
+      "pct": 12.09
+    },
+    {
+      "source": "own-paper:macroeconomics/public-debt-sustainability/2026-12-04_477d15",
+      "matched_words": 399,
+      "pct": 11.79
+    },
+    {
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-09_3369fc",
+      "matched_words": 387,
+      "pct": 11.44
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-02_d2b935",
+      "matched_words": 387,
+      "pct": 11.44
+    },
+    {
+      "source": "own-paper:macroeconomics/public-debt-sustainability/2026-12-08_237540",
+      "matched_words": 373,
+      "pct": 11.03
+    },
+    {
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-04_fd2b6b",
+      "matched_words": 370,
+      "pct": 10.94
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-12_556969",
+      "matched_words": 369,
+      "pct": 10.91
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-09_737427",
+      "matched_words": 364,
+      "pct": 10.76
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-07_2bbdb7",
+      "matched_words": 361,
+      "pct": 10.67
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "matched_words": 353,
+      "pct": 10.43
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-11_1eed74",
+      "matched_words": 353,
+      "pct": 10.43
+    }
+  ],
+  "paraphrase_flags": [
+    {
+      "sentence": "The study assembles an annual country panel for India and 6 comparator economies (China, United States, United Kingdom, Germany, Brazil, Indonesia) covering 1990--2025.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-02_e793bd",
+      "match": "The study assembles an annual country panel for India and 6 comparator economies (China, United States, United Kingdom, Germany, Brazil, Indonesia) covering 1990--2025.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The outcome variable is co2 emissions (Mt CO2).",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-02_e793bd",
+      "match": "The outcome variable is co2 emissions (Mt CO2).",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Explanatory and context indicators were retrieved programmatically from Our World in Data ; GDP is expressed in constant international dollars at purchasing-power parity , and emissions and energy series follow the Global Carbon Project and the Energy Institute .",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-02_e793bd",
+      "match": "Explanatory and context indicators were retrieved programmatically from Our World in Data ; GDP is expressed in constant international dollars at purchasing-power parity , and emissions and energy series follow the Global Carbon Project and the Energy Institute .",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Table lists every series, its unit, coverage and source.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-02_e793bd",
+      "match": "Table lists every series, its unit, coverage and source.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Raw downloads, the processed panel and the provenance log are archived with the paper to make the analysis fully reproducible.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-02_e793bd",
+      "match": "Raw downloads, the processed panel and the provenance log are archived with the paper to make the analysis fully reproducible.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Long-run trends are estimated by ordinary least squares of each country's outcome on calendar year, with heteroskedasticity- and autocorrelation-consistent (HAC) standard errors.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "Long-run trends are estimated by ordinary least squares of each country's outcome on calendar year, with heteroskedasticity- and autocorrelation-consistent (HAC) standard errors.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Because levels of trending series are spuriously correlated, associations between variables are measured on annual growth rates, , or on first differences for percentage shares.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "Because levels of trending series are spuriously correlated, associations between variables are measured on annual growth rates, , or on first differences for percentage shares.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Decoupling is classified with the Tapio elasticity , computed over five-year periods and over the full window:\n\nwhere  is the outcome and  is GDP.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-02_e793bd",
+      "match": "Decoupling is classified with the Tapio elasticity , computed over five-year periods and over the full window:\n\nwhere  is the outcome and  is GDP.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "With positive growth,  (falling emissions) is strong (absolute) decoupling,  weak (relative) decoupling,  expansive coupling and  expansive negative decoupling.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-02_e793bd",
+      "match": "With positive growth,  (falling emissions) is strong (absolute) decoupling,  weak (relative) decoupling,  expansive coupling and  expansive negative decoupling.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Drivers are separated with the Kaya identity , which writes emissions as the product of population , affluence , energy intensity  and carbon intensity of energy :\n\nThe change  is decomposed additively with the logarithmic mean Divisia index (LMDI-I) , which leaves no residual:\n\nfor each factor , so that the four effects sum exactly to .",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-02_e793bd",
+      "match": "Drivers are separated with the Kaya identity , which writes emissions as the product of population , affluence , energy intensity  and carbon intensity of energy :\n\nThe change  is decomposed additively with the logarithmic mean Divisia index (LMDI-I) , which leaves no residual:\n\nfor each factor , so that the four effects sum exactly to .",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Associations between the outcome and its proximate drivers are estimated with a two-way fixed-effects model on 231 country-year observations (1990--2022):\n\nwhere  and  are country and year effects, continuous drivers enter in logarithms (coefficients are elasticities) and percentage shares enter in levels.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-02_e793bd",
+      "match": "Associations between the outcome and its proximate drivers are estimated with a two-way fixed-effects model on 231 country-year observations (1990--2022):\n\nwhere  and  are country and year effects, continuous drivers enter in logarithms (coefficients are elasticities) and percentage shares enter in levels.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Standard errors are clustered by country; with few clusters, inference is treated as indicative.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "Standard errors are clustered by country; with few clusters, inference is treated as indicative.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Because no single specification is correct a priori, 7 explanatory models were compared: pooled OLS, country fixed effects, country fixed effects with country-specific trends, first-difference OLS, ridge regression, random forest and gradient boosting.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "Because no single specification is correct a priori, 7 explanatory models were compared: pooled OLS, country fixed effects, country fixed effects with country-specific trends, first-difference OLS, ridge regression, random forest and gradient boosting.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Each was evaluated with blocked time-series cross-validation (3 folds of 4 years: training on earlier years, testing on the following block) by the root-mean-square error of the log outcome, and driver importance was measured by permutation importance.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "Each was evaluated with blocked time-series cross-validation (3 folds of 4 years: training on earlier years, testing on the following block) by the root-mean-square error of the log outcome, and driver importance was measured by permutation importance.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The two-way fixed-effects model is retained for inference on elasticities.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "The two-way fixed-effects model is retained for inference on elasticities.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Eight methods were fitted to log values: a naive drift benchmark, a log-linear trend, Holt's linear exponential smoothing ETS(A,A,N), damped ETS(A,Ad,N), an automatically ordered ARIMA with drift (selected by AIC), the Theta method, and two machine-learning autoregressions on annual growth rates (ridge and gradient boosting), plus an equal-weight ensemble of the three best.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "Eight methods were fitted to log values: a naive drift benchmark, a log-linear trend, Holt's linear exponential smoothing ETS(A,A,N), damped ETS(A,Ad,N), an automatically ordered ARIMA with drift (selected by AIC), the Theta method, and two machine-learning autoregressions on annual growth rates (ridge and gradient boosting), plus an equal-weight ensemble of the three best.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Each was scored by rolling-origin cross-validation (expanding window, 6 origins, horizons 1--5 years) using mean absolute percentage error (MAPE), RMSE and the mean absolute scaled error (MASE).",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "Each was scored by rolling-origin cross-validation (expanding window, 6 origins, horizons 1--5 years) using mean absolute percentage error (MAPE), RMSE and the mean absolute scaled error (MASE).",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The model with the lowest MAPE produces the forecast; its 95\\% prediction intervals are model-based.",
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-04_fd2b6b",
+      "match": "The model with the lowest MAPE produces the forecast; its 95\\% prediction intervals are model-based.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The same competition selects the projection model for emissions intensity.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "The same competition selects the projection model for emissions intensity.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Finally, the emissions intensity of GDP, , is compared with national targets.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-02_e793bd",
+      "match": "Finally, the emissions intensity of GDP, , is compared with national targets.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "For a target reduction  relative to base year  to be reached in year  from the latest year , the required compound annual change is\n\nwhich is compared with the historical rate and with an ETS projection of .",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-02_e793bd",
+      "match": "For a target reduction  relative to base year  to be reached in year  from the latest year , the required compound annual change is\n\nwhich is compared with the historical rate and with an ETS projection of .",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "illustrates the trends in CO2 emissions, GDP, and population for India from 1990 to 2025.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-10_34f5ca",
+      "match": "illustrates the trends in CO2 emissions, GDP, and population in India from 1990 to 2025.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "This growth is slightly higher than the global average, reflecting India's rapid industrialization and urbanization.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-06_3ffe00",
+      "match": "This growth is slightly higher than the global average, reflecting India's rapid industrialization and urbanization.",
+      "cosine": 1.0
+    }
+  ],
+  "verdict": "FAIL",
+  "thresholds": "PASS if overall < 15%, no single source >= 5%, and at most 2 near-identical sentences (common editorial screening levels; each journal sets its own)."
+}

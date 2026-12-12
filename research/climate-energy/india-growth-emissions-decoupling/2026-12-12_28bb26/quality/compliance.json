@@ -1,0 +1,319 @@
+{
+  "style": "ieee",
+  "items": [
+    {
+      "check": "Title is concise (≤ 14 words, no question mark)",
+      "status": "PASS",
+      "detail": "13 words"
+    },
+    {
+      "check": "Abstract length (150-250 words)",
+      "status": "PASS",
+      "detail": "200 words"
+    },
+    {
+      "check": "Abstract has no citations / figure references",
+      "status": "PASS",
+      "detail": "checked"
+    },
+    {
+      "check": "Abstract is a single paragraph",
+      "status": "PASS",
+      "detail": "checked"
+    },
+    {
+      "check": "Keywords / Index Terms (3-10)",
+      "status": "PASS",
+      "detail": "7 keywords"
+    },
+    {
+      "check": "Section present: introduction",
+      "status": "PASS",
+      "detail": "Introduction, Related Work, Data and Methods, Results, Discussion and Policy Solutions, Limitations and Future Work, Conclusion"
+    },
+    {
+      "check": "Section present: method",
+      "status": "PASS",
+      "detail": "Introduction, Related Work, Data and Methods, Results, Discussion and Policy Solutions, Limitations and Future Work, Conclusion"
+    },
+    {
+      "check": "Section present: result",
+      "status": "PASS",
+      "detail": "Introduction, Related Work, Data and Methods, Results, Discussion and Policy Solutions, Limitations and Future Work, Conclusion"
+    },
+    {
+      "check": "Section present: discussion",
+      "status": "PASS",
+      "detail": "Introduction, Related Work, Data and Methods, Results, Discussion and Policy Solutions, Limitations and Future Work, Conclusion"
+    },
+    {
+      "check": "Section present: conclusion",
+      "status": "PASS",
+      "detail": "Introduction, Related Work, Data and Methods, Results, Discussion and Policy Solutions, Limitations and Future Work, Conclusion"
+    },
+    {
+      "check": "Figure fig_target_trends placed, captioned and cited",
+      "status": "PASS",
+      "detail": "referenced in text"
+    },
+    {
+      "check": "Figure fig_indexed_growth placed, captioned and cited",
+      "status": "PASS",
+      "detail": "referenced in text"
+    },
+    {
+      "check": "Figure fig_decoupling placed, captioned and cited",
+      "status": "PASS",
+      "detail": "referenced in text"
+    },
+    {
+      "check": "Figure fig_kaya_lmdi placed, captioned and cited",
+      "status": "PASS",
+      "detail": "referenced in text"
+    },
+    {
+      "check": "Figure fig_correlation placed, captioned and cited",
+      "status": "PASS",
+      "detail": "referenced in text"
+    },
+    {
+      "check": "Figure fig_model_competition placed, captioned and cited",
+      "status": "FAIL",
+      "detail": "NOT referenced in text"
+    },
+    {
+      "check": "Figure fig_forecast placed, captioned and cited",
+      "status": "FAIL",
+      "detail": "NOT referenced in text"
+    },
+    {
+      "check": "Figure fig_goal_gap placed, captioned and cited",
+      "status": "FAIL",
+      "detail": "NOT referenced in text"
+    },
+    {
+      "check": "Table tab_data cited in text",
+      "status": "PASS",
+      "detail": "checked"
+    },
+    {
+      "check": "Table tab_descriptive cited in text",
+      "status": "PASS",
+      "detail": "checked"
+    },
+    {
+      "check": "Table tab_kaya cited in text",
+      "status": "PASS",
+      "detail": "checked"
+    },
+    {
+      "check": "Table tab_regression cited in text",
+      "status": "PASS",
+      "detail": "checked"
+    },
+    {
+      "check": "Table tab_models cited in text",
+      "status": "FAIL",
+      "detail": "checked"
+    },
+    {
+      "check": "Table tab_accuracy cited in text",
+      "status": "PASS",
+      "detail": "checked"
+    },
+    {
+      "check": "Table tab_forecast cited in text",
+      "status": "FAIL",
+      "detail": "checked"
+    },
+    {
+      "check": "Every citation resolves to a reference",
+      "status": "PASS",
+      "detail": "15 cited"
+    },
+    {
+      "check": "Number of references (≥ 15)",
+      "status": "PASS",
+      "detail": "15 cited"
+    },
+    {
+      "check": "Recent literature (≥ 30% from last 5 years)",
+      "status": "PASS",
+      "detail": "9/15 from 2021 or later"
+    },
+    {
+      "check": "Figures at ≥ 300 dpi with vector (PDF) versions",
+      "status": "PASS",
+      "detail": "PNG 300 dpi + PDF vector"
+    },
+    {
+      "check": "Page count (≤ 14)",
+      "status": "PASS",
+      "detail": "8 pages — IEEE journal layout (Transactions / Access articles typically 10-14 pages)"
+    },
+    {
+      "check": "Every reference has a DOI or URL hyperlink",
+      "status": "WARN",
+      "detail": "14/15 linked"
+    },
+    {
+      "check": "In-text citations are clickable (PDF and Word)",
+      "status": "PASS",
+      "detail": "PDF hyperref links: on; Word hyperlinks: 37"
+    },
+    {
+      "check": "Reference links resolve",
+      "status": "PASS",
+      "detail": "all links resolve"
+    },
+    {
+      "check": "Data availability statement",
+      "status": "PASS",
+      "detail": "present"
+    },
+    {
+      "check": "Disclosure of AI-generated content (IEEE policy)",
+      "status": "PASS",
+      "detail": "in Acknowledgment"
+    },
+    {
+      "check": "Discussion evaluates each hypothesis",
+      "status": "PASS",
+      "detail": "mentions ['H1', 'H2', 'H3']"
+    },
+    {
+      "check": "Numeric fact-check: all numbers in prose trace to computed results",
+      "status": "PASS",
+      "detail": "all numbers verified"
+    }
+  ],
+  "score": "31/37",
+  "pages": 8,
+  "words": 3246,
+  "links": [
+    {
+      "key": "friedlingstein2023gcb",
+      "link": "https://doi.org/10.5194/essd-15-5301-2023",
+      "status": "ok",
+      "http": 200
+    },
+    {
+      "key": "owid2024co2",
+      "link": "https://ourworldindata.org/co2-and-greenhouse-gas-emissions",
+      "status": "ok",
+      "http": 200
+    },
+    {
+      "key": "ei2025review",
+      "link": "https://www.energyinst.org/statistical-review",
+      "status": "ok",
+      "http": 403
+    },
+    {
+      "key": "kaya1997",
+      "link": null,
+      "status": "no link"
+    },
+    {
+      "key": "ang2005lmdi",
+      "link": "https://doi.org/10.1016/j.enpol.2003.10.010",
+      "status": "ok",
+      "http": 200
+    },
+    {
+      "key": "tapio2005",
+      "link": "https://doi.org/10.1016/j.tranpol.2005.01.001",
+      "status": "ok",
+      "http": 200
+    },
+    {
+      "key": "haberl2020decoupling",
+      "link": "https://doi.org/10.1088/1748-9326/ab842a",
+      "status": "ok",
+      "http": 403
+    },
+    {
+      "key": "raupach2007drivers",
+      "link": "https://doi.org/10.1073/pnas.0700609104",
+      "status": "ok",
+      "http": 403
+    },
+    {
+      "key": "lequere2019drivers",
+      "link": "https://doi.org/10.1038/s41558-019-0419-7",
+      "status": "ok",
+      "http": 200
+    },
+    {
+      "key": "indiandc2022",
+      "link": "https://unfccc.int/documents/611410",
+      "status": "ok",
+      "http": 200
+    },
+    {
+      "key": "indiandc2026",
+      "link": "https://unfccc.int/sites/default/files/2026-04/INDIA%20NDC%202031-35.pdf",
+      "status": "ok",
+      "http": 200
+    },
+    {
+      "key": "hyndman2021fpp3",
+      "link": "https://otexts.com/fpp3/",
+      "status": "ok",
+      "http": 403
+    },
+    {
+      "key": "maddison2023",
+      "link": "https://www.rug.nl/ggdc/historicaldevelopment/maddison/releases/maddison-project-database-2023",
+      "status": "ok",
+      "http": 200
+    },
+    {
+      "key": "pata2021influence",
+      "link": "https://doi.org/10.3390/w13101387",
+      "status": "ok",
+      "http": 200
+    },
+    {
+      "key": "karedla2021impact",
+      "link": "https://doi.org/10.1108/jefas-05-2021-0057",
+      "status": "ok",
+      "http": 403
+    }
+  ],
+  "unverified_numbers": [],
+  "fails": [
+    {
+      "check": "Figure fig_model_competition placed, captioned and cited",
+      "status": "FAIL",
+      "detail": "NOT referenced in text"
+    },
+    {
+      "check": "Figure fig_forecast placed, captioned and cited",
+      "status": "FAIL",
+      "detail": "NOT referenced in text"
+    },
+    {
+      "check": "Figure fig_goal_gap placed, captioned and cited",
+      "status": "FAIL",
+      "detail": "NOT referenced in text"
+    },
+    {
+      "check": "Table tab_models cited in text",
+      "status": "FAIL",
+      "detail": "checked"
+    },
+    {
+      "check": "Table tab_forecast cited in text",
+      "status": "FAIL",
+      "detail": "checked"
+    }
+  ],
+  "warnings": [
+    {
+      "check": "Every reference has a DOI or URL hyperlink",
+      "status": "WARN",
+      "detail": "14/15 linked"
+    }
+  ]
+}

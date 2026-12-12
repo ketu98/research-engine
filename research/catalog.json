@@ -621,6 +621,136 @@
     "_path": "climate-energy/india-growth-emissions-decoupling/2026-12-10_34f5ca"
   },
   {
+    "slug": "india-growth-emissions-decoupling",
+    "domain": "climate-energy",
+    "title": "India's Economic Growth and CO2 Emissions: Relative Decoupling, Coal Dependence, and Future Trajectories",
+    "created": "2026-12-12T15:54:48",
+    "status": "complete",
+    "topic_input": null,
+    "style": "ieee",
+    "llm_provider": "gemini,groq,ollama,github",
+    "updated": "2026-12-12T17:44:26",
+    "working_title": "India's Growth and CO2 Emissions: Relative Decoupling and the Coal Gap",
+    "pdf": true,
+    "llm": "ollama",
+    "llm_model": "qwen2.5:7b",
+    "llm_failed_calls": [],
+    "similarity_index": 36.68,
+    "similarity_verdict": "FAIL",
+    "compliance_score": "31/37",
+    "pages": 8,
+    "words": 3246,
+    "headline": {
+      "forecast_end": {
+        "year": 2035,
+        "mean": 4123.52,
+        "lo95": 3377.02,
+        "hi95": 5035.05
+      },
+      "goals": [
+        {
+          "goal_year": 2030,
+          "reduction_achieved_pct": 14.5,
+          "projected_reduction_pct": 20.5,
+          "on_track": false
+        },
+        {
+          "goal_year": 2035,
+          "reduction_achieved_pct": 14.5,
+          "projected_reduction_pct": 24.1,
+          "on_track": false
+        }
+      ]
+    },
+    "accuracy": {
+      "definition": "Accuracy = 100% minus the mean absolute percentage error (MAPE) on held-out years in cross-validation",
+      "forecast": {
+        "model": "Theta",
+        "model_id": "theta",
+        "mape_pct": 5.546,
+        "accuracy_pct": 94.45
+      },
+      "forecast_benchmark": {
+        "model": "Naive drift",
+        "accuracy_pct": 91.48
+      },
+      "forecast_gain_over_benchmark_pp": 2.98,
+      "explanatory": {
+        "model": "First-difference OLS",
+        "model_id": "first_difference_ols",
+        "mape_pct": 1.812,
+        "accuracy_pct": 98.19
+      },
+      "explanatory_benchmark": {
+        "model": "Pooled OLS",
+        "accuracy_pct": 93.69
+      },
+      "previous_study": {
+        "date": "2026-12-10",
+        "model": "Theta",
+        "model_id": "theta",
+        "reported_accuracy_pct": 94.45,
+        "reported_method": "rolling-origin cross-validation",
+        "note": null,
+        "same_test_accuracy_pct": 94.45,
+        "improvement_same_test_pp": 0.0,
+        "improvement_vs_reported_pp": 0.0
+      }
+    },
+    "notebook": "notebook/reproduce.ipynb",
+    "notebook_executed": true,
+    "summary": {
+      "problem_statement": "India's economic growth has been accompanied by rising CO2 emissions, challenging the goal of decoupling economic growth from environmental impact. This study examines the extent of decoupling and the drivers behind India's CO2 emissions trends since 1990, using data from 7 countries including India, China, and the United States.",
+      "what_we_did": "The study analyzed CO2 emissions, GDP, population, and energy consumption data from 1990 to 2025 using panel regression and Kaya identity decomposition. It also forecasted future emissions trends and evaluated the accuracy of various forecasting models.",
+      "key_findings": [
+        "India shows a weak but not absolute decoupling of CO2 emissions from GDP growth, with a 76.99% increase in CO2 emissions and a 498.3% increase in GDP from 1990 to 2025.",
+        "Falling energy intensity of GDP is the main driver of decoupling, while the carbon intensity of energy has barely improved due to coal dependence, with CO2 from coal increasing by 481.9%.",
+        "On current trends, India is projected to meet its 2030 emissions-intensity target, but absolute emissions will continue to rise, indicating that the target alone is insufficient to bend the emissions curve.",
+        "India's CO2 emissions intensity of GDP has reduced by 14.5% from 2005 to 2022, falling short of the required 45% reduction by 2030 and 47% by 2035.",
+        "The accuracy of the best forecasting model, the Theta method, is 94.45%, with a mean absolute percentage error of 5.55%."
+      ],
+      "proposed_solutions": [
+        "Increase the share of low-carbon energy sources to reduce the carbon intensity of energy, thereby decoupling emissions from economic growth.",
+        "Implement policies to improve energy efficiency and reduce the energy intensity of GDP, which has shown a significant improvement in recent years.",
+        "Enhance the enforcement of existing emission reduction targets and introduce new measures to ensure that the 2030 and 2035 targets are met.",
+        "Promote the use of renewable energy to decrease reliance on coal, which has contributed significantly to the increase in CO2 emissions.",
+        "Strengthen international cooperation and technology transfer to support India's transition to a low-carbon economy."
+      ],
+      "one_line": "India's CO2 emissions have increased by 448.5% since 1990, despite a 76.99% increase in GDP, highlighting the need for stronger decoupling measures.",
+      "models": {
+        "writer_llm": "ollama",
+        "forecasting_selected": "Theta",
+        "forecasting_candidates": [
+          "Theta",
+          "Ensemble (top 3)",
+          "Damped ETS(A,Ad,N)",
+          "Holt ETS(A,A,N)",
+          "Log-linear trend",
+          "Naive drift",
+          "Ridge autoregression",
+          "Auto-ARIMA",
+          "Gradient-boosting AR"
+        ],
+        "explanatory_selected": "First-difference OLS",
+        "explanatory_candidates": [
+          "First-difference OLS",
+          "Country FE + trends",
+          "Country FE",
+          "Ridge (FE)",
+          "Pooled OLS",
+          "Gradient boosting",
+          "Random forest"
+        ],
+        "inference": "Two-way fixed effects (country-clustered SE)",
+        "decomposition": "Kaya identity, additive LMDI-I",
+        "decoupling": "Tapio elasticity"
+      }
+    },
+    "llm_label": "ollama (qwen2.5:7b)",
+    "explainer": "explainers/climate-energy/india-growth-emissions-decoupling/2026-12-12_28bb26",
+    "_path": "climate-energy/india-growth-emissions-decoupling/2026-12-12_28bb26"
+  },
+  {
     "slug": "digital-access-economic-growth-poverty",
     "domain": "economic-development",
     "title": "Impact of Digital Access on Economic Growth and Poverty in India and Similar Economies",
