@@ -1,0 +1,211 @@
+1
+00:00:00,650 --> 00:00:02,506
+Youth Unemployment in India.
+
+2
+00:00:02,856 --> 00:00:05,971
+Here is the research, explained in plain language.
+
+3
+00:00:07,350 --> 00:00:09,718
+Youth unemployment is high in India
+
+4
+00:00:10,068 --> 00:00:12,308
+Economic growth hasn't helped much
+
+5
+00:00:12,658 --> 00:00:18,845
+In 2024, youth unemployment in India stood at 15.7%.
+
+6
+00:00:19,195 --> 00:00:22,885
+And gDP growth is 7.1% annual.
+
+7
+00:00:24,250 --> 00:00:26,149
+Helps young people find jobs
+
+8
+00:00:26,499 --> 00:00:27,885
+Reduces poverty
+
+9
+00:00:28,235 --> 00:00:29,921
+Builds a stronger economy
+
+10
+00:00:31,283 --> 00:00:35,593
+Youth unemployment is a big problem in India. Why is it still high?
+
+11
+00:00:36,950 --> 00:00:40,129
+Here is what the study actually did, step by step.
+
+12
+00:00:40,479 --> 00:00:43,999
+It collected 30 years of official data from the World Bank.
+
+13
+00:00:44,349 --> 00:00:47,442
+It put India side by side with 6 other countries.
+
+14
+00:00:47,792 --> 00:00:52,784
+It measured how fast things changed, and whether the change is real or just noise.
+
+15
+00:00:53,134 --> 00:00:56,782
+It tested which factors move youth unemployment up or down.
+
+16
+00:00:57,132 --> 00:01:02,465
+And it made 9 forecasting models compete, then used the most accurate one to look ahead.
+
+17
+00:01:03,817 --> 00:01:06,163
+First, a quick guide to what was measured.
+
+18
+00:01:06,513 --> 00:01:08,860
+Percentage of young people without jobs
+
+19
+00:01:09,210 --> 00:01:11,663
+Increase in money and goods made each year
+
+20
+00:01:12,013 --> 00:01:14,573
+People going to college or university
+
+21
+00:01:14,923 --> 00:01:16,950
+Women working or looking for work
+
+22
+00:01:18,317 --> 00:01:20,173
+The first finding is the trend.
+
+23
+00:01:20,523 --> 00:01:29,675
+In 1995, youth unemployment was 20.2%. By 2024 it was 15.7%.
+
+24
+00:01:30,025 --> 00:01:34,526
+So over 29 years, it fell by 4.5 percentage points.
+
+25
+00:01:35,883 --> 00:01:38,891
+Next, the study compared India with other countries.
+
+26
+00:01:39,241 --> 00:01:44,105
+In 2024, India was the third-highest of the 7 countries.
+
+27
+00:01:44,455 --> 00:01:51,175
+South Africa was highest at 60.2%, and Vietnam was lowest at 6.3%.
+
+28
+00:01:52,550 --> 00:01:57,307
+The study then tested what goes with youth unemployment rising or falling.
+
+29
+00:01:57,657 --> 00:02:05,231
+It compared changes inside each country over time, so fixed differences between countries do not distort the picture.
+
+30
+00:02:05,581 --> 00:02:12,407
+For GDP growth, the study found no clear link once each country's own differences were taken into account.
+
+31
+00:02:12,757 --> 00:02:20,096
+For tertiary school enrolment, the study found no clear link once each country's own differences were taken into account.
+
+32
+00:02:20,446 --> 00:02:28,510
+For female labour-force participation, the study found no clear link once each country's own differences were taken into account.
+
+33
+00:02:29,883 --> 00:02:31,931
+Finally, the study looked ahead.
+
+34
+00:02:32,281 --> 00:02:42,756
+Its best model expects about 15.8% by 2034, about the same as the 15.7% of 2024.
+
+35
+00:02:43,106 --> 00:02:48,311
+The likely range is between 11.2% and 22.3%.
+
+36
+00:02:49,683 --> 00:02:54,889
+How reliable is that forecast? The study made 9 forecasting methods compete.
+
+37
+00:02:55,239 --> 00:02:59,249
+Each had to predict years it had not seen, like a practice exam.
+
+38
+00:02:59,599 --> 00:03:06,533
+The winner, the Theta method, a classic trend model, was off by about 16.5% on average.
+
+39
+00:03:06,883 --> 00:03:11,640
+Simply extending the past trend was off by about 17.3%.
+
+40
+00:03:13,017 --> 00:03:14,467
+No clear links found
+
+41
+00:03:14,817 --> 00:03:16,951
+Need better education and training
+
+42
+00:03:18,317 --> 00:03:21,751
+Based on these findings, the study proposes solutions.
+
+43
+00:03:22,101 --> 00:03:25,579
+No clear link found. Teach skills needed for jobs
+
+44
+00:03:25,929 --> 00:03:29,555
+No clear link found. More women can help economy grow
+
+45
+00:03:29,905 --> 00:03:33,511
+No clear link found. Grow economy to create jobs
+
+46
+00:03:33,861 --> 00:03:37,103
+No clear link found. Teach skills to get jobs
+
+47
+00:03:38,483 --> 00:03:39,934
+A few honest limits.
+
+48
+00:03:40,284 --> 00:03:44,892
+The study finds patterns in the data; it does not prove what causes what.
+
+49
+00:03:45,242 --> 00:03:49,231
+It compares only 7 countries, so some results are uncertain.
+
+50
+00:03:49,581 --> 00:03:55,107
+And forecasts assume the past pattern continues, so new policies can change the outcome.
+
+51
+00:03:56,483 --> 00:04:00,387
+Create more job opportunities and better training for young people
+
+52
+00:04:00,737 --> 00:04:04,513
+The full paper, with all the data and methods, is in this folder.
+
+53
+00:04:04,863 --> 00:04:07,978
+Research by Aniket Ghosh. Thanks for watching.

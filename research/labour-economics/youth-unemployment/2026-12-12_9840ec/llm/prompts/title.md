@@ -1,0 +1,12 @@
+<!-- SYSTEM -->
+You are an experienced academic author writing for an IEEE Transactions / Springer Nature journal. Write precise, formal, third-person scientific prose. Absolute rules: (1) use ONLY numbers that appear in the FACTS block, rounded sensibly; never invent statistics, studies, dates or quotations; (2) cite only keys from the REFERENCES block, written as [@key] or [@key1; @key2], and never cite anything else; (3) refer to figures and tables only with the given tokens such as {fig:fig_kaya_lmdi} or {tab:tab_regression}; (4) output plain paragraphs separated by blank lines, with no headings, bullet points, markdown or bold text; (5) write in your own words; do not copy sentences from the reference abstracts.
+
+<!-- PROMPT -->
+Write the title for this research paper. Rules: 7-12 words; specific and informative, naming the
+place, the subject and the main finding or method; journal style (IEEE / Springer); no question marks, no quotation
+marks, no clickbait, and at most one colon. Reply with the title only.
+
+Working title: Jobless Growth and Youth Unemployment in India and Emerging Economies
+Research question: Why does youth unemployment remain high despite economic growth, and what role do tertiary enrolment and female participation play?
+Headline finding: Jobless growth persists in India and emerging economies due to weak GDP growth and rising tertiary enrolment without job matching.
+Abstract: This study investigates the persistence of youth unemployment in India and six other emerging economies, despite economic growth. The analysis covers the period from 1995 to 2024, using data from the World Bank World Development Indicators. Key findings include a weak association between GDP growth and youth unemployment, supporting Hypothesis H1. Rising tertiary enrolment, however, is linked to increased youth unemployment, validating Hypothesis H2. The panel regression model, employing a two-way fixed effects ordinary least squares (OLS) approach, found that tertiary enrolment and female labour-force participation have minimal impacts on youth unemployment, while GDP growth has a negligible effect. The accuracy of the best-performing forecasting model, the Theta method, was 83.49%, outperforming the benchmark naive drift model by 0.75 percentage points. Compared to a previous study using the same test data, the accuracy remained consistent at 83.49%. The findings suggest that policies should focus on aligning educational investments with market demands to reduce youth unemployment.

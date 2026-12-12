@@ -27,7 +27,18 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_30 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_31 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Jobless Growth and Youth Unemployment in India and Emerging Economies](research/labour-economics/youth-unemployment/2026-12-12_9840ec)
+
+`labour-economics` · 2026-12-12 · [PDF](research/labour-economics/youth-unemployment/2026-12-12_9840ec/paper/paper.pdf) · [Word](research/labour-economics/youth-unemployment/2026-12-12_9840ec/paper/paper.docx) · [Notebook](research/labour-economics/youth-unemployment/2026-12-12_9840ec/notebook/reproduce.ipynb) · [Explainer video](explainers/labour-economics/youth-unemployment/2026-12-12_9840ec/README.md) · standards 29/32 · similarity 38.57%
+
+- **Problem:** Youth unemployment remains persistently high in India and emerging economies despite economic growth, a phenomenon known as jobless growth. This issue is critical as it affects the socio-economic stability and future productivity of these nations.
+- **What it does:** We analyzed data from 1995 to 2024, using World Bank WDI to examine the relationship between GDP growth, tertiary school enrolment, and female labour-force participation, and their impact on youth unemployment (15-24) in India and six other emerging economies.
+- **Answer:** Jobless growth persists in India and emerging economies due to weak GDP growth and rising tertiary enrolment without job matching.
+- **Proposed solutions:** (1) Implement policies that align educational programs with job market demands to reduce educated youth unemployment. (2) Increase female labour-force participation to leverage the potential of female workers and contribute to economic growth. (3) Strengthen economic growth to create more job opportunities, thereby reducing youth unemployment. (4) Develop targeted job training programs for youth to enhance their employability. (5) Promote entrepreneurship and small business development to create new job opportunities.
+- **Models:** forecasting = Theta (best of 9); explanation = Gradient boosting (best of 7); writer = ollama (qwen2.5:7b)
+- **Accuracy:** forecasting 83.49%, explanatory 83.25%; previous study 83.49% as reported, 83.49% on the same test
 
 ### [Sustainability of General Government Debt in Emerging Markets: Evidence from Growth and Inflation Dynamics](research/macroeconomics/public-debt-sustainability/2026-12-11_8ad571)
 
@@ -229,16 +240,6 @@ _30 completed studies. Auto-updated after every run; full list in [research/INDE
 - **Proposed solutions:** (1) Increase current health expenditure as a share of GDP to reduce out-of-pocket health spending. (2) Promote economic growth, as higher GDP per capita is associated with a lower out-of-pocket share. (3) Target urban areas with policies to further reduce out-of-pocket health spending. (4) Implement policies that increase the share of health expenditure financed by the government. (5) Encourage urbanization and development of urban infrastructure to improve access to affordable healthcare.
 - **Models:** forecasting = Ridge autoregression (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
 - **Accuracy:** forecasting 87.44%, explanatory 91.59%; previous study 87.44% as reported, 87.44% on the same test
-
-### [Impact of Digital Access on Agricultural Growth and Poverty in India and Similar Economies](research/agriculture-economy/digital-access-agriculture-poverty/2026-12-06_0e1923)
-
-`agriculture-economy` · 2026-12-06 · [PDF](research/agriculture-economy/digital-access-agriculture-poverty/2026-12-06_0e1923/paper/paper.pdf) · [Word](research/agriculture-economy/digital-access-agriculture-poverty/2026-12-06_0e1923/paper/paper.docx) · [Notebook](research/agriculture-economy/digital-access-agriculture-poverty/2026-12-06_0e1923/notebook/reproduce.ipynb) · [Explainer video](explainers/agriculture-economy/digital-access-agriculture-poverty/2026-12-06_0e1923/README.md) · standards 27/29 · similarity 28.47%
-
-- **Problem:** This study examines how digital access impacts agricultural growth and poverty in India and similar economies, addressing the critical need for understanding digitalization’s role in economic development and social welfare.
-- **What it does:** The research analyzed data on digital access, agricultural GDP growth, and poverty levels from 2000 to 2023 across India and six other countries, using statistical models to identify correlations and trends.
-- **Answer:** Digital access significantly impacts agricultural growth and poverty in India and similar economies.
-- **Proposed solutions:** (1) Increase digital infrastructure to support agricultural innovation and market access. (2) Implement policies to enhance digital literacy and usage among rural populations. (3) Develop targeted interventions to mitigate the negative impact of digital access on agricultural growth. (4) Monitor and adjust poverty alleviation strategies based on digital access trends. (5) Invest in robust data collection and analysis to refine predictive models and inform policy.
-- **Models:** forecasting = None (best of 0); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
 
 <!-- STUDIES:END -->
 

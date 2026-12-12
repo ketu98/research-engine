@@ -45,6 +45,7 @@ Every study produced by research-engine, grouped by domain. Regenerated after ea
 
 | Date | Title | Status | Similarity | Standards | Files |
 |---|---|---|---|---|---|
+| 2026-12-12 | Jobless Growth and Youth Unemployment in India and Emerging Economies | complete | 38.6% | 29/32 | [PDF](labour-economics/youth-unemployment/2026-12-12_9840ec/paper/paper.pdf) · [Word](labour-economics/youth-unemployment/2026-12-12_9840ec/paper/paper.docx) · [folder](labour-economics/youth-unemployment/2026-12-12_9840ec) |
 | 2026-12-09 | Jobless Growth and Youth Unemployment in India and Emerging Economies | complete | 32.2% | 26/32 | [PDF](labour-economics/youth-unemployment/2026-12-09_3369fc/paper/paper.pdf) · [Word](labour-economics/youth-unemployment/2026-12-09_3369fc/paper/paper.docx) · [folder](labour-economics/youth-unemployment/2026-12-09_3369fc) |
 | 2026-12-04 | Jobless Growth and Youth Unemployment in India and Emerging Economies | complete | 17.2% | 30/32 | [PDF](labour-economics/youth-unemployment/2026-12-04_fd2b6b/paper/paper.pdf) · [Word](labour-economics/youth-unemployment/2026-12-04_fd2b6b/paper/paper.docx) · [folder](labour-economics/youth-unemployment/2026-12-04_fd2b6b) |
 

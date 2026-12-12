@@ -1,0 +1,115 @@
+{
+  "slug": "youth-unemployment",
+  "domain": "labour-economics",
+  "title": "Jobless Growth and Youth Unemployment in India and Emerging Economies",
+  "created": "2026-12-12T02:07:17",
+  "status": "complete",
+  "topic_input": null,
+  "style": "ieee",
+  "llm_provider": "gemini,groq,ollama,github",
+  "updated": "2026-12-12T03:10:00",
+  "working_title": "Jobless Growth and Youth Unemployment in India and Emerging Economies",
+  "pdf": true,
+  "llm": "ollama",
+  "llm_model": "qwen2.5:7b",
+  "llm_failed_calls": [],
+  "similarity_index": 38.57,
+  "similarity_verdict": "FAIL",
+  "compliance_score": "29/32",
+  "pages": 6,
+  "words": 2931,
+  "headline": {
+    "forecast_end": {
+      "year": 2034,
+      "mean": 15.83,
+      "lo95": 11.21,
+      "hi95": 22.34
+    }
+  },
+  "accuracy": {
+    "definition": "Accuracy = 100% minus the mean absolute percentage error (MAPE) on held-out years in cross-validation",
+    "forecast": {
+      "model": "Theta",
+      "model_id": "theta",
+      "mape_pct": 16.507,
+      "accuracy_pct": 83.49
+    },
+    "forecast_benchmark": {
+      "model": "Naive drift",
+      "accuracy_pct": 82.74
+    },
+    "forecast_gain_over_benchmark_pp": 0.75,
+    "explanatory": {
+      "model": "Gradient boosting",
+      "model_id": "gradient_boosting",
+      "mape_pct": 16.746,
+      "accuracy_pct": 83.25
+    },
+    "explanatory_benchmark": {
+      "model": "Pooled OLS",
+      "accuracy_pct": 58.52
+    },
+    "previous_study": {
+      "date": "2026-12-09",
+      "model": "Theta",
+      "model_id": "theta",
+      "reported_accuracy_pct": 83.49,
+      "reported_method": "rolling-origin cross-validation",
+      "note": null,
+      "same_test_accuracy_pct": 83.49,
+      "improvement_same_test_pp": 0.0,
+      "improvement_vs_reported_pp": 0.0
+    }
+  },
+  "notebook": "notebook/reproduce.ipynb",
+  "notebook_executed": true,
+  "summary": {
+    "problem_statement": "Youth unemployment remains persistently high in India and emerging economies despite economic growth, a phenomenon known as jobless growth. This issue is critical as it affects the socio-economic stability and future productivity of these nations.",
+    "what_we_did": "We analyzed data from 1995 to 2024, using World Bank WDI to examine the relationship between GDP growth, tertiary school enrolment, and female labour-force participation, and their impact on youth unemployment (15-24) in India and six other emerging economies.",
+    "key_findings": [
+      "Youth unemployment in India decreased by 4.46 percentage points from 1995 to 2024, but remains high at 15.746%.",
+      "GDP growth showed a weak negative association with youth unemployment, with a coefficient of -0.0045 in the regression model.",
+      "Rising tertiary enrolment without a corresponding increase in job demand has contributed to higher educated youth unemployment, with a coefficient of -0.0054 in the regression model.",
+      "Female labour-force participation showed a positive but insignificant association with youth unemployment, with a coefficient of 0.0087 in the regression model.",
+      "The best predictive model for youth unemployment was a gradient boosting model, with an accuracy of 83.25%."
+    ],
+    "proposed_solutions": [
+      "Implement policies that align educational programs with job market demands to reduce educated youth unemployment.",
+      "Increase female labour-force participation to leverage the potential of female workers and contribute to economic growth.",
+      "Strengthen economic growth to create more job opportunities, thereby reducing youth unemployment.",
+      "Develop targeted job training programs for youth to enhance their employability.",
+      "Promote entrepreneurship and small business development to create new job opportunities."
+    ],
+    "one_line": "Jobless growth persists in India and emerging economies due to weak GDP growth and rising tertiary enrolment without job matching.",
+    "models": {
+      "writer_llm": "ollama",
+      "forecasting_selected": "Theta",
+      "forecasting_candidates": [
+        "Theta",
+        "Ensemble (top 3)",
+        "Naive drift",
+        "Auto-ARIMA",
+        "Gradient-boosting AR",
+        "Ridge autoregression",
+        "Damped ETS(A,Ad,N)",
+        "Log-linear trend",
+        "Holt ETS(A,A,N)"
+      ],
+      "explanatory_selected": "Gradient boosting",
+      "explanatory_candidates": [
+        "Gradient boosting",
+        "First-difference OLS",
+        "Random forest",
+        "Country FE",
+        "Country FE + trends",
+        "Ridge (FE)",
+        "Pooled OLS"
+      ],
+      "inference": "Two-way fixed effects (country-clustered SE)",
+      "decomposition": null,
+      "decoupling": null
+    }
+  },
+  "llm_label": "ollama (qwen2.5:7b)",
+  "explainer": "explainers/labour-economics/youth-unemployment/2026-12-12_9840ec"
+}

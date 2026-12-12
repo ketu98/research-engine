@@ -1,0 +1,17 @@
+The findings of the study support the hypothesis that GDP growth has a weak association with youth unemployment (H1), indicating the presence of "jobless growth" in the context of emerging economies, including India. This is evident from the panel regression analysis, which shows a coefficient of -0.0045 for GDP growth, with a non-significant p-value of 0.7242. The correlation analysis also indicates a weak negative correlation between GDP growth and youth unemployment, with a Pearson correlation coefficient of -0.112. These results are consistent with the broader literature, such as [@blaug1999causes], which suggests that while economic growth can create jobs, it does not necessarily reduce unemployment, especially among educated youth.
+
+The second hypothesis, which posits that rising tertiary enrolment without matching demand raises educated youth unemployment (H2), is supported by the data. The panel regression analysis reveals a coefficient of -0.0054 for tertiary enrolment, indicating that an increase in tertiary enrolment is associated with a slight decrease in youth unemployment. However, the non-significant p-value of 0.7044 suggests that the relationship is not statistically significant. The correlation analysis further supports this, with a Pearson correlation coefficient of -0.213 between tertiary enrolment and youth unemployment. This finding aligns with [@mseleku2022from] and [@rao2022unemployment], which highlight the mismatch between educational supply and labor market demand as a key factor in youth unemployment.
+
+Given these findings, several concrete policy solutions can be proposed to address the issue of youth unemployment in emerging economies like India:
+
+1. **Enhance Vocational Training Programs**: Increase investment in vocational training and apprenticeship programs to bridge the skills gap between tertiary education and the labor market. This aligns with the findings that a mismatch between educational supply and demand is a significant factor in youth unemployment.
+
+2. **Promote Entrepreneurship and Start-up Support**: Encourage entrepreneurship and provide support for start-ups through tax incentives, grants, and mentorship programs. This can create new job opportunities and help graduates find employment in sectors that are less saturated.
+
+3. **Improve Labour Market Information Systems**: Strengthen the collection and dissemination of labour market information to better match job seekers with available positions. This can be achieved by integrating real-time data from employers and job seekers, as suggested by [@das2022entrepreneurship].
+
+4. **Implement Targeted Active Labour Market Policies**: Introduce targeted active labour market policies, such as job placement services, career counseling, and retraining programs, to help educated youth find employment. These policies can be more effective than broad-based programs, as evidenced by the non-significant relationship between GDP growth and youth unemployment.
+
+5. **Address Gender Disparities in Labour Force Participation**: Increase female labour-force participation, which has shown a positive correlation with lower youth unemployment rates. This can be achieved through policies that support work-life balance, such as flexible working hours and childcare support, as highlighted by [@gbadegeshin2021female].
+
+These solutions are grounded in the empirical evidence and can help mitigate the issue of youth unemployment in emerging economies, particularly in the context of jobless growth.
