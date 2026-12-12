@@ -1,0 +1,199 @@
+1
+00:00:00,650 --> 00:00:02,207
+Health Costs in India.
+
+2
+00:00:02,557 --> 00:00:05,672
+Here is the research, explained in plain language.
+
+3
+00:00:07,050 --> 00:00:17,183
+In 2000, 71.7% of healthcare costs were paid out-of-pocket. By 2023, it was 43.9%.
+
+4
+00:00:17,533 --> 00:00:23,613
+In 2023, out-of-pocket spending in India stood at 43.9%.
+
+5
+00:00:23,963 --> 00:00:28,379
+And current health expenditure is 3.3% of GDP.
+
+6
+00:00:29,750 --> 00:00:31,435
+Helps families avoid debt
+
+7
+00:00:31,785 --> 00:00:33,428
+Keeps more money in pockets
+
+8
+00:00:34,783 --> 00:00:38,879
+Many Indians pay for medical bills themselves. Is this changing?
+
+9
+00:00:40,250 --> 00:00:43,429
+Here is what the study actually did, step by step.
+
+10
+00:00:43,779 --> 00:00:47,576
+It collected 24 years of official data from the World Bank.
+
+11
+00:00:47,926 --> 00:00:51,019
+It put India side by side with 6 other countries.
+
+12
+00:00:51,369 --> 00:00:56,361
+It measured how fast things changed, and whether the change is real or just noise.
+
+13
+00:00:56,711 --> 00:01:00,423
+It tested which factors move out-of-pocket spending up or down.
+
+14
+00:01:00,773 --> 00:01:06,107
+And it made 9 forecasting models compete, then used the most accurate one to look ahead.
+
+15
+00:01:07,483 --> 00:01:09,830
+First, a quick guide to what was measured.
+
+16
+00:01:10,180 --> 00:01:13,316
+percentage of healthcare costs paid by individuals
+
+17
+00:01:13,666 --> 00:01:17,634
+Current health expenditure is measured in % of GDP.
+
+18
+00:01:17,984 --> 00:01:24,427
+GDP per capita (constant 2015 US$) is measured in US$.
+
+19
+00:01:24,777 --> 00:01:29,086
+Urban population is measured in % of total population.
+
+20
+00:01:30,450 --> 00:01:32,306
+The first finding is the trend.
+
+21
+00:01:32,656 --> 00:01:42,000
+In 2000, out-of-pocket spending was 71.7%. By 2023 it was 43.9%.
+
+22
+00:01:42,350 --> 00:01:47,171
+So over 23 years, it fell by 27.8 percentage points.
+
+23
+00:01:48,550 --> 00:01:51,558
+Next, the study compared India with other countries.
+
+24
+00:01:51,908 --> 00:01:57,007
+In 2023, India was the second-highest of the 7 countries.
+
+25
+00:01:57,357 --> 00:02:04,269
+Bangladesh was highest at 79.3%, and Thailand was lowest at 9.9%.
+
+26
+00:02:05,650 --> 00:02:10,514
+The study then tested what goes with out-of-pocket spending rising or falling.
+
+27
+00:02:10,864 --> 00:02:18,437
+It compared changes inside each country over time, so fixed differences between countries do not distort the picture.
+
+28
+00:02:18,787 --> 00:02:24,441
+When current health expenditure rose within a country, out-of-pocket spending tended to go up.
+
+29
+00:02:24,791 --> 00:02:30,487
+When GDP per capita rose within a country, out-of-pocket spending tended to go up.
+
+30
+00:02:30,837 --> 00:02:36,341
+When urban population rose within a country, out-of-pocket spending tended to go down.
+
+31
+00:02:37,717 --> 00:02:39,765
+Finally, the study looked ahead.
+
+32
+00:02:40,115 --> 00:02:50,120
+Its best model expects about 33.9% by 2033, lower than the 43.9% of 2023.
+
+33
+00:02:50,470 --> 00:02:56,038
+The likely range is between 23.2% and 49.5%.
+
+34
+00:02:57,417 --> 00:03:02,622
+How reliable is that forecast? The study made 9 forecasting methods compete.
+
+35
+00:03:02,972 --> 00:03:06,983
+Each had to predict years it had not seen, like a practice exam.
+
+36
+00:03:07,333 --> 00:03:14,053
+The winner, a regression on the series' own past values, was off by about 12.6% on average.
+
+37
+00:03:14,403 --> 00:03:18,307
+Simply extending the past trend was off by about 14%.
+
+38
+00:03:19,683 --> 00:03:21,198
+Spending is still high
+
+39
+00:03:21,548 --> 00:03:23,105
+Urban areas pay less
+
+40
+00:03:24,483 --> 00:03:27,918
+Based on these findings, the study proposes solutions.
+
+41
+00:03:28,268 --> 00:03:31,767
+more money helps. Raise healthcare funding to lower costs
+
+42
+00:03:32,117 --> 00:03:36,469
+richer means less out-of-pocket. Boost economy to reduce costs
+
+43
+00:03:36,819 --> 00:03:40,168
+urban areas pay less. Help cities to lower costs
+
+44
+00:03:41,550 --> 00:03:43,001
+A few honest limits.
+
+45
+00:03:43,351 --> 00:03:47,959
+The study finds patterns in the data; it does not prove what causes what.
+
+46
+00:03:48,309 --> 00:03:52,298
+It compares only 7 countries, so some results are uncertain.
+
+47
+00:03:52,648 --> 00:03:58,173
+And forecasts assume the past pattern continues, so new policies can change the outcome.
+
+48
+00:03:59,550 --> 00:04:02,750
+More public funding can help reduce healthcare costs.
+
+49
+00:04:03,100 --> 00:04:06,876
+The full paper, with all the data and methods, is in this folder.
+
+50
+00:04:07,226 --> 00:04:10,341
+Research by Aniket Ghosh. Thanks for watching.

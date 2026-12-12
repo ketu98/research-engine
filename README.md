@@ -27,7 +27,18 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_31 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_32 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Out-of-Pocket Health Spending in India: Drivers, Trends, and Policy Implications](research/public-health/out-of-pocket-health-spending/2026-12-12_556969)
+
+`public-health` · 2026-12-12 · [PDF](research/public-health/out-of-pocket-health-spending/2026-12-12_556969/paper/paper.pdf) · [Word](research/public-health/out-of-pocket-health-spending/2026-12-12_556969/paper/paper.docx) · [Notebook](research/public-health/out-of-pocket-health-spending/2026-12-12_556969/notebook/reproduce.ipynb) · [Explainer video](explainers/public-health/out-of-pocket-health-spending/2026-12-12_556969/README.md) · standards 27/32 · similarity 41.31%
+
+- **Problem:** In India, a large share of health care is financed out of pocket, despite increasing government health expenditure and economic growth. This study examines the drivers and policy levers to reduce out-of-pocket spending.
+- **What it does:** We analyzed data from 2000 to 2023 on current health expenditure as a share of GDP, GDP per capita, urban population, and life expectancy across India and six comparator countries using panel regression and machine learning models.
+- **Answer:** India's out-of-pocket health expenditure has decreased by 27.82 percentage points from 2000 to 2023.
+- **Proposed solutions:** (1) Increase current health expenditure as a share of GDP to lower out-of-pocket health expenditure. (2) Promote economic growth to reduce out-of-pocket health expenditure, as each 1% increase in GDP per capita reduces out-of-pocket expenditure by 0.76 percentage points. (3) Target urban populations with policies to reduce out-of-pocket health expenditure, as urban areas have lower out-of-pocket expenditure. (4) Implement policies to increase the urban population, as each 1% increase in urban population reduces out-of-pocket expenditure by 0.06 percentage points. (5) Enhance public health financing to reduce the reliance on out-of-pocket payments, as current health expenditure as a share of GDP is positively associated with out-of-pocket health expenditure.
+- **Models:** forecasting = Ridge autoregression (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
+- **Accuracy:** forecasting 87.44%, explanatory 91.59%; previous study 87.44% as reported, 87.44% on the same test
 
 ### [Jobless Growth and Youth Unemployment in India and Emerging Economies](research/labour-economics/youth-unemployment/2026-12-12_9840ec)
 
@@ -229,17 +240,6 @@ _31 completed studies. Auto-updated after every run; full list in [research/INDE
 - **Proposed solutions:** (1) Increase the share of low-carbon energy sources to reduce the carbon intensity of energy. (2) Implement policies to improve energy efficiency and reduce energy intensity of GDP. (3) Promote renewable energy adoption to decrease reliance on coal. (4) Strengthen enforcement of emission standards and regulations to curb CO2 emissions. (5) Develop and implement long-term strategies to align economic growth with sustainable development goals.
 - **Models:** forecasting = Ensemble (top 3) (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
 - **Accuracy:** forecasting 94.75%, explanatory 98.19%; previous study 94.75% as reported, 94.75% on the same test
-
-### [Out-of-Pocket Health Spending in India: Drivers, Evolution, and Policy Implications](research/public-health/out-of-pocket-health-spending/2026-12-06_ceb300)
-
-`public-health` · 2026-12-06 · [PDF](research/public-health/out-of-pocket-health-spending/2026-12-06_ceb300/paper/paper.pdf) · [Word](research/public-health/out-of-pocket-health-spending/2026-12-06_ceb300/paper/paper.docx) · [Notebook](research/public-health/out-of-pocket-health-spending/2026-12-06_ceb300/notebook/reproduce.ipynb) · [Explainer video](explainers/public-health/out-of-pocket-health-spending/2026-12-06_ceb300/README.md) · standards 29/32 · similarity 31.09%
-
-- **Problem:** In India, a large share of health care is financed out-of-pocket, despite global trends toward reducing this share. This study examines the drivers and policy levers that can lower out-of-pocket expenditure.
-- **What it does:** We analyzed data on current health expenditure as a share of GDP, GDP per capita, urban population, and life expectancy from 2000 to 2023 in India and six comparator countries, using panel regression and machine learning models.
-- **Answer:** India's out-of-pocket health expenditure has significantly decreased over the past two decades, driven by economic growth and urbanization.
-- **Proposed solutions:** (1) Increase current health expenditure as a share of GDP to reduce out-of-pocket health spending. (2) Promote economic growth, as higher GDP per capita is associated with a lower out-of-pocket share. (3) Target urban areas with policies to further reduce out-of-pocket health spending. (4) Implement policies that increase the share of health expenditure financed by the government. (5) Encourage urbanization and development of urban infrastructure to improve access to affordable healthcare.
-- **Models:** forecasting = Ridge autoregression (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
-- **Accuracy:** forecasting 87.44%, explanatory 91.59%; previous study 87.44% as reported, 87.44% on the same test
 
 <!-- STUDIES:END -->
 

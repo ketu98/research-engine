@@ -1,0 +1,36 @@
+2026-12-12 06:50:36,301 INFO research_engine.llm: LLM provider 'gemini' not available
+2026-12-12 06:50:36,301 INFO research_engine.llm: LLM provider 'groq' not available
+2026-12-12 06:50:36,365 WARNING research_engine.llm: GitHub Models probe failed: GitHub Models returned non-JSON (text/plain): 'OK\r\n'
+2026-12-12 06:50:36,366 INFO research_engine.llm: LLM provider 'github' not available
+2026-12-12 06:50:36,366 INFO research_engine.llm: LLM provider: ollama (qwen2.5:7b) -> fallbacks template
+2026-12-12 06:50:36,366 INFO research_engine: Study: Out-of-Pocket Health Spending in India: Drivers and Policy Levers
+2026-12-12 06:50:36,369 INFO research_engine.sources: Fetched oop_share          168 rows from World Bank WDI
+2026-12-12 06:50:36,370 INFO research_engine.sources: Fetched che_gdp            168 rows from World Bank WDI
+2026-12-12 06:50:36,372 INFO research_engine.sources: Fetched gdp_pc             168 rows from World Bank WDI
+2026-12-12 06:50:36,374 INFO research_engine.sources: Fetched urban              168 rows from World Bank WDI
+2026-12-12 06:50:36,375 INFO research_engine.sources: Fetched life_exp           168 rows from World Bank WDI
+2026-12-12 06:50:36,739 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-12 06:50:52,013 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-12 06:51:22,138 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-12 06:52:22,449 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'government health spending out-of-pocket share low middle income countries' (HTTPError)
+2026-12-12 06:52:22,452 INFO research_engine: References: 25 (0 curated)
+2026-12-12 06:52:27,454 INFO research_engine: Figures: 4
+2026-12-12 07:43:16,440 WARNING research_engine: Removed 1 sentence(s) with unsupported numbers
+2026-12-12 07:45:14,710 INFO phonemizer: initializing backend espeak-1.52.0
+2026-12-12 07:45:16,511 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-12 07:45:19,763 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-12 07:45:21,852 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-12 07:45:37,093 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-12 07:45:41,098 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-12 07:45:44,067 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-12 07:45:46,771 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-12 07:45:48,486 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-12 07:45:52,354 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-12 07:46:00,756 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-12 07:46:04,063 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-12 07:46:07,514 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-12 07:46:08,815 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-12 07:46:10,893 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-12 07:46:18,776 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-12 07:51:57,452 INFO research_engine.explainer: Explainer videos: explainers/public-health/out-of-pocket-health-spending/2026-12-12_556969 (251 s, landscape, portrait)
+2026-12-12 07:51:57,483 INFO research_engine: Done: research/public-health/out-of-pocket-health-spending/2026-12-12_556969

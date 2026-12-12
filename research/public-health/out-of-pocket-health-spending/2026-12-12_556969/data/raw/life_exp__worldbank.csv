@@ -1,0 +1,169 @@
+iso3,country,year,value,indicator
+BGD,Bangladesh,2023,74.672,life_exp
+BGD,Bangladesh,2022,74.265,life_exp
+BGD,Bangladesh,2021,71.103,life_exp
+BGD,Bangladesh,2020,71.421,life_exp
+BGD,Bangladesh,2019,72.625,life_exp
+BGD,Bangladesh,2018,72.122,life_exp
+BGD,Bangladesh,2017,71.606,life_exp
+BGD,Bangladesh,2016,71.075,life_exp
+BGD,Bangladesh,2015,70.543,life_exp
+BGD,Bangladesh,2014,70.016,life_exp
+BGD,Bangladesh,2013,69.487,life_exp
+BGD,Bangladesh,2012,68.989,life_exp
+BGD,Bangladesh,2011,68.499,life_exp
+BGD,Bangladesh,2010,68.009,life_exp
+BGD,Bangladesh,2009,67.527,life_exp
+BGD,Bangladesh,2008,67.047,life_exp
+BGD,Bangladesh,2007,66.458,life_exp
+BGD,Bangladesh,2006,66.048,life_exp
+BGD,Bangladesh,2005,65.509,life_exp
+BGD,Bangladesh,2004,64.912,life_exp
+BGD,Bangladesh,2003,64.288,life_exp
+BGD,Bangladesh,2002,63.591,life_exp
+BGD,Bangladesh,2001,62.836,life_exp
+BGD,Bangladesh,2000,62.049,life_exp
+BRA,Brazil,2023,75.848,life_exp
+BRA,Brazil,2022,74.872,life_exp
+BRA,Brazil,2021,73.038,life_exp
+BRA,Brazil,2020,74.506,life_exp
+BRA,Brazil,2019,75.809,life_exp
+BRA,Brazil,2018,75.633,life_exp
+BRA,Brazil,2017,75.383,life_exp
+BRA,Brazil,2016,75.081,life_exp
+BRA,Brazil,2015,75.106,life_exp
+BRA,Brazil,2014,74.823,life_exp
+BRA,Brazil,2013,74.609,life_exp
+BRA,Brazil,2012,74.335,life_exp
+BRA,Brazil,2011,74.047,life_exp
+BRA,Brazil,2010,73.779,life_exp
+BRA,Brazil,2009,73.457,life_exp
+BRA,Brazil,2008,73.111,life_exp
+BRA,Brazil,2007,72.73,life_exp
+BRA,Brazil,2006,72.296,life_exp
+BRA,Brazil,2005,71.832,life_exp
+BRA,Brazil,2004,71.361,life_exp
+BRA,Brazil,2003,70.884,life_exp
+BRA,Brazil,2002,70.396,life_exp
+BRA,Brazil,2001,69.98,life_exp
+BRA,Brazil,2000,69.584,life_exp
+CHN,China,2023,77.953,life_exp
+CHN,China,2022,78.202,life_exp
+CHN,China,2021,78.117,life_exp
+CHN,China,2020,78.019,life_exp
+CHN,China,2019,77.94,life_exp
+CHN,China,2018,77.709,life_exp
+CHN,China,2017,77.235,life_exp
+CHN,China,2016,77.214,life_exp
+CHN,China,2015,76.975,life_exp
+CHN,China,2014,76.714,life_exp
+CHN,China,2013,76.452,life_exp
+CHN,China,2012,76.2,life_exp
+CHN,China,2011,75.889,life_exp
+CHN,China,2010,75.668,life_exp
+CHN,China,2009,75.317,life_exp
+CHN,China,2008,74.833,life_exp
+CHN,China,2007,74.789,life_exp
+CHN,China,2006,74.404,life_exp
+CHN,China,2005,74.085,life_exp
+CHN,China,2004,73.727,life_exp
+CHN,China,2003,73.385,life_exp
+CHN,China,2002,73.034,life_exp
+CHN,China,2001,72.675,life_exp
+CHN,China,2000,72.288,life_exp
+IDN,Indonesia,2023,71.146,life_exp
+IDN,Indonesia,2022,70.925,life_exp
+IDN,Indonesia,2021,67.452,life_exp
+IDN,Indonesia,2020,68.817,life_exp
+IDN,Indonesia,2019,70.349,life_exp
+IDN,Indonesia,2018,70.08,life_exp
+IDN,Indonesia,2017,69.953,life_exp
+IDN,Indonesia,2016,69.733,life_exp
+IDN,Indonesia,2015,69.52,life_exp
+IDN,Indonesia,2014,69.292,life_exp
+IDN,Indonesia,2013,69.064,life_exp
+IDN,Indonesia,2012,68.862,life_exp
+IDN,Indonesia,2011,68.629,life_exp
+IDN,Indonesia,2010,68.364,life_exp
+IDN,Indonesia,2009,68.267,life_exp
+IDN,Indonesia,2008,68.085,life_exp
+IDN,Indonesia,2007,67.914,life_exp
+IDN,Indonesia,2006,67.664,life_exp
+IDN,Indonesia,2005,67.531,life_exp
+IDN,Indonesia,2004,65.521,life_exp
+IDN,Indonesia,2003,67.134,life_exp
+IDN,Indonesia,2002,66.954,life_exp
+IDN,Indonesia,2001,66.583,life_exp
+IDN,Indonesia,2000,66.292,life_exp
+IND,India,2023,72.003,life_exp
+IND,India,2022,71.698,life_exp
+IND,India,2021,67.282,life_exp
+IND,India,2020,70.156,life_exp
+IND,India,2019,70.746,life_exp
+IND,India,2018,70.415,life_exp
+IND,India,2017,70.068,life_exp
+IND,India,2016,69.709,life_exp
+IND,India,2015,69.326,life_exp
+IND,India,2014,68.932,life_exp
+IND,India,2013,68.499,life_exp
+IND,India,2012,68.076,life_exp
+IND,India,2011,67.623,life_exp
+IND,India,2010,67.162,life_exp
+IND,India,2009,66.7,life_exp
+IND,India,2008,66.247,life_exp
+IND,India,2007,65.803,life_exp
+IND,India,2006,65.373,life_exp
+IND,India,2005,64.939,life_exp
+IND,India,2004,64.484,life_exp
+IND,India,2003,64.086,life_exp
+IND,India,2002,63.649,life_exp
+IND,India,2001,63.158,life_exp
+IND,India,2000,62.749,life_exp
+THA,Thailand,2023,76.412,life_exp
+THA,Thailand,2022,75.291,life_exp
+THA,Thailand,2021,77.606,life_exp
+THA,Thailand,2020,77.331,life_exp
+THA,Thailand,2019,77.197,life_exp
+THA,Thailand,2018,77.19,life_exp
+THA,Thailand,2017,76.989,life_exp
+THA,Thailand,2016,76.769,life_exp
+THA,Thailand,2015,76.563,life_exp
+THA,Thailand,2014,76.279,life_exp
+THA,Thailand,2013,75.96,life_exp
+THA,Thailand,2012,75.59,life_exp
+THA,Thailand,2011,75.302,life_exp
+THA,Thailand,2010,75.012,life_exp
+THA,Thailand,2009,74.669,life_exp
+THA,Thailand,2008,74.221,life_exp
+THA,Thailand,2007,73.779,life_exp
+THA,Thailand,2006,73.341,life_exp
+THA,Thailand,2005,72.894,life_exp
+THA,Thailand,2004,72.1,life_exp
+THA,Thailand,2003,72.101,life_exp
+THA,Thailand,2002,71.775,life_exp
+THA,Thailand,2001,71.52,life_exp
+THA,Thailand,2000,71.205,life_exp
+VNM,Viet Nam,2023,74.588,life_exp
+VNM,Viet Nam,2022,74.502,life_exp
+VNM,Viet Nam,2021,74.145,life_exp
+VNM,Viet Nam,2020,75.383,life_exp
+VNM,Viet Nam,2019,74.211,life_exp
+VNM,Viet Nam,2018,74.1,life_exp
+VNM,Viet Nam,2017,74.026,life_exp
+VNM,Viet Nam,2016,73.984,life_exp
+VNM,Viet Nam,2015,73.955,life_exp
+VNM,Viet Nam,2014,73.886,life_exp
+VNM,Viet Nam,2013,73.821,life_exp
+VNM,Viet Nam,2012,73.762,life_exp
+VNM,Viet Nam,2011,73.713,life_exp
+VNM,Viet Nam,2010,73.611,life_exp
+VNM,Viet Nam,2009,73.525,life_exp
+VNM,Viet Nam,2008,73.455,life_exp
+VNM,Viet Nam,2007,73.385,life_exp
+VNM,Viet Nam,2006,73.293,life_exp
+VNM,Viet Nam,2005,73.198,life_exp
+VNM,Viet Nam,2004,73.062,life_exp
+VNM,Viet Nam,2003,73.236,life_exp
+VNM,Viet Nam,2002,73.138,life_exp
+VNM,Viet Nam,2001,72.984,life_exp
+VNM,Viet Nam,2000,72.746,life_exp
