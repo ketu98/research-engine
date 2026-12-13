@@ -1,0 +1,93 @@
+{
+  "similarity_index_pct": 26.13,
+  "largest_single_source_pct": 10.46,
+  "words_checked": 1596,
+  "sources_checked": 59,
+  "per_source": [
+    {
+      "source": "own-paper:water/water-stress-agriculture/2026-12-03_f431b1",
+      "matched_words": 167,
+      "pct": 10.46
+    },
+    {
+      "source": "own-paper:water/water-stress-agriculture/2026-12-06_2b1e79",
+      "matched_words": 141,
+      "pct": 8.83
+    },
+    {
+      "source": "own-paper:water/water-stress-agriculture/2026-12-11_2c360f",
+      "matched_words": 109,
+      "pct": 6.83
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-07_2bbdb7",
+      "matched_words": 69,
+      "pct": 4.32
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-11_1eed74",
+      "matched_words": 53,
+      "pct": 3.32
+    },
+    {
+      "source": "own-paper:agriculture/digital-access-agricultural-productivity-stunting/2026-12-11_556d3e",
+      "matched_words": 45,
+      "pct": 2.82
+    },
+    {
+      "source": "own-paper:economic-development/digital-access-manufacturing-poverty/2026-12-05_a25b5d",
+      "matched_words": 41,
+      "pct": 2.57
+    },
+    {
+      "source": "own-paper:public-health/renewable-energy-on-stunting-and-education/2026-12-10_7a4ac2",
+      "matched_words": 41,
+      "pct": 2.57
+    },
+    {
+      "source": "own-paper:economic-development/renewable-energy-economic-growth-poverty-india/2026-12-05_2cf02a",
+      "matched_words": 38,
+      "pct": 2.38
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-02_d2b935",
+      "matched_words": 38,
+      "pct": 2.38
+    },
+    {
+      "source": "own-paper:macroeconomics/public-debt-sustainability/2026-12-04_477d15",
+      "matched_words": 35,
+      "pct": 2.19
+    },
+    {
+      "source": "own-paper:economic-development/digital-access-manufacturing-growth-poverty/2026-12-05_d00230",
+      "matched_words": 34,
+      "pct": 2.13
+    },
+    {
+      "source": "own-paper:macroeconomics/public-debt-sustainability/2026-12-08_237540",
+      "matched_words": 34,
+      "pct": 2.13
+    },
+    {
+      "source": "own-paper:agriculture/digital-access-agricultural-growth-stunting/2026-12-07_f107a0",
+      "matched_words": 33,
+      "pct": 2.07
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "matched_words": 30,
+      "pct": 1.88
+    }
+  ],
+  "paraphrase_flags": [
+    {
+      "sentence": "The policy implications of these findings are clear.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-07_2bbdb7",
+      "match": "The policy implications of these findings are clear.",
+      "cosine": 1.0
+    }
+  ],
+  "verdict": "FAIL",
+  "thresholds": "PASS if overall < 15%, no single source >= 5%, and at most 2 near-identical sentences (common editorial screening levels; each journal sets its own)."
+}

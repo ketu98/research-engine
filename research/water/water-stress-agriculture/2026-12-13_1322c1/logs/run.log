@@ -1,0 +1,31 @@
+2026-12-13 05:29:11,935 INFO research_engine.llm: LLM provider 'gemini' not available
+2026-12-13 05:29:11,935 INFO research_engine.llm: LLM provider 'groq' not available
+2026-12-13 05:29:11,973 WARNING research_engine.llm: GitHub Models probe failed: GitHub Models returned non-JSON (text/plain): 'OK\r\n'
+2026-12-13 05:29:11,974 INFO research_engine.llm: LLM provider 'github' not available
+2026-12-13 05:29:11,974 INFO research_engine.llm: LLM provider: ollama (qwen2.5:7b) -> fallbacks template
+2026-12-13 05:29:11,974 INFO research_engine: Study: Agricultural Water Withdrawal and Rising Freshwater Stress in India
+2026-12-13 05:29:11,977 INFO research_engine.sources: Fetched water_stress       196 rows from World Bank WDI
+2026-12-13 05:29:11,978 INFO research_engine.sources: Fetched agri_withdrawal    196 rows from World Bank WDI
+2026-12-13 05:29:11,980 INFO research_engine.sources: Fetched water_productivity   196 rows from World Bank WDI
+2026-12-13 05:29:11,981 INFO research_engine.sources: Fetched pop                196 rows from World Bank WDI
+2026-12-13 05:29:11,990 INFO research_engine: References: 25 (0 curated)
+2026-12-13 05:29:16,837 INFO research_engine: Figures: 4
+2026-12-13 06:14:40,478 WARNING research_engine: Removed 1 sentence(s) with unsupported numbers
+2026-12-13 06:16:15,947 INFO phonemizer: initializing backend espeak-1.52.0
+2026-12-13 06:16:18,353 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-13 06:16:22,448 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-13 06:16:24,907 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-13 06:16:45,268 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-13 06:16:49,233 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-13 06:16:52,780 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-13 06:16:56,277 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-13 06:16:58,455 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-13 06:17:03,173 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-13 06:17:13,792 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-13 06:17:18,246 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-13 06:17:22,965 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-13 06:17:24,688 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-13 06:17:27,850 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-13 06:17:39,957 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-13 06:23:32,870 INFO research_engine.explainer: Explainer videos: explainers/water/water-stress-agriculture/2026-12-13_1322c1 (249 s, landscape, portrait)
+2026-12-13 06:23:32,913 INFO research_engine: Done: research/water/water-stress-agriculture/2026-12-13_1322c1
