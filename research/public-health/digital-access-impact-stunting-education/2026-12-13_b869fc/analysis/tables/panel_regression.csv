@@ -1,0 +1,6 @@
+term,id,coef,se,p_value,ci95
+"School enrollment, primary (pp)",school_enrollment_prm,-0.0025,0.0056,0.6507,"[-0.0134, 0.0084]"
+"School enrollment, secondary (pp)",school_enrollment_sec,-0.0014,0.0022,0.5355,"[-0.0056, 0.0029]"
+"School enrollment, tertiary (pp)",school_enrollment_ter,-0.0195,0.0115,0.0903,"[-0.0421, 0.0031]"
+Individuals using the Internet (pp),digital_access,0.0023,0.0095,0.8123,"[-0.0164, 0.0209]"
+log Mobile cellular subscriptions,mobile_subscriptions,-0.253,0.1609,0.1159,"[-0.5685, 0.0624]"

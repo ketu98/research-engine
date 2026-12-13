@@ -1,0 +1,107 @@
+[
+  {
+    "indicator": "SH.STA.MMRT",
+    "label": "Prevalence of stunting",
+    "unit": "% of children under 5",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/SH.STA.MMRT",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-13T14:43:03"
+  },
+  {
+    "indicator": "SE.PRM.ENRR",
+    "label": "School enrollment, primary",
+    "unit": "% gross",
+    "status": "ok",
+    "rows": 134,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/SE.PRM.ENRR",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-13T14:43:03"
+  },
+  {
+    "indicator": "SE.SEC.ENRR",
+    "label": "School enrollment, secondary",
+    "unit": "% gross",
+    "status": "ok",
+    "rows": 123,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/SE.SEC.ENRR",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-13T14:43:04"
+  },
+  {
+    "indicator": "SE.TER.ENRR",
+    "label": "School enrollment, tertiary",
+    "unit": "% gross",
+    "status": "ok",
+    "rows": 151,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/SE.TER.ENRR",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-13T14:43:04"
+  },
+  {
+    "indicator": "IT.NET.USER.ZS",
+    "label": "Individuals using the Internet",
+    "unit": "% of population",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/IT.NET.USER.ZS",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-13T14:43:05"
+  },
+  {
+    "indicator": "IT.CEL.SETS.P2",
+    "label": "Mobile cellular subscriptions",
+    "unit": "per 100 people",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/IT.CEL.SETS.P2",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-13T14:43:05"
+  },
+  {
+    "indicator": "NY.GDP.PCAP.KD",
+    "label": "GDP per capita (constant 2015 US$)",
+    "unit": "US$",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/NY.GDP.PCAP.KD",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-13T14:43:05"
+  }
+]

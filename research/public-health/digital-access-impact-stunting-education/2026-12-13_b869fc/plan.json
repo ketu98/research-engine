@@ -1,0 +1,101 @@
+{
+  "slug": "digital-access-impact-stunting-education",
+  "domain": "public-health",
+  "title": "Impact of Digital Access on Stunting and Education in India and Similar Economies",
+  "question": "How does digital access affect stunting and educational outcomes in India and similar economies?",
+  "hypotheses": [
+    "H1: Higher levels of digital access are associated with lower stunting rates.",
+    "H2: Increased digital access is linked to higher school enrollment rates, particularly in primary and secondary education."
+  ],
+  "focus_country": "IND",
+  "comparators": [
+    "BGD",
+    "IDN",
+    "VNM",
+    "THA",
+    "BRA",
+    "CHN"
+  ],
+  "years": [
+    2000,
+    2023
+  ],
+  "indicators": [
+    {
+      "id": "stunting",
+      "label": "Prevalence of stunting",
+      "unit": "% of children under 5",
+      "source": "worldbank",
+      "code": "SH.STA.MMRT",
+      "role": "target"
+    },
+    {
+      "id": "school_enrollment_prm",
+      "label": "School enrollment, primary",
+      "unit": "% gross",
+      "source": "worldbank",
+      "code": "SE.PRM.ENRR",
+      "role": "driver"
+    },
+    {
+      "id": "school_enrollment_sec",
+      "label": "School enrollment, secondary",
+      "unit": "% gross",
+      "source": "worldbank",
+      "code": "SE.SEC.ENRR",
+      "role": "driver"
+    },
+    {
+      "id": "school_enrollment_ter",
+      "label": "School enrollment, tertiary",
+      "unit": "% gross",
+      "source": "worldbank",
+      "code": "SE.TER.ENRR",
+      "role": "driver"
+    },
+    {
+      "id": "digital_access",
+      "label": "Individuals using the Internet",
+      "unit": "% of population",
+      "source": "worldbank",
+      "code": "IT.NET.USER.ZS",
+      "role": "driver"
+    },
+    {
+      "id": "mobile_subscriptions",
+      "label": "Mobile cellular subscriptions",
+      "unit": "per 100 people",
+      "source": "worldbank",
+      "code": "IT.CEL.SETS.P2",
+      "role": "driver"
+    },
+    {
+      "id": "gdp_per_capita",
+      "label": "GDP per capita (constant 2015 US$)",
+      "unit": "US$",
+      "source": "worldbank",
+      "code": "NY.GDP.PCAP.KD",
+      "role": "context"
+    }
+  ],
+  "analyses": [
+    "descriptive",
+    "trend",
+    "correlation",
+    "panel_regression"
+  ],
+  "keywords": [
+    "digital access",
+    "stunting",
+    "education",
+    "India",
+    "similar economies"
+  ],
+  "literature_queries": [
+    "digital access impact on stunting",
+    "digital access and education outcomes",
+    "Internet access and child health"
+  ],
+  "seed_references": [],
+  "topic_input": "Impact of Digital Access on Stunting and Education in India and Similar Economies"
+}

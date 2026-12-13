@@ -1,0 +1,37 @@
+2026-12-13 14:43:03,576 INFO research_engine.llm: LLM provider 'gemini' not available
+2026-12-13 14:43:03,576 INFO research_engine.llm: LLM provider 'groq' not available
+2026-12-13 14:43:03,824 WARNING research_engine.llm: GitHub Models probe failed: GitHub Models returned non-JSON (text/plain): 'OK\r\n'
+2026-12-13 14:43:03,825 INFO research_engine.llm: LLM provider 'github' not available
+2026-12-13 14:43:03,825 INFO research_engine.llm: LLM provider: ollama (qwen2.5:7b) -> fallbacks template
+2026-12-13 14:43:03,825 INFO research_engine: Study: Impact of Digital Access on Stunting and Education in India and Similar Economies
+2026-12-13 14:43:03,828 INFO research_engine.sources: Fetched stunting           168 rows from World Bank WDI
+2026-12-13 14:43:03,830 INFO research_engine.sources: Fetched school_enrollment_prm   134 rows from World Bank WDI
+2026-12-13 14:43:04,344 INFO research_engine.sources: Fetched school_enrollment_sec   123 rows from World Bank WDI
+2026-12-13 14:43:04,874 INFO research_engine.sources: Fetched school_enrollment_ter   151 rows from World Bank WDI
+2026-12-13 14:43:05,165 INFO research_engine.sources: Fetched digital_access     168 rows from World Bank WDI
+2026-12-13 14:43:05,451 INFO research_engine.sources: Fetched mobile_subscriptions   168 rows from World Bank WDI
+2026-12-13 14:43:05,746 INFO research_engine.sources: Fetched gdp_per_capita     168 rows from World Bank WDI
+2026-12-13 14:43:07,830 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-13 14:43:22,895 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-13 14:43:52,947 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-13 14:44:53,000 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'digital access impact on stunting' (HTTPError)
+2026-12-13 14:44:55,660 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-13 14:45:10,714 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-13 14:45:43,938 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-13 14:45:58,991 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-13 14:46:29,047 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-13 14:47:29,115 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'Internet access and child health' (HTTPError)
+2026-12-13 14:47:57,783 INFO research_engine: References: 25 (0 curated)
+2026-12-13 14:47:59,573 INFO research_engine: Figures: 2
+2026-12-13 15:30:26,111 WARNING research_engine: Removed 2 sentence(s) with unsupported numbers
+2026-12-13 15:32:35,810 INFO phonemizer: initializing backend espeak-1.52.0
+2026-12-13 15:32:39,096 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-13 15:32:40,471 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-13 15:32:55,671 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-13 15:32:57,786 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-13 15:33:00,077 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-13 15:33:01,480 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-13 15:33:04,511 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-13 15:33:23,227 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-13 15:38:31,432 INFO research_engine.explainer: Explainer videos: explainers/public-health/digital-access-impact-stunting-education/2026-12-13_b869fc (217 s, landscape, portrait)
+2026-12-13 15:38:31,459 INFO research_engine: Done: research/public-health/digital-access-impact-stunting-education/2026-12-13_b869fc

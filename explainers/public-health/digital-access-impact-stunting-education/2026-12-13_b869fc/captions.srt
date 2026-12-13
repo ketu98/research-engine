@@ -1,0 +1,183 @@
+1
+00:00:00,650 --> 00:00:02,399
+Digital Access and Kids.
+
+2
+00:00:02,749 --> 00:00:05,864
+Here is the research, explained in plain language.
+
+3
+00:00:07,217 --> 00:00:10,075
+Stunted growth in kids is still a big issue.
+
+4
+00:00:10,425 --> 00:00:13,241
+School enrollment isn't always improving.
+
+5
+00:00:13,591 --> 00:00:18,434
+In 2023, Digital Access in India stood at 80%.
+
+6
+00:00:18,784 --> 00:00:22,688
+And school enrollment, primary is 112% gross.
+
+7
+00:00:24,050 --> 00:00:26,375
+Better health and more schooling for kids
+
+8
+00:00:26,725 --> 00:00:29,435
+Stronger future for India and its neighbors
+
+9
+00:00:30,817 --> 00:00:34,657
+Fewer kids are stunted in India now. But does more tech help?
+
+10
+00:00:35,007 --> 00:00:37,524
+How can we use tech to help kids grow and learn?
+
+11
+00:00:38,883 --> 00:00:42,062
+Here is what the study actually did, step by step.
+
+12
+00:00:42,412 --> 00:00:46,209
+It collected 24 years of official data from the World Bank.
+
+13
+00:00:46,559 --> 00:00:49,653
+It put India side by side with 6 other countries.
+
+14
+00:00:50,003 --> 00:00:54,995
+It measured how fast things changed, and whether the change is real or just noise.
+
+15
+00:00:55,345 --> 00:00:58,907
+It tested which factors move Digital Access up or down.
+
+16
+00:01:00,283 --> 00:01:02,630
+First, a quick guide to what was measured.
+
+17
+00:01:02,980 --> 00:01:04,665
+Kids not growing properly
+
+18
+00:01:05,015 --> 00:01:08,514
+School enrollment, primary is measured in % gross.
+
+19
+00:01:08,864 --> 00:01:12,555
+School enrollment, secondary is measured in % gross.
+
+20
+00:01:12,905 --> 00:01:16,510
+School enrollment, tertiary is measured in % gross.
+
+21
+00:01:17,883 --> 00:01:19,739
+The first finding is the trend.
+
+22
+00:01:20,089 --> 00:01:27,961
+In 2000, Digital Access was 362%. By 2023 it was 80%.
+
+23
+00:01:28,311 --> 00:01:33,133
+So over 23 years, it fell by 282 percentage points.
+
+24
+00:01:34,483 --> 00:01:37,491
+Next, the study compared India with other countries.
+
+25
+00:01:37,841 --> 00:01:42,791
+In 2023, India was the third-highest of the 7 countries.
+
+26
+00:01:43,141 --> 00:01:49,221
+Indonesia was highest at 140%, and China was lowest at 16%.
+
+27
+00:01:50,583 --> 00:01:55,319
+The study then tested what goes with Digital Access rising or falling.
+
+28
+00:01:55,669 --> 00:02:03,243
+It compared changes inside each country over time, so fixed differences between countries do not distort the picture.
+
+29
+00:02:03,593 --> 00:02:10,889
+For school enrollment, primary, the study found no clear link once each country's own differences were taken into account.
+
+30
+00:02:11,239 --> 00:02:18,663
+For school enrollment, secondary, the study found no clear link once each country's own differences were taken into account.
+
+31
+00:02:19,013 --> 00:02:26,415
+For school enrollment, tertiary, the study found no clear link once each country's own differences were taken into account.
+
+32
+00:02:26,765 --> 00:02:34,360
+For individuals using the Internet, the study found no clear link once each country's own differences were taken into account.
+
+33
+00:02:35,717 --> 00:02:38,277
+Internet use doesn't clearly help or hurt.
+
+34
+00:02:38,627 --> 00:02:41,251
+School enrollment isn't linked to tech use.
+
+35
+00:02:42,617 --> 00:02:46,051
+Based on these findings, the study proposes solutions.
+
+36
+00:02:46,401 --> 00:02:50,689
+No clear link to tech use. Create apps to help kids learn and grow
+
+37
+00:02:51,039 --> 00:02:55,562
+No clear link to tech use. More kids in primary and secondary schools
+
+38
+00:02:55,912 --> 00:03:01,416
+Negative impact on tertiary enrollment. Encourage tech use for lower education
+
+39
+00:03:01,766 --> 00:03:06,481
+Reduce stunting by increasing digital access. Use tech to fight stunting
+
+40
+00:03:07,850 --> 00:03:09,301
+A few honest limits.
+
+41
+00:03:09,651 --> 00:03:14,259
+The study finds patterns in the data; it does not prove what causes what.
+
+42
+00:03:14,609 --> 00:03:18,598
+It compares only 7 countries, so some results are uncertain.
+
+43
+00:03:18,948 --> 00:03:24,473
+And forecasts assume the past pattern continues, so new policies can change the outcome.
+
+44
+00:03:25,850 --> 00:03:29,029
+Tech can help, but we need smart policies to make it work.
+
+45
+00:03:29,379 --> 00:03:33,155
+The full paper, with all the data and methods, is in this folder.
+
+46
+00:03:33,505 --> 00:03:36,619
+Research by Aniket Ghosh. Thanks for watching.

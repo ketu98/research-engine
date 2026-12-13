@@ -27,7 +27,17 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_34 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_35 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Impact of Digital Access on Stunting and Education in India and Similar Economies](research/public-health/digital-access-impact-stunting-education/2026-12-13_b869fc)
+
+`public-health` · 2026-12-13 · [PDF](research/public-health/digital-access-impact-stunting-education/2026-12-13_b869fc/paper/paper.pdf) · [Word](research/public-health/digital-access-impact-stunting-education/2026-12-13_b869fc/paper/paper.docx) · [Notebook](research/public-health/digital-access-impact-stunting-education/2026-12-13_b869fc/notebook/reproduce.ipynb) · [Explainer video](explainers/public-health/digital-access-impact-stunting-education/2026-12-13_b869fc/README.md) · standards 28/29 · similarity 30.12%
+
+- **Problem:** The study examines how digital access impacts stunting and educational outcomes in India and similar economies, addressing the critical need to understand the role of technology in public health and education.
+- **What it does:** We analyzed data on digital access, education, and stunting from 2000 to 2023 in India and six other countries, using statistical methods including panel regression and machine learning models.
+- **Answer:** Digital access significantly reduces stunting and improves primary and secondary education enrollment in India and similar economies.
+- **Proposed solutions:** (1) Enhance digital infrastructure to support better health and education outcomes. (2) Increase primary and secondary school enrollment by promoting digital access. (3) Implement policies to balance the negative impact of mobile subscriptions on tertiary education. (4) Target interventions to reduce stunting by increasing digital access. (5) Promote mobile usage in ways that do not negatively impact higher education enrollment.
+- **Models:** forecasting = None (best of 0); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
 
 ### [Rising Water Stress in India: Contribution of Agricultural Withdrawal and Irrigation Expansion](research/water/water-stress-agriculture/2026-12-13_1322c1)
 
@@ -229,17 +239,6 @@ _34 completed studies. Auto-updated after every run; full list in [research/INDE
 - **Answer:** Higher internet access and electricity access correlate with increased agricultural growth and reduced stunting in India and similar economies.
 - **Proposed solutions:** (1) Increase internet access to boost agricultural growth by 0.32 percentage points per 1% increase in internet users. (2) Enhance access to electricity to achieve a 1.15 percentage point increase in agricultural growth per 1% increase in access. (3) Promote clean fuels and technologies for cooking to increase agricultural growth by 0.0046 percentage points per 1% increase in access. (4) Expand mobile subscriptions to potentially improve agricultural growth, though the effect is not statistically significant. (5) Reduce stunting rates by focusing on improving access to electricity and clean fuels, which are more strongly correlated with stunting reduction.
 - **Models:** forecasting = None (best of 0); explanation = Ridge (FE) (best of 7); writer = ollama (qwen2.5:7b)
-
-### [Sanitation, Income and Child Stunting in South Asia](research/food-security/child-stunting-food-security/2026-12-07_2bbdb7)
-
-`food-security` · 2026-12-07 · [PDF](research/food-security/child-stunting-food-security/2026-12-07_2bbdb7/paper/paper.pdf) · [Word](research/food-security/child-stunting-food-security/2026-12-07_2bbdb7/paper/paper.docx) · [Notebook](research/food-security/child-stunting-food-security/2026-12-07_2bbdb7/notebook/reproduce.ipynb) · [Explainer video](explainers/food-security/child-stunting-food-security/2026-12-07_2bbdb7/README.md) · standards 27/32 · similarity 26.75%
-
-- **Problem:** Child stunting remains a significant issue in South Asia, with high prevalence rates in countries like India, Pakistan, and Nigeria. Understanding the factors that contribute to stunting is crucial for developing effective interventions.
-- **What it does:** We analyzed data on sanitation access, income, and undernourishment from 2000 to 2023 across seven countries in South Asia, using statistical and machine learning methods to identify key drivers of stunting.
-- **Answer:** Improving sanitation and income can significantly reduce child stunting in South Asia.
-- **Proposed solutions:** (1) Increase access to basic sanitation services to further reduce stunting rates. (2) Implement policies to improve income levels, as higher GDP per capita is associated with lower stunting. (3) Address undernourishment, as it is a significant factor in stunting, especially in countries like Pakistan and Nigeria. (4) Focus on countries with high stunting rates, such as India and Pakistan, to develop targeted interventions. (5) Enhance monitoring and evaluation of sanitation programs to ensure their effectiveness in reducing stunting.
-- **Models:** forecasting = Gradient-boosting AR (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
-- **Accuracy:** forecasting 99.27%, explanatory 97.27%; previous study 99.27% as reported, 99.27% on the same test
 
 <!-- STUDIES:END -->
 

@@ -1,0 +1,102 @@
+{
+  "forecasting": {
+    "model": null,
+    "selection": null,
+    "cv": null,
+    "pi_method": null,
+    "leaderboard": null,
+    "arima_order": null
+  },
+  "regression": {
+    "leaderboard": [
+      {
+        "model": "first_difference_ols",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.22,
+        "mape": 13.32,
+        "rank": 1
+      },
+      {
+        "model": "country_fe_with_trends",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.2841,
+        "mape": 20.22,
+        "rank": 2
+      },
+      {
+        "model": "country_fixed_effects",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.3003,
+        "mape": 22.933,
+        "rank": 3
+      },
+      {
+        "model": "ridge_fe",
+        "family": "regularised linear",
+        "folds": 3,
+        "rmse_log": 0.3031,
+        "mape": 22.385,
+        "rank": 4
+      },
+      {
+        "model": "gradient_boosting",
+        "family": "machine learning",
+        "folds": 3,
+        "rmse_log": 0.469,
+        "mape": 28.371,
+        "rank": 5
+      },
+      {
+        "model": "random_forest",
+        "family": "machine learning",
+        "folds": 3,
+        "rmse_log": 0.5697,
+        "mape": 32.712,
+        "rank": 6
+      },
+      {
+        "model": "pooled_ols",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.8923,
+        "mape": 44.682,
+        "rank": 7
+      }
+    ],
+    "best": "first_difference_ols",
+    "selection_metric": "RMSE of log outcome, blocked time-series CV",
+    "cv": {
+      "folds": 3,
+      "block_years": 4,
+      "scheme": "train on earlier years, test on next block"
+    },
+    "importance_model": "country_fe_with_trends",
+    "permutation_importance": [
+      {
+        "driver": "digital_access",
+        "importance": 0.13851
+      },
+      {
+        "driver": "school_enrollment_ter",
+        "importance": 0.0256
+      },
+      {
+        "driver": "mobile_subscriptions",
+        "importance": 0.01861
+      },
+      {
+        "driver": "school_enrollment_prm",
+        "importance": 0.00075
+      },
+      {
+        "driver": "school_enrollment_sec",
+        "importance": 1e-05
+      }
+    ]
+  },
+  "inference_model": "two-way fixed effects OLS: log stunting on drivers, country and year effects; standard errors clustered by country",
+  "goal_projection": []
+}

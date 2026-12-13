@@ -1,0 +1,8 @@
+indicator,label,unit,first_year,first_value,last_year,last_value,change_pct,change_pp,cagr_pct,mean,sd,n
+stunting,Prevalence of stunting,% of children under 5,2000,362.0,2023,80.0,,-282.0,,194.0,89.1228,24
+school_enrollment_prm,"School enrollment, primary",% gross,2000,98.809,2023,112.0312,,13.22,,105.6958,5.7074,21
+school_enrollment_sec,"School enrollment, secondary",% gross,2000,47.1734,2023,78.864,,31.69,,66.0231,11.3452,24
+school_enrollment_ter,"School enrollment, tertiary",% gross,2000,9.9383,2023,34.2394,,24.3,,21.177,8.4363,24
+digital_access,Individuals using the Internet,% of population,2000,0.5275,2023,60.2523,,59.72,,16.1468,18.1868,24
+mobile_subscriptions,Mobile cellular subscriptions,per 100 people,2000,0.3381,2023,80.5632,23726.5,,26.87,50.0222,34.2907,24
+gdp_per_capita,GDP per capita (constant 2015 US$),US$,2000,756.7041,2023,2229.7149,194.7,,4.81,1377.0602,459.5174,24

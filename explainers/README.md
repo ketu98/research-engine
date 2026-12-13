@@ -2,7 +2,11 @@
 
 Plain-language video explainers of every study in [research/](../research), for readers with no technical background. Each folder has the video (with captions), subtitles, the script and the paper.
 
-_34 explainers. Auto-updated after every run._
+_35 explainers. Auto-updated after every run._
+
+### [Digital Access and Kids](public-health/digital-access-impact-stunting-education/2026-12-13_b869fc/README.md)
+
+`public-health` · 2026-12-13 · [Watch](public-health/digital-access-impact-stunting-education/2026-12-13_b869fc/explainer.mp4) · [Vertical](public-health/digital-access-impact-stunting-education/2026-12-13_b869fc/explainer_vertical.mp4) · [Captions](public-health/digital-access-impact-stunting-education/2026-12-13_b869fc/captions.srt) · [Script](public-health/digital-access-impact-stunting-education/2026-12-13_b869fc/script.md) · [Paper](public-health/digital-access-impact-stunting-education/2026-12-13_b869fc/paper.pdf)
 
 ### [Water Stress in India](water/water-stress-agriculture/2026-12-13_1322c1/README.md)
 

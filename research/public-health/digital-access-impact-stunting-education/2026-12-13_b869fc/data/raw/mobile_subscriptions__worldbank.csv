@@ -1,0 +1,169 @@
+iso3,country,year,value,indicator
+BGD,Bangladesh,2023,111.280894357567,mobile_subscriptions
+BGD,Bangladesh,2022,109.8665408168,mobile_subscriptions
+BGD,Bangladesh,2021,110.012054001037,mobile_subscriptions
+BGD,Bangladesh,2020,106.002140470412,mobile_subscriptions
+BGD,Bangladesh,2019,100.399571155843,mobile_subscriptions
+BGD,Bangladesh,2018,98.9289060885788,mobile_subscriptions
+BGD,Bangladesh,2017,93.0689844922452,mobile_subscriptions
+BGD,Bangladesh,2016,84.5595499717024,mobile_subscriptions
+BGD,Bangladesh,2015,82.4275967039157,mobile_subscriptions
+BGD,Bangladesh,2014,80.3128212085608,mobile_subscriptions
+BGD,Bangladesh,2013,74.4595169116099,mobile_subscriptions
+BGD,Bangladesh,2012,62.6684314857059,mobile_subscriptions
+BGD,Bangladesh,2011,54.9307304807214,mobile_subscriptions
+BGD,Bangladesh,2010,44.6274657883724,mobile_subscriptions
+BGD,Bangladesh,2009,34.0412611569965,mobile_subscriptions
+BGD,Bangladesh,2008,29.8646728911139,mobile_subscriptions
+BGD,Bangladesh,2007,23.2246555051103,mobile_subscriptions
+BGD,Bangladesh,2006,13.0670782127175,mobile_subscriptions
+BGD,Bangladesh,2005,6.21908656184889,mobile_subscriptions
+BGD,Bangladesh,2004,1.94646914544521,mobile_subscriptions
+BGD,Bangladesh,2003,0.968288714837633,mobile_subscriptions
+BGD,Bangladesh,2002,0.773750591091469,mobile_subscriptions
+BGD,Bangladesh,2001,0.380100815893711,mobile_subscriptions
+BGD,Bangladesh,2000,0.207366638129846,mobile_subscriptions
+BRA,Brazil,2023,101.020256020808,mobile_subscriptions
+BRA,Brazil,2022,101.245468903076,mobile_subscriptions
+BRA,Brazil,2021,104.824727184587,mobile_subscriptions
+BRA,Brazil,2020,98.6456198619193,mobile_subscriptions
+BRA,Brazil,2019,97.3747376780285,mobile_subscriptions
+BRA,Brazil,2018,101.602460284017,mobile_subscriptions
+BRA,Brazil,2017,108.092570205646,mobile_subscriptions
+BRA,Brazil,2016,120.101181531485,mobile_subscriptions
+BRA,Brazil,2015,127.83616904008,mobile_subscriptions
+BRA,Brazil,2014,140.304679417776,mobile_subscriptions
+BRA,Brazil,2013,136.589138644321,mobile_subscriptions
+BRA,Brazil,2012,126.131962754994,mobile_subscriptions
+BRA,Brazil,2011,120.008104166504,mobile_subscriptions
+BRA,Brazil,2010,101.666503279892,mobile_subscriptions
+BRA,Brazil,2009,88.1849371150662,mobile_subscriptions
+BRA,Brazil,2008,79.1319735150735,mobile_subscriptions
+BRA,Brazil,2007,64.1626170391327,mobile_subscriptions
+BRA,Brazil,2006,53.5317215669585,mobile_subscriptions
+BRA,Brazil,2005,46.6788794368512,mobile_subscriptions
+BRA,Brazil,2004,35.9134794819895,mobile_subscriptions
+BRA,Brazil,2003,25.6741091130257,mobile_subscriptions
+BRA,Brazil,2002,19.540774901626,mobile_subscriptions
+BRA,Brazil,2001,16.3049193714237,mobile_subscriptions
+BRA,Brazil,2000,13.3251349993215,mobile_subscriptions
+CHN,China,2023,128.247014127486,mobile_subscriptions
+CHN,China,2022,124.195248970763,mobile_subscriptions
+CHN,China,2021,121.491918368395,mobile_subscriptions
+CHN,China,2020,120.496715387079,mobile_subscriptions
+CHN,China,2019,122.670391850252,mobile_subscriptions
+CHN,China,2018,116.229125477063,mobile_subscriptions
+CHN,China,2017,104.073181609424,mobile_subscriptions
+CHN,China,2016,97.2138770934621,mobile_subscriptions
+CHN,China,2015,92.5401171363348,mobile_subscriptions
+CHN,China,2014,92.6612034094217,mobile_subscriptions
+CHN,China,2013,89.130227261039,mobile_subscriptions
+CHN,China,2012,81.2075981633238,mobile_subscriptions
+CHN,China,2011,72.5052393725573,mobile_subscriptions
+CHN,China,2010,63.5563376954813,mobile_subscriptions
+CHN,China,2009,55.6574567487616,mobile_subscriptions
+CHN,China,2008,48.075790702641,mobile_subscriptions
+CHN,China,2007,41.280765820364,mobile_subscriptions
+CHN,China,2006,34.9802047114251,mobile_subscriptions
+CHN,China,2005,30.030370302192,mobile_subscriptions
+CHN,China,2004,25.7141478183928,mobile_subscriptions
+CHN,China,2003,20.8535640719574,mobile_subscriptions
+CHN,China,2002,16.0082608205277,mobile_subscriptions
+CHN,China,2001,11.3253430460055,mobile_subscriptions
+CHN,China,2000,6.71560052077804,mobile_subscriptions
+IDN,Indonesia,2023,125.238194847046,mobile_subscriptions
+IDN,Indonesia,2022,122.873012230307,mobile_subscriptions
+IDN,Indonesia,2021,132.199444256099,mobile_subscriptions
+IDN,Indonesia,2020,129.40362112725,mobile_subscriptions
+IDN,Indonesia,2019,125.244348145809,mobile_subscriptions
+IDN,Indonesia,2018,118.330216938024,mobile_subscriptions
+IDN,Indonesia,2017,162.782511760443,mobile_subscriptions
+IDN,Indonesia,2016,145.704251250337,mobile_subscriptions
+IDN,Indonesia,2015,129.468797674053,mobile_subscriptions
+IDN,Indonesia,2014,125.767185647597,mobile_subscriptions
+IDN,Indonesia,2013,122.424816798816,mobile_subscriptions
+IDN,Indonesia,2012,111.581048999,mobile_subscriptions
+IDN,Indonesia,2011,100.134519965107,mobile_subscriptions
+IDN,Indonesia,2010,85.7838690956097,mobile_subscriptions
+IDN,Indonesia,2009,67.2958400448831,mobile_subscriptions
+IDN,Indonesia,2008,58.5357555358068,mobile_subscriptions
+IDN,Indonesia,2007,39.3933857996178,mobile_subscriptions
+IDN,Indonesia,2006,27.2718805165778,mobile_subscriptions
+IDN,Indonesia,2005,20.3186367836848,mobile_subscriptions
+IDN,Indonesia,2004,13.3098113507561,mobile_subscriptions
+IDN,Indonesia,2003,8.21835801363769,mobile_subscriptions
+IDN,Indonesia,2002,5.26817023997574,mobile_subscriptions
+IDN,Indonesia,2001,2.97627085447856,mobile_subscriptions
+IDN,Indonesia,2000,1.69815092981097,mobile_subscriptions
+IND,India,2023,80.5631998772888,mobile_subscriptions
+IND,India,2022,80.1818007717416,mobile_subscriptions
+IND,India,2021,81.603974311212,mobile_subscriptions
+IND,India,2020,82.2540479927426,mobile_subscriptions
+IND,India,2019,82.898144918237,mobile_subscriptions
+IND,India,2018,85.5500756367908,mobile_subscriptions
+IND,India,2017,85.9703537817688,mobile_subscriptions
+IND,India,2016,83.917838213735,mobile_subscriptions
+IND,India,2015,75.379332347226,mobile_subscriptions
+IND,India,2014,71.9366825449914,mobile_subscriptions
+IND,India,2013,68.3966708179098,mobile_subscriptions
+IND,India,2012,67.6263517922249,mobile_subscriptions
+IND,India,2011,70.8725652125021,mobile_subscriptions
+IND,India,2010,60.4906435106584,mobile_subscriptions
+IND,India,2009,42.8461358054675,mobile_subscriptions
+IND,India,2008,28.7177007907217,mobile_subscriptions
+IND,India,2007,19.620786501083,mobile_subscriptions
+IND,India,2006,14.1574719620028,mobile_subscriptions
+IND,India,2005,7.80651670797836,mobile_subscriptions
+IND,India,2004,4.59686532886976,mobile_subscriptions
+IND,India,2003,3.01664660813064,mobile_subscriptions
+IND,India,2002,1.18440192230983,mobile_subscriptions
+IND,India,2001,0.606736120789472,mobile_subscriptions
+IND,India,2000,0.338124410074474,mobile_subscriptions
+THA,Thailand,2023,168.642808295144,mobile_subscriptions
+THA,Thailand,2022,176.22279253783,mobile_subscriptions
+THA,Thailand,2021,168.485285358167,mobile_subscriptions
+THA,Thailand,2020,162.327737376294,mobile_subscriptions
+THA,Thailand,2019,181.221874232713,mobile_subscriptions
+THA,Thailand,2018,175.266001933225,mobile_subscriptions
+THA,Thailand,2017,170.783699598766,mobile_subscriptions
+THA,Thailand,2016,168.88127084564,mobile_subscriptions
+THA,Thailand,2015,145.932577028654,mobile_subscriptions
+THA,Thailand,2014,138.28115031927,mobile_subscriptions
+THA,Thailand,2013,134.367308785551,mobile_subscriptions
+THA,Thailand,2012,122.431994954555,mobile_subscriptions
+THA,Thailand,2011,112.233203232914,mobile_subscriptions
+THA,Thailand,2010,104.588624052335,mobile_subscriptions
+THA,Thailand,2009,96.8163056134753,mobile_subscriptions
+THA,Thailand,2008,91.4482689471417,mobile_subscriptions
+THA,Thailand,2007,78.9450134968359,mobile_subscriptions
+THA,Thailand,2006,60.2776989983143,mobile_subscriptions
+THA,Thailand,2005,46.1396976737352,mobile_subscriptions
+THA,Thailand,2004,41.1989375977806,mobile_subscriptions
+THA,Thailand,2003,33.3243736226487,mobile_subscriptions
+THA,Thailand,2002,27.1524154979994,mobile_subscriptions
+THA,Thailand,2001,11.8615312803269,mobile_subscriptions
+THA,Thailand,2000,4.85019199602462,mobile_subscriptions
+VNM,Viet Nam,2023,130.991428667547,mobile_subscriptions
+VNM,Viet Nam,2022,137.852422819653,mobile_subscriptions
+VNM,Viet Nam,2021,136.806313165021,mobile_subscriptions
+VNM,Viet Nam,2020,141.655558720912,mobile_subscriptions
+VNM,Viet Nam,2019,140.192561828615,mobile_subscriptions
+VNM,Viet Nam,2018,146.137840768403,mobile_subscriptions
+VNM,Viet Nam,2017,126.097912313395,mobile_subscriptions
+VNM,Viet Nam,2016,128.297962650408,mobile_subscriptions
+VNM,Viet Nam,2015,129.627056599416,mobile_subscriptions
+VNM,Viet Nam,2014,148.504309214861,mobile_subscriptions
+VNM,Viet Nam,2013,136.614018439735,mobile_subscriptions
+VNM,Viet Nam,2012,147.104457946743,mobile_subscriptions
+VNM,Viet Nam,2011,143.91372373164,mobile_subscriptions
+VNM,Viet Nam,2010,127.574189111237,mobile_subscriptions
+VNM,Viet Nam,2009,113.606245143275,mobile_subscriptions
+VNM,Viet Nam,2008,87.903278335388,mobile_subscriptions
+VNM,Viet Nam,2007,53.8350245939495,mobile_subscriptions
+VNM,Viet Nam,2006,22.9925319860626,mobile_subscriptions
+VNM,Viet Nam,2005,11.8305581224757,mobile_subscriptions
+VNM,Viet Nam,2004,6.17384058852335,mobile_subscriptions
+VNM,Viet Nam,2003,3.44629189737938,mobile_subscriptions
+VNM,Viet Nam,2002,2.41504924375374,mobile_subscriptions
+VNM,Viet Nam,2001,1.60472650276049,mobile_subscriptions
+VNM,Viet Nam,2000,1.02205833472481,mobile_subscriptions
