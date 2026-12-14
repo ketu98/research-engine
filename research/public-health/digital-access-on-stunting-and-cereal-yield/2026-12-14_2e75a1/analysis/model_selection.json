@@ -1,0 +1,90 @@
+{
+  "forecasting": {
+    "model": null,
+    "selection": null,
+    "cv": null,
+    "pi_method": null,
+    "leaderboard": null,
+    "arima_order": null
+  },
+  "regression": {
+    "leaderboard": [
+      {
+        "model": "country_fe_with_trends",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.1517,
+        "mape": 8.123,
+        "rank": 1
+      },
+      {
+        "model": "first_difference_ols",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.1613,
+        "mape": 9.331,
+        "rank": 2
+      },
+      {
+        "model": "gradient_boosting",
+        "family": "machine learning",
+        "folds": 3,
+        "rmse_log": 0.2147,
+        "mape": 13.245,
+        "rank": 3
+      },
+      {
+        "model": "ridge_fe",
+        "family": "regularised linear",
+        "folds": 3,
+        "rmse_log": 0.2888,
+        "mape": 23.462,
+        "rank": 4
+      },
+      {
+        "model": "country_fixed_effects",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.3098,
+        "mape": 25.592,
+        "rank": 5
+      },
+      {
+        "model": "random_forest",
+        "family": "machine learning",
+        "folds": 3,
+        "rmse_log": 0.3363,
+        "mape": 20.487,
+        "rank": 6
+      },
+      {
+        "model": "pooled_ols",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.8498,
+        "mape": 48.266,
+        "rank": 7
+      }
+    ],
+    "best": "country_fe_with_trends",
+    "selection_metric": "RMSE of log outcome, blocked time-series CV",
+    "cv": {
+      "folds": 3,
+      "block_years": 4,
+      "scheme": "train on earlier years, test on next block"
+    },
+    "importance_model": "country_fe_with_trends",
+    "permutation_importance": [
+      {
+        "driver": "it_net_user_zs",
+        "importance": 0.05178
+      },
+      {
+        "driver": "it_cel_sets_p2",
+        "importance": 5e-05
+      }
+    ]
+  },
+  "inference_model": "two-way fixed effects OLS: log sh_sta_stnt_me_zs on drivers, country and year effects; standard errors clustered by country",
+  "goal_projection": []
+}

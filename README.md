@@ -27,7 +27,17 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_37 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_38 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Digital Access and Its Impact on Stunting and Cereal Yield in India and Similar Economies](research/public-health/digital-access-on-stunting-and-cereal-yield/2026-12-14_2e75a1)
+
+`public-health` · 2026-12-14 · [PDF](research/public-health/digital-access-on-stunting-and-cereal-yield/2026-12-14_2e75a1/paper/paper.pdf) · [Word](research/public-health/digital-access-on-stunting-and-cereal-yield/2026-12-14_2e75a1/paper/paper.docx) · [Notebook](research/public-health/digital-access-on-stunting-and-cereal-yield/2026-12-14_2e75a1/notebook/reproduce.ipynb) · [Explainer video](explainers/public-health/digital-access-on-stunting-and-cereal-yield/2026-12-14_2e75a1/README.md) · standards 25/29 · similarity 34.18%
+
+- **Problem:** The study examines how digital access influences stunting rates and cereal yield in India and similar economies, addressing the critical need to understand the role of technology in health and agriculture.
+- **What it does:** The research analyzed data from 2000 to 2023, using indicators like Internet usage, mobile subscriptions, and electricity access, across India and six other countries, to explore the relationship between digital access and health and agricultural outcomes.
+- **Answer:** Digital access improvements correlate with reduced stunting and increased cereal yield in India and similar economies.
+- **Proposed solutions:** (1) Enhancing digital access could significantly reduce stunting rates by 12.08% per year, as seen in India. (2) Improving Internet and mobile access could boost cereal yield by 57.5% over 23 years. (3) Increasing electricity access could further support the reduction in stunting and boost cereal production. (4) Investing in technology infrastructure could lead to a 3.99% decrease in stunting rates in the last decade. (5) Promoting digital literacy and access could accelerate the 57.5% increase in cereal yield.
+- **Models:** forecasting = None (best of 0); explanation = Country FE + trends (best of 7); writer = ollama (qwen2.5:7b)
 
 ### [Impact of Renewable Energy on Youth Unemployment in India and Similar Economies](research/economic-development/renewable-energy-youth-unemployment/2026-12-14_f35b37)
 
@@ -230,16 +240,6 @@ _37 completed studies. Auto-updated after every run; full list in [research/INDE
 - **Proposed solutions:** (1) See the Discussion section of the paper.
 - **Models:** forecasting = Theta (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
 - **Accuracy:** forecasting 95.50%, explanatory 82.77%; previous study 95.50% as reported, 95.50% on the same test
-
-### [Impact of Renewable Energy on Economic Growth and Stunting in India and Similar Economies](research/public-health/renewable-energy-economic-growth-stunting/2026-12-08_8c95be)
-
-`public-health` · 2026-12-08 · [PDF](research/public-health/renewable-energy-economic-growth-stunting/2026-12-08_8c95be/paper/paper.pdf) · [Word](research/public-health/renewable-energy-economic-growth-stunting/2026-12-08_8c95be/paper/paper.docx) · [Notebook](research/public-health/renewable-energy-economic-growth-stunting/2026-12-08_8c95be/notebook/reproduce.ipynb) · [Explainer video](explainers/public-health/renewable-energy-economic-growth-stunting/2026-12-08_8c95be/README.md) · standards 28/29 · similarity 35.95%
-
-- **Problem:** This study examines how renewable energy affects economic growth and stunting rates in India and similar economies, addressing the relevance of sustainable development goals in these regions.
-- **What it does:** We analyzed data from 2000 to 2023 on renewable energy consumption, economic growth, and stunting rates in India and six other countries, using statistical methods like panel regression and machine learning models.
-- **Answer:** Renewable energy consumption in India and similar economies impacts economic growth and stunting rates.
-- **Proposed solutions:** (1) Increase investment in renewable energy infrastructure to potentially boost economic growth (2) Implement policies to reduce stunting rates by increasing access to renewable energy (3) Promote urbanization to improve living standards and economic opportunities (4) Enhance GDP per capita growth through sustainable energy practices (5) Monitor and adjust renewable energy policies to address negative impacts on GDP growth
-- **Models:** forecasting = None (best of 0); explanation = Random forest (best of 7); writer = ollama (qwen2.5:7b)
 
 <!-- STUDIES:END -->
 

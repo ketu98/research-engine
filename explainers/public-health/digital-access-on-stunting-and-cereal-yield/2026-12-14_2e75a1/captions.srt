@@ -1,0 +1,171 @@
+1
+00:00:00,650 --> 00:00:02,506
+Digital Access and Stunting.
+
+2
+00:00:02,856 --> 00:00:05,971
+Here is the research, explained in plain language.
+
+3
+00:00:07,350 --> 00:00:10,678
+Many kids in India are still too short for their age.
+
+4
+00:00:11,028 --> 00:00:13,908
+Growing crops is tough without good technology.
+
+5
+00:00:14,258 --> 00:00:18,887
+In 2023, stunting rates in India stood at 80%.
+
+6
+00:00:19,237 --> 00:00:24,208
+And individuals using the Internet is 60.3% of population.
+
+7
+00:00:25,583 --> 00:00:28,634
+Better health and more food mean happier families.
+
+8
+00:00:28,984 --> 00:00:31,715
+Reducing stunting and boosting crops is key.
+
+9
+00:00:33,083 --> 00:00:37,286
+Fewer kids are stunted in India thanks to better digital access.
+
+10
+00:00:37,636 --> 00:00:39,983
+But does it really help? Let's find out.
+
+11
+00:00:41,350 --> 00:00:44,529
+Here is what the study actually did, step by step.
+
+12
+00:00:44,879 --> 00:00:48,676
+It collected 24 years of official data from the World Bank.
+
+13
+00:00:49,026 --> 00:00:52,119
+It put India side by side with 6 other countries.
+
+14
+00:00:52,469 --> 00:00:57,461
+It measured how fast things changed, and whether the change is real or just noise.
+
+15
+00:00:57,811 --> 00:01:01,139
+It tested which factors move stunting rates up or down.
+
+16
+00:01:02,517 --> 00:01:04,863
+First, a quick guide to what was measured.
+
+17
+00:01:05,213 --> 00:01:08,925
+Percentage of kids under 5 who are too short for their age.
+
+18
+00:01:09,275 --> 00:01:12,433
+Cereal yield is measured in kg per hectare.
+
+19
+00:01:12,783 --> 00:01:15,044
+Percentage of people using the Internet.
+
+20
+00:01:15,394 --> 00:01:18,231
+Number of mobile phones per 100 people.
+
+21
+00:01:19,583 --> 00:01:21,439
+The first finding is the trend.
+
+22
+00:01:21,789 --> 00:01:29,469
+In 2000, stunting rates was 362%. By 2023 it was 80%.
+
+23
+00:01:29,819 --> 00:01:34,641
+So over 23 years, it fell by 282 percentage points.
+
+24
+00:01:36,017 --> 00:01:39,025
+Next, the study compared India with other countries.
+
+25
+00:01:39,375 --> 00:01:44,324
+In 2023, India was the third-highest of the 7 countries.
+
+26
+00:01:44,674 --> 00:01:50,754
+Indonesia was highest at 140%, and China was lowest at 16%.
+
+27
+00:01:52,117 --> 00:01:56,426
+The study then tested what goes with stunting rates rising or falling.
+
+28
+00:01:56,776 --> 00:02:04,349
+It compared changes inside each country over time, so fixed differences between countries do not distort the picture.
+
+29
+00:02:04,699 --> 00:02:12,294
+For individuals using the Internet, the study found no clear link once each country's own differences were taken into account.
+
+30
+00:02:12,644 --> 00:02:20,345
+For mobile cellular subscriptions, the study found no clear link once each country's own differences were taken into account.
+
+31
+00:02:21,717 --> 00:02:24,341
+Internet use didn't clearly help in India.
+
+32
+00:02:24,691 --> 00:02:27,315
+Mobile phones also didn't clearly help.
+
+33
+00:02:28,683 --> 00:02:32,118
+Based on these findings, the study proposes solutions.
+
+34
+00:02:32,468 --> 00:02:36,884
+reduces stunting rates. More digital access could help reduce stunting.
+
+35
+00:02:37,234 --> 00:02:40,925
+boosts cereal yield. Boosting tech could grow more crops.
+
+36
+00:02:41,275 --> 00:02:45,072
+reduces stunting and boosts crops. More power could help both.
+
+37
+00:02:46,450 --> 00:02:47,901
+A few honest limits.
+
+38
+00:02:48,251 --> 00:02:52,859
+The study finds patterns in the data; it does not prove what causes what.
+
+39
+00:02:53,209 --> 00:02:57,198
+It compares only 7 countries, so some results are uncertain.
+
+40
+00:02:57,548 --> 00:03:03,073
+And forecasts assume the past pattern continues, so new policies can change the outcome.
+
+41
+00:03:04,450 --> 00:03:09,101
+Invest in digital and tech access for healthier kids and better crops.
+
+42
+00:03:09,451 --> 00:03:13,227
+The full paper, with all the data and methods, is in this folder.
+
+43
+00:03:13,577 --> 00:03:16,691
+Research by Aniket Ghosh. Thanks for watching.

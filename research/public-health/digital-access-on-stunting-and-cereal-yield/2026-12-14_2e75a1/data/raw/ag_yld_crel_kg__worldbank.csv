@@ -1,0 +1,169 @@
+iso3,country,year,value,indicator
+BGD,Bangladesh,2023,5320.9,ag_yld_crel_kg
+BGD,Bangladesh,2022,5089.7,ag_yld_crel_kg
+BGD,Bangladesh,2021,4964.4,ag_yld_crel_kg
+BGD,Bangladesh,2020,4885.9,ag_yld_crel_kg
+BGD,Bangladesh,2019,4855.4,ag_yld_crel_kg
+BGD,Bangladesh,2018,4778.5,ag_yld_crel_kg
+BGD,Bangladesh,2017,4684.5,ag_yld_crel_kg
+BGD,Bangladesh,2016,4624.0,ag_yld_crel_kg
+BGD,Bangladesh,2015,4588.2,ag_yld_crel_kg
+BGD,Bangladesh,2014,4558.8,ag_yld_crel_kg
+BGD,Bangladesh,2013,4492.1,ag_yld_crel_kg
+BGD,Bangladesh,2012,4396.5,ag_yld_crel_kg
+BGD,Bangladesh,2011,4367.1,ag_yld_crel_kg
+BGD,Bangladesh,2010,4262.6,ag_yld_crel_kg
+BGD,Bangladesh,2009,4126.4,ag_yld_crel_kg
+BGD,Bangladesh,2008,4154.3,ag_yld_crel_kg
+BGD,Bangladesh,2007,3783.1,ag_yld_crel_kg
+BGD,Bangladesh,2006,3710.5,ag_yld_crel_kg
+BGD,Bangladesh,2005,3663.6,ag_yld_crel_kg
+BGD,Bangladesh,2004,3439.4,ag_yld_crel_kg
+BGD,Bangladesh,2003,3479.8,ag_yld_crel_kg
+BGD,Bangladesh,2002,3374.0,ag_yld_crel_kg
+BGD,Bangladesh,2001,3352.6,ag_yld_crel_kg
+BGD,Bangladesh,2000,3302.2,ag_yld_crel_kg
+BRA,Brazil,2023,5336.5,ag_yld_crel_kg
+BRA,Brazil,2022,4907.5,ag_yld_crel_kg
+BRA,Brazil,2021,4479.0,ag_yld_crel_kg
+BRA,Brazil,2020,5255.3,ag_yld_crel_kg
+BRA,Brazil,2019,5321.3,ag_yld_crel_kg
+BRA,Brazil,2018,4806.5,ag_yld_crel_kg
+BRA,Brazil,2017,5209.6,ag_yld_crel_kg
+BRA,Brazil,2016,4181.7,ag_yld_crel_kg
+BRA,Brazil,2015,5000.6,ag_yld_crel_kg
+BRA,Brazil,2014,4640.4,ag_yld_crel_kg
+BRA,Brazil,2013,4826.4,ag_yld_crel_kg
+BRA,Brazil,2012,4584.5,ag_yld_crel_kg
+BRA,Brazil,2011,4037.5,ag_yld_crel_kg
+BRA,Brazil,2010,4040.6,ag_yld_crel_kg
+BRA,Brazil,2009,3532.1,ag_yld_crel_kg
+BRA,Brazil,2008,3831.3,ag_yld_crel_kg
+BRA,Brazil,2007,3553.1,ag_yld_crel_kg
+BRA,Brazil,2006,3210.5,ag_yld_crel_kg
+BRA,Brazil,2005,2882.6,ag_yld_crel_kg
+BRA,Brazil,2004,3131.8,ag_yld_crel_kg
+BRA,Brazil,2003,3385.4,ag_yld_crel_kg
+BRA,Brazil,2002,2844.8,ag_yld_crel_kg
+BRA,Brazil,2001,3147.6,ag_yld_crel_kg
+BRA,Brazil,2000,2643.3,ag_yld_crel_kg
+CHN,China,2023,6424.4,ag_yld_crel_kg
+CHN,China,2022,6386.0,ag_yld_crel_kg
+CHN,China,2021,6323.7,ag_yld_crel_kg
+CHN,China,2020,6298.4,ag_yld_crel_kg
+CHN,China,2019,6278.7,ag_yld_crel_kg
+CHN,China,2018,6126.3,ag_yld_crel_kg
+CHN,China,2017,6110.8,ag_yld_crel_kg
+CHN,China,2016,6016.8,ag_yld_crel_kg
+CHN,China,2015,5985.0,ag_yld_crel_kg
+CHN,China,2014,5898.0,ag_yld_crel_kg
+CHN,China,2013,5897.5,ag_yld_crel_kg
+CHN,China,2012,5828.7,ag_yld_crel_kg
+CHN,China,2011,5711.6,ag_yld_crel_kg
+CHN,China,2010,5528.9,ag_yld_crel_kg
+CHN,China,2009,5448.7,ag_yld_crel_kg
+CHN,China,2008,5549.4,ag_yld_crel_kg
+CHN,China,2007,5319.4,ag_yld_crel_kg
+CHN,China,2006,5313.4,ag_yld_crel_kg
+CHN,China,2005,5224.6,ag_yld_crel_kg
+CHN,China,2004,5186.8,ag_yld_crel_kg
+CHN,China,2003,4871.1,ag_yld_crel_kg
+CHN,China,2002,4869.1,ag_yld_crel_kg
+CHN,China,2001,4800.3,ag_yld_crel_kg
+CHN,China,2000,4752.6,ag_yld_crel_kg
+IDN,Indonesia,2023,5418.2,ag_yld_crel_kg
+IDN,Indonesia,2022,5392.8,ag_yld_crel_kg
+IDN,Indonesia,2021,5324.3,ag_yld_crel_kg
+IDN,Indonesia,2020,5200.3,ag_yld_crel_kg
+IDN,Indonesia,2019,5351.2,ag_yld_crel_kg
+IDN,Indonesia,2018,5227.8,ag_yld_crel_kg
+IDN,Indonesia,2017,5138.4,ag_yld_crel_kg
+IDN,Indonesia,2016,5158.7,ag_yld_crel_kg
+IDN,Indonesia,2015,5313.8,ag_yld_crel_kg
+IDN,Indonesia,2014,5099.1,ag_yld_crel_kg
+IDN,Indonesia,2013,5087.0,ag_yld_crel_kg
+IDN,Indonesia,2012,5086.8,ag_yld_crel_kg
+IDN,Indonesia,2011,4891.3,ag_yld_crel_kg
+IDN,Indonesia,2010,4872.4,ag_yld_crel_kg
+IDN,Indonesia,2009,4808.7,ag_yld_crel_kg
+IDN,Indonesia,2008,4703.0,ag_yld_crel_kg
+IDN,Indonesia,2007,4413.9,ag_yld_crel_kg
+IDN,Indonesia,2006,4365.8,ag_yld_crel_kg
+IDN,Indonesia,2005,4311.3,ag_yld_crel_kg
+IDN,Indonesia,2004,4274.5,ag_yld_crel_kg
+IDN,Indonesia,2003,4248.1,ag_yld_crel_kg
+IDN,Indonesia,2002,4169.5,ag_yld_crel_kg
+IDN,Indonesia,2001,4044.9,ag_yld_crel_kg
+IDN,Indonesia,2000,4026.4,ag_yld_crel_kg
+IND,India,2023,3602.0,ag_yld_crel_kg
+IND,India,2022,3564.0,ag_yld_crel_kg
+IND,India,2021,3527.9,ag_yld_crel_kg
+IND,India,2020,3391.0,ag_yld_crel_kg
+IND,India,2019,3394.1,ag_yld_crel_kg
+IND,India,2018,3301.1,ag_yld_crel_kg
+IND,India,2017,3127.6,ag_yld_crel_kg
+IND,India,2016,3012.9,ag_yld_crel_kg
+IND,India,2015,2852.4,ag_yld_crel_kg
+IND,India,2014,2990.6,ag_yld_crel_kg
+IND,India,2013,2969.9,ag_yld_crel_kg
+IND,India,2012,2998.1,ag_yld_crel_kg
+IND,India,2011,2885.2,ag_yld_crel_kg
+IND,India,2010,2666.4,ag_yld_crel_kg
+IND,India,2009,2563.4,ag_yld_crel_kg
+IND,India,2008,2644.0,ag_yld_crel_kg
+IND,India,2007,2581.8,ag_yld_crel_kg
+IND,India,2006,2449.4,ag_yld_crel_kg
+IND,India,2005,2399.8,ag_yld_crel_kg
+IND,India,2004,2336.7,ag_yld_crel_kg
+IND,India,2003,2386.1,ag_yld_crel_kg
+IND,India,2002,2225.6,ag_yld_crel_kg
+IND,India,2001,2425.7,ag_yld_crel_kg
+IND,India,2000,2287.0,ag_yld_crel_kg
+THA,Thailand,2023,3087.6,ag_yld_crel_kg
+THA,Thailand,2022,3087.2,ag_yld_crel_kg
+THA,Thailand,2021,3039.7,ag_yld_crel_kg
+THA,Thailand,2020,2994.9,ag_yld_crel_kg
+THA,Thailand,2019,3092.2,ag_yld_crel_kg
+THA,Thailand,2018,3170.8,ag_yld_crel_kg
+THA,Thailand,2017,3128.5,ag_yld_crel_kg
+THA,Thailand,2016,2983.6,ag_yld_crel_kg
+THA,Thailand,2015,3014.6,ag_yld_crel_kg
+THA,Thailand,2014,3146.0,ag_yld_crel_kg
+THA,Thailand,2013,3254.9,ag_yld_crel_kg
+THA,Thailand,2012,3280.0,ag_yld_crel_kg
+THA,Thailand,2011,3182.5,ag_yld_crel_kg
+THA,Thailand,2010,2996.8,ag_yld_crel_kg
+THA,Thailand,2009,3057.9,ag_yld_crel_kg
+THA,Thailand,2008,3078.8,ag_yld_crel_kg
+THA,Thailand,2007,3032.6,ag_yld_crel_kg
+THA,Thailand,2006,3011.8,ag_yld_crel_kg
+THA,Thailand,2005,3018.7,ag_yld_crel_kg
+THA,Thailand,2004,2976.2,ag_yld_crel_kg
+THA,Thailand,2003,2999.9,ag_yld_crel_kg
+THA,Thailand,2002,2973.3,ag_yld_crel_kg
+THA,Thailand,2001,2883.5,ag_yld_crel_kg
+THA,Thailand,2000,2680.9,ag_yld_crel_kg
+VNM,Viet Nam,2023,5995.3,ag_yld_crel_kg
+VNM,Viet Nam,2022,5903.9,ag_yld_crel_kg
+VNM,Viet Nam,2021,5947.1,ag_yld_crel_kg
+VNM,Viet Nam,2020,5797.3,ag_yld_crel_kg
+VNM,Viet Nam,2019,5715.8,ag_yld_crel_kg
+VNM,Viet Nam,2018,5685.4,ag_yld_crel_kg
+VNM,Viet Nam,2017,5434.4,ag_yld_crel_kg
+VNM,Viet Nam,2016,5441.0,ag_yld_crel_kg
+VNM,Viet Nam,2015,5601.2,ag_yld_crel_kg
+VNM,Viet Nam,2014,5577.8,ag_yld_crel_kg
+VNM,Viet Nam,2013,5425.5,ag_yld_crel_kg
+VNM,Viet Nam,2012,5462.0,ag_yld_crel_kg
+VNM,Viet Nam,2011,5381.2,ag_yld_crel_kg
+VNM,Viet Nam,2010,5177.5,ag_yld_crel_kg
+VNM,Viet Nam,2009,5080.3,ag_yld_crel_kg
+VNM,Viet Nam,2008,4897.6,ag_yld_crel_kg
+VNM,Viet Nam,2007,4846.2,ag_yld_crel_kg
+VNM,Viet Nam,2006,4749.8,ag_yld_crel_kg
+VNM,Viet Nam,2005,4726.2,ag_yld_crel_kg
+VNM,Viet Nam,2004,4690.9,ag_yld_crel_kg
+VNM,Viet Nam,2003,4506.7,ag_yld_crel_kg
+VNM,Viet Nam,2002,4440.9,ag_yld_crel_kg
+VNM,Viet Nam,2001,4167.3,ag_yld_crel_kg
+VNM,Viet Nam,2000,4112.4,ag_yld_crel_kg

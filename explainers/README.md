@@ -2,7 +2,11 @@
 
 Plain-language video explainers of every study in [research/](../research), for readers with no technical background. Each folder has the video (with captions), subtitles, the script and the paper.
 
-_37 explainers. Auto-updated after every run._
+_38 explainers. Auto-updated after every run._
+
+### [Digital Access and Stunting](public-health/digital-access-on-stunting-and-cereal-yield/2026-12-14_2e75a1/README.md)
+
+`public-health` · 2026-12-14 · [Watch](public-health/digital-access-on-stunting-and-cereal-yield/2026-12-14_2e75a1/explainer.mp4) · [Vertical](public-health/digital-access-on-stunting-and-cereal-yield/2026-12-14_2e75a1/explainer_vertical.mp4) · [Captions](public-health/digital-access-on-stunting-and-cereal-yield/2026-12-14_2e75a1/captions.srt) · [Script](public-health/digital-access-on-stunting-and-cereal-yield/2026-12-14_2e75a1/script.md) · [Paper](public-health/digital-access-on-stunting-and-cereal-yield/2026-12-14_2e75a1/paper.pdf)
 
 ### [Impact of Renewable Energy on Youth Unemployment in India and Similar Economies](economic-development/renewable-energy-youth-unemployment/2026-12-14_f35b37/README.md)
 

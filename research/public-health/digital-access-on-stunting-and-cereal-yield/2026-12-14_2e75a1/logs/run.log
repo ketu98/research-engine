@@ -1,0 +1,36 @@
+2026-12-14 16:00:20,207 INFO research_engine.llm: LLM provider 'gemini' not available
+2026-12-14 16:00:20,208 INFO research_engine.llm: LLM provider 'groq' not available
+2026-12-14 16:00:20,434 WARNING research_engine.llm: GitHub Models probe failed: GitHub Models returned non-JSON (text/plain): 'OK\r\n'
+2026-12-14 16:00:20,435 INFO research_engine.llm: LLM provider 'github' not available
+2026-12-14 16:00:20,435 INFO research_engine.llm: LLM provider: ollama (qwen2.5:7b) -> fallbacks template
+2026-12-14 16:00:20,435 INFO research_engine: Study: Digital Access and Its Impact on Stunting and Cereal Yield in India and Similar Economies
+2026-12-14 16:01:08,838 INFO research_engine.sources: Fetched sh_sta_stnt_me_zs   168 rows from World Bank WDI
+2026-12-14 16:01:08,840 INFO research_engine.sources: Fetched ag_yld_crel_kg     168 rows from World Bank WDI
+2026-12-14 16:01:08,842 INFO research_engine.sources: Fetched it_net_user_zs     168 rows from World Bank WDI
+2026-12-14 16:01:08,843 INFO research_engine.sources: Fetched it_cel_sets_p2     168 rows from World Bank WDI
+2026-12-14 16:01:09,288 INFO research_engine.sources: Fetched eg_elc_accs_zs     168 rows from World Bank WDI
+2026-12-14 16:01:09,694 INFO research_engine.sources: Fetched eg_fec_rnew_zs     154 rows from World Bank WDI
+2026-12-14 16:01:09,773 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-14 16:01:24,832 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-14 16:01:56,400 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-14 16:02:11,468 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-14 16:02:41,527 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-14 16:03:41,592 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'internet access and cereal production' (HTTPError)
+2026-12-14 16:03:57,218 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-14 16:04:12,273 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-14 16:04:42,385 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-14 16:05:42,438 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'economy and health outcomes' (HTTPError)
+2026-12-14 16:05:43,491 INFO research_engine: References: 25 (0 curated)
+2026-12-14 16:05:45,218 INFO research_engine: Figures: 2
+2026-12-14 16:46:03,875 WARNING research_engine: Removed 5 sentence(s) with unsupported numbers
+2026-12-14 16:48:21,457 INFO phonemizer: initializing backend espeak-1.52.0
+2026-12-14 16:48:24,891 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-14 16:48:26,189 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-14 16:48:41,500 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-14 16:48:43,500 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-14 16:48:45,731 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-14 16:48:47,105 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-14 16:48:49,988 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-14 16:49:02,546 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-14 16:53:09,839 INFO research_engine.explainer: Explainer videos: explainers/public-health/digital-access-on-stunting-and-cereal-yield/2026-12-14_2e75a1 (197 s, landscape, portrait)
+2026-12-14 16:53:09,868 INFO research_engine: Done: research/public-health/digital-access-on-stunting-and-cereal-yield/2026-12-14_2e75a1
