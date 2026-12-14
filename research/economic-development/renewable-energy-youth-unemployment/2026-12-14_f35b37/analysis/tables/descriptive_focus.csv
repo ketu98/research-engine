@@ -1,0 +1,6 @@
+indicator,label,unit,first_year,first_value,last_year,last_value,change_pct,change_pp,cagr_pct,mean,sd,n
+youth_unemp,Youth unemployment,% of total labor force ages 15-24,2000,20.198,2023,15.595,,-4.6,,22.365,2.5327,24
+renewable_energy,Renewable energy consumption,% of total final energy consumption,2000,46.9,2021,34.9,,-12.0,,38.5045,5.2891,22
+gdp_per_capita,GDP per capita (constant 2015 US$),US$,2000,756.7041,2023,2229.7149,194.7,,4.81,1377.0602,459.5174,24
+school_enrollment,"School enrollment, secondary",% gross,2000,47.1734,2023,78.864,,31.69,,66.0231,11.3452,24
+internet_access,Individuals using the Internet,% of population,2000,0.5275,2023,60.2523,,59.72,,16.1468,18.1868,24

@@ -1,0 +1,76 @@
+{
+  "slug": "renewable-energy-youth-unemployment",
+  "domain": "economic-development",
+  "title": "Impact of Renewable Energy on Youth Unemployment in India and Similar Economies",
+  "created": "2026-12-14T14:08:34",
+  "status": "complete",
+  "topic_input": null,
+  "style": "ieee",
+  "llm_provider": "gemini,groq,ollama,github",
+  "updated": "2026-12-14T15:04:24",
+  "working_title": "Impact of Renewable Energy on Youth Unemployment in India and Similar Economies",
+  "pdf": true,
+  "llm": "ollama",
+  "llm_model": "qwen2.5:7b",
+  "llm_failed_calls": [],
+  "similarity_index": 33.96,
+  "similarity_verdict": "FAIL",
+  "compliance_score": "28/29",
+  "pages": 5,
+  "words": 2380,
+  "headline": {},
+  "accuracy": {
+    "definition": "Accuracy = 100% minus the mean absolute percentage error (MAPE) on held-out years in cross-validation",
+    "explanatory": {
+      "model": "Country FE",
+      "model_id": "country_fixed_effects",
+      "mape_pct": 27.484,
+      "accuracy_pct": 72.52
+    },
+    "explanatory_benchmark": {
+      "model": "Pooled OLS",
+      "accuracy_pct": 32.02
+    }
+  },
+  "notebook": "notebook/reproduce.ipynb",
+  "notebook_executed": true,
+  "summary": {
+    "problem_statement": "The study examines whether increased renewable energy consumption can reduce youth unemployment in India and similar economies, a critical issue given the high youth unemployment rates and the growing importance of renewable energy in these nations.",
+    "what_we_did": "The researchers analyzed renewable energy consumption, youth unemployment, and other socio-economic factors from 2000 to 2023 in India and six other countries, using panel data and regression models to identify correlations and trends.",
+    "key_findings": [
+      "Youth unemployment in India and similar economies decreased from 20.198% in 2000 to 15.595% in 2023.",
+      "Renewable energy consumption dropped from 46.9% in 2000 to 34.9% in 2021.",
+      "The correlation between renewable energy consumption and youth unemployment is weak, with a Pearson correlation of 0.204.",
+      "Bangladesh shows the strongest negative correlation between renewable energy and youth unemployment, with a slope of -0.0255 per year.",
+      "India's renewable energy consumption is not significantly associated with youth unemployment, with a coefficient of -0.008 in the regression model."
+    ],
+    "proposed_solutions": [
+      "Invest in renewable energy infrastructure to potentially reduce youth unemployment.",
+      "Enhance education and vocational training programs to better align with the renewable energy sector.",
+      "Implement policies that support job creation in the renewable energy sector.",
+      "Increase internet access and digital literacy to improve youth employability.",
+      "Promote secondary school enrollment to provide more youth with the skills needed for the renewable energy workforce."
+    ],
+    "one_line": "Increased renewable energy consumption is weakly linked to lower youth unemployment in India and similar economies.",
+    "models": {
+      "writer_llm": "ollama",
+      "forecasting_selected": null,
+      "forecasting_candidates": [],
+      "explanatory_selected": "Country FE",
+      "explanatory_candidates": [
+        "Country FE",
+        "Ridge (FE)",
+        "Random forest",
+        "First-difference OLS",
+        "Country FE + trends",
+        "Gradient boosting",
+        "Pooled OLS"
+      ],
+      "inference": "Two-way fixed effects (country-clustered SE)",
+      "decomposition": null,
+      "decoupling": null
+    }
+  },
+  "llm_label": "ollama (qwen2.5:7b)",
+  "explainer": "explainers/economic-development/renewable-energy-youth-unemployment/2026-12-14_f35b37"
+}

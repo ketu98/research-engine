@@ -1,0 +1,86 @@
+{
+  "forecasting": {
+    "model": null,
+    "selection": null,
+    "cv": null,
+    "pi_method": null,
+    "leaderboard": null,
+    "arima_order": null
+  },
+  "regression": {
+    "leaderboard": [
+      {
+        "model": "country_fixed_effects",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.3072,
+        "mape": 27.484,
+        "rank": 1
+      },
+      {
+        "model": "ridge_fe",
+        "family": "regularised linear",
+        "folds": 3,
+        "rmse_log": 0.3114,
+        "mape": 27.578,
+        "rank": 2
+      },
+      {
+        "model": "random_forest",
+        "family": "machine learning",
+        "folds": 3,
+        "rmse_log": 0.3405,
+        "mape": 27.946,
+        "rank": 3
+      },
+      {
+        "model": "first_difference_ols",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.3453,
+        "mape": 23.562,
+        "rank": 4
+      },
+      {
+        "model": "country_fe_with_trends",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.3655,
+        "mape": 25.187,
+        "rank": 5
+      },
+      {
+        "model": "gradient_boosting",
+        "family": "machine learning",
+        "folds": 3,
+        "rmse_log": 0.3792,
+        "mape": 28.886,
+        "rank": 6
+      },
+      {
+        "model": "pooled_ols",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.6739,
+        "mape": 67.984,
+        "rank": 7
+      }
+    ],
+    "best": "country_fixed_effects",
+    "selection_metric": "RMSE of log outcome, blocked time-series CV",
+    "cv": {
+      "folds": 3,
+      "block_years": 4,
+      "scheme": "train on earlier years, test on next block"
+    },
+    "importance_model": "country_fixed_effects",
+    "permutation_importance": [
+      {
+        "driver": "renewable_energy",
+        "importance": 0.00944
+      }
+    ]
+  },
+  "inference_model": "two-way fixed effects OLS: log youth_unemp on drivers, country and year effects; standard errors clustered by country",
+  "goal_projection": []
+}

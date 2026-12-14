@@ -1,0 +1,77 @@
+[
+  {
+    "indicator": "SL.UEM.1524.ZS",
+    "label": "Youth unemployment",
+    "unit": "% of total labor force ages 15-24",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;CHN;IDN;BRA;BGD;VNM;THA/indicator/SL.UEM.1524.ZS",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-14T14:08:35"
+  },
+  {
+    "indicator": "EG.FEC.RNEW.ZS",
+    "label": "Renewable energy consumption",
+    "unit": "% of total final energy consumption",
+    "status": "ok",
+    "rows": 154,
+    "years": [
+      2000,
+      2021
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;CHN;IDN;BRA;BGD;VNM;THA/indicator/EG.FEC.RNEW.ZS",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-14T14:08:35"
+  },
+  {
+    "indicator": "NY.GDP.PCAP.KD",
+    "label": "GDP per capita (constant 2015 US$)",
+    "unit": "US$",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;CHN;IDN;BRA;BGD;VNM;THA/indicator/NY.GDP.PCAP.KD",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-14T14:08:36"
+  },
+  {
+    "indicator": "SE.SEC.ENRR",
+    "label": "School enrollment, secondary",
+    "unit": "% gross",
+    "status": "ok",
+    "rows": 123,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;CHN;IDN;BRA;BGD;VNM;THA/indicator/SE.SEC.ENRR",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-14T14:08:36"
+  },
+  {
+    "indicator": "IT.NET.USER.ZS",
+    "label": "Individuals using the Internet",
+    "unit": "% of population",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;CHN;IDN;BRA;BGD;VNM;THA/indicator/IT.NET.USER.ZS",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-14T14:08:36"
+  }
+]

@@ -1,0 +1,44 @@
+2026-12-14 14:08:34,858 INFO research_engine.llm: LLM provider 'gemini' not available
+2026-12-14 14:08:34,859 INFO research_engine.llm: LLM provider 'groq' not available
+2026-12-14 14:08:35,092 WARNING research_engine.llm: GitHub Models probe failed: GitHub Models returned non-JSON (text/plain): 'OK\r\n'
+2026-12-14 14:08:35,093 INFO research_engine.llm: LLM provider 'github' not available
+2026-12-14 14:08:35,094 INFO research_engine.llm: LLM provider: ollama (qwen2.5:7b) -> fallbacks template
+2026-12-14 14:08:35,094 INFO research_engine: Study: Impact of Renewable Energy on Youth Unemployment in India and Similar Economies
+2026-12-14 14:08:35,436 INFO research_engine.sources: Fetched youth_unemp        168 rows from World Bank WDI
+2026-12-14 14:08:35,823 INFO research_engine.sources: Fetched renewable_energy   154 rows from World Bank WDI
+2026-12-14 14:08:36,132 INFO research_engine.sources: Fetched gdp_per_capita     168 rows from World Bank WDI
+2026-12-14 14:08:36,485 INFO research_engine.sources: Fetched school_enrollment   123 rows from World Bank WDI
+2026-12-14 14:08:36,902 INFO research_engine.sources: Fetched internet_access    168 rows from World Bank WDI
+2026-12-14 14:08:38,226 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-14 14:08:53,487 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-14 14:09:23,602 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-14 14:10:23,702 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'renewable energy youth unemployment India' (HTTPError)
+2026-12-14 14:10:39,321 INFO research_engine.sources: Retrying https://export.arxiv.org/api/query in 15s (HTTPError)
+2026-12-14 14:10:54,500 INFO research_engine.sources: Retrying https://export.arxiv.org/api/query in 30s (HTTPError)
+2026-12-14 14:12:10,442 INFO research_engine.sources: Retrying https://export.arxiv.org/api/query in 60s (HTTPError)
+2026-12-14 14:14:06,761 WARNING research_engine.sources.literature: arxiv unavailable for 'renewable energy youth unemployment India' (HTTPError)
+2026-12-14 14:14:08,201 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-14 14:14:23,326 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-14 14:14:53,442 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-14 14:15:53,554 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'renewable energy and economic development in similar economies' (HTTPError)
+2026-12-14 14:15:53,783 INFO research_engine.sources: Retrying https://export.arxiv.org/api/query in 15s (HTTPError)
+2026-12-14 14:16:39,038 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-14 14:16:54,146 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-14 14:17:24,212 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-14 14:18:24,328 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'impact of renewable energy on labor market outcomes' (HTTPError)
+2026-12-14 14:18:25,147 INFO research_engine: References: 25 (0 curated)
+2026-12-14 14:18:27,065 INFO research_engine: Figures: 2
+2026-12-14 14:56:12,715 WARNING research_engine: Removed 2 sentence(s) with unsupported numbers
+2026-12-14 14:57:50,718 INFO phonemizer: initializing backend espeak-1.52.0
+2026-12-14 14:58:01,906 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-14 14:58:04,446 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-14 14:58:28,523 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-14 14:58:31,967 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-14 14:58:35,245 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-14 14:58:37,492 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-14 14:58:42,502 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-14 14:58:52,976 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-14 14:58:55,911 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-14 14:59:01,369 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-14 15:04:24,513 INFO research_engine.explainer: Explainer videos: explainers/economic-development/renewable-energy-youth-unemployment/2026-12-14_f35b37 (213 s, landscape, portrait)
+2026-12-14 15:04:24,586 INFO research_engine: Done: research/economic-development/renewable-energy-youth-unemployment/2026-12-14_f35b37

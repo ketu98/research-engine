@@ -2,7 +2,11 @@
 
 Plain-language video explainers of every study in [research/](../research), for readers with no technical background. Each folder has the video (with captions), subtitles, the script and the paper.
 
-_36 explainers. Auto-updated after every run._
+_37 explainers. Auto-updated after every run._
+
+### [Impact of Renewable Energy on Youth Unemployment in India and Similar Economies](economic-development/renewable-energy-youth-unemployment/2026-12-14_f35b37/README.md)
+
+`economic-development` · 2026-12-14 · [Watch](economic-development/renewable-energy-youth-unemployment/2026-12-14_f35b37/explainer.mp4) · [Vertical](economic-development/renewable-energy-youth-unemployment/2026-12-14_f35b37/explainer_vertical.mp4) · [Captions](economic-development/renewable-energy-youth-unemployment/2026-12-14_f35b37/captions.srt) · [Script](economic-development/renewable-energy-youth-unemployment/2026-12-14_f35b37/script.md) · [Paper](economic-development/renewable-energy-youth-unemployment/2026-12-14_f35b37/paper.pdf)
 
 ### [Child Stunting in India](food-security/child-stunting-food-security/2026-12-14_68849e/README.md)
 

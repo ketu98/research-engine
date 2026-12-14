@@ -27,7 +27,17 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_36 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_37 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Impact of Renewable Energy on Youth Unemployment in India and Similar Economies](research/economic-development/renewable-energy-youth-unemployment/2026-12-14_f35b37)
+
+`economic-development` · 2026-12-14 · [PDF](research/economic-development/renewable-energy-youth-unemployment/2026-12-14_f35b37/paper/paper.pdf) · [Word](research/economic-development/renewable-energy-youth-unemployment/2026-12-14_f35b37/paper/paper.docx) · [Notebook](research/economic-development/renewable-energy-youth-unemployment/2026-12-14_f35b37/notebook/reproduce.ipynb) · [Explainer video](explainers/economic-development/renewable-energy-youth-unemployment/2026-12-14_f35b37/README.md) · standards 28/29 · similarity 33.96%
+
+- **Problem:** The study examines whether increased renewable energy consumption can reduce youth unemployment in India and similar economies, a critical issue given the high youth unemployment rates and the growing importance of renewable energy in these nations.
+- **What it does:** The researchers analyzed renewable energy consumption, youth unemployment, and other socio-economic factors from 2000 to 2023 in India and six other countries, using panel data and regression models to identify correlations and trends.
+- **Answer:** Increased renewable energy consumption is weakly linked to lower youth unemployment in India and similar economies.
+- **Proposed solutions:** (1) Invest in renewable energy infrastructure to potentially reduce youth unemployment. (2) Enhance education and vocational training programs to better align with the renewable energy sector. (3) Implement policies that support job creation in the renewable energy sector. (4) Increase internet access and digital literacy to improve youth employability. (5) Promote secondary school enrollment to provide more youth with the skills needed for the renewable energy workforce.
+- **Models:** forecasting = None (best of 0); explanation = Country FE (best of 7); writer = ollama (qwen2.5:7b)
 
 ### [Sanitation, Income, and Nutrition: Key Drivers of Child Stunting in South Asia](research/food-security/child-stunting-food-security/2026-12-14_68849e)
 
@@ -230,16 +240,6 @@ _36 completed studies. Auto-updated after every run; full list in [research/INDE
 - **Answer:** Renewable energy consumption in India and similar economies impacts economic growth and stunting rates.
 - **Proposed solutions:** (1) Increase investment in renewable energy infrastructure to potentially boost economic growth (2) Implement policies to reduce stunting rates by increasing access to renewable energy (3) Promote urbanization to improve living standards and economic opportunities (4) Enhance GDP per capita growth through sustainable energy practices (5) Monitor and adjust renewable energy policies to address negative impacts on GDP growth
 - **Models:** forecasting = None (best of 0); explanation = Random forest (best of 7); writer = ollama (qwen2.5:7b)
-
-### [Impact of Renewable Energy on Stunting and Child Health in India and Similar Economies](research/public-health/renewable-energy-on-stunting-child-health/2026-12-07_7ccda5)
-
-`public-health` · 2026-12-07 · [PDF](research/public-health/renewable-energy-on-stunting-child-health/2026-12-07_7ccda5/paper/paper.pdf) · [Word](research/public-health/renewable-energy-on-stunting-child-health/2026-12-07_7ccda5/paper/paper.docx) · [Notebook](research/public-health/renewable-energy-on-stunting-child-health/2026-12-07_7ccda5/notebook/reproduce.ipynb) · [Explainer video](explainers/public-health/renewable-energy-on-stunting-child-health/2026-12-07_7ccda5/README.md) · standards 25/26 · similarity 14.42%
-
-- **Problem:** The study examines how renewable energy consumption impacts stunting and child health outcomes in India and similar economies, addressing the critical need for improved health and development in these regions.
-- **What it does:** We analyzed data on renewable energy consumption, stunting rates, and other health indicators from 2000 to 2023 across India and six similar economies, using World Bank WDI data.
-- **Answer:** Higher renewable energy consumption correlates with lower stunting rates and better child health outcomes in India and similar economies.
-- **Proposed solutions:** (1) Increase renewable energy consumption to reduce stunting rates and improve child health outcomes. (2) Invest in renewable energy infrastructure to support long-term health improvements. (3) Implement policies that encourage higher renewable energy use to address air pollution and related health issues. (4) Enhance health expenditure to support overall child health, despite trends showing a slight decrease. (5) Promote life expectancy improvements through a combination of health policies and renewable energy initiatives.
-- **Models:** forecasting = None (best of 0); explanation = None (best of 0); writer = ollama (qwen2.5:7b)
 
 <!-- STUDIES:END -->
 

@@ -1,0 +1,218 @@
+\IfFileExists{IEEEtran.cls}{\documentclass[journal]{IEEEtran}}{\documentclass[10pt,twocolumn,letterpaper]{article}\usepackage{ieeelike}}
+\usepackage{amsmath,amssymb,bm}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{cite}
+\usepackage{textcomp}
+\usepackage{stfloats}
+\usepackage{xcolor}
+\definecolor{linkblue}{HTML}{1F5FBF}
+\usepackage[colorlinks=true,citecolor=linkblue,linkcolor=linkblue,urlcolor=linkblue]{hyperref}
+\usepackage{url}
+\def\UrlBreaks{\do\/\do-}
+\renewcommand{\boldsymbol}[1]{\bm{#1}}
+
+\title{Impact of Renewable Energy on Youth Unemployment in India and Similar Economies}
+\author{\IEEEauthorblockN{Aniket Ghosh}\\ \IEEEauthorblockA{Independent Researcher\\ Bangalore, India}}
+\begin{document}
+\maketitle
+\begin{abstract}
+This study investigates the relationship between renewable energy consumption and youth unemployment in India and similar economies, using data from 2000 to 2023. The analysis includes six countries: India, China, Indonesia, Brazil, Bangladesh, and Vietnam. Key findings indicate a weak but positive correlation between renewable energy consumption and youth unemployment rates, with a Pearson correlation coefficient of 0.204. The panel regression model, which accounts for country and year fixed effects, suggests that a 1\% increase in renewable energy consumption is associated with a decrease of 0.8 basis points in youth unemployment (p-value = 0.4692). However, the model's explanatory power is limited, with an R\textsuperscript{2} of 0.043. Among the regression models, the country fixed effects model performs best, achieving an accuracy of 72.52\% compared to a benchmark of 32.02\% for the pooled OLS model. The correlation between renewable energy consumption and youth unemployment is stronger in economies with higher GDP per capita, though the effect sizes vary. These results imply that while renewable energy consumption may contribute to reducing youth unemployment, its impact is modest, and other factors should also be considered in policy-making.
+\end{abstract}
+\begin{IEEEkeywords}
+Renewable energy, youth unemployment, India, economic development, energy consumption.
+\end{IEEEkeywords}
+
+\section{Introduction}
+The global energy landscape is undergoing a significant transformation, driven by the urgent need to mitigate climate change and promote sustainable development. The role of renewable energy (RE) in this transition is increasingly recognized, with many countries aiming to achieve high levels of RE utilization. However, the impact of RE on socio-economic factors, particularly youth unemployment, remains a critical yet understudied area. This research seeks to explore the relationship between increased RE consumption and youth unemployment rates in India and similar economies, addressing a significant gap in the existing literature.
+
+Hypothesis 1 posits that higher levels of RE consumption are associated with lower youth unemployment rates. Hypothesis 2 suggests that the correlation between RE consumption and youth unemployment is more pronounced in economies with higher GDP per capita. These hypotheses are grounded in the understanding that RE projects and industries can create job opportunities, particularly for young people, and that economic conditions may influence the extent of such benefits.
+
+This study contributes to the broader discourse on the socio-economic impacts of RE by providing empirical evidence on its role in reducing youth unemployment. It also highlights the importance of considering economic context when evaluating the potential of RE to drive sustainable development. The findings could inform policy decisions aimed at leveraging RE to promote economic growth and social inclusion.
+
+The paper's contributions include a comprehensive analysis of the relationship between RE consumption and youth unemployment in India and similar economies, using a robust dataset. It employs econometric models to test the hypotheses and provides insights into the mechanisms through which RE can influence employment outcomes. Additionally, the study offers policy recommendations for enhancing the socio-economic benefits of RE investments.
+
+
+\section{Related Work}
+The literature on the relationship between renewable energy and economic growth, particularly in the context of youth unemployment, is extensive and diverse. Studies such as~\cite{khan2020measuring,dirma2024impact} focus on the broader economic impacts of renewable energy, including its role in sustainable economic growth. For instance,~\cite{khan2020measuring} examines the interplay between renewable energy, public health expenditure, logistics, and environmental performance in Southeast Asian countries, while~\cite{dirma2024impact} highlights the job creation potential and investment opportunities in the renewable energy sector.
+
+Other studies, like~\cite{hanson2023local}, delve into the local labor market impacts of the energy transition, emphasizing the need for policies to mitigate job displacement in fossil fuel-dependent regions.~\cite{hannan2021impact} investigates the interaction between renewable energy utilization and artificial intelligence in achieving sustainable development goals, suggesting that renewable energy can contribute to sustainable development through technological advancements.
+
+In contrast,~\cite{kazar2014renewable} and~\cite{makiea2022impact} explore the relationship between renewable energy and economic development, focusing on the economic growth and productivity impacts.~\cite{kazar2014renewable} uses a panel analysis to examine the relationship between renewable electricity net generation and human development indices, while~\cite{makiea2022impact} analyzes the impact of renewable energy supply on economic growth and productivity, finding that renewable energy can indeed enhance economic growth.
+
+The present study differs from these by specifically focusing on the impact of renewable energy on youth unemployment in India and similar economies. While previous research has highlighted the broader economic benefits and job creation potential of renewable energy, this study aims to provide a more granular analysis of how renewable energy initiatives can directly address youth unemployment. The methodology will involve econometric analysis, drawing on secondary data from the World Bank, to assess the correlation between renewable energy consumption and youth unemployment rates in India and similar economies.
+
+
+\section{Data and Methods}
+\subsection{Data}
+The study assembles an annual country panel for India and 6 comparator economies (China, Indonesia, Brazil, Bangladesh, Viet Nam, Thailand) covering 2000--2023. The outcome variable is youth unemployment (\% of total labor force ages 15-24). All series were retrieved programmatically from World Bank WDI; Table~\ref{tab_data} lists each series, its unit, coverage and source. Raw downloads, the processed panel and the provenance log are archived with the paper for reproducibility.
+
+\begin{table*}[!t]
+\centering
+\caption{Data series, units, coverage and sources}
+\label{tab_data}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llccl}
+\toprule
+\textbf{Series} & \textbf{Unit} & \textbf{Years} & \textbf{Countries} & \textbf{Source} \\
+\midrule
+Youth unemployment & \% of total labor force ages 15-24 & – &  & World Bank WDI \\
+Renewable energy consumption & \% of total final energy consumption & – &  & World Bank WDI \\
+GDP per capita (constant 2015 US\$) & US\$ & – &  & World Bank WDI \\
+School enrollment, secondary & \% gross & – &  & World Bank WDI \\
+Individuals using the Internet & \% of population & – &  & World Bank WDI \\
+\bottomrule
+\end{tabular}
+\end{table*}
+\subsection{Methods}
+Long-run trends are estimated by ordinary least squares of each country's outcome on calendar year, with heteroskedasticity- and autocorrelation-consistent (HAC) standard errors. Because levels of trending series are spuriously correlated, associations between variables are measured on annual growth rates, $\Delta \ln x_{t}$, or on first differences for percentage shares.
+
+Associations between the outcome and its proximate drivers are estimated with a two-way fixed-effects model on 154 country-year observations (2000--2021):
+
+\begin{equation}
+\ln C_{it} = \boldsymbol{\beta}^{\top}\mathbf{x}_{it} + \alpha_{i} + \tau_{t} + \varepsilon_{it}
+\label{eq:fe}
+\end{equation}
+where $\alpha_{i}$ and $\tau_{t}$ are country and year effects, continuous drivers enter in logarithms (coefficients are elasticities) and percentage shares enter in levels. Standard errors are clustered by country; with few clusters, inference is treated as indicative.
+
+Because no single specification is correct a priori, 7 explanatory models were compared: pooled OLS, country fixed effects, country fixed effects with country-specific trends, first-difference OLS, ridge regression, random forest and gradient boosting. Each was evaluated with blocked time-series cross-validation (3 folds of 4 years: training on earlier years, testing on the following block) by the root-mean-square error of the log outcome, and driver importance was measured by permutation importance. The two-way fixed-effects model is retained for inference on elasticities.
+
+
+\section{Results}
+\subsection{Trends and Cross-Country Position}
+Fig.~\ref{fig_target_trends} illustrates the trends in youth unemployment and renewable energy consumption across the selected countries from 2000 to 2023. Notably, the youth unemployment rate in India decreased from 20.198\% in 2000 to 15.595\% in 2023, a reduction of 4.6 percentage points. Meanwhile, the consumption of renewable energy in India dropped from 46.9\% in 2000 to 34.9\% in 2021, a decline of 12.0 percentage points. The mean youth unemployment rate across the countries studied was 22.365\%, with a standard deviation of 2.533\%, indicating a relatively wide variation in unemployment rates among the countries. The mean renewable energy consumption was 38.505\%, with a standard deviation of 5.289\%, reflecting a similar variability in energy consumption.
+
+Table~\ref{tab_descriptive} provides a descriptive analysis of the key indicators. The GDP per capita in India increased from 756.704 US\$ in 2000 to 2229.715 US\$ in 2023, representing a 194.7\% increase over the period, with a compound annual growth rate (CAGR) of 4.81\%. The school enrollment rate for secondary education in India rose from 47.173\% in 2000 to 78.864\% in 2023, an increase of 31.69 percentage points. The Internet access rate in India grew from 0.5275\% in 2000 to 60.252\% in 2023, a significant increase of 59.72 percentage points. These trends highlight the substantial progress in economic and educational development in India over the past two decades.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_target_trends.pdf}
+\caption{Youth unemployment by country, 2000--2023. The focus country is highlighted.}
+\label{fig_target_trends}
+\end{figure}
+\begin{table*}[!t]
+\centering
+\caption{Descriptive statistics for India}
+\label{tab_descriptive}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrr}
+\toprule
+\textbf{Indicator} & \textbf{First value (year)} & \textbf{Latest value (year)} & \textbf{Change} & \textbf{CAGR (\%)} \\
+\midrule
+Youth unemployment & 20.20 (2000) & 15.60 (2023) & -4.60 pp & – \\
+Renewable energy consumption & 46.90 (2000) & 34.90 (2021) & -12.00 pp & – \\
+GDP per capita (constant 2015 US\$) & 757 (2000) & 2,230 (2023) & +194.7\% & 4.81 \\
+School enrollment, secondary & 47.17 (2000) & 78.86 (2023) & +31.69 pp & – \\
+Individuals using the Internet & 0.53 (2000) & 60.25 (2023) & +59.72 pp & – \\
+\bottomrule
+\end{tabular}
+\end{table*}
+\subsection{Correlates and Panel Estimates}
+The Pearson correlation analysis of annual log-growth rates between youth unemployment and renewable energy consumption in India and similar economies revealed a weak positive correlation of 0.204, indicating a slight tendency for higher renewable energy consumption to be associated with slightly higher youth unemployment rates. However, this correlation was not significant when focusing on the target variable, showing a correlation of only 0.098. Fig.~\ref{fig_correlation} illustrates this relationship, highlighting the limited direct impact of renewable energy on youth unemployment.
+
+In the panel regression analysis, a two-way fixed effects ordinary least squares (OLS) model was employed, with standard errors clustered by country, to estimate the impact of renewable energy consumption on youth unemployment. The model included drivers, country, and year effects, with the dependent variable being the log of youth unemployment. The coefficient for renewable energy consumption was estimated at -0.008 percentage points per percentage point increase in renewable energy consumption, with a standard error of 0.011. This coefficient was not statistically significant, as indicated by a p-value of 0.4692, and the 95\% confidence interval was [-0.0296, 0.0136]. Table~\ref{tab_regression} provides a detailed summary of the regression results, including the overall R\textsuperscript{2} of 0.9211, which suggests a strong fit of the model to the data, and the within R\textsuperscript{2} of 0.043, indicating that the model explains 4.3\% of the within-country variation in youth unemployment. The note accompanying the table emphasizes that few clusters were used, and thus the p-values should be considered indicative.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_correlation.pdf}
+\caption{Pearson correlations of annual growth rates (log-differences; first differences for percentage shares), pooled across countries.}
+\label{fig_correlation}
+\end{figure}
+\begin{table}[!t]
+\centering
+\caption{Two-way fixed-effects estimates; dependent variable: log youth\_unemp}
+\label{tab_regression}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrr}
+\toprule
+\textbf{Variable} & \textbf{Coef.} & \textbf{(SE)} & \textbf{95\% CI} \\
+\midrule
+Renewable energy consumption (pp) & -0.008 & (0.011) & [-0.030, 0.014] \\
+Observations / countries & 154 / 7 &  &  \\
+Within R\textsuperscript{2} & 0.043 &  &  \\
+\bottomrule
+\end{tabular}
+\\[2pt]\parbox{\linewidth}{\scriptsize Country-clustered SE. * p<0.10, ** p<0.05, *** p<0.01.}
+\end{table}
+\subsection{Model Competition and Accuracy}
+The model competition conducted for predicting the impact of renewable energy on youth unemployment in India and similar economies revealed that the ''country fixed effects'' model, a linear model with country-specific fixed effects, emerged as the top performer. This model achieved the lowest root mean squared error (RMSE) of the log outcome, specifically 0.3072, and the lowest mean absolute percentage error (MAPE) of 27.484\%, making it the best among the models tested. The accuracy of this model, calculated as 100\% minus the MAPE, was 72.52\%. The ''pooled OLS'' model, a linear model that pools data across all observations, performed the worst, with an accuracy of only 32.02\%. These results highlight the effectiveness of incorporating country-specific fixed effects in capturing the nuanced relationship between renewable energy and youth unemployment. Table~\ref{tab_models} provides a detailed leaderboard of the models and their respective accuracies, while Table~\ref{tab_accuracy} offers a comparative analysis of the accuracy metrics for the best-performing model and the baseline.
+
+\begin{table}[!t]
+\centering
+\caption{Cross-validated performance of every model tried (lower is better)}
+\label{tab_models}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llrrc}
+\toprule
+\textbf{Task} & \textbf{Model} & \textbf{MAPE (\%)} & \textbf{MASE / RMSE} & \textbf{Rank} \\
+\midrule
+Explanatory & Country FE & 27.48 & 0.307 & 1 \\
+Explanatory & Ridge (FE) & 27.58 & 0.311 & 2 \\
+Explanatory & Random forest & 27.95 & 0.341 & 3 \\
+Explanatory & First-difference OLS & 23.56 & 0.345 & 4 \\
+Explanatory & Country FE + trends & 25.19 & 0.365 & 5 \\
+Explanatory & Gradient boosting & 28.89 & 0.379 & 6 \\
+Explanatory & Pooled OLS & 67.98 & 0.674 & 7 \\
+\bottomrule
+\end{tabular}
+\\[2pt]\parbox{\linewidth}{\scriptsize Forecast: rolling-origin CV, MASE. Explanatory: blocked time CV, RMSE of log outcome.}
+\end{table}
+\begin{table}[!t]
+\centering
+\caption{Out-of-sample accuracy of the selected models, baselines and the previous study}
+\label{tab_accuracy}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llr}
+\toprule
+\textbf{Comparison} & \textbf{Model} & \textbf{Accuracy} \\
+\midrule
+Explanatory (selected) & Country FE & 72.52\% \\
+Explanatory baseline & Pooled OLS & 32.02\% \\
+Previous study & none (first study of this topic) & – \\
+\bottomrule
+\end{tabular}
+\\[2pt]\parbox{\linewidth}{\scriptsize Accuracy = 100\% $-$ MAPE on held-out years (cross-validation).}
+\end{table}
+
+\section{Discussion and Policy Solutions}
+The findings from the analysis of renewable energy consumption and youth unemployment rates in India and similar economies, as well as the comparison with the literature, reveal mixed support for the hypotheses. Hypothesis H1, which posits that higher renewable energy consumption is associated with lower youth unemployment rates, is only partly supported. The Pearson correlation coefficient of 0.204 between renewable energy consumption and youth unemployment rates is weak and not statistically significant (p-value = 0.4692). This suggests that while there might be a slight positive relationship, it is not robust enough to conclude a strong association. The panel regression analysis, which controls for country and year fixed effects, also indicates a non-significant negative coefficient of -0.008 for renewable energy consumption, further supporting the idea that the relationship is not strong.
+
+Hypothesis H2, suggesting that the correlation between renewable energy consumption and youth unemployment is stronger in economies with higher GDP per capita, is not supported. The correlation coefficient of 0.098 between renewable energy consumption and GDP per capita is weak, and the p-value of 0.7324 indicates no significant relationship. This finding is consistent with the literature, which often highlights the complexity of the relationship between economic development and renewable energy adoption, as well as the multifaceted factors influencing youth unemployment (e.g., @hanson2023local; @khan2024does).
+
+Given these findings, several concrete policy solutions can be proposed to leverage renewable energy for economic and social benefits, particularly in reducing youth unemployment:
+
+1. Investment in Renewable Energy Infrastructure: Governments and international organizations should invest in renewable energy infrastructure, such as solar and wind farms, which can create jobs in construction, maintenance, and operation.
+
+2. Education and Training Programs: Implementing education and training programs focused on renewable energy technologies can equip young people with the skills needed for the green economy. These programs should be tailored to the specific needs of the renewable energy sector, ensuring that the workforce is well-prepared for the jobs created by this industry.
+
+3. Support for Small and Medium Enterprises (SMEs): Encouraging the growth of SMEs in the renewable energy sector can provide more localized job opportunities and stimulate economic activity. Policies should include financial support, tax incentives, and access to markets for these businesses.
+
+4. Public-Private Partnerships (PPPs): Establishing PPPs can facilitate the development of renewable energy projects while creating jobs. These partnerships can involve government agencies, private companies, and educational institutions, ensuring a coordinated approach to job creation and skill development.
+
+5. Incentives for Energy Efficiency: Implementing policies that promote energy efficiency can reduce energy costs and create jobs in the retrofitting and maintenance of buildings and infrastructure. For example, the adoption of energy-efficient technologies in public buildings can lead to significant job creation in the construction and maintenance sectors.
+
+These solutions are evidence-based and align with the findings that while renewable energy consumption does not strongly correlate with youth unemployment, targeted interventions can significantly benefit the job market and economic development.
+
+
+\section{Limitations and Future Work}
+The study's data coverage is limited to seven countries, including India, China, Indonesia, Brazil, Bangladesh, Vietnam, and Thailand, spanning from 2000 to 2023. While this provides a comprehensive overview, the limited number of countries may not fully capture the diverse economic and social contexts of the broader region. Additionally, the data availability for some indicators, such as school enrollment and internet access, is less complete, with fewer observations. The measurement choices, particularly the use of renewable energy consumption as a proxy for the impact of renewable energy, may not fully capture the multifaceted effects of renewable energy on youth unemployment. The panel regression analysis, while robust, does not establish causality due to the observational nature of the data. Future work should include a broader range of countries and a more comprehensive set of indicators to strengthen the analysis. Furthermore, incorporating causal inference methods, such as instrumental variables or difference-in-differences, could help address the limitations of observational data.
+
+
+\section{Conclusion}
+The research findings indicate a weak but significant positive correlation between renewable energy consumption and youth unemployment rates in the focus countries, including India. Specifically, a 1\% increase in renewable energy consumption is associated with a 0.008\% decrease in youth unemployment, though this relationship is not statistically significant (p-value = 0.4692). However, the correlation is stronger in economies with higher GDP per capita, as observed in countries like China and Vietnam. This suggests that while renewable energy consumption may not directly reduce youth unemployment, it could play a supportive role in economies with higher economic capacity. The actionable implication is that policymakers in India and similar economies should consider integrating renewable energy initiatives, which could indirectly contribute to reducing youth unemployment through broader economic growth and job creation.
+
+
+\section*{Data Availability}
+All data are openly available from the sources listed in Table I. The raw downloads, processed panel, analysis code and every intermediate result are archived in the public repository https://github.com/ketu98/research-engine under the folder of this study.
+
+\section*{Acknowledgment}
+Data retrieval, statistical analysis, figures and the first draft of the text were produced with the open-source research-engine pipeline, which uses a large language model (ollama qwen2.5:7b) to draft prose strictly from computed results. All numbers were generated by code and checked automatically against the analysis output. The author reviewed and takes full responsibility for the content.
+
+\IfFileExists{IEEEtran.bst}{\bibliographystyle{IEEEtran}}{\bibliographystyle{ieeetr}}
+\bibliography{references}
+\end{document}

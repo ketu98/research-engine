@@ -1,0 +1,351 @@
+{
+ "title": "Impact of Renewable Energy on Youth Unemployment in India and Similar Economies",
+ "paper_title": "Impact of Renewable Energy on Youth Unemployment in India and Similar Economies",
+ "domain": "economic-development",
+ "country": "India",
+ "author": "Aniket Ghosh",
+ "framing_by_ai": false,
+ "findings": {
+  "target": "youth_unemp",
+  "label": "Youth unemployment",
+  "label_l": "youth unemployment",
+  "unit": "% of total labor force ages 15-24",
+  "country": "India",
+  "trend": {
+   "indicator": "youth_unemp",
+   "label": "Youth unemployment",
+   "unit": "% of total labor force ages 15-24",
+   "first_year": 2000,
+   "first_value": 20.198,
+   "last_year": 2023,
+   "last_value": 15.595,
+   "change_pct": null,
+   "change_pp": -4.6,
+   "cagr_pct": null,
+   "mean": 22.365,
+   "sd": 2.5327,
+   "n": 24,
+   "first": "20.2%",
+   "last": "15.6%",
+   "change": "fell by 4.6 percentage points"
+  },
+  "compare": {
+   "rows": [
+    [
+     "Brazil",
+     17.938,
+     false
+    ],
+    [
+     "India",
+     15.595,
+     true
+    ],
+    [
+     "China",
+     15.562,
+     false
+    ],
+    [
+     "Indonesia",
+     13.015,
+     false
+    ],
+    [
+     "Bangladesh",
+     7.905,
+     false
+    ],
+    [
+     "Vietnam",
+     6.441,
+     false
+    ],
+    [
+     "Thailand",
+     4.491,
+     false
+    ]
+   ],
+   "year": 2023,
+   "rank": 2,
+   "n": 7,
+   "top": [
+    "Brazil",
+    "17.9%"
+   ],
+   "bottom": [
+    "Thailand",
+    "4.5%"
+   ]
+  },
+  "drivers": {
+   "items": [
+    {
+     "name": "Renewable energy consumption",
+     "clear": false,
+     "say": "For renewable energy consumption, the study found no clear link once each country's own differences were taken into account."
+    }
+   ],
+   "n_countries": 7
+  }
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "heading": "Impact of Renewable Energy on Youth Unemployment in India and Similar Economies",
+   "sub": "Does increased renewable energy consumption correlate with lower youth unemployment rates in India and similar economies?",
+   "say": [
+    "Impact of Renewable Energy on Youth Unemployment in India and Similar Economies.",
+    "Here is the research, explained in plain language."
+   ],
+   "id": "s01"
+  },
+  {
+   "kind": "stats",
+   "kicker": "The problem",
+   "heading": "The problem",
+   "stats": [
+    {
+     "value": 15.595,
+     "unit": "% of total labor force ages 15-24",
+     "label": "Youth unemployment in India, 2023",
+     "icon": null,
+     "say": "In 2023, youth unemployment in India stood at 15.6%."
+    },
+    {
+     "value": 34.9,
+     "unit": "%",
+     "label": "Renewable energy consumption (of total final energy consumption), 2021",
+     "icon": null,
+     "say": "And renewable energy consumption is 34.9% of total final energy consumption."
+    }
+   ],
+   "say": [
+    "The study examines whether increased renewable energy consumption can reduce youth unemployment in India and similar economies, a critical issue given the high youth unemployment rates and the growing importance of renewable energy in these nations.",
+    "In 2023, youth unemployment in India stood at 15.6%.",
+    "And renewable energy consumption is 34.9% of total final energy consumption."
+   ],
+   "id": "s02"
+  },
+  {
+   "kind": "points",
+   "kicker": "Why it matters",
+   "heading": "Why should you care?",
+   "points": [],
+   "say": [
+    "The study examines whether increased renewable energy consumption can reduce youth unemployment in India and similar economies, a critical issue given the high youth unemployment rates and the growing importance of renewable energy in these nations."
+   ],
+   "reveal": [
+    0
+   ],
+   "id": "s03"
+  },
+  {
+   "kind": "statement",
+   "kicker": "The research question",
+   "heading": "Does increased renewable energy consumption correlate with lower youth unemployment rates in India and similar economies?",
+   "say": [
+    "This video explains a new study in plain language.",
+    "Does increased renewable energy consumption correlate with lower youth unemployment rates in India and similar economies?"
+   ],
+   "id": "s04"
+  },
+  {
+   "kind": "flow",
+   "kicker": "How the study worked",
+   "heading": "What the study did",
+   "steps": [
+    {
+     "icon": "database",
+     "label": "24 years of official data",
+     "say": "It collected 24 years of official data from the World Bank."
+    },
+    {
+     "icon": "globe",
+     "label": "India + 6 countries",
+     "say": "It put India side by side with 6 other countries."
+    },
+    {
+     "icon": "chart-line",
+     "label": "Measured the trend",
+     "say": "It measured how fast things changed, and whether the change is real or just noise."
+    },
+    {
+     "icon": "search",
+     "label": "Tested what moves it",
+     "say": "It tested which factors move youth unemployment up or down."
+    }
+   ],
+   "say": [
+    "Here is what the study actually did, step by step.",
+    "It collected 24 years of official data from the World Bank.",
+    "It put India side by side with 6 other countries.",
+    "It measured how fast things changed, and whether the change is real or just noise.",
+    "It tested which factors move youth unemployment up or down."
+   ],
+   "id": "s05"
+  },
+  {
+   "kind": "chart",
+   "chart": "trend",
+   "kicker": "Finding 1: the trend",
+   "heading": "Youth unemployment in India",
+   "say": [
+    "The first finding is the trend.",
+    "In 2000, youth unemployment was 20.2%. By 2023 it was 15.6%.",
+    "So over 23 years, it fell by 4.6 percentage points."
+   ],
+   "id": "s06"
+  },
+  {
+   "kind": "chart",
+   "chart": "compare",
+   "kicker": "Finding 2: compared with others",
+   "heading": "Where India stands (2023)",
+   "say": [
+    "Next, the study compared India with other countries.",
+    "In 2023, India was the second-highest of the 7 countries.",
+    "Brazil was highest at 17.9%, and Thailand was lowest at 4.5%."
+   ],
+   "id": "s07"
+  },
+  {
+   "kind": "drivers",
+   "kicker": "Finding 3: what is linked to it",
+   "heading": "What moves youth unemployment?",
+   "items": [
+    {
+     "name": "Renewable energy consumption",
+     "clear": false,
+     "say": "For renewable energy consumption, the study found no clear link once each country's own differences were taken into account."
+    }
+   ],
+   "say": [
+    "The study then tested what goes with youth unemployment rising or falling.",
+    "It compared changes inside each country over time, so fixed differences between countries do not distort the picture.",
+    "For renewable energy consumption, the study found no clear link once each country's own differences were taken into account."
+   ],
+   "id": "s08"
+  },
+  {
+   "kind": "solutions",
+   "kicker": "The solutions",
+   "heading": "How the study suggests fixing it",
+   "items": [
+    {
+     "short": "Invest in renewable energy infrastructure to potentially",
+     "say": "Invest in renewable energy infrastructure to potentially reduce youth unemployment."
+    },
+    {
+     "short": "Enhance education and vocational training programs to",
+     "say": "Enhance education and vocational training programs to better align with the renewable energy sector."
+    },
+    {
+     "short": "Implement policies that support job creation in",
+     "say": "Implement policies that support job creation in the renewable energy sector."
+    },
+    {
+     "short": "Increase internet access and digital literacy to",
+     "say": "Increase internet access and digital literacy to improve youth employability."
+    }
+   ],
+   "say": [
+    "Based on these findings, the study proposes solutions.",
+    "Invest in renewable energy infrastructure to potentially reduce youth unemployment.",
+    "Enhance education and vocational training programs to better align with the renewable energy sector.",
+    "Implement policies that support job creation in the renewable energy sector.",
+    "Increase internet access and digital literacy to improve youth employability."
+   ],
+   "id": "s09"
+  },
+  {
+   "kind": "points",
+   "kicker": "Keep in mind",
+   "heading": "The limits of this study",
+   "points": [
+    "Links, not proof of cause",
+    "Only 7 countries compared",
+    "Forecasts assume the past continues"
+   ],
+   "say": [
+    "A few honest limits.",
+    "The study finds patterns in the data; it does not prove what causes what.",
+    "It compares only 7 countries, so some results are uncertain.",
+    "And forecasts assume the past pattern continues, so new policies can change the outcome."
+   ],
+   "reveal": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "id": "s10"
+  },
+  {
+   "kind": "end",
+   "kicker": "The takeaway",
+   "heading": "Increased renewable energy consumption is weakly linked to lower youth unemployment in India and similar economies.",
+   "say": [
+    "Increased renewable energy consumption is weakly linked to lower youth unemployment in India and similar economies.",
+    "The full paper, with all the data and methods, is in this folder.",
+    "Research by Aniket Ghosh. Thanks for watching."
+   ],
+   "id": "s11"
+  }
+ ],
+ "series": {
+  "years": [
+   2000,
+   2001,
+   2002,
+   2003,
+   2004,
+   2005,
+   2006,
+   2007,
+   2008,
+   2009,
+   2010,
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023
+  ],
+  "values": [
+   20.198,
+   20.422,
+   20.761,
+   20.855,
+   20.988,
+   21.117,
+   21.472,
+   21.863,
+   22.417,
+   22.862,
+   23.299,
+   23.641,
+   24.135,
+   24.473,
+   24.709,
+   24.959,
+   25.23,
+   25.591,
+   26.003,
+   22.947,
+   24.666,
+   20.824,
+   17.732,
+   15.595
+  ]
+ }
+}
