@@ -2,7 +2,11 @@
 
 Plain-language video explainers of every study in [research/](../research), for readers with no technical background. Each folder has the video (with captions), subtitles, the script and the paper.
 
-_35 explainers. Auto-updated after every run._
+_36 explainers. Auto-updated after every run._
+
+### [Child Stunting in India](food-security/child-stunting-food-security/2026-12-14_68849e/README.md)
+
+`food-security` · 2026-12-14 · [Watch](food-security/child-stunting-food-security/2026-12-14_68849e/explainer.mp4) · [Vertical](food-security/child-stunting-food-security/2026-12-14_68849e/explainer_vertical.mp4) · [Captions](food-security/child-stunting-food-security/2026-12-14_68849e/captions.srt) · [Script](food-security/child-stunting-food-security/2026-12-14_68849e/script.md) · [Paper](food-security/child-stunting-food-security/2026-12-14_68849e/paper.pdf)
 
 ### [Digital Access and Kids](public-health/digital-access-impact-stunting-education/2026-12-13_b869fc/README.md)
 

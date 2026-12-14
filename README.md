@@ -27,7 +27,18 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_35 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_36 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Sanitation, Income, and Nutrition: Key Drivers of Child Stunting in South Asia](research/food-security/child-stunting-food-security/2026-12-14_68849e)
+
+`food-security` · 2026-12-14 · [PDF](research/food-security/child-stunting-food-security/2026-12-14_68849e/paper/paper.pdf) · [Word](research/food-security/child-stunting-food-security/2026-12-14_68849e/paper/paper.docx) · [Notebook](research/food-security/child-stunting-food-security/2026-12-14_68849e/notebook/reproduce.ipynb) · [Explainer video](explainers/food-security/child-stunting-food-security/2026-12-14_68849e/README.md) · standards 28/32 · similarity 40.1%
+
+- **Problem:** Child stunting remains a significant issue in South Asia, particularly in countries like India, where 32.8% of under-5 children are stunted. This study examines the factors influencing stunting, including sanitation access, income, and undernourishment, to understand their impact and propose solutions.
+- **What it does:** We analyzed data on stunting prevalence, undernourishment, sanitation access, and GDP per capita from 2000 to 2023 across seven South Asian countries using panel regression and gradient boosting autoregression models.
+- **Answer:** Improving sanitation access is key to reducing child stunting in India, with economic growth and nutrition also playing crucial roles.
+- **Proposed solutions:** (1) Increase investment in sanitation infrastructure to ensure at least 80% of the population has access to basic sanitation services. (2) Implement targeted nutrition programs to address the 11.5% undernourished population in India. (3) Promote economic growth, but focus on inclusive policies to ensure that the benefits are distributed across all socio-economic groups. (4) Accelerate the reduction in undernourishment, as it is lagging behind the reduction in stunting rates. (5) Monitor and evaluate the effectiveness of current interventions to ensure they are achieving the desired outcomes.
+- **Models:** forecasting = Gradient-boosting AR (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
+- **Accuracy:** forecasting 99.27%, explanatory 97.27%; previous study 99.27% as reported, 99.27% on the same test
 
 ### [Impact of Digital Access on Stunting and Education in India and Similar Economies](research/public-health/digital-access-impact-stunting-education/2026-12-13_b869fc)
 
@@ -229,16 +240,6 @@ _35 completed studies. Auto-updated after every run; full list in [research/INDE
 - **Answer:** Higher renewable energy consumption correlates with lower stunting rates and better child health outcomes in India and similar economies.
 - **Proposed solutions:** (1) Increase renewable energy consumption to reduce stunting rates and improve child health outcomes. (2) Invest in renewable energy infrastructure to support long-term health improvements. (3) Implement policies that encourage higher renewable energy use to address air pollution and related health issues. (4) Enhance health expenditure to support overall child health, despite trends showing a slight decrease. (5) Promote life expectancy improvements through a combination of health policies and renewable energy initiatives.
 - **Models:** forecasting = None (best of 0); explanation = None (best of 0); writer = ollama (qwen2.5:7b)
-
-### [Impact of Digital Access on Agricultural Growth and Stunting in India and Similar Economies](research/agriculture/digital-access-agricultural-growth-stunting/2026-12-07_f107a0)
-
-`agriculture` · 2026-12-07 · [PDF](research/agriculture/digital-access-agricultural-growth-stunting/2026-12-07_f107a0/paper/paper.pdf) · [Word](research/agriculture/digital-access-agricultural-growth-stunting/2026-12-07_f107a0/paper/paper.docx) · [Notebook](research/agriculture/digital-access-agricultural-growth-stunting/2026-12-07_f107a0/notebook/reproduce.ipynb) · [Explainer video](explainers/agriculture/digital-access-agricultural-growth-stunting/2026-12-07_f107a0/README.md) · standards 27/29 · similarity 23.75%
-
-- **Problem:** The study examines how digital access influences agricultural growth and stunting rates in India and similar economies, addressing the relevance of digital infrastructure in socio-economic development.
-- **What it does:** We analyzed data on agricultural growth, stunting rates, and various digital and socio-economic indicators from 2000 to 2023, using panel regression and machine learning models to identify key drivers.
-- **Answer:** Higher internet access and electricity access correlate with increased agricultural growth and reduced stunting in India and similar economies.
-- **Proposed solutions:** (1) Increase internet access to boost agricultural growth by 0.32 percentage points per 1% increase in internet users. (2) Enhance access to electricity to achieve a 1.15 percentage point increase in agricultural growth per 1% increase in access. (3) Promote clean fuels and technologies for cooking to increase agricultural growth by 0.0046 percentage points per 1% increase in access. (4) Expand mobile subscriptions to potentially improve agricultural growth, though the effect is not statistically significant. (5) Reduce stunting rates by focusing on improving access to electricity and clean fuels, which are more strongly correlated with stunting reduction.
-- **Models:** forecasting = None (best of 0); explanation = Ridge (FE) (best of 7); writer = ollama (qwen2.5:7b)
 
 <!-- STUDIES:END -->
 

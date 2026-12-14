@@ -1,0 +1,31 @@
+2026-12-14 04:40:47,377 INFO research_engine.llm: LLM provider 'gemini' not available
+2026-12-14 04:40:47,377 INFO research_engine.llm: LLM provider 'groq' not available
+2026-12-14 04:40:47,572 WARNING research_engine.llm: GitHub Models probe failed: GitHub Models returned non-JSON (text/plain): 'OK\r\n'
+2026-12-14 04:40:47,573 INFO research_engine.llm: LLM provider 'github' not available
+2026-12-14 04:40:47,573 INFO research_engine.llm: LLM provider: ollama (qwen2.5:7b) -> fallbacks template
+2026-12-14 04:40:47,573 INFO research_engine: Study: Sanitation, Income and Child Stunting in South Asia
+2026-12-14 04:40:47,575 INFO research_engine.sources: Fetched stunting           168 rows from World Bank WDI
+2026-12-14 04:40:47,576 INFO research_engine.sources: Fetched undernourish       161 rows from World Bank WDI
+2026-12-14 04:40:47,578 INFO research_engine.sources: Fetched sanitation         168 rows from World Bank WDI
+2026-12-14 04:40:47,579 INFO research_engine.sources: Fetched gdp_pc             168 rows from World Bank WDI
+2026-12-14 04:40:50,189 INFO research_engine: References: 25 (0 curated)
+2026-12-14 04:40:53,886 INFO research_engine: Figures: 4
+2026-12-14 05:13:39,871 WARNING research_engine: Removed 3 sentence(s) with unsupported numbers
+2026-12-14 05:14:54,165 INFO phonemizer: initializing backend espeak-1.52.0
+2026-12-14 05:14:57,533 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-14 05:14:59,358 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-14 05:15:17,091 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-14 05:15:19,844 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-14 05:15:22,230 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-14 05:15:24,810 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-14 05:15:26,430 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-14 05:15:30,320 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-14 05:15:40,551 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-14 05:15:43,646 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-14 05:15:46,485 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-14 05:15:47,319 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-14 05:15:48,772 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-14 05:15:50,106 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-14 05:15:54,005 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-14 05:20:15,208 INFO research_engine.explainer: Explainer videos: explainers/food-security/child-stunting-food-security/2026-12-14_68849e (254 s, landscape, portrait)
+2026-12-14 05:20:15,252 INFO research_engine: Done: research/food-security/child-stunting-food-security/2026-12-14_68849e

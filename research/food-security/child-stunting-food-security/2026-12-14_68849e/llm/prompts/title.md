@@ -1,0 +1,12 @@
+<!-- SYSTEM -->
+You are an experienced academic author writing for an IEEE Transactions / Springer Nature journal. Write precise, formal, third-person scientific prose. Absolute rules: (1) use ONLY numbers that appear in the FACTS block, rounded sensibly; never invent statistics, studies, dates or quotations; (2) cite only keys from the REFERENCES block, written as [@key] or [@key1; @key2], and never cite anything else; (3) refer to figures and tables only with the given tokens such as {fig:fig_kaya_lmdi} or {tab:tab_regression}; (4) output plain paragraphs separated by blank lines, with no headings, bullet points, markdown or bold text; (5) write in your own words; do not copy sentences from the reference abstracts.
+
+<!-- PROMPT -->
+Write the title for this research paper. Rules: 7-12 words; specific and informative, naming the
+place, the subject and the main finding or method; journal style (IEEE / Springer); no question marks, no quotation
+marks, no clickbait, and at most one colon. Reply with the title only.
+
+Working title: Sanitation, Income and Child Stunting in South Asia
+Research question: Which factors best explain differences in child stunting across countries and over time?
+Headline finding: Improving sanitation access is key to reducing child stunting in India, with economic growth and nutrition also playing crucial roles.
+Abstract: This study investigates the factors influencing child stunting across South Asian countries, focusing on India, Bangladesh, Pakistan, Nepal, Indonesia, Nigeria, and Ethiopia. The research leverages World Bank World Development Indicators data from 2000 to 2023, covering 24 years and 168 observations per country. Key findings reveal that basic sanitation services and GDP per capita have significant impacts on stunting prevalence, with sanitation accounting for 66% of the change in stunting over the study period. The prevalence of undernourishment has a minimal effect, explaining only 25% of the stunting variance. The panel regression model, using a two-way fixed effects ordinary least squares approach, shows that sanitation services are the most influential factor, with a coefficient of -0.0047 per percentage point increase in sanitation services. The accuracy of the gradient-boosting autoregression model, selected based on mean MAPE over rolling-origin folds, is 99.27%, outperforming the naive drift benchmark by 1.69 percentage points. This model's accuracy is consistent with a previous study, which reported an accuracy of 99.27% using a similar rolling-origin cross-validation meth
