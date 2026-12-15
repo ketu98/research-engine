@@ -27,7 +27,18 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_40 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_41 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Growth, Inflation, and Public Debt Sustainability in Emerging Markets: Evidence from IND](research/macroeconomics/public-debt-sustainability/2026-12-15_593aa6)
+
+`macroeconomics` · 2026-12-15 · [PDF](research/macroeconomics/public-debt-sustainability/2026-12-15_593aa6/paper/paper.pdf) · [Word](research/macroeconomics/public-debt-sustainability/2026-12-15_593aa6/paper/paper.docx) · [Notebook](research/macroeconomics/public-debt-sustainability/2026-12-15_593aa6/notebook/reproduce.ipynb) · [Explainer video](explainers/macroeconomics/public-debt-sustainability/2026-12-15_593aa6/README.md) · standards 25/32 · similarity 32.74%
+
+- **Problem:** Is the general government debt ratio on a sustainable path given growth and inflation dynamics?
+- **What it does:** Open data were analysed with trend, decomposition, regression and forecasting models selected by cross-validation.
+- **Answer:** General government gross debt in IND changed by +3.50 percentage points between 2000 and 2029.
+- **Proposed solutions:** (1) See the Discussion section of the paper.
+- **Models:** forecasting = Theta (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
+- **Accuracy:** forecasting 95.50%, explanatory 82.77%; previous study 95.50% as reported, 95.50% on the same test
 
 ### [Impact of Digital Access on Forest Cover and Deforestation in India and Similar Economies](research/environment/digital-access-forest-cover-deforestation/2026-12-15_865666)
 
@@ -228,17 +239,6 @@ _40 completed studies. Auto-updated after every run; full list in [research/INDE
 - **Proposed solutions:** (1) Increase GDP per capita to reduce out-of-pocket health expenditure. (2) Promote urbanization to further lower out-of-pocket health expenditure. (3) Enhance current health expenditure as a share of GDP to support overall health financing. (4) Implement targeted policies to address the remaining 27.82 percentage point reduction in out-of-pocket health expenditure. (5) Focus on the last decade's trends to refine policy interventions for future improvements.
 - **Models:** forecasting = Ridge autoregression (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
 - **Accuracy:** forecasting 87.44%, explanatory 91.59%; previous study 87.44% as reported, 87.44% on the same test
-
-### [Jobless Growth and Youth Unemployment in India and Emerging Economies](research/labour-economics/youth-unemployment/2026-12-09_3369fc)
-
-`labour-economics` · 2026-12-09 · [PDF](research/labour-economics/youth-unemployment/2026-12-09_3369fc/paper/paper.pdf) · [Word](research/labour-economics/youth-unemployment/2026-12-09_3369fc/paper/paper.docx) · [Notebook](research/labour-economics/youth-unemployment/2026-12-09_3369fc/notebook/reproduce.ipynb) · [Explainer video](explainers/labour-economics/youth-unemployment/2026-12-09_3369fc/README.md) · standards 26/32 · similarity 32.25%
-
-- **Problem:** Youth unemployment remains high in India and other emerging economies despite economic growth, a phenomenon known as jobless growth. This study examines the role of tertiary education enrolment and female labour-force participation in this issue.
-- **What it does:** We analyzed data from 1995 to 2024 on youth unemployment, GDP growth, tertiary enrolment, and female labour-force participation across India and six other emerging economies, using statistical methods like panel regression and forecasting models.
-- **Answer:** Youth unemployment in India decreased by 4.46 percentage points from 1995 to 2024, despite weak associations with GDP growth and tertiary enrolment.
-- **Proposed solutions:** (1) Implement policies to ensure that increased tertiary enrolment is accompanied by job creation and training programs. (2) Promote gender equality in the labour market to increase female participation and reduce youth unemployment. (3) Focus on economic growth strategies that directly address job creation, especially for young people. (4) Develop targeted interventions to reduce the mismatch between educational qualifications and job market demands. (5) Enhance forecasting models to better predict and mitigate the impact of jobless growth on youth unemployment.
-- **Models:** forecasting = Theta (best of 9); explanation = Gradient boosting (best of 7); writer = ollama (qwen2.5:7b)
-- **Accuracy:** forecasting 83.49%, explanatory 83.25%; previous study 83.49% as reported, 83.49% on the same test
 
 <!-- STUDIES:END -->
 

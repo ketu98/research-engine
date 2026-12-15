@@ -1,0 +1,42 @@
+2026-12-15 14:06:13,144 INFO research_engine.llm: LLM provider 'gemini' not available
+2026-12-15 14:06:13,144 INFO research_engine.llm: LLM provider 'groq' not available
+2026-12-15 14:06:13,431 WARNING research_engine.llm: GitHub Models probe failed: GitHub Models returned non-JSON (text/plain): 'OK\r\n'
+2026-12-15 14:06:13,432 INFO research_engine.llm: LLM provider 'github' not available
+2026-12-15 14:06:13,432 INFO research_engine.llm: LLM provider: ollama (qwen2.5:7b) -> fallbacks template
+2026-12-15 14:06:13,432 INFO research_engine: Study: Growth, Inflation and Public Debt Sustainability in Emerging Markets
+2026-12-15 14:06:14,117 INFO research_engine.sources: Fetched debt              6586 rows from IMF DataMapper (WEO)
+2026-12-15 14:06:14,752 INFO research_engine.sources: Fetched growth            6764 rows from IMF DataMapper (WEO)
+2026-12-15 14:06:15,323 INFO research_engine.sources: Fetched inflation         6707 rows from IMF DataMapper (WEO)
+2026-12-15 14:06:16,871 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-15 14:06:31,925 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-15 14:07:03,604 INFO research_engine.sources: Retrying https://export.arxiv.org/api/query in 15s (HTTPError)
+2026-12-15 14:07:34,520 INFO research_engine.sources: Retrying https://export.arxiv.org/api/query in 30s (HTTPError)
+2026-12-15 14:08:35,300 INFO research_engine.sources: Retrying https://export.arxiv.org/api/query in 60s (HTTPError)
+2026-12-15 14:09:46,691 INFO research_engine: References: 25 (0 curated)
+2026-12-15 14:43:39,236 INFO research_engine: Figures: 4
+2026-12-15 16:16:18,867 ERROR traitlets: Timeout waiting for execute reply (900s).
+2026-12-15 16:16:19,884 WARNING research_engine.notebook: Notebook execution failed (saved unexecuted): A cell timed out while it was being executed, after 900 seconds.
+The message was: Cell execution timed out.
+Here is a preview of the cell contents:
+-------------------
+scratch = RUN / 'notebook' / '_rerun'
+for sub in ['analysis/tables', 'figures', 'data/processed']:
+    (scratch / sub).mkdir(parents
+2026-12-15 16:18:01,320 INFO phonemizer: initializing backend espeak-1.52.0
+2026-12-15 16:18:04,731 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-15 16:18:06,571 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-15 16:18:12,702 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-15 16:18:23,460 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-15 16:18:26,027 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-15 16:18:28,522 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-15 16:18:30,663 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-15 16:18:33,912 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-15 16:18:40,556 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-15 16:18:43,704 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-15 16:18:46,908 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-15 16:18:48,192 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-15 16:18:50,162 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-15 16:18:56,885 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-15 16:18:58,296 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-15 16:23:54,847 INFO research_engine.explainer: Explainer videos: explainers/macroeconomics/public-debt-sustainability/2026-12-15_593aa6 (233 s, landscape, portrait)
+2026-12-15 16:23:54,871 INFO research_engine: Done: research/macroeconomics/public-debt-sustainability/2026-12-15_593aa6

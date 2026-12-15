@@ -2,7 +2,11 @@
 
 Plain-language video explainers of every study in [research/](../research), for readers with no technical background. Each folder has the video (with captions), subtitles, the script and the paper.
 
-_40 explainers. Auto-updated after every run._
+_41 explainers. Auto-updated after every run._
+
+### [Debt and Growth in IND](macroeconomics/public-debt-sustainability/2026-12-15_593aa6/README.md)
+
+`macroeconomics` · 2026-12-15 · [Watch](macroeconomics/public-debt-sustainability/2026-12-15_593aa6/explainer.mp4) · [Vertical](macroeconomics/public-debt-sustainability/2026-12-15_593aa6/explainer_vertical.mp4) · [Captions](macroeconomics/public-debt-sustainability/2026-12-15_593aa6/captions.srt) · [Script](macroeconomics/public-debt-sustainability/2026-12-15_593aa6/script.md) · [Paper](macroeconomics/public-debt-sustainability/2026-12-15_593aa6/paper.pdf)
 
 ### [Forest Cover and the Internet](environment/digital-access-forest-cover-deforestation/2026-12-15_865666/README.md)
 
