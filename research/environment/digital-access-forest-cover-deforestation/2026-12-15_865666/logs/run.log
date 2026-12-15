@@ -1,0 +1,38 @@
+2026-12-15 10:59:13,390 INFO research_engine.llm: LLM provider 'gemini' not available
+2026-12-15 10:59:13,390 INFO research_engine.llm: LLM provider 'groq' not available
+2026-12-15 10:59:13,550 WARNING research_engine.llm: GitHub Models probe failed: GitHub Models returned non-JSON (text/plain): 'OK\r\n'
+2026-12-15 10:59:13,551 INFO research_engine.llm: LLM provider 'github' not available
+2026-12-15 10:59:13,551 INFO research_engine.llm: LLM provider: ollama (qwen2.5:7b) -> fallbacks template
+2026-12-15 10:59:13,551 INFO research_engine: Study: Impact of Digital Access on Forest Cover and Deforestation in India and Similar Economies
+2026-12-15 10:59:13,556 INFO research_engine.sources: Fetched ag_lnd_frst_zs     168 rows from World Bank WDI
+2026-12-15 10:59:13,557 INFO research_engine.sources: Fetched ag_prd_food_xd     168 rows from World Bank WDI
+2026-12-15 10:59:13,559 INFO research_engine.sources: Fetched it_net_user_zs     168 rows from World Bank WDI
+2026-12-15 10:59:13,561 INFO research_engine.sources: Fetched it_cel_sets_p2     168 rows from World Bank WDI
+2026-12-15 10:59:13,562 INFO research_engine.sources: Fetched eg_fec_rnew_zs     154 rows from World Bank WDI
+2026-12-15 10:59:13,564 INFO research_engine.sources: Fetched ag_lnd_irig_ag_zs    44 rows from World Bank WDI
+2026-12-15 10:59:14,657 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-15 10:59:29,843 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-15 11:00:00,141 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-15 11:01:00,311 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'digital access and forest cover' (HTTPError)
+2026-12-15 11:01:04,677 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-15 11:01:19,965 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-15 11:01:50,248 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-15 11:02:50,554 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'internet usage and deforestation rates' (HTTPError)
+2026-12-15 11:02:55,371 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-15 11:03:10,545 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-15 11:03:40,681 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-15 11:04:40,856 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'renewable energy and forest conservation' (HTTPError)
+2026-12-15 11:04:49,815 INFO research_engine: References: 25 (0 curated)
+2026-12-15 11:04:51,355 INFO research_engine: Figures: 2
+2026-12-15 11:34:40,245 WARNING research_engine: Removed 6 sentence(s) with unsupported numbers
+2026-12-15 11:35:57,032 INFO phonemizer: initializing backend espeak-1.52.0
+2026-12-15 11:35:59,573 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-15 11:36:00,768 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-15 11:36:11,514 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-15 11:36:13,352 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-15 11:36:14,975 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-15 11:36:16,038 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-15 11:36:18,398 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-15 11:36:30,253 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-15 11:40:16,225 INFO research_engine.explainer: Explainer videos: explainers/environment/digital-access-forest-cover-deforestation/2026-12-15_865666 (204 s, landscape, portrait)
+2026-12-15 11:40:16,259 INFO research_engine: Done: research/environment/digital-access-forest-cover-deforestation/2026-12-15_865666

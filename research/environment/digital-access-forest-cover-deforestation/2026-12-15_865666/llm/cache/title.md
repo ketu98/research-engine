@@ -1,0 +1,1 @@
+Impact of Digital Access and Renewable Energy on Forest Cover and Deforestation in India and Similar Economies: Evidence from Panel Regression Analysis [H1; H2]

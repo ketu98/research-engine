@@ -27,7 +27,17 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_39 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_40 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Impact of Digital Access on Forest Cover and Deforestation in India and Similar Economies](research/environment/digital-access-forest-cover-deforestation/2026-12-15_865666)
+
+`environment` · 2026-12-15 · [PDF](research/environment/digital-access-forest-cover-deforestation/2026-12-15_865666/paper/paper.pdf) · [Word](research/environment/digital-access-forest-cover-deforestation/2026-12-15_865666/paper/paper.docx) · [Notebook](research/environment/digital-access-forest-cover-deforestation/2026-12-15_865666/notebook/reproduce.ipynb) · [Explainer video](explainers/environment/digital-access-forest-cover-deforestation/2026-12-15_865666/README.md) · standards 28/29 · similarity 32.44%
+
+- **Problem:** The study examines how digital access, such as internet and mobile subscriptions, and renewable energy consumption impact forest cover and deforestation rates in India and similar economies, a critical issue given the growing global concern over environmental sustainability.
+- **What it does:** We analyzed data on forest area, food production, internet and mobile subscriptions, and renewable energy consumption from 2000 to 2023 across India and six other countries, employing panel regression and machine learning models to identify correlations and causations.
+- **Answer:** Higher digital access and renewable energy consumption are associated with increased forest cover in India and similar economies.
+- **Proposed solutions:** (1) Increase investment in renewable energy to reduce deforestation and promote sustainable development. (2) Enhance digital infrastructure to boost internet and mobile subscriptions, which could indirectly support forest conservation efforts. (3) Implement policies that encourage the use of renewable energy to reduce deforestation rates. (4) Promote sustainable agricultural practices to balance food production and forest conservation. (5) Develop targeted interventions to increase forest cover in regions with lower digital access.
+- **Models:** forecasting = None (best of 0); explanation = Country FE + trends (best of 7); writer = ollama (qwen2.5:7b)
 
 ### [Impact of Digital Access on Forest Cover and Biodiversity in India and Similar Economies](research/environment/digital-access-forest-cover-biodiversity/2026-12-15_4b538a)
 
@@ -229,16 +239,6 @@ _39 completed studies. Auto-updated after every run; full list in [research/INDE
 - **Proposed solutions:** (1) Implement policies to ensure that increased tertiary enrolment is accompanied by job creation and training programs. (2) Promote gender equality in the labour market to increase female participation and reduce youth unemployment. (3) Focus on economic growth strategies that directly address job creation, especially for young people. (4) Develop targeted interventions to reduce the mismatch between educational qualifications and job market demands. (5) Enhance forecasting models to better predict and mitigate the impact of jobless growth on youth unemployment.
 - **Models:** forecasting = Theta (best of 9); explanation = Gradient boosting (best of 7); writer = ollama (qwen2.5:7b)
 - **Accuracy:** forecasting 83.49%, explanatory 83.25%; previous study 83.49% as reported, 83.49% on the same test
-
-### [Impact of Digital Access on Child Health Outcomes in India and Similar Economies](research/public-health/digital-access-child-health/2026-12-09_a344a4)
-
-`public-health` · 2026-12-09 · [PDF](research/public-health/digital-access-child-health/2026-12-09_a344a4/paper/paper.pdf) · [Word](research/public-health/digital-access-child-health/2026-12-09_a344a4/paper/paper.docx) · [Notebook](research/public-health/digital-access-child-health/2026-12-09_a344a4/notebook/reproduce.ipynb) · [Explainer video](explainers/public-health/digital-access-child-health/2026-12-09_a344a4/README.md) · standards 26/29 · similarity 24.5%
-
-- **Problem:** The study investigates how digital access, alongside clean energy and sanitation, impacts child stunting rates in India and similar economies, addressing a critical public health issue.
-- **What it does:** The research analyzed data on digital access, clean energy, sanitation, and economic indicators from 2000 to 2023 across India and six other countries, using statistical methods to identify correlations and causal relationships.
-- **Answer:** Higher digital access and improved sanitation significantly reduce child stunting in India and similar economies.
-- **Proposed solutions:** (1) Increase digital access to improve child health outcomes in India and similar economies. (2) Enhance clean energy and sanitation services to further reduce stunting rates. (3) Implement targeted interventions in countries with high stunting rates, such as India and Indonesia. (4) Promote policies that boost internet and mobile subscriptions to support child health. (5) Strengthen sanitation infrastructure to complement digital access benefits.
-- **Models:** forecasting = None (best of 0); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
 
 <!-- STUDIES:END -->
 

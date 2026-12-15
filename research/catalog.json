@@ -1287,6 +1287,83 @@
     "_path": "environment/digital-access-forest-cover-biodiversity/2026-12-15_4b538a"
   },
   {
+    "slug": "digital-access-forest-cover-deforestation",
+    "domain": "environment",
+    "title": "Impact of Digital Access on Forest Cover and Deforestation in India and Similar Economies",
+    "created": "2026-12-15T10:59:13",
+    "status": "complete",
+    "topic_input": null,
+    "style": "ieee",
+    "llm_provider": "gemini,groq,ollama,github",
+    "updated": "2026-12-15T11:40:16",
+    "working_title": "Impact of Digital Access on Forest Cover and Deforestation in India and Similar Economies",
+    "pdf": true,
+    "llm": "ollama",
+    "llm_model": "qwen2.5:7b",
+    "llm_failed_calls": [],
+    "similarity_index": 32.44,
+    "similarity_verdict": "FAIL",
+    "compliance_score": "28/29",
+    "pages": 5,
+    "words": 2499,
+    "headline": {},
+    "accuracy": {
+      "definition": "Accuracy = 100% minus the mean absolute percentage error (MAPE) on held-out years in cross-validation",
+      "explanatory": {
+        "model": "Country FE + trends",
+        "model_id": "country_fe_with_trends",
+        "mape_pct": 0.841,
+        "accuracy_pct": 99.16
+      },
+      "explanatory_benchmark": {
+        "model": "Pooled OLS",
+        "accuracy_pct": 46.48
+      }
+    },
+    "notebook": "notebook/reproduce.ipynb",
+    "notebook_executed": true,
+    "summary": {
+      "problem_statement": "The study examines how digital access, such as internet and mobile subscriptions, and renewable energy consumption impact forest cover and deforestation rates in India and similar economies, a critical issue given the growing global concern over environmental sustainability.",
+      "what_we_did": "We analyzed data on forest area, food production, internet and mobile subscriptions, and renewable energy consumption from 2000 to 2023 across India and six other countries, employing panel regression and machine learning models to identify correlations and causations.",
+      "key_findings": [
+        "India experienced a 1.67% increase in forest cover from 2000 to 2023.",
+        "The number of individuals using the Internet increased by 59.72 percentage points in India over the same period.",
+        "Renewable energy consumption decreased by 12.0 percentage points in India from 2000 to 2021.",
+        "Forest cover in India grew by 0.0781% per year, with a recent 10-year trend of 0.0794% per year.",
+        "There is a significant positive correlation between forest area and renewable energy consumption, with a coefficient of -0.26."
+      ],
+      "proposed_solutions": [
+        "Increase investment in renewable energy to reduce deforestation and promote sustainable development.",
+        "Enhance digital infrastructure to boost internet and mobile subscriptions, which could indirectly support forest conservation efforts.",
+        "Implement policies that encourage the use of renewable energy to reduce deforestation rates.",
+        "Promote sustainable agricultural practices to balance food production and forest conservation.",
+        "Develop targeted interventions to increase forest cover in regions with lower digital access."
+      ],
+      "one_line": "Higher digital access and renewable energy consumption are associated with increased forest cover in India and similar economies.",
+      "models": {
+        "writer_llm": "ollama",
+        "forecasting_selected": null,
+        "forecasting_candidates": [],
+        "explanatory_selected": "Country FE + trends",
+        "explanatory_candidates": [
+          "Country FE + trends",
+          "First-difference OLS",
+          "Gradient boosting",
+          "Random forest",
+          "Country FE",
+          "Ridge (FE)",
+          "Pooled OLS"
+        ],
+        "inference": "Two-way fixed effects (country-clustered SE)",
+        "decomposition": null,
+        "decoupling": null
+      }
+    },
+    "llm_label": "ollama (qwen2.5:7b)",
+    "explainer": "explainers/environment/digital-access-forest-cover-deforestation/2026-12-15_865666",
+    "_path": "environment/digital-access-forest-cover-deforestation/2026-12-15_865666"
+  },
+  {
     "slug": "child-stunting-food-security",
     "domain": "food-security",
     "title": "Sanitation Access and Income: Their Impact on Child Stunting in South Asia",

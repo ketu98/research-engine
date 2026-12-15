@@ -1,0 +1,171 @@
+1
+00:00:00,650 --> 00:00:02,506
+Forest Cover and the Internet.
+
+2
+00:00:02,856 --> 00:00:05,971
+Here is the research, explained in plain language.
+
+3
+00:00:07,350 --> 00:00:10,913
+Many forests are disappearing. India is an exception.
+
+4
+00:00:11,263 --> 00:00:13,631
+We need to know why to help other places.
+
+5
+00:00:13,981 --> 00:00:19,421
+In 2023, forest area in India stood at 24.4%.
+
+6
+00:00:19,771 --> 00:00:24,741
+And individuals using the Internet is 60.3% of population.
+
+7
+00:00:26,117 --> 00:00:29,039
+Helps understand how technology affects nature
+
+8
+00:00:29,389 --> 00:00:31,587
+Guides better forest conservation
+
+9
+00:00:32,950 --> 00:00:37,387
+Forests are shrinking worldwide. But in India, they’re growing. Why?
+
+10
+00:00:38,750 --> 00:00:41,929
+Here is what the study actually did, step by step.
+
+11
+00:00:42,279 --> 00:00:46,076
+It collected 24 years of official data from the World Bank.
+
+12
+00:00:46,426 --> 00:00:49,519
+It put India side by side with 6 other countries.
+
+13
+00:00:49,869 --> 00:00:54,861
+It measured how fast things changed, and whether the change is real or just noise.
+
+14
+00:00:55,211 --> 00:00:58,561
+It tested which factors move forest area up or down.
+
+15
+00:00:59,917 --> 00:01:02,263
+First, a quick guide to what was measured.
+
+16
+00:01:02,613 --> 00:01:04,939
+Percentage of land covered by forests
+
+17
+00:01:05,289 --> 00:01:08,510
+People using the internet as a share of population
+
+18
+00:01:08,860 --> 00:01:11,143
+Mobile phones per 100 people
+
+19
+00:01:11,493 --> 00:01:13,562
+Energy from renewable sources
+
+20
+00:01:14,917 --> 00:01:16,773
+The first finding is the trend.
+
+21
+00:01:17,123 --> 00:01:25,699
+In 2000, forest area was 22.7%. By 2023 it was 24.4%.
+
+22
+00:01:26,049 --> 00:01:30,678
+So over 23 years, it rose by 1.7 percentage points.
+
+23
+00:01:32,050 --> 00:01:35,058
+Next, the study compared India with other countries.
+
+24
+00:01:35,408 --> 00:01:40,379
+In 2023, India was the 5th-highest of the 7 countries.
+
+25
+00:01:40,729 --> 00:01:47,726
+Brazil was highest at 58.9%, and Bangladesh was lowest at 14.4%.
+
+26
+00:01:49,083 --> 00:01:53,350
+The study then tested what goes with forest area rising or falling.
+
+27
+00:01:53,700 --> 00:02:01,273
+It compared changes inside each country over time, so fixed differences between countries do not distort the picture.
+
+28
+00:02:01,623 --> 00:02:09,218
+For individuals using the Internet, the study found no clear link once each country's own differences were taken into account.
+
+29
+00:02:09,568 --> 00:02:17,269
+For mobile cellular subscriptions, the study found no clear link once each country's own differences were taken into account.
+
+30
+00:02:17,619 --> 00:02:25,129
+For renewable energy consumption, the study found no clear link once each country's own differences were taken into account.
+
+31
+00:02:26,483 --> 00:02:29,065
+No clear link with internet or mobile use
+
+32
+00:02:29,415 --> 00:02:32,487
+Renewable energy also doesn’t help directly
+
+33
+00:02:33,850 --> 00:02:37,285
+Based on these findings, the study proposes solutions.
+
+34
+00:02:37,635 --> 00:02:43,032
+No clear link with forest cover. Reduce deforestation and promote green tech
+
+35
+00:02:43,382 --> 00:02:49,014
+No clear link with forest cover. Support internet and mobile use for conservation
+
+36
+00:02:49,364 --> 00:02:53,225
+No clear link with forest cover. Balance food and forests
+
+37
+00:02:54,583 --> 00:02:56,034
+A few honest limits.
+
+38
+00:02:56,384 --> 00:03:00,992
+The study finds patterns in the data; it does not prove what causes what.
+
+39
+00:03:01,342 --> 00:03:05,331
+It compares only 7 countries, so some results are uncertain.
+
+40
+00:03:05,681 --> 00:03:11,207
+And forecasts assume the past pattern continues, so new policies can change the outcome.
+
+41
+00:03:12,583 --> 00:03:15,485
+Increase renewable energy to protect forests.
+
+42
+00:03:15,835 --> 00:03:19,611
+The full paper, with all the data and methods, is in this folder.
+
+43
+00:03:19,961 --> 00:03:23,075
+Research by Aniket Ghosh. Thanks for watching.
