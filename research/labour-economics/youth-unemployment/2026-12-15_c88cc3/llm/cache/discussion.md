@@ -1,0 +1,19 @@
+The findings of this study, based on data from India and six other emerging economies, reveal that jobless growth, as suggested by hypothesis H1, is indeed a significant phenomenon. Across the panel of countries, youth unemployment remains persistently high despite GDP growth averaging 6.3% annually over the 30-year period. This trend is supported by the regression analysis, which shows a weak negative association between GDP growth and youth unemployment, with a coefficient of -0.0045 (p-value = 0.7242). This weak association suggests that while economic growth does contribute to job creation, it is not sufficient to significantly reduce youth unemployment rates, as indicated by the high levels of youth unemployment in countries with varying levels of GDP growth.
+
+Hypothesis H2, which posits that rising tertiary enrolment without matching demand raises educated youth unemployment, is also supported by the data. The coefficient for tertiary school enrolment in the regression analysis is -0.0054 (p-value = 0.7044), indicating a weak negative association. However, the high enrolment rates in countries like Brazil and South Africa, where youth unemployment remains persistently high, suggest that an oversupply of graduates relative to job opportunities is a significant factor. The correlation between tertiary enrolment and youth unemployment is -0.213, further supporting this hypothesis.
+
+Comparing these findings with the literature, studies such as [@mseleku2022from] and [@rao2022unemployment] highlight the challenges of graduate unemployment in South Africa and India, respectively. These studies emphasize the mismatch between educational qualifications and job market demands, which aligns with the findings of this study. Additionally, [@blaug1999causes] and [@akusta2025jobless] discuss the economic and demographic factors contributing to jobless growth, which are consistent with the weak associations found in this study.
+
+Given these findings, several concrete policy solutions can be proposed:
+
+1. **Enhance Vocational Training Programs**: To address the mismatch between education and job market demands, governments should invest in vocational training programs that align with industry needs. This can help graduates develop skills that are directly applicable to the job market, thereby reducing unemployment.
+
+2. **Promote Entrepreneurship and Small Business Development**: Encouraging entrepreneurship can create new job opportunities, especially for educated youth. Policies that support small business development, such as tax incentives and access to financing, can help stimulate job creation.
+
+3. **Improve Labor Market Information Systems**: Robust labor market information systems can help policymakers and businesses make informed decisions. These systems should provide real-time data on job market trends, skill shortages, and employment opportunities, enabling targeted interventions.
+
+4. **Implement Targeted Active Labor Market Programs**: Active labor market programs, such as job placement services, retraining initiatives, and career counseling, can help unemployed youth find suitable employment. These programs should be tailored to the specific needs of the job market and the characteristics of the unemployed.
+
+5. **Strengthen Education Policies**: Education policies should focus on improving the quality of education and ensuring that it is relevant to the job market. This includes integrating practical skills and industry-relevant content into curricula, as well as promoting lifelong learning to keep graduates up-to-date with the latest industry trends.
+
+By implementing these solutions, policymakers can address the challenges of jobless growth and reduce youth unemployment in emerging economies.

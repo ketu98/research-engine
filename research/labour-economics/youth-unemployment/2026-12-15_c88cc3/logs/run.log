@@ -1,0 +1,38 @@
+2026-12-15 20:39:41,909 INFO research_engine.llm: LLM provider 'gemini' not available
+2026-12-15 20:39:41,909 INFO research_engine.llm: LLM provider 'groq' not available
+2026-12-15 20:39:41,981 WARNING research_engine.llm: GitHub Models probe failed: GitHub Models returned non-JSON (text/plain): 'OK\r\n'
+2026-12-15 20:39:41,982 INFO research_engine.llm: LLM provider 'github' not available
+2026-12-15 20:39:41,982 INFO research_engine.llm: LLM provider: ollama (qwen2.5:7b) -> fallbacks template
+2026-12-15 20:39:41,982 INFO research_engine: Study: Jobless Growth and Youth Unemployment in India and Emerging Economies
+2026-12-15 20:39:41,988 INFO research_engine.sources: Fetched youth_unemp        210 rows from World Bank WDI
+2026-12-15 20:39:41,991 INFO research_engine.sources: Fetched gdp_growth         210 rows from World Bank WDI
+2026-12-15 20:39:41,993 INFO research_engine.sources: Fetched tertiary           158 rows from World Bank WDI
+2026-12-15 20:39:41,995 INFO research_engine.sources: Fetched female_lfp         210 rows from World Bank WDI
+2026-12-15 20:39:42,289 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-15 20:39:57,552 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-15 20:40:27,871 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-15 20:41:28,065 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'youth unemployment jobless growth emerging economies' (HTTPError)
+2026-12-15 20:41:28,221 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-15 20:41:43,369 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-15 20:42:13,532 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-15 20:43:13,882 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'educated unemployment India' (HTTPError)
+2026-12-15 20:43:13,885 INFO research_engine: References: 25 (0 curated)
+2026-12-15 20:43:21,509 INFO research_engine: Figures: 4
+2026-12-15 21:51:32,605 WARNING research_engine: Removed 1 sentence(s) with unsupported numbers
+2026-12-15 21:55:00,265 INFO phonemizer: initializing backend espeak-1.52.0
+2026-12-15 21:55:05,191 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-15 21:55:07,466 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-15 21:55:14,821 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-15 21:55:28,138 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-15 21:55:31,367 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-15 21:55:34,388 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-15 21:55:36,204 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-15 21:55:40,377 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-15 21:55:51,917 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-15 21:55:55,640 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-15 21:55:59,474 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-15 21:56:01,018 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-15 21:56:03,495 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-15 21:56:16,456 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-15 22:03:22,286 INFO research_engine.explainer: Explainer videos: explainers/labour-economics/youth-unemployment/2026-12-15_c88cc3 (261 s, landscape, portrait)
+2026-12-15 22:03:22,326 INFO research_engine: Done: research/labour-economics/youth-unemployment/2026-12-15_c88cc3
