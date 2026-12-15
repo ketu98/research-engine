@@ -1,0 +1,93 @@
+{
+  "slug": "digital-access-forest-cover-biodiversity",
+  "domain": "environment",
+  "title": "Impact of Digital Access on Forest Cover and Biodiversity in India and Similar Economies",
+  "question": "How does digital access impact forest cover and biodiversity in India and similar economies?",
+  "hypotheses": [
+    "H1: Higher levels of digital access are associated with increased forest cover and biodiversity.",
+    "H2: Digital access positively influences policies and practices that protect forest cover and biodiversity."
+  ],
+  "focus_country": "IND",
+  "comparators": [
+    "BGD",
+    "IDN",
+    "VNM",
+    "THA",
+    "BRA",
+    "CHN"
+  ],
+  "years": [
+    2000,
+    2023
+  ],
+  "indicators": [
+    {
+      "id": "ag_lnd_frst_zs",
+      "label": "Forest area",
+      "unit": "% of land area",
+      "source": "worldbank",
+      "code": "AG.LND.FRST.ZS",
+      "role": "target"
+    },
+    {
+      "id": "ag_prd_food_xd",
+      "label": "Food production index",
+      "unit": "2014-2016 = 100",
+      "source": "worldbank",
+      "code": "AG.PRD.FOOD.XD",
+      "role": "context"
+    },
+    {
+      "id": "it_net_user_zs",
+      "label": "Internet users",
+      "unit": "% of population",
+      "source": "worldbank",
+      "code": "IT.NET.USER.ZS",
+      "role": "driver"
+    },
+    {
+      "id": "it_cel_sets_p2",
+      "label": "Mobile cellular subscriptions",
+      "unit": "per 100 people",
+      "source": "worldbank",
+      "code": "IT.CEL.SETS.P2",
+      "role": "driver"
+    },
+    {
+      "id": "ag_lnd_irig_ag_zs",
+      "label": "Agricultural irrigated land",
+      "unit": "% of total agricultural land",
+      "source": "worldbank",
+      "code": "AG.LND.IRIG.AG.ZS",
+      "role": "context"
+    },
+    {
+      "id": "sh_xpd_chex_gd_zs",
+      "label": "Current health expenditure",
+      "unit": "% of GDP",
+      "source": "worldbank",
+      "code": "SH.XPD.CHEX.GD.ZS",
+      "role": "context"
+    }
+  ],
+  "analyses": [
+    "descriptive",
+    "trend",
+    "correlation",
+    "panel_regression"
+  ],
+  "keywords": [
+    "digital access",
+    "forest cover",
+    "biodiversity",
+    "India",
+    "similar economies"
+  ],
+  "literature_queries": [
+    "digital access impact on forest cover",
+    "internet usage and biodiversity",
+    "forest cover and economic development"
+  ],
+  "seed_references": [],
+  "topic_input": "Impact of Digital Access on Forest Cover and Biodiversity in India and Similar Economies"
+}

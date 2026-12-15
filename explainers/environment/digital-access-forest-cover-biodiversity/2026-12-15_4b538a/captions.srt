@@ -1,0 +1,171 @@
+1
+00:00:00,650 --> 00:00:02,378
+Forest and Tech in India.
+
+2
+00:00:02,728 --> 00:00:05,843
+Here is the research, explained in plain language.
+
+3
+00:00:07,217 --> 00:00:09,051
+Some places have few forests.
+
+4
+00:00:09,401 --> 00:00:11,556
+Tech isn't always good for nature.
+
+5
+00:00:11,906 --> 00:00:17,346
+In 2023, forest area in India stood at 24.4%.
+
+6
+00:00:17,696 --> 00:00:21,685
+And internet users is 60.3% of population.
+
+7
+00:00:23,050 --> 00:00:26,165
+Better forests mean cleaner air and more animals.
+
+8
+00:00:26,515 --> 00:00:28,669
+More trees help fight climate change.
+
+9
+00:00:30,050 --> 00:00:32,418
+More tech might mean more trees in India.
+
+10
+00:00:32,768 --> 00:00:34,816
+Can we use phones to save forests?
+
+11
+00:00:36,183 --> 00:00:39,362
+Here is what the study actually did, step by step.
+
+12
+00:00:39,712 --> 00:00:43,509
+It collected 24 years of official data from the World Bank.
+
+13
+00:00:43,859 --> 00:00:46,953
+It put India side by side with 6 other countries.
+
+14
+00:00:47,303 --> 00:00:52,295
+It measured how fast things changed, and whether the change is real or just noise.
+
+15
+00:00:52,645 --> 00:00:55,994
+It tested which factors move forest area up or down.
+
+16
+00:00:57,350 --> 00:00:59,697
+First, a quick guide to what was measured.
+
+17
+00:01:00,047 --> 00:01:02,116
+Forest area as a part of land
+
+18
+00:01:02,466 --> 00:01:03,981
+People using the internet
+
+19
+00:01:04,331 --> 00:01:06,613
+Mobile phones per 100 people
+
+20
+00:01:07,983 --> 00:01:09,839
+The first finding is the trend.
+
+21
+00:01:10,189 --> 00:01:18,765
+In 2000, forest area was 22.7%. By 2023 it was 24.4%.
+
+22
+00:01:19,115 --> 00:01:23,745
+So over 23 years, it rose by 1.7 percentage points.
+
+23
+00:01:25,117 --> 00:01:28,125
+Next, the study compared India with other countries.
+
+24
+00:01:28,475 --> 00:01:33,445
+In 2023, India was the 5th-highest of the 7 countries.
+
+25
+00:01:33,795 --> 00:01:40,793
+Brazil was highest at 58.9%, and Bangladesh was lowest at 14.4%.
+
+26
+00:01:42,150 --> 00:01:46,417
+The study then tested what goes with forest area rising or falling.
+
+27
+00:01:46,767 --> 00:01:54,340
+It compared changes inside each country over time, so fixed differences between countries do not distort the picture.
+
+28
+00:01:54,690 --> 00:01:59,341
+When internet users rose within a country, forest area tended to go up.
+
+29
+00:01:59,691 --> 00:02:07,392
+For mobile cellular subscriptions, the study found no clear link once each country's own differences were taken into account.
+
+30
+00:02:08,750 --> 00:02:10,969
+More people online means more trees.
+
+31
+00:02:11,319 --> 00:02:13,985
+Mobile phones might help protect forests.
+
+32
+00:02:15,350 --> 00:02:18,785
+Based on these findings, the study proposes solutions.
+
+33
+00:02:19,135 --> 00:02:23,956
+More people online means more trees. Expand internet to save forests
+
+34
+00:02:24,306 --> 00:02:28,850
+Mobile phones might help protect forests. Monitor forests with phones
+
+35
+00:02:29,200 --> 00:02:33,829
+Mobile phones might help protect forests. Increase phone use for forests
+
+36
+00:02:34,179 --> 00:02:38,553
+More people online means more trees. Support rural internet use
+
+37
+00:02:39,917 --> 00:02:41,367
+A few honest limits.
+
+38
+00:02:41,717 --> 00:02:46,325
+The study finds patterns in the data; it does not prove what causes what.
+
+39
+00:02:46,675 --> 00:02:50,665
+It compares only 7 countries, so some results are uncertain.
+
+40
+00:02:51,015 --> 00:02:56,540
+And forecasts assume the past pattern continues, so new policies can change the outcome.
+
+41
+00:02:57,917 --> 00:03:00,306
+More tech could mean more forests in India.
+
+42
+00:03:00,656 --> 00:03:04,432
+The full paper, with all the data and methods, is in this folder.
+
+43
+00:03:04,782 --> 00:03:07,897
+Research by Aniket Ghosh. Thanks for watching.

@@ -2,7 +2,11 @@
 
 Plain-language video explainers of every study in [research/](../research), for readers with no technical background. Each folder has the video (with captions), subtitles, the script and the paper.
 
-_38 explainers. Auto-updated after every run._
+_39 explainers. Auto-updated after every run._
+
+### [Forest and Tech in India](environment/digital-access-forest-cover-biodiversity/2026-12-15_4b538a/README.md)
+
+`environment` · 2026-12-15 · [Watch](environment/digital-access-forest-cover-biodiversity/2026-12-15_4b538a/explainer.mp4) · [Vertical](environment/digital-access-forest-cover-biodiversity/2026-12-15_4b538a/explainer_vertical.mp4) · [Captions](environment/digital-access-forest-cover-biodiversity/2026-12-15_4b538a/captions.srt) · [Script](environment/digital-access-forest-cover-biodiversity/2026-12-15_4b538a/script.md) · [Paper](environment/digital-access-forest-cover-biodiversity/2026-12-15_4b538a/paper.pdf)
 
 ### [Digital Access and Stunting](public-health/digital-access-on-stunting-and-cereal-yield/2026-12-14_2e75a1/README.md)
 

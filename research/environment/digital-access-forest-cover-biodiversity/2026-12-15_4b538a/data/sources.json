@@ -1,0 +1,92 @@
+[
+  {
+    "indicator": "AG.LND.FRST.ZS",
+    "label": "Forest area",
+    "unit": "% of land area",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/AG.LND.FRST.ZS",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-15T02:12:48"
+  },
+  {
+    "indicator": "AG.PRD.FOOD.XD",
+    "label": "Food production index",
+    "unit": "2014-2016 = 100",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/AG.PRD.FOOD.XD",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-15T02:12:48"
+  },
+  {
+    "indicator": "IT.NET.USER.ZS",
+    "label": "Internet users",
+    "unit": "% of population",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/IT.NET.USER.ZS",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-15T02:12:48"
+  },
+  {
+    "indicator": "IT.CEL.SETS.P2",
+    "label": "Mobile cellular subscriptions",
+    "unit": "per 100 people",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/IT.CEL.SETS.P2",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-15T02:12:48"
+  },
+  {
+    "indicator": "AG.LND.IRIG.AG.ZS",
+    "label": "Agricultural irrigated land",
+    "unit": "% of total agricultural land",
+    "status": "ok",
+    "rows": 44,
+    "years": [
+      2001,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/AG.LND.IRIG.AG.ZS",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-15T02:13:23"
+  },
+  {
+    "indicator": "SH.XPD.CHEX.GD.ZS",
+    "label": "Current health expenditure",
+    "unit": "% of GDP",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/SH.XPD.CHEX.GD.ZS",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-15T02:13:52"
+  }
+]

@@ -27,7 +27,17 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_38 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_39 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Impact of Digital Access on Forest Cover and Biodiversity in India and Similar Economies](research/environment/digital-access-forest-cover-biodiversity/2026-12-15_4b538a)
+
+`environment` · 2026-12-15 · [PDF](research/environment/digital-access-forest-cover-biodiversity/2026-12-15_4b538a/paper/paper.pdf) · [Word](research/environment/digital-access-forest-cover-biodiversity/2026-12-15_4b538a/paper/paper.docx) · [Notebook](research/environment/digital-access-forest-cover-biodiversity/2026-12-15_4b538a/notebook/reproduce.ipynb) · [Explainer video](explainers/environment/digital-access-forest-cover-biodiversity/2026-12-15_4b538a/README.md) · standards 26/29 · similarity 27.3%
+
+- **Problem:** The study examines how digital access influences forest cover and biodiversity in India and similar economies, addressing the critical need to understand the impact of technology on environmental sustainability.
+- **What it does:** We analyzed data on forest area, food production, internet users, mobile subscriptions, and health expenditure from 2000 to 2023 across India, Bangladesh, Indonesia, Vietnam, Thailand, Brazil, and China, using panel regression and machine learning models.
+- **Answer:** Increased digital access correlates with higher forest cover in India, suggesting potential for technology-driven environmental protection.
+- **Proposed solutions:** (1) Expand internet access to enhance forest conservation efforts in India. (2) Implement policies that leverage digital tools to monitor and protect forest areas in India. (3) Focus on increasing mobile subscriptions to improve overall digital penetration, which may indirectly benefit forest cover. (4) Develop targeted interventions to increase internet usage among rural populations to support forest preservation. (5) Promote health policies that could indirectly support environmental conservation efforts.
+- **Models:** forecasting = None (best of 0); explanation = Country FE + trends (best of 7); writer = ollama (qwen2.5:7b)
 
 ### [Digital Access and Its Impact on Stunting and Cereal Yield in India and Similar Economies](research/public-health/digital-access-on-stunting-and-cereal-yield/2026-12-14_2e75a1)
 
@@ -229,17 +239,6 @@ _38 completed studies. Auto-updated after every run; full list in [research/INDE
 - **Answer:** Higher digital access and improved sanitation significantly reduce child stunting in India and similar economies.
 - **Proposed solutions:** (1) Increase digital access to improve child health outcomes in India and similar economies. (2) Enhance clean energy and sanitation services to further reduce stunting rates. (3) Implement targeted interventions in countries with high stunting rates, such as India and Indonesia. (4) Promote policies that boost internet and mobile subscriptions to support child health. (5) Strengthen sanitation infrastructure to complement digital access benefits.
 - **Models:** forecasting = None (best of 0); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
-
-### [Sustainability of Public Debt in Emerging Markets: Evidence from IND and Trend Analysis](research/macroeconomics/public-debt-sustainability/2026-12-08_237540)
-
-`macroeconomics` · 2026-12-08 · [PDF](research/macroeconomics/public-debt-sustainability/2026-12-08_237540/paper/paper.pdf) · [Word](research/macroeconomics/public-debt-sustainability/2026-12-08_237540/paper/paper.docx) · [Notebook](research/macroeconomics/public-debt-sustainability/2026-12-08_237540/notebook/reproduce.ipynb) · [Explainer video](explainers/macroeconomics/public-debt-sustainability/2026-12-08_237540/README.md) · standards 23/32 · similarity 23.58%
-
-- **Problem:** Is the general government debt ratio on a sustainable path given growth and inflation dynamics?
-- **What it does:** Open data were analysed with trend, decomposition, regression and forecasting models selected by cross-validation.
-- **Answer:** General government gross debt in IND changed by +3.50 percentage points between 2000 and 2029.
-- **Proposed solutions:** (1) See the Discussion section of the paper.
-- **Models:** forecasting = Theta (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
-- **Accuracy:** forecasting 95.50%, explanatory 82.77%; previous study 95.50% as reported, 95.50% on the same test
 
 <!-- STUDIES:END -->
 
