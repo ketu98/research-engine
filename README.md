@@ -27,7 +27,18 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_44 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_45 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Rising Water Stress in India: The Role of Agricultural Withdrawal and Irrigation Expansion](research/water/water-stress-agriculture/2026-12-16_542d29)
+
+`water` · 2026-12-16 · [PDF](research/water/water-stress-agriculture/2026-12-16_542d29/paper/paper.pdf) · [Word](research/water/water-stress-agriculture/2026-12-16_542d29/paper/paper.docx) · [Notebook](research/water/water-stress-agriculture/2026-12-16_542d29/notebook/reproduce.ipynb) · [Explainer video](explainers/water/water-stress-agriculture/2026-12-16_542d29/README.md) · standards 29/32 · similarity 30.57%
+
+- **Problem:** India faces increasing freshwater stress, with agricultural water withdrawal accounting for nearly 90% of total withdrawals. This study examines how agricultural practices and population growth impact water stress levels in India and other countries.
+- **What it does:** The research analyzed data from 1995 to 2022 on water stress, agricultural water withdrawal, water productivity, and population for India and six comparator countries using panel regression and machine learning models.
+- **Answer:** India's water stress has increased by 9.48 percentage points, driven by high agricultural withdrawal and population growth.
+- **Proposed solutions:** (1) Implement more efficient irrigation techniques to reduce agricultural water withdrawal. (2) Enhance water productivity through technological and management improvements. (3) Develop policies to manage population growth and its impact on water stress. (4) Increase water conservation efforts to mitigate the effects of high agricultural withdrawal. (5) Invest in infrastructure to improve water distribution and reduce losses.
+- **Models:** forecasting = Gradient-boosting AR (best of 9); explanation = Country FE + trends (best of 7); writer = ollama (qwen2.5:7b)
+- **Accuracy:** forecasting 99.95%, explanatory 94.42%; previous study 99.95% as reported, 99.95% on the same test
 
 ### [India's Growth and CO2 Emissions: Relative Decoupling and the Coal Gap](research/climate-energy/india-growth-emissions-decoupling/2026-12-16_381edb)
 
@@ -230,16 +241,6 @@ _44 completed studies. Auto-updated after every run; full list in [research/INDE
 - **Answer:** Higher renewable energy consumption correlates with lower stunting rates and improved education outcomes in India and similar economies.
 - **Proposed solutions:** (1) Increase renewable energy consumption to reduce stunting rates. (2) Enhance primary school enrollment rates through policies that support education. (3) Promote sustainable development strategies that integrate renewable energy and education. (4) Invest in health and education programs targeting regions with high stunting rates. (5) Implement policies that encourage the adoption of renewable energy to improve overall well-being.
 - **Models:** forecasting = None (best of 0); explanation = Country FE + trends (best of 7); writer = ollama (qwen2.5:7b)
-
-### [Impact of Renewable Energy on Economic Growth and Urbanization in India and Similar Economies](research/economic-development/renewable-energy-economic-growth-urbanization-india/2026-12-10_41923c)
-
-`economic-development` · 2026-12-10 · [PDF](research/economic-development/renewable-energy-economic-growth-urbanization-india/2026-12-10_41923c/paper/paper.pdf) · [Word](research/economic-development/renewable-energy-economic-growth-urbanization-india/2026-12-10_41923c/paper/paper.docx) · [Notebook](research/economic-development/renewable-energy-economic-growth-urbanization-india/2026-12-10_41923c/notebook/reproduce.ipynb) · [Explainer video](explainers/economic-development/renewable-energy-economic-growth-urbanization-india/2026-12-10_41923c/README.md) · standards 27/29 · similarity 34.95%
-
-- **Problem:** This study examines how renewable energy influences economic growth and urbanization in India and similar economies, addressing the relevance of these factors in the context of global development.
-- **What it does:** We analyzed data from 2000 to 2023 on GDP growth, urban population, renewable energy consumption, and access to electricity in India and six other countries: China, Brazil, Indonesia, Bangladesh, Vietnam, and Thailand, using statistical methods and machine learning models.
-- **Answer:** Renewable energy consumption is linked to higher economic growth and urban population growth in India and similar economies.
-- **Proposed solutions:** (1) Increase investment in renewable energy to boost economic growth rates. (2) Enhance urban planning to mitigate urban population decline. (3) Promote policies that support renewable energy consumption to improve energy security. (4) Strengthen infrastructure to ensure universal access to electricity. (5) Implement targeted economic strategies to address the decline in GDP per capita.
-- **Models:** forecasting = None (best of 0); explanation = Random forest (best of 7); writer = ollama (qwen2.5:7b)
 
 <!-- STUDIES:END -->
 

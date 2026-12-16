@@ -1,0 +1,1 @@
+Rising Water Stress in India: The Role of Agricultural Withdrawal and Irrigation Expansion {fig:fig_kaya_lmdi}

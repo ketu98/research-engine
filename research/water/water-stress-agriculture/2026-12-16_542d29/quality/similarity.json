@@ -1,0 +1,129 @@
+{
+  "similarity_index_pct": 30.57,
+  "largest_single_source_pct": 16.6,
+  "words_checked": 1891,
+  "sources_checked": 70,
+  "per_source": [
+    {
+      "source": "own-paper:water/water-stress-agriculture/2026-12-06_2b1e79",
+      "matched_words": 314,
+      "pct": 16.6
+    },
+    {
+      "source": "own-paper:water/water-stress-agriculture/2026-12-03_f431b1",
+      "matched_words": 272,
+      "pct": 14.38
+    },
+    {
+      "source": "own-paper:water/water-stress-agriculture/2026-12-13_1322c1",
+      "matched_words": 208,
+      "pct": 11.0
+    },
+    {
+      "source": "own-paper:water/water-stress-agriculture/2026-12-11_2c360f",
+      "matched_words": 143,
+      "pct": 7.56
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-14_68849e",
+      "matched_words": 134,
+      "pct": 7.09
+    },
+    {
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-09_3369fc",
+      "matched_words": 47,
+      "pct": 2.49
+    },
+    {
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-12_9840ec",
+      "matched_words": 47,
+      "pct": 2.49
+    },
+    {
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-12_28bb26",
+      "matched_words": 47,
+      "pct": 2.49
+    },
+    {
+      "source": "own-paper:macroeconomics/public-debt-sustainability/2026-12-11_8ad571",
+      "matched_words": 47,
+      "pct": 2.49
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-11_1eed74",
+      "matched_words": 41,
+      "pct": 2.17
+    },
+    {
+      "source": "own-paper:economic-development/renewable-energy-economic-growth-poverty-india/2026-12-05_2cf02a",
+      "matched_words": 38,
+      "pct": 2.01
+    },
+    {
+      "source": "own-paper:public-health/renewable-energy-on-stunting-and-education/2026-12-10_7a4ac2",
+      "matched_words": 37,
+      "pct": 1.96
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-02_d2b935",
+      "matched_words": 37,
+      "pct": 1.96
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-12_556969",
+      "matched_words": 36,
+      "pct": 1.9
+    },
+    {
+      "source": "own-paper:environment/digital-access-forest-cover-biodiversity/2026-12-15_4b538a",
+      "matched_words": 34,
+      "pct": 1.8
+    }
+  ],
+  "paraphrase_flags": [
+    {
+      "sentence": "Agricultural freshwater withdrawal, accounting for 90.407% of total withdrawals in 2022, has slightly decreased from 91.715% in 1995, yet this reduction is insufficient to offset the growing water stress.",
+      "source": "own-paper:water/water-stress-agriculture/2026-12-06_2b1e79",
+      "match": "Agricultural freshwater withdrawal, accounting for 90.407% of total withdrawals in 2022, has slightly decreased from 91.715% in 1995, yet this reduction is insufficient to offset the growing water stress.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Table provides a detailed overview of the descriptive statistics for the indicators.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-14_68849e",
+      "match": "Table provides a detailed overview of the descriptive statistics for the indicators of interest.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Measured as 100% minus the cross-validated MAPE, the selected forecasting model (Gradient-boosting AR) is 99.95% accurate on held-out years, against 97.58% for the naive drift baseline; the selected explanatory model (Country FE + trends) reaches 94.42%; The previous study of this topic (2026-12-13, Gradient-boosting AR) reported 99.95%; re-scored on the same test, its model reaches 99.95% (Table).",
+      "source": "own-paper:water/water-stress-agriculture/2026-12-06_2b1e79",
+      "match": "Measured as 100% minus the cross-validated MAPE, the selected forecasting model (Gradient-boosting AR) is 99.95% accurate on held-out years, against 97.58% for the naive drift baseline; the selected explanatory model (Country FE + trends) reaches 94.42%; The previous study of this topic (2026-12-03, Gradient-boosting AR) reported 99.95%; re-scored on the same test, its model reaches 99.95% (Table).",
+      "cosine": 0.963
+    },
+    {
+      "sentence": "Hypothesis H2, which suggests that water productivity gains are too slow to offset withdrawal growth, is also supported by the data.",
+      "source": "own-paper:water/water-stress-agriculture/2026-12-03_f431b1",
+      "match": "Hypothesis H2, which suggests that water productivity gains are too slow to offset withdrawal growth, is also supported.",
+      "cosine": 0.967
+    },
+    {
+      "sentence": "Based on these findings, several concrete policy solutions can be proposed:\n\n1.",
+      "source": "own-paper:economic-development/digital-access-economic-growth-poverty/2026-12-05_1e56c0",
+      "match": "Based on these findings, several concrete policy solutions can be proposed:\n\n1.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The study's data coverage spans 28 years from 1995 to 2022, encompassing seven countries, including India.",
+      "source": "own-paper:water/water-stress-agriculture/2026-12-13_1322c1",
+      "match": "The study's data coverage spans 28 years, from 1995 to 2022, with observations for seven countries, including India.",
+      "cosine": 0.824
+    },
+    {
+      "sentence": "The level of water stress in India has increased from 57.014% in 1995 to 66.492% in 2022, a rise of 9.48 percentage points.",
+      "source": "own-paper:water/water-stress-agriculture/2026-12-11_2c360f",
+      "match": "The level of water stress in India has increased from 57.014% in 1995 to 66.492% in 2022, a rise of 9.48 percentage points.",
+      "cosine": 1.0
+    }
+  ],
+  "verdict": "FAIL",
+  "thresholds": "PASS if overall < 15%, no single source >= 5%, and at most 2 near-identical sentences (common editorial screening levels; each journal sets its own)."
+}

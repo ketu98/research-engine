@@ -1,0 +1,197 @@
+iso3,country,year,value,indicator
+AUS,Australia,2022,137.035943640226,water_productivity
+AUS,Australia,2021,138.10097500178,water_productivity
+AUS,Australia,2020,178.680886014002,water_productivity
+AUS,Australia,2019,141.983705742799,water_productivity
+AUS,Australia,2018,118.990935207226,water_productivity
+AUS,Australia,2017,118.269355259478,water_productivity
+AUS,Australia,2016,131.243013581346,water_productivity
+AUS,Australia,2015,147.158984808666,water_productivity
+AUS,Australia,2014,71.9309949648056,water_productivity
+AUS,Australia,2013,67.5993502336757,water_productivity
+AUS,Australia,2012,79.4631826241967,water_productivity
+AUS,Australia,2011,91.7880536473103,water_productivity
+AUS,Australia,2010,89.9135361851795,water_productivity
+AUS,Australia,2009,82.626111190085,water_productivity
+AUS,Australia,2008,74.7703167999222,water_productivity
+AUS,Australia,2007,66.9726353913833,water_productivity
+AUS,Australia,2006,60.203118349493,water_productivity
+AUS,Australia,2005,54.9007652742165,water_productivity
+AUS,Australia,2004,51.3037686786427,water_productivity
+AUS,Australia,2003,47.5149158760216,water_productivity
+AUS,Australia,2002,44.541104044878,water_productivity
+AUS,Australia,2001,41.4553970680969,water_productivity
+AUS,Australia,2000,40.3950805340321,water_productivity
+AUS,Australia,1999,38.7708388617703,water_productivity
+AUS,Australia,1998,36.7353762206192,water_productivity
+AUS,Australia,1997,34.9244475895268,water_productivity
+AUS,Australia,1996,33.2558650059908,water_productivity
+AUS,Australia,1995,35.7441513577855,water_productivity
+CHN,China,2022,29.3879330187589,water_productivity
+CHN,China,2021,28.4949429984021,water_productivity
+CHN,China,2020,26.245594709402,water_productivity
+CHN,China,2019,24.6404566227953,water_productivity
+CHN,China,2018,23.1823624929741,water_productivity
+CHN,China,2017,21.5943574980382,water_productivity
+CHN,China,2016,19.9412967492856,water_productivity
+CHN,China,2015,19.0618702052533,water_productivity
+CHN,China,2014,17.7698493722659,water_productivity
+CHN,China,2013,16.2782283865788,water_productivity
+CHN,China,2012,15.2043107845843,water_productivity
+CHN,China,2011,14.1866523214396,water_productivity
+CHN,China,2010,13.1407755119466,water_productivity
+CHN,China,2009,11.9562033363707,water_productivity
+CHN,China,2008,11.0629613437078,water_productivity
+CHN,China,2007,10.2188740202782,water_productivity
+CHN,China,2006,8.96311747076456,water_productivity
+CHN,China,2005,8.15437372101474,water_productivity
+CHN,China,2004,7.32485043072374,water_productivity
+CHN,China,2003,6.65816400750666,water_productivity
+CHN,China,2002,6.05362850157914,water_productivity
+CHN,China,2001,5.54821702816932,water_productivity
+CHN,China,2000,5.12782040940818,water_productivity
+CHN,China,1999,4.75433750931318,water_productivity
+CHN,China,1998,4.44230756714471,water_productivity
+CHN,China,1997,4.14393085939219,water_productivity
+CHN,China,1996,3.8171721254418,water_productivity
+CHN,China,1995,3.49473635699823,water_productivity
+EGY,"Egypt, Arab Rep.",2022,5.85583360290141,water_productivity
+EGY,"Egypt, Arab Rep.",2021,5.4939037086825,water_productivity
+EGY,"Egypt, Arab Rep.",2020,5.31887825355244,water_productivity
+EGY,"Egypt, Arab Rep.",2019,5.13652321252304,water_productivity
+EGY,"Egypt, Arab Rep.",2018,4.8663395135856,water_productivity
+EGY,"Egypt, Arab Rep.",2017,4.62004015470291,water_productivity
+EGY,"Egypt, Arab Rep.",2016,5.66666063606005,water_productivity
+EGY,"Egypt, Arab Rep.",2015,5.4083181743745,water_productivity
+EGY,"Egypt, Arab Rep.",2014,5.19884357087031,water_productivity
+EGY,"Egypt, Arab Rep.",2013,4.20039424293743,water_productivity
+EGY,"Egypt, Arab Rep.",2012,4.15035731024566,water_productivity
+EGY,"Egypt, Arab Rep.",2011,4.09680576044925,water_productivity
+EGY,"Egypt, Arab Rep.",2010,3.90848631992393,water_productivity
+EGY,"Egypt, Arab Rep.",2009,3.80358668747219,water_productivity
+EGY,"Egypt, Arab Rep.",2008,3.72026266045593,water_productivity
+EGY,"Egypt, Arab Rep.",2007,3.55647360445192,water_productivity
+EGY,"Egypt, Arab Rep.",2006,3.40409328444388,water_productivity
+EGY,"Egypt, Arab Rep.",2005,3.26772397438913,water_productivity
+EGY,"Egypt, Arab Rep.",2004,3.21015078059763,water_productivity
+EGY,"Egypt, Arab Rep.",2003,3.16728717720024,water_productivity
+EGY,"Egypt, Arab Rep.",2002,3.15451198014836,water_productivity
+EGY,"Egypt, Arab Rep.",2001,3.16887977899239,water_productivity
+EGY,"Egypt, Arab Rep.",2000,3.15067810433327,water_productivity
+EGY,"Egypt, Arab Rep.",1999,2.57095422540166,water_productivity
+EGY,"Egypt, Arab Rep.",1998,2.49271105222278,water_productivity
+EGY,"Egypt, Arab Rep.",1997,2.42973045062463,water_productivity
+EGY,"Egypt, Arab Rep.",1996,2.37221380012229,water_productivity
+EGY,"Egypt, Arab Rep.",1995,2.32925821045809,water_productivity
+IND,India,2022,4.61905638913059,water_productivity
+IND,India,2021,4.29242974353402,water_productivity
+IND,India,2020,3.91325160939979,water_productivity
+IND,India,2019,4.15321281217801,water_productivity
+IND,India,2018,3.99841663358221,water_productivity
+IND,India,2017,3.75600937219804,water_productivity
+IND,India,2016,3.51701473598433,water_productivity
+IND,India,2015,3.24878511203852,water_productivity
+IND,India,2014,3.00823871028506,water_productivity
+IND,India,2013,2.8007004336152,water_productivity
+IND,India,2012,2.6325810092727,water_productivity
+IND,India,2011,2.4963694190486,water_productivity
+IND,India,2010,2.37204313779082,water_productivity
+IND,India,2009,2.19886259975221,water_productivity
+IND,India,2008,2.05040699356486,water_productivity
+IND,India,2007,2.00060817694336,water_productivity
+IND,India,2006,1.86914817841429,water_productivity
+IND,India,2005,1.73992334544652,water_productivity
+IND,India,2004,1.62174951254091,water_productivity
+IND,India,2003,1.43314859803596,water_productivity
+IND,India,2002,1.35994790911619,water_productivity
+IND,India,2001,1.34165682394313,water_productivity
+IND,India,2000,1.31149268574054,water_productivity
+IND,India,1999,1.28624526087706,water_productivity
+IND,India,1998,1.20388908075519,water_productivity
+IND,India,1997,1.15545407493678,water_productivity
+IND,India,1996,1.13213257027268,water_productivity
+IND,India,1995,1.07359344841197,water_productivity
+MEX,Mexico,2022,14.3405085144653,water_productivity
+MEX,Mexico,2021,13.8060174574189,water_productivity
+MEX,Mexico,2020,13.0761611128161,water_productivity
+MEX,Mexico,2019,14.299583419734,water_productivity
+MEX,Mexico,2018,14.4385321333465,water_productivity
+MEX,Mexico,2017,14.3204933350277,water_productivity
+MEX,Mexico,2016,14.2624488016131,water_productivity
+MEX,Mexico,2015,14.1640727020054,water_productivity
+MEX,Mexico,2014,13.9099261577039,water_productivity
+MEX,Mexico,2013,14.1152946529811,water_productivity
+MEX,Mexico,2012,13.8133227939752,water_productivity
+MEX,Mexico,2011,13.8848041232943,water_productivity
+MEX,Mexico,2010,13.3972420951921,water_productivity
+MEX,Mexico,2009,12.7387663016139,water_productivity
+MEX,Mexico,2008,13.594425761766,water_productivity
+MEX,Mexico,2007,13.6610297190135,water_productivity
+MEX,Mexico,2006,13.6697277270623,water_productivity
+MEX,Mexico,2005,13.1799438456509,water_productivity
+MEX,Mexico,2004,13.0788212437889,water_productivity
+MEX,Mexico,2003,12.7130859717221,water_productivity
+MEX,Mexico,2002,12.9811991837006,water_productivity
+MEX,Mexico,2001,13.6777279958284,water_productivity
+MEX,Mexico,2000,13.8626253322449,water_productivity
+MEX,Mexico,1999,13.3179984515891,water_productivity
+MEX,Mexico,1998,13.0790186152163,water_productivity
+MEX,Mexico,1997,12.4304546201867,water_productivity
+MEX,Mexico,1996,11.703313908237,water_productivity
+MEX,Mexico,1995,11.1213882647132,water_productivity
+PAK,Pakistan,2022,2.23215222877221,water_productivity
+PAK,Pakistan,2021,2.07414085162522,water_productivity
+PAK,Pakistan,2020,1.89152417584921,water_productivity
+PAK,Pakistan,2019,2.05094060392777,water_productivity
+PAK,Pakistan,2018,1.83869823299887,water_productivity
+PAK,Pakistan,2017,1.66951568034054,water_productivity
+PAK,Pakistan,2016,1.60025385138279,water_productivity
+PAK,Pakistan,2015,1.52335376839558,water_productivity
+PAK,Pakistan,2014,1.47700193746295,water_productivity
+PAK,Pakistan,2013,1.50650549748222,water_productivity
+PAK,Pakistan,2012,1.40981977996,water_productivity
+PAK,Pakistan,2011,1.43243384822731,water_productivity
+PAK,Pakistan,2010,1.3513745612465,water_productivity
+PAK,Pakistan,2009,1.3473060677063,water_productivity
+PAK,Pakistan,2008,1.29918101982976,water_productivity
+PAK,Pakistan,2007,1.28306880146439,water_productivity
+PAK,Pakistan,2006,1.23870341871058,water_productivity
+PAK,Pakistan,2005,1.17783483103621,water_productivity
+PAK,Pakistan,2004,1.10582627283615,water_productivity
+PAK,Pakistan,2003,1.03293274164775,water_productivity
+PAK,Pakistan,2002,0.987139550764249,water_productivity
+PAK,Pakistan,2001,0.969234145030772,water_productivity
+PAK,Pakistan,2000,0.942003909878138,water_productivity
+PAK,Pakistan,1999,0.913489216500758,water_productivity
+PAK,Pakistan,1998,0.891073273127819,water_productivity
+PAK,Pakistan,1997,0.878724325003739,water_productivity
+PAK,Pakistan,1996,0.879833776178018,water_productivity
+PAK,Pakistan,1995,0.848856434369444,water_productivity
+USA,United States,2022,48.3544265708997,water_productivity
+USA,United States,2021,47.1639086560568,water_productivity
+USA,United States,2020,44.4305323203159,water_productivity
+USA,United States,2019,45.3749557492157,water_productivity
+USA,United States,2018,44.232076161148,water_productivity
+USA,United States,2017,42.9577328397793,water_productivity
+USA,United States,2016,41.9273177289506,water_productivity
+USA,United States,2015,41.1781021404938,water_productivity
+USA,United States,2014,40.4641911883491,water_productivity
+USA,United States,2013,39.9316009962121,water_productivity
+USA,United States,2012,39.5681445273258,water_productivity
+USA,United States,2011,39.1478707973094,water_productivity
+USA,United States,2010,39.0140740821605,water_productivity
+USA,United States,2009,36.9353735215484,water_productivity
+USA,United States,2008,36.8879903043627,water_productivity
+USA,United States,2007,35.8769290988614,water_productivity
+USA,United States,2006,34.2706665175829,water_productivity
+USA,United States,2005,32.5090310304445,water_productivity
+USA,United States,2004,31.4804609386244,water_productivity
+USA,United States,2003,30.3776504661982,water_productivity
+USA,United States,2002,29.6136419921619,water_productivity
+USA,United States,2001,29.1798510482309,water_productivity
+USA,United States,2000,28.9646951429372,water_productivity
+USA,United States,1999,27.8799447327822,water_productivity
+USA,United States,1998,26.6538626636706,water_productivity
+USA,United States,1997,25.5562387451054,water_productivity
+USA,United States,1996,24.5123425812583,water_productivity
+USA,United States,1995,23.6639478452948,water_productivity

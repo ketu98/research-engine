@@ -1,0 +1,197 @@
+iso3,country,year,value,indicator
+AUS,Australia,2022,66.88583383,agri_withdrawal
+AUS,Australia,2021,66.13788896,agri_withdrawal
+AUS,Australia,2020,62.32420429,agri_withdrawal
+AUS,Australia,2019,66.64540816,agri_withdrawal
+AUS,Australia,2018,70.65830365,agri_withdrawal
+AUS,Australia,2017,69.41419082,agri_withdrawal
+AUS,Australia,2016,65.53727043,agri_withdrawal
+AUS,Australia,2015,54.24120023,agri_withdrawal
+AUS,Australia,2014,63.3583691,agri_withdrawal
+AUS,Australia,2013,65.67753697,agri_withdrawal
+AUS,Australia,2012,59.84768088,agri_withdrawal
+AUS,Australia,2011,55.1139772,agri_withdrawal
+AUS,Australia,2010,53.83321141,agri_withdrawal
+AUS,Australia,2009,52.01991465,agri_withdrawal
+AUS,Australia,2008,56.08847612,agri_withdrawal
+AUS,Australia,2007,59.57407915,agri_withdrawal
+AUS,Australia,2006,62.59364028,agri_withdrawal
+AUS,Australia,2005,65.23477056,agri_withdrawal
+AUS,Australia,2004,66.35551167,agri_withdrawal
+AUS,Australia,2003,67.39490399,agri_withdrawal
+AUS,Australia,2002,68.36149434,agri_withdrawal
+AUS,Australia,2001,69.26267281,agri_withdrawal
+AUS,Australia,2000,69.38251216,agri_withdrawal
+AUS,Australia,1999,69.50127877,agri_withdrawal
+AUS,Australia,1998,69.618987,agri_withdrawal
+AUS,Australia,1997,69.73565091,agri_withdrawal
+AUS,Australia,1996,69.85128436,agri_withdrawal
+AUS,Australia,1995,66.95171026,agri_withdrawal
+CHN,China,2022,62.14454059,agri_withdrawal
+CHN,China,2021,62.14454059,agri_withdrawal
+CHN,China,2020,62.14454059,agri_withdrawal
+CHN,China,2019,61.1555836,agri_withdrawal
+CHN,China,2018,61.39306791,agri_withdrawal
+CHN,China,2017,62.32253367,agri_withdrawal
+CHN,China,2016,62.38204033,agri_withdrawal
+CHN,China,2015,64.40394583,agri_withdrawal
+CHN,China,2014,64.5694259,agri_withdrawal
+CHN,China,2013,64.52674355,agri_withdrawal
+CHN,China,2012,64.31294547,agri_withdrawal
+CHN,China,2011,62.44162775,agri_withdrawal
+CHN,China,2010,62.50423585,agri_withdrawal
+CHN,China,2009,63.51074719,agri_withdrawal
+CHN,China,2008,63.28151986,agri_withdrawal
+CHN,China,2007,63.01417819,agri_withdrawal
+CHN,China,2006,64.25815503,agri_withdrawal
+CHN,China,2005,64.60577843,agri_withdrawal
+CHN,China,2004,65.44434483,agri_withdrawal
+CHN,China,2003,66.2855405,agri_withdrawal
+CHN,China,2002,67.12937781,agri_withdrawal
+CHN,China,2001,67.97586922,agri_withdrawal
+CHN,China,2000,68.82502728,agri_withdrawal
+CHN,China,1999,70.03015002,agri_withdrawal
+CHN,China,1998,71.25074346,agri_withdrawal
+CHN,China,1997,72.48710743,agri_withdrawal
+CHN,China,1996,73.73954956,agri_withdrawal
+CHN,China,1995,75.00838555,agri_withdrawal
+EGY,"Egypt, Arab Rep.",2022,79.16129032,agri_withdrawal
+EGY,"Egypt, Arab Rep.",2021,79.16129032,agri_withdrawal
+EGY,"Egypt, Arab Rep.",2020,79.16129032,agri_withdrawal
+EGY,"Egypt, Arab Rep.",2019,79.16129032,agri_withdrawal
+EGY,"Egypt, Arab Rep.",2018,79.16129032,agri_withdrawal
+EGY,"Egypt, Arab Rep.",2017,79.16129032,agri_withdrawal
+EGY,"Egypt, Arab Rep.",2016,84.27118644,agri_withdrawal
+EGY,"Egypt, Arab Rep.",2015,84.37077131,agri_withdrawal
+EGY,"Egypt, Arab Rep.",2014,84.82993197,agri_withdrawal
+EGY,"Egypt, Arab Rep.",2013,85.06849315,agri_withdrawal
+EGY,"Egypt, Arab Rep.",2012,85.06224066,agri_withdrawal
+EGY,"Egypt, Arab Rep.",2011,84.99651082,agri_withdrawal
+EGY,"Egypt, Arab Rep.",2010,85.8974359,agri_withdrawal
+EGY,"Egypt, Arab Rep.",2009,85.94054265,agri_withdrawal
+EGY,"Egypt, Arab Rep.",2008,85.98474888,agri_withdrawal
+EGY,"Egypt, Arab Rep.",2007,86.03009722,agri_withdrawal
+EGY,"Egypt, Arab Rep.",2006,86.07663249,agri_withdrawal
+EGY,"Egypt, Arab Rep.",2005,86.12440191,agri_withdrawal
+EGY,"Egypt, Arab Rep.",2004,86.17345525,agri_withdrawal
+EGY,"Egypt, Arab Rep.",2003,86.22384497,agri_withdrawal
+EGY,"Egypt, Arab Rep.",2002,86.27562642,agri_withdrawal
+EGY,"Egypt, Arab Rep.",2001,86.32885809,agri_withdrawal
+EGY,"Egypt, Arab Rep.",2000,86.38360176,agri_withdrawal
+EGY,"Egypt, Arab Rep.",1999,86.34074949,agri_withdrawal
+EGY,"Egypt, Arab Rep.",1998,86.29539171,agri_withdrawal
+EGY,"Egypt, Arab Rep.",1997,86.24730208,agri_withdrawal
+EGY,"Egypt, Arab Rep.",1996,86.19622612,agri_withdrawal
+EGY,"Egypt, Arab Rep.",1995,86.14187674,agri_withdrawal
+IND,India,2022,90.40735874,agri_withdrawal
+IND,India,2021,90.40735874,agri_withdrawal
+IND,India,2020,90.40735874,agri_withdrawal
+IND,India,2019,90.40735874,agri_withdrawal
+IND,India,2018,90.40735874,agri_withdrawal
+IND,India,2017,90.40735874,agri_withdrawal
+IND,India,2016,90.40735874,agri_withdrawal
+IND,India,2015,90.40735874,agri_withdrawal
+IND,India,2014,90.40735874,agri_withdrawal
+IND,India,2013,90.40735874,agri_withdrawal
+IND,India,2012,90.40735874,agri_withdrawal
+IND,India,2011,90.40735874,agri_withdrawal
+IND,India,2010,90.40735874,agri_withdrawal
+IND,India,2009,90.49521409,agri_withdrawal
+IND,India,2008,90.58669002,agri_withdrawal
+IND,India,2007,90.68201503,agri_withdrawal
+IND,India,2006,90.7814373,agri_withdrawal
+IND,India,2005,90.88522678,agri_withdrawal
+IND,India,2004,90.99367768,agri_withdrawal
+IND,India,2003,91.10711126,agri_withdrawal
+IND,India,2002,91.22587897,agri_withdrawal
+IND,India,2001,91.35036613,agri_withdrawal
+IND,India,2000,91.48099607,agri_withdrawal
+IND,India,1999,91.52429258,agri_withdrawal
+IND,India,1998,91.56921403,agri_withdrawal
+IND,India,1997,91.61585366,agri_withdrawal
+IND,India,1996,91.66431195,agri_withdrawal
+IND,India,1995,91.71469741,agri_withdrawal
+MEX,Mexico,2022,76.30113801,agri_withdrawal
+MEX,Mexico,2021,75.68042337,agri_withdrawal
+MEX,Mexico,2020,75.7437352,agri_withdrawal
+MEX,Mexico,2019,75.70816219,agri_withdrawal
+MEX,Mexico,2018,75.7204611,agri_withdrawal
+MEX,Mexico,2017,76.04735883,agri_withdrawal
+MEX,Mexico,2016,76.29046976,agri_withdrawal
+MEX,Mexico,2015,76.29720423,agri_withdrawal
+MEX,Mexico,2014,76.72019969,agri_withdrawal
+MEX,Mexico,2013,75.71619288,agri_withdrawal
+MEX,Mexico,2012,76.57162196,agri_withdrawal
+MEX,Mexico,2011,76.68742217,agri_withdrawal
+MEX,Mexico,2010,76.68118007,agri_withdrawal
+MEX,Mexico,2009,76.67493797,agri_withdrawal
+MEX,Mexico,2008,76.69172932,agri_withdrawal
+MEX,Mexico,2007,76.71944269,agri_withdrawal
+MEX,Mexico,2006,76.84346701,agri_withdrawal
+MEX,Mexico,2005,76.73202614,agri_withdrawal
+MEX,Mexico,2004,76.1589404,agri_withdrawal
+MEX,Mexico,2003,76.17135208,agri_withdrawal
+MEX,Mexico,2002,77.27272727,agri_withdrawal
+MEX,Mexico,2001,76.45348837,agri_withdrawal
+MEX,Mexico,2000,84.70391061,agri_withdrawal
+MEX,Mexico,1999,86.87063134,agri_withdrawal
+MEX,Mexico,1998,89.07679181,agri_withdrawal
+MEX,Mexico,1997,91.32347876,agri_withdrawal
+MEX,Mexico,1996,93.61181924,agri_withdrawal
+MEX,Mexico,1995,95.94298246,agri_withdrawal
+PAK,Pakistan,2022,93.97656037,agri_withdrawal
+PAK,Pakistan,2021,93.97656037,agri_withdrawal
+PAK,Pakistan,2020,93.97656037,agri_withdrawal
+PAK,Pakistan,2019,93.97656037,agri_withdrawal
+PAK,Pakistan,2018,93.97656037,agri_withdrawal
+PAK,Pakistan,2017,93.97656037,agri_withdrawal
+PAK,Pakistan,2016,93.97656037,agri_withdrawal
+PAK,Pakistan,2015,93.97656037,agri_withdrawal
+PAK,Pakistan,2014,93.97656037,agri_withdrawal
+PAK,Pakistan,2013,93.97656037,agri_withdrawal
+PAK,Pakistan,2012,93.97656037,agri_withdrawal
+PAK,Pakistan,2011,93.97656037,agri_withdrawal
+PAK,Pakistan,2010,93.97656037,agri_withdrawal
+PAK,Pakistan,2009,93.97656037,agri_withdrawal
+PAK,Pakistan,2008,93.97656037,agri_withdrawal
+PAK,Pakistan,2007,94.08685257,agri_withdrawal
+PAK,Pakistan,2006,94.19898306,agri_withdrawal
+PAK,Pakistan,2005,94.31299816,agri_withdrawal
+PAK,Pakistan,2004,94.30776245,agri_withdrawal
+PAK,Pakistan,2003,94.302451,agri_withdrawal
+PAK,Pakistan,2002,94.29706216,agri_withdrawal
+PAK,Pakistan,2001,94.29159422,agri_withdrawal
+PAK,Pakistan,2000,94.28604543,agri_withdrawal
+PAK,Pakistan,1999,94.53934691,agri_withdrawal
+PAK,Pakistan,1998,94.79830428,agri_withdrawal
+PAK,Pakistan,1997,95.06310912,agri_withdrawal
+PAK,Pakistan,1996,95.33396176,agri_withdrawal
+PAK,Pakistan,1995,95.61107176,agri_withdrawal
+USA,United States,2022,39.65878143,agri_withdrawal
+USA,United States,2021,39.65878143,agri_withdrawal
+USA,United States,2020,39.65878143,agri_withdrawal
+USA,United States,2019,39.65878143,agri_withdrawal
+USA,United States,2018,39.65878143,agri_withdrawal
+USA,United States,2017,39.65878143,agri_withdrawal
+USA,United States,2016,39.65878143,agri_withdrawal
+USA,United States,2015,39.65878143,agri_withdrawal
+USA,United States,2014,38.8863109,agri_withdrawal
+USA,United States,2013,38.14153339,agri_withdrawal
+USA,United States,2012,37.42298591,agri_withdrawal
+USA,United States,2011,36.72930677,agri_withdrawal
+USA,United States,2010,36.05922692,agri_withdrawal
+USA,United States,2009,35.62360268,agri_withdrawal
+USA,United States,2008,35.21391358,agri_withdrawal
+USA,United States,2007,34.82791048,agri_withdrawal
+USA,United States,2006,34.46359698,agri_withdrawal
+USA,United States,2005,34.11919494,agri_withdrawal
+USA,United States,2004,34.32108962,agri_withdrawal
+USA,United States,2003,34.52343616,agri_withdrawal
+USA,United States,2002,34.72623609,agri_withdrawal
+USA,United States,2001,34.92949093,agri_withdrawal
+USA,United States,2000,35.13320222,agri_withdrawal
+USA,United States,1999,35.10120586,agri_withdrawal
+USA,United States,1998,35.06920951,agri_withdrawal
+USA,United States,1997,35.03721316,agri_withdrawal
+USA,United States,1996,35.0052168,agri_withdrawal
+USA,United States,1995,34.97322045,agri_withdrawal

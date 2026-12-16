@@ -1,0 +1,82 @@
+{
+  "slug": "water-stress-agriculture",
+  "domain": "water",
+  "urgency": 5,
+  "sdg": [
+    2,
+    6
+  ],
+  "title": "Agricultural Water Withdrawal and Rising Freshwater Stress in India",
+  "question": "How is the level of water stress evolving, and how much is explained by agricultural withdrawal and irrigation expansion?",
+  "hypotheses": [
+    "H1: Water stress rises with the agricultural share of withdrawals.",
+    "H2: Water productivity gains are too slow to offset withdrawal growth."
+  ],
+  "focus_country": "IND",
+  "comparators": [
+    "PAK",
+    "CHN",
+    "EGY",
+    "MEX",
+    "USA",
+    "AUS"
+  ],
+  "years": [
+    1995,
+    2022
+  ],
+  "indicators": [
+    {
+      "id": "water_stress",
+      "label": "Level of water stress",
+      "unit": "% of available freshwater",
+      "source": "worldbank",
+      "code": "ER.H2O.FWST.ZS",
+      "role": "target"
+    },
+    {
+      "id": "agri_withdrawal",
+      "label": "Agricultural freshwater withdrawal",
+      "unit": "% of total",
+      "source": "worldbank",
+      "code": "ER.H2O.FWAG.ZS",
+      "role": "driver"
+    },
+    {
+      "id": "water_productivity",
+      "label": "Water productivity",
+      "unit": "constant 2015 US$ GDP per m3",
+      "source": "worldbank",
+      "code": "ER.GDP.FWTL.M3.KD",
+      "role": "driver"
+    },
+    {
+      "id": "pop",
+      "label": "Population",
+      "unit": "persons",
+      "source": "worldbank",
+      "code": "SP.POP.TOTL",
+      "role": "context"
+    }
+  ],
+  "analyses": [
+    "descriptive",
+    "trend",
+    "correlation",
+    "panel_regression",
+    "forecast"
+  ],
+  "keywords": [
+    "water stress",
+    "irrigation",
+    "agriculture",
+    "water productivity",
+    "SDG 6"
+  ],
+  "literature_queries": [
+    "agricultural water withdrawal water stress",
+    "water productivity groundwater depletion India"
+  ],
+  "seed_references": [],
+  "topic_input": "Agricultural Water Withdrawal and Rising Freshwater Stress in India"
+}

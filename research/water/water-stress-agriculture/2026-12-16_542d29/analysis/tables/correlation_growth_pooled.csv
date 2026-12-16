@@ -1,0 +1,4 @@
+indicator,water_stress,agri_withdrawal,water_productivity
+water_stress,1.0,-0.06502413307770365,-0.4584096383551977
+agri_withdrawal,-0.06502413307770365,1.0,-0.5510704905960307
+water_productivity,-0.4584096383551977,-0.5510704905960307,1.0
