@@ -27,7 +27,18 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_45 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_46 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Sanitation, Income and Child Stunting in South Asia](research/food-security/child-stunting-food-security/2026-12-16_7597c6)
+
+`food-security` · 2026-12-16 · [PDF](research/food-security/child-stunting-food-security/2026-12-16_7597c6/paper/paper.pdf) · [Word](research/food-security/child-stunting-food-security/2026-12-16_7597c6/paper/paper.docx) · [Notebook](research/food-security/child-stunting-food-security/2026-12-16_7597c6/notebook/reproduce.ipynb) · [Explainer video](explainers/food-security/child-stunting-food-security/2026-12-16_7597c6/README.md) · standards 28/32 · similarity 40.4%
+
+- **Problem:** Child stunting remains a critical issue in South Asia, with high prevalence rates. Understanding the factors that drive stunting is essential for developing effective interventions.
+- **What it does:** We analyzed data on sanitation, income, and undernourishment across seven South Asian countries from 2000 to 2023 using panel regression and machine learning models.
+- **Answer:** Sanitation improvements significantly reduce child stunting, with a 0.47 percentage point decrease per 100 percentage point increase in coverage.
+- **Proposed solutions:** (1) Increase access to basic sanitation services to reduce stunting by 0.47 percentage points for every 100 percentage point increase in sanitation coverage. (2) Improve nutrition programs to reduce undernourishment, which has a positive but weak correlation with stunting. (3) Boost economic growth to reduce stunting, as indicated by the negative coefficient of -0.2907 for GDP per capita. (4) Target interventions in countries like Pakistan, where the impact of sanitation on stunting is less pronounced, to ensure more equitable outcomes. (5) Implement machine learning models for accurate forecasting and better resource allocation.
+- **Models:** forecasting = Gradient-boosting AR (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
+- **Accuracy:** forecasting 99.27%, explanatory 97.27%; previous study 99.27% as reported, 99.27% on the same test
 
 ### [Rising Water Stress in India: The Role of Agricultural Withdrawal and Irrigation Expansion](research/water/water-stress-agriculture/2026-12-16_542d29)
 
@@ -231,16 +242,6 @@ _45 completed studies. Auto-updated after every run; full list in [research/INDE
 - **Proposed solutions:** (1) Implement water-saving irrigation techniques to reduce agricultural water withdrawal. (2) Enhance water productivity through technological and management innovations. (3) Develop policies to balance agricultural water use with environmental and social needs. (4) Strengthen water management and governance to ensure sustainable use. (5) Promote water-efficient crops and practices to adapt to increasing stress.
 - **Models:** forecasting = Gradient-boosting AR (best of 9); explanation = Country FE + trends (best of 7); writer = ollama (qwen2.5:7b)
 - **Accuracy:** forecasting 99.95%, explanatory 94.42%; previous study 99.95% as reported, 99.95% on the same test
-
-### [Renewable Energy and Stunting in India and Similar Economies](research/public-health/renewable-energy-on-stunting-education/2026-12-10_2bfab0)
-
-`public-health` · 2026-12-10 · [PDF](research/public-health/renewable-energy-on-stunting-education/2026-12-10_2bfab0/paper/paper.pdf) · [Word](research/public-health/renewable-energy-on-stunting-education/2026-12-10_2bfab0/paper/paper.docx) · [Notebook](research/public-health/renewable-energy-on-stunting-education/2026-12-10_2bfab0/notebook/reproduce.ipynb) · [Explainer video](explainers/public-health/renewable-energy-on-stunting-education/2026-12-10_2bfab0/README.md) · standards 28/29 · similarity 35.91%
-
-- **Problem:** This study examines whether higher renewable energy consumption correlates with lower stunting rates and improved education outcomes in India and similar economies, addressing the critical health and educational challenges faced by these regions.
-- **What it does:** We analyzed data on renewable energy consumption, stunting rates, and primary school enrollment rates from 2000 to 2023 in India and six other countries, using statistical methods including panel regression and machine learning models.
-- **Answer:** Higher renewable energy consumption correlates with lower stunting rates and improved education outcomes in India and similar economies.
-- **Proposed solutions:** (1) Increase renewable energy consumption to reduce stunting rates. (2) Enhance primary school enrollment rates through policies that support education. (3) Promote sustainable development strategies that integrate renewable energy and education. (4) Invest in health and education programs targeting regions with high stunting rates. (5) Implement policies that encourage the adoption of renewable energy to improve overall well-being.
-- **Models:** forecasting = None (best of 0); explanation = Country FE + trends (best of 7); writer = ollama (qwen2.5:7b)
 
 <!-- STUDIES:END -->
 

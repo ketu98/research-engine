@@ -1947,6 +1947,122 @@
     "_path": "food-security/child-stunting-food-security/2026-12-14_68849e"
   },
   {
+    "slug": "child-stunting-food-security",
+    "domain": "food-security",
+    "title": "Sanitation, Income and Child Stunting in South Asia",
+    "created": "2026-12-16T21:56:35",
+    "status": "complete",
+    "topic_input": null,
+    "style": "ieee",
+    "llm_provider": "gemini,groq,ollama,github",
+    "updated": "2026-12-16T22:37:33",
+    "working_title": "Sanitation, Income and Child Stunting in South Asia",
+    "pdf": true,
+    "llm": "ollama",
+    "llm_model": "qwen2.5:7b",
+    "llm_failed_calls": [],
+    "similarity_index": 40.4,
+    "similarity_verdict": "FAIL",
+    "compliance_score": "28/32",
+    "pages": 6,
+    "words": 2968,
+    "headline": {
+      "forecast_end": {
+        "year": 2033,
+        "mean": 28.68,
+        "lo95": 27.22,
+        "hi95": 30.21
+      }
+    },
+    "accuracy": {
+      "definition": "Accuracy = 100% minus the mean absolute percentage error (MAPE) on held-out years in cross-validation",
+      "forecast": {
+        "model": "Gradient-boosting AR",
+        "model_id": "gradient_boosting_autoregression",
+        "mape_pct": 0.732,
+        "accuracy_pct": 99.27
+      },
+      "forecast_benchmark": {
+        "model": "Naive drift",
+        "accuracy_pct": 97.58
+      },
+      "forecast_gain_over_benchmark_pp": 1.69,
+      "explanatory": {
+        "model": "First-difference OLS",
+        "model_id": "first_difference_ols",
+        "mape_pct": 2.733,
+        "accuracy_pct": 97.27
+      },
+      "explanatory_benchmark": {
+        "model": "Pooled OLS",
+        "accuracy_pct": 82.07
+      },
+      "previous_study": {
+        "date": "2026-12-14",
+        "model": "Gradient-boosting AR",
+        "model_id": "gradient_boosting_autoregression",
+        "reported_accuracy_pct": 99.27,
+        "reported_method": "rolling-origin cross-validation",
+        "note": null,
+        "same_test_accuracy_pct": 99.27,
+        "improvement_same_test_pp": 0.0,
+        "improvement_vs_reported_pp": 0.0
+      }
+    },
+    "notebook": "notebook/reproduce.ipynb",
+    "notebook_executed": true,
+    "summary": {
+      "problem_statement": "Child stunting remains a critical issue in South Asia, with high prevalence rates. Understanding the factors that drive stunting is essential for developing effective interventions.",
+      "what_we_did": "We analyzed data on sanitation, income, and undernourishment across seven South Asian countries from 2000 to 2023 using panel regression and machine learning models.",
+      "key_findings": [
+        "Stunting prevalence decreased by 17.2 percentage points from 2000 to 2023.",
+        "Basic sanitation services increased by 66.03 percentage points over the same period.",
+        "GDP per capita increased by 194.7% over the period.",
+        "The prevalence of undernourishment declined by 6.6 percentage points.",
+        "Sanitation services had the strongest impact on reducing stunting, with a coefficient of -0.0047 in the regression model."
+      ],
+      "proposed_solutions": [
+        "Increase access to basic sanitation services to reduce stunting by 0.47 percentage points for every 100 percentage point increase in sanitation coverage.",
+        "Improve nutrition programs to reduce undernourishment, which has a positive but weak correlation with stunting.",
+        "Boost economic growth to reduce stunting, as indicated by the negative coefficient of -0.2907 for GDP per capita.",
+        "Target interventions in countries like Pakistan, where the impact of sanitation on stunting is less pronounced, to ensure more equitable outcomes.",
+        "Implement machine learning models for accurate forecasting and better resource allocation."
+      ],
+      "one_line": "Sanitation improvements significantly reduce child stunting, with a 0.47 percentage point decrease per 100 percentage point increase in coverage.",
+      "models": {
+        "writer_llm": "ollama",
+        "forecasting_selected": "Gradient-boosting AR",
+        "forecasting_candidates": [
+          "Gradient-boosting AR",
+          "Auto-ARIMA",
+          "Ensemble (top 3)",
+          "Ridge autoregression",
+          "Naive drift",
+          "Damped ETS(A,Ad,N)",
+          "Holt ETS(A,A,N)",
+          "Theta",
+          "Log-linear trend"
+        ],
+        "explanatory_selected": "First-difference OLS",
+        "explanatory_candidates": [
+          "First-difference OLS",
+          "Country FE + trends",
+          "Gradient boosting",
+          "Country FE",
+          "Ridge (FE)",
+          "Random forest",
+          "Pooled OLS"
+        ],
+        "inference": "Two-way fixed effects (country-clustered SE)",
+        "decomposition": null,
+        "decoupling": null
+      }
+    },
+    "llm_label": "ollama (qwen2.5:7b)",
+    "explainer": "explainers/food-security/child-stunting-food-security/2026-12-16_7597c6",
+    "_path": "food-security/child-stunting-food-security/2026-12-16_7597c6"
+  },
+  {
     "slug": "youth-unemployment",
     "domain": "labour-economics",
     "title": "Jobless Growth and Youth Unemployment in India and Emerging Economies",

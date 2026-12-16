@@ -2,7 +2,11 @@
 
 Plain-language video explainers of every study in [research/](../research), for readers with no technical background. Each folder has the video (with captions), subtitles, the script and the paper.
 
-_45 explainers. Auto-updated after every run._
+_46 explainers. Auto-updated after every run._
+
+### [Child Stunting in India](food-security/child-stunting-food-security/2026-12-16_7597c6/README.md)
+
+`food-security` · 2026-12-16 · [Watch](food-security/child-stunting-food-security/2026-12-16_7597c6/explainer.mp4) · [Vertical](food-security/child-stunting-food-security/2026-12-16_7597c6/explainer_vertical.mp4) · [Captions](food-security/child-stunting-food-security/2026-12-16_7597c6/captions.srt) · [Script](food-security/child-stunting-food-security/2026-12-16_7597c6/script.md) · [Paper](food-security/child-stunting-food-security/2026-12-16_7597c6/paper.pdf)
 
 ### [Water Stress in India](water/water-stress-agriculture/2026-12-16_542d29/README.md)
 

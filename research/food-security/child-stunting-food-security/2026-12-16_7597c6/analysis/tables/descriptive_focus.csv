@@ -1,0 +1,5 @@
+indicator,label,unit,first_year,first_value,last_year,last_value,change_pct,change_pp,cagr_pct,mean,sd,n
+stunting,"Stunting prevalence (under-5, modeled estimate)",%,2000,50.0,2023,32.8,,-17.2,,41.7667,6.0209,24
+undernourish,Prevalence of undernourishment,% of population,2001,18.1,2023,11.5,,-6.6,,14.9478,3.5161,23
+sanitation,Basic sanitation services,% of population,2000,14.6639,2023,80.6979,,66.03,,47.1945,20.4536,24
+gdp_pc,GDP per capita (constant 2015 US$),US$,2000,756.7041,2023,2229.7149,194.7,,4.81,1377.0602,459.5174,24
