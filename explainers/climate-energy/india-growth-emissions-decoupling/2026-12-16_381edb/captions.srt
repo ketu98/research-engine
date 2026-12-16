@@ -1,0 +1,251 @@
+1
+00:00:00,650 --> 00:00:02,421
+India's CO2 and Growth.
+
+2
+00:00:02,771 --> 00:00:05,885
+Here is the research, explained in plain language.
+
+3
+00:00:07,250 --> 00:00:10,706
+India's CO2 grew, but faster than GDP.
+
+4
+00:00:11,056 --> 00:00:13,125
+Too much CO2 from burning coal.
+
+5
+00:00:13,475 --> 00:00:20,729
+In 2025, CO2 emissions in India stood at 3,203 million tonnes.
+
+6
+00:00:21,079 --> 00:00:25,281
+And renewables share of primary energy is 9.1%.
+
+7
+00:00:26,650 --> 00:00:28,762
+Helps clean air and save the planet.
+
+8
+00:00:29,112 --> 00:00:31,309
+Benefits health and the environment.
+
+9
+00:00:32,683 --> 00:00:36,353
+India's CO2 went up a lot, but how can we make it better?
+
+10
+00:00:36,703 --> 00:00:38,836
+Can we grow without so much pollution?
+
+11
+00:00:40,217 --> 00:00:43,395
+Here is what the study actually did, step by step.
+
+12
+00:00:43,745 --> 00:00:47,863
+It collected 36 years of official data from Our World in Data.
+
+13
+00:00:48,213 --> 00:00:51,306
+It put India side by side with 6 other countries.
+
+14
+00:00:51,656 --> 00:00:56,648
+It measured how fast things changed, and whether the change is real or just noise.
+
+15
+00:00:56,998 --> 00:01:01,670
+It split the change into its causes, like separating a bill into its items.
+
+16
+00:01:02,020 --> 00:01:05,775
+It tested which factors move CO2 emissions up or down.
+
+17
+00:01:06,125 --> 00:01:08,770
+It checked progress against the official target.
+
+18
+00:01:10,150 --> 00:01:12,497
+First, a quick guide to what was measured.
+
+19
+00:01:12,847 --> 00:01:15,492
+Carbon dioxide, a greenhouse gas.
+
+20
+00:01:15,842 --> 00:01:20,429
+GDP (PPP, constant int-$) is measured in int-$.
+
+21
+00:01:20,779 --> 00:01:23,040
+Population is measured in persons.
+
+22
+00:01:23,390 --> 00:01:27,294
+Primary energy consumption is measured in TWh.
+
+23
+00:01:28,650 --> 00:01:30,506
+The first finding is the trend.
+
+24
+00:01:30,856 --> 00:01:41,992
+In 1990, CO2 emissions was 584 million tonnes. By 2025 it was 3,203 million tonnes.
+
+25
+00:01:42,342 --> 00:01:47,718
+So over 35 years, it grew to about 5.5 times its starting level.
+
+26
+00:01:49,083 --> 00:01:52,091
+Next, the study compared India with other countries.
+
+27
+00:01:52,441 --> 00:01:57,369
+In 2025, India was the third-highest of the 7 countries.
+
+28
+00:01:57,719 --> 00:02:06,807
+China was highest at 12,417 million tonnes, and the United Kingdom was lowest at 320 million tonnes.
+
+29
+00:02:08,183 --> 00:02:23,479
+Then it asked what drove the change. Between 1990 and 2022, CO2 emissions in India changed by 2,237 million tonnes, and the study split that into four causes.
+
+30
+00:02:23,829 --> 00:02:27,051
+More people: added 710 million tonnes.
+
+31
+00:02:27,401 --> 00:02:31,966
+Higher incomes: added 1,832 million tonnes.
+
+32
+00:02:32,316 --> 00:02:37,521
+Energy used per unit of output: removed 446 million tonnes.
+
+33
+00:02:37,871 --> 00:02:42,053
+Carbon in the energy mix: added 142 million tonnes.
+
+34
+00:02:43,417 --> 00:02:48,302
+The study then tested what goes with CO2 emissions rising or falling.
+
+35
+00:02:48,652 --> 00:02:56,225
+It compared changes inside each country over time, so fixed differences between countries do not distort the picture.
+
+36
+00:02:56,575 --> 00:03:01,482
+When GDP rose within a country, CO2 emissions tended to go up.
+
+37
+00:03:01,832 --> 00:03:08,296
+For population, the study found no clear link once each country's own differences were taken into account.
+
+38
+00:03:08,646 --> 00:03:14,598
+When primary energy consumption rose within a country, CO2 emissions tended to go up.
+
+39
+00:03:14,948 --> 00:03:21,348
+When renewables share of primary energy rose within a country, CO2 emissions tended to go down.
+
+40
+00:03:22,717 --> 00:03:33,703
+The study also checked the official target: reduce the emissions intensity of GDP by 45% by 2030 from the 2005 level.
+
+41
+00:03:34,053 --> 00:03:38,768
+By 2022, the cut achieved was 14.5%.
+
+42
+00:03:39,118 --> 00:03:44,430
+At the current pace, it reaches about 20.5% by 2030.
+
+43
+00:03:44,780 --> 00:03:47,617
+So on this measure, the target is not on track.
+
+44
+00:03:48,983 --> 00:03:51,031
+Finally, the study looked ahead.
+
+45
+00:03:51,381 --> 00:04:03,861
+Its best model expects about 4,124 million tonnes by 2035, higher than the 3,203 million tonnes of 2025.
+
+46
+00:04:04,211 --> 00:04:12,233
+The likely range is between 3,377 million tonnes and 5,035 million tonnes.
+
+47
+00:04:13,583 --> 00:04:18,789
+How reliable is that forecast? The study made 9 forecasting methods compete.
+
+48
+00:04:19,139 --> 00:04:23,149
+Each had to predict years it had not seen, like a practice exam.
+
+49
+00:04:23,499 --> 00:04:30,198
+The winner, the Theta method, a classic trend model, was off by about 5.5% on average.
+
+50
+00:04:30,548 --> 00:04:34,964
+Simply extending the past trend was off by about 8.5%.
+
+51
+00:04:36,317 --> 00:04:38,770
+More energy from clean sources needed.
+
+52
+00:04:39,120 --> 00:04:40,784
+Use energy more wisely.
+
+53
+00:04:42,150 --> 00:04:45,585
+Based on these findings, the study proposes solutions.
+
+54
+00:04:45,935 --> 00:04:50,820
+reduces CO2 emissions. Increase renewables like solar and wind.
+
+55
+00:04:51,170 --> 00:04:55,586
+reduces energy intensity. Make factories and homes more efficient.
+
+56
+00:04:55,936 --> 00:04:59,157
+meets emissions targets. Set and meet strict goals.
+
+57
+00:05:00,517 --> 00:05:01,967
+A few honest limits.
+
+58
+00:05:02,317 --> 00:05:06,925
+The study finds patterns in the data; it does not prove what causes what.
+
+59
+00:05:07,275 --> 00:05:11,265
+It compares only 7 countries, so some results are uncertain.
+
+60
+00:05:11,615 --> 00:05:17,140
+And forecasts assume the past pattern continues, so new policies can change the outcome.
+
+61
+00:05:18,517 --> 00:05:22,975
+India needs more clean energy and better use to reduce CO2.
+
+62
+00:05:23,325 --> 00:05:27,101
+The full paper, with all the data and methods, is in this folder.
+
+63
+00:05:27,451 --> 00:05:30,566
+Research by Aniket Ghosh. Thanks for watching.

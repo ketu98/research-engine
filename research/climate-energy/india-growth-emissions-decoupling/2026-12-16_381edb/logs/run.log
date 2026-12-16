@@ -1,0 +1,56 @@
+2026-12-16 06:51:38,396 INFO research_engine.llm: LLM provider 'gemini' not available
+2026-12-16 06:51:38,396 INFO research_engine.llm: LLM provider 'groq' not available
+2026-12-16 06:51:38,554 WARNING research_engine.llm: GitHub Models probe failed: GitHub Models returned non-JSON (text/plain): 'OK\r\n'
+2026-12-16 06:51:38,556 INFO research_engine.llm: LLM provider 'github' not available
+2026-12-16 06:51:38,556 INFO research_engine.llm: LLM provider: ollama (qwen2.5:7b) -> fallbacks template
+2026-12-16 06:51:38,556 INFO research_engine: Study: India's Growth and CO2 Emissions: Relative Decoupling and the Coal Gap
+2026-12-16 06:51:40,258 INFO research_engine.sources: Fetched co2                252 rows from Our World in Data
+2026-12-16 06:51:40,335 INFO research_engine.sources: Fetched gdp                231 rows from Our World in Data
+2026-12-16 06:51:40,404 INFO research_engine.sources: Fetched population         252 rows from Our World in Data
+2026-12-16 06:51:40,476 INFO research_engine.sources: Fetched energy             245 rows from Our World in Data
+2026-12-16 06:51:40,550 INFO research_engine.sources: Fetched coal_co2           252 rows from Our World in Data
+2026-12-16 06:51:40,626 INFO research_engine.sources: Fetched co2_per_capita     252 rows from Our World in Data
+2026-12-16 06:51:40,917 INFO research_engine.sources: Fetched renew_share        245 rows from Our World in Data
+2026-12-16 06:51:40,958 INFO research_engine.sources: Fetched coal_share         245 rows from Our World in Data
+2026-12-16 06:51:40,999 INFO research_engine.sources: Fetched lowcarbon_elec     251 rows from Our World in Data
+2026-12-16 06:51:42,008 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-16 06:51:57,158 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-16 06:52:27,322 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-16 06:53:27,591 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'decoupling economic growth CO2 emissions India' (HTTPError)
+2026-12-16 06:53:28,880 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-16 06:53:44,145 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-16 06:54:14,330 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-16 06:55:14,506 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'Kaya identity LMDI decomposition CO2 emissions emerging economies' (HTTPError)
+2026-12-16 06:55:16,026 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-16 06:55:31,287 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-16 06:56:01,427 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-16 06:57:01,691 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'India nationally determined contribution emissions intensity coal' (HTTPError)
+2026-12-16 06:57:02,253 INFO research_engine: References: 25 (17 curated)
+2026-12-16 06:57:11,302 INFO research_engine: Figures: 8
+2026-12-16 07:51:58,296 WARNING research_engine: Removed 1 sentence(s) with unsupported numbers
+2026-12-16 07:53:42,710 INFO phonemizer: initializing backend espeak-1.52.0
+2026-12-16 07:53:45,224 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-16 07:53:46,804 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-16 07:53:50,798 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-16 07:53:57,072 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-16 07:53:59,941 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-16 07:54:02,251 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-16 07:54:04,053 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-16 07:54:05,098 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-16 07:54:07,053 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-16 07:54:10,285 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-16 07:54:11,064 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-16 07:54:12,153 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-16 07:54:13,289 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-16 07:54:15,225 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-16 07:54:22,021 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-16 07:54:24,404 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-16 07:54:25,475 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-16 07:54:27,810 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-16 07:54:30,538 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-16 07:54:33,478 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-16 07:54:34,375 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-16 07:54:35,863 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-16 07:54:41,891 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-16 08:00:46,768 INFO research_engine.explainer: Explainer videos: explainers/climate-energy/india-growth-emissions-decoupling/2026-12-16_381edb (331 s, landscape, portrait)
+2026-12-16 08:00:46,819 INFO research_engine: Done: research/climate-energy/india-growth-emissions-decoupling/2026-12-16_381edb

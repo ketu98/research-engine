@@ -1,0 +1,1 @@
+India's Economic Growth and CO2 Emissions: Relative Decoupling, Coal Dependence, and the Path to 2030 Emissions-Intensity Targets [@key1]

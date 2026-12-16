@@ -1,0 +1,246 @@
+iso3,country,year,value,indicator
+BRA,Brazil,1990,7.317,coal_share
+BRA,Brazil,1991,8.075,coal_share
+BRA,Brazil,1992,7.705,coal_share
+BRA,Brazil,1993,7.58,coal_share
+BRA,Brazil,1994,7.449,coal_share
+BRA,Brazil,1995,7.377,coal_share
+BRA,Brazil,1996,7.169,coal_share
+BRA,Brazil,1997,6.813,coal_share
+BRA,Brazil,1998,6.405,coal_share
+BRA,Brazil,1999,6.397,coal_share
+BRA,Brazil,2000,6.548,coal_share
+BRA,Brazil,2001,6.596,coal_share
+BRA,Brazil,2002,6.265,coal_share
+BRA,Brazil,2003,6.41,coal_share
+BRA,Brazil,2004,6.402,coal_share
+BRA,Brazil,2005,6.023,coal_share
+BRA,Brazil,2006,5.774,coal_share
+BRA,Brazil,2007,5.75,coal_share
+BRA,Brazil,2008,5.578,coal_share
+BRA,Brazil,2009,4.522,coal_share
+BRA,Brazil,2010,5.397,coal_share
+BRA,Brazil,2011,5.544,coal_share
+BRA,Brazil,2012,5.33,coal_share
+BRA,Brazil,2013,5.586,coal_share
+BRA,Brazil,2014,5.808,coal_share
+BRA,Brazil,2015,5.908,coal_share
+BRA,Brazil,2016,5.48,coal_share
+BRA,Brazil,2017,5.733,coal_share
+BRA,Brazil,2018,5.597,coal_share
+BRA,Brazil,2019,5.146,coal_share
+BRA,Brazil,2020,4.852,coal_share
+BRA,Brazil,2021,5.619,coal_share
+BRA,Brazil,2022,4.464,coal_share
+BRA,Brazil,2023,4.238,coal_share
+BRA,Brazil,2024,3.863,coal_share
+CHN,China,1990,77.5,coal_share
+CHN,China,1991,77.369,coal_share
+CHN,China,1992,76.929,coal_share
+CHN,China,1993,76.035,coal_share
+CHN,China,1994,76.28,coal_share
+CHN,China,1995,74.988,coal_share
+CHN,China,1996,74.455,coal_share
+CHN,China,1997,72.471,coal_share
+CHN,China,1998,71.797,coal_share
+CHN,China,1999,71.359,coal_share
+CHN,China,2000,69.83,coal_share
+CHN,China,2001,69.53,coal_share
+CHN,China,2002,69.989,coal_share
+CHN,China,2003,71.565,coal_share
+CHN,China,2004,71.32,coal_share
+CHN,China,2005,73.52,coal_share
+CHN,China,2006,73.656,coal_share
+CHN,China,2007,73.804,coal_share
+CHN,China,2008,72.251,coal_share
+CHN,China,2009,72.489,coal_share
+CHN,China,2010,70.336,coal_share
+CHN,China,2011,70.97,coal_share
+CHN,China,2012,69.083,coal_share
+CHN,China,2013,68.027,coal_share
+CHN,China,2014,66.074,coal_share
+CHN,China,2015,63.967,coal_share
+CHN,China,2016,61.893,coal_share
+CHN,China,2017,60.249,coal_share
+CHN,China,2018,58.647,coal_share
+CHN,China,2019,57.512,coal_share
+CHN,China,2020,56.879,coal_share
+CHN,China,2021,55.941,coal_share
+CHN,China,2022,55.309,coal_share
+CHN,China,2023,54.028,coal_share
+CHN,China,2024,52.807,coal_share
+DEU,Germany,1990,36.593,coal_share
+DEU,Germany,1991,32.94,coal_share
+DEU,Germany,1992,30.39,coal_share
+DEU,Germany,1993,28.797,coal_share
+DEU,Germany,1994,28.201,coal_share
+DEU,Germany,1995,26.606,coal_share
+DEU,Germany,1996,25.643,coal_share
+DEU,Germany,1997,25.175,coal_share
+DEU,Germany,1998,24.778,coal_share
+DEU,Germany,1999,24.201,coal_share
+DEU,Germany,2000,24.979,coal_share
+DEU,Germany,2001,24.586,coal_share
+DEU,Germany,2002,24.966,coal_share
+DEU,Germany,2003,25.381,coal_share
+DEU,Germany,2004,24.753,coal_share
+DEU,Germany,2005,23.974,coal_share
+DEU,Germany,2006,24.325,coal_share
+DEU,Germany,2007,26.032,coal_share
+DEU,Germany,2008,23.814,coal_share
+DEU,Germany,2009,22.722,coal_share
+DEU,Germany,2010,23.434,coal_share
+DEU,Germany,2011,24.701,coal_share
+DEU,Germany,2012,25.048,coal_share
+DEU,Germany,2013,25.075,coal_share
+DEU,Germany,2014,25.138,coal_share
+DEU,Germany,2015,24.398,coal_share
+DEU,Germany,2016,23.354,coal_share
+DEU,Germany,2017,21.349,coal_share
+DEU,Germany,2018,21.167,coal_share
+DEU,Germany,2019,16.799,coal_share
+DEU,Germany,2020,14.877,coal_share
+DEU,Germany,2021,17.452,coal_share
+DEU,Germany,2022,18.764,coal_share
+DEU,Germany,2023,15.525,coal_share
+DEU,Germany,2024,13.88,coal_share
+IND,India,1990,55.76,coal_share
+IND,India,1991,56.249,coal_share
+IND,India,1992,56.629,coal_share
+IND,India,1993,57.224,coal_share
+IND,India,1994,56.056,coal_share
+IND,India,1995,55.329,coal_share
+IND,India,1996,54.7,coal_share
+IND,India,1997,54.202,coal_share
+IND,India,1998,52.822,coal_share
+IND,India,1999,50.89,coal_share
+IND,India,2000,51.51,coal_share
+IND,India,2001,51.707,coal_share
+IND,India,2002,52.188,coal_share
+IND,India,2003,52.767,coal_share
+IND,India,2004,51.777,coal_share
+IND,India,2005,53.522,coal_share
+IND,India,2006,52.764,coal_share
+IND,India,2007,53.199,coal_share
+IND,India,2008,54.401,coal_share
+IND,India,2009,54.78,coal_share
+IND,India,2010,53.804,coal_share
+IND,India,2011,53.049,coal_share
+IND,India,2012,54.809,coal_share
+IND,India,2013,56.22,coal_share
+IND,India,2014,57.755,coal_share
+IND,India,2015,57.121,coal_share
+IND,India,2016,55.748,coal_share
+IND,India,2017,55.505,coal_share
+IND,India,2018,55.213,coal_share
+IND,India,2019,54.029,coal_share
+IND,India,2020,53.92,coal_share
+IND,India,2021,56.372,coal_share
+IND,India,2022,55.589,coal_share
+IND,India,2023,56.992,coal_share
+IND,India,2024,56.578,coal_share
+IDN,Indonesia,1990,6.639,coal_share
+IDN,Indonesia,1991,6.177,coal_share
+IDN,Indonesia,1992,6.87,coal_share
+IDN,Indonesia,1993,7.514,coal_share
+IDN,Indonesia,1994,7.176,coal_share
+IDN,Indonesia,1995,7.255,coal_share
+IDN,Indonesia,1996,8.065,coal_share
+IDN,Indonesia,1997,9.159,coal_share
+IDN,Indonesia,1998,10.005,coal_share
+IDN,Indonesia,1999,12.609,coal_share
+IDN,Indonesia,2000,13.153,coal_share
+IDN,Indonesia,2001,15.59,coal_share
+IDN,Indonesia,2002,15.645,coal_share
+IDN,Indonesia,2003,19.328,coal_share
+IDN,Indonesia,2004,17.959,coal_share
+IDN,Indonesia,2005,20.018,coal_share
+IDN,Indonesia,2006,22.938,coal_share
+IDN,Indonesia,2007,26.965,coal_share
+IDN,Indonesia,2008,23.374,coal_share
+IDN,Indonesia,2009,23.506,coal_share
+IDN,Indonesia,2010,24.679,coal_share
+IDN,Indonesia,2011,26.971,coal_share
+IDN,Indonesia,2012,26.072,coal_share
+IDN,Indonesia,2013,24.132,coal_share
+IDN,Indonesia,2014,25.227,coal_share
+IDN,Indonesia,2015,28.02,coal_share
+IDN,Indonesia,2016,28.845,coal_share
+IDN,Indonesia,2017,27.915,coal_share
+IDN,Indonesia,2018,30.706,coal_share
+IDN,Indonesia,2019,35.484,coal_share
+IDN,Indonesia,2020,36.086,coal_share
+IDN,Indonesia,2021,34.668,coal_share
+IDN,Indonesia,2022,44.172,coal_share
+IDN,Indonesia,2023,43.004,coal_share
+IDN,Indonesia,2024,43.848,coal_share
+GBR,United Kingdom,1990,30.17,coal_share
+GBR,United Kingdom,1991,29.599,coal_share
+GBR,United Kingdom,1992,28.01,coal_share
+GBR,United Kingdom,1993,24.119,coal_share
+GBR,United Kingdom,1994,22.795,coal_share
+GBR,United Kingdom,1995,21.676,coal_share
+GBR,United Kingdom,1996,19.326,coal_share
+GBR,United Kingdom,1997,17.543,coal_share
+GBR,United Kingdom,1998,16.967,coal_share
+GBR,United Kingdom,1999,15.155,coal_share
+GBR,United Kingdom,2000,16.072,coal_share
+GBR,United Kingdom,2001,16.851,coal_share
+GBR,United Kingdom,2002,15.827,coal_share
+GBR,United Kingdom,2003,16.645,coal_share
+GBR,United Kingdom,2004,16.111,coal_share
+GBR,United Kingdom,2005,16.278,coal_share
+GBR,United Kingdom,2006,18.002,coal_share
+GBR,United Kingdom,2007,17.429,coal_share
+GBR,United Kingdom,2008,16.464,coal_share
+GBR,United Kingdom,2009,14.351,coal_share
+GBR,United Kingdom,2010,14.375,coal_share
+GBR,United Kingdom,2011,15.394,coal_share
+GBR,United Kingdom,2012,19.072,coal_share
+GBR,United Kingdom,2013,18.295,coal_share
+GBR,United Kingdom,2014,15.652,coal_share
+GBR,United Kingdom,2015,12.243,coal_share
+GBR,United Kingdom,2016,6.324,coal_share
+GBR,United Kingdom,2017,5.112,coal_share
+GBR,United Kingdom,2018,4.326,coal_share
+GBR,United Kingdom,2019,3.17,coal_share
+GBR,United Kingdom,2020,3.2,coal_share
+GBR,United Kingdom,2021,3.257,coal_share
+GBR,United Kingdom,2022,2.977,coal_share
+GBR,United Kingdom,2023,2.673,coal_share
+GBR,United Kingdom,2024,2.45,coal_share
+USA,United States,1990,23.701,coal_share
+USA,United States,1991,23.51,coal_share
+USA,United States,1992,23.32,coal_share
+USA,United States,1993,23.692,coal_share
+USA,United States,1994,23.351,coal_share
+USA,United States,1995,23.069,coal_share
+USA,United States,1996,23.332,coal_share
+USA,United States,1997,23.646,coal_share
+USA,United States,1998,23.725,coal_share
+USA,United States,1999,23.277,coal_share
+USA,United States,2000,23.768,coal_share
+USA,United States,2001,23.616,coal_share
+USA,United States,2002,23.277,coal_share
+USA,United States,2003,23.64,coal_share
+USA,United States,2004,23.333,coal_share
+USA,United States,2005,23.669,coal_share
+USA,United States,2006,23.494,coal_share
+USA,United States,2007,23.479,coal_share
+USA,United States,2008,23.693,coal_share
+USA,United States,2009,21.922,coal_share
+USA,United States,2010,22.443,coal_share
+USA,United States,2011,21.37,coal_share
+USA,United States,2012,19.402,coal_share
+USA,United States,2013,19.611,coal_share
+USA,United States,2014,19.364,coal_share
+USA,United States,2015,16.89,coal_share
+USA,United States,2016,15.475,coal_share
+USA,United States,2017,15.002,coal_share
+USA,United States,2018,13.856,coal_share
+USA,United States,2019,11.922,coal_share
+USA,United States,2020,10.444,coal_share
+USA,United States,2021,11.383,coal_share
+USA,United States,2022,10.448,coal_share
+USA,United States,2023,8.739,coal_share
+USA,United States,2024,8.333,coal_share

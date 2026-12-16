@@ -27,7 +27,18 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_43 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_44 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [India's Growth and CO2 Emissions: Relative Decoupling and the Coal Gap](research/climate-energy/india-growth-emissions-decoupling/2026-12-16_381edb)
+
+`climate-energy` · 2026-12-16 · [PDF](research/climate-energy/india-growth-emissions-decoupling/2026-12-16_381edb/paper/paper.pdf) · [Word](research/climate-energy/india-growth-emissions-decoupling/2026-12-16_381edb/paper/paper.docx) · [Notebook](research/climate-energy/india-growth-emissions-decoupling/2026-12-16_381edb/notebook/reproduce.ipynb) · [Explainer video](explainers/climate-energy/india-growth-emissions-decoupling/2026-12-16_381edb/README.md) · standards 30/37 · similarity 44.08%
+
+- **Problem:** India's rapid economic growth and increasing CO2 emissions raise concerns about the sustainability of its development trajectory. This study evaluates the extent to which India's economic growth has decoupled from CO2 emissions since 1990, identifying key drivers and assessing whether the current trajectory aligns with India's 2030 emissions-intensity target.
+- **What it does:** The study analyzed India's CO2 emissions, GDP, population, and energy consumption from 1990 to 2025, using panel regression and decomposition methods to identify the relative decoupling of CO2 from GDP and the role of energy intensity and carbon intensity of energy.
+- **Answer:** India's CO2 emissions have increased, but relative decoupling from GDP growth is observed, highlighting the need for stronger emission reduction measures.
+- **Proposed solutions:** (1) Increase the share of low-carbon energy sources to reduce carbon intensity of energy and mitigate the coal gap. (2) Implement policies to improve energy efficiency and reduce energy intensity of GDP further. (3) Promote sustainable economic growth that prioritizes decoupling CO2 emissions from GDP growth. (4) Enhance the enforcement of existing emission reduction targets and set more stringent interim goals. (5) Invest in renewable energy and green technologies to support the transition to a low-carbon economy.
+- **Models:** forecasting = Theta (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
+- **Accuracy:** forecasting 94.45%, explanatory 98.19%; previous study 94.45% as reported, 94.45% on the same test
 
 ### [Out-of-Pocket Health Spending in India: Drivers, Evolution, and Policy Levers](research/public-health/out-of-pocket-health-spending/2026-12-16_86bb96)
 
@@ -229,17 +240,6 @@ _43 completed studies. Auto-updated after every run; full list in [research/INDE
 - **Answer:** Renewable energy consumption is linked to higher economic growth and urban population growth in India and similar economies.
 - **Proposed solutions:** (1) Increase investment in renewable energy to boost economic growth rates. (2) Enhance urban planning to mitigate urban population decline. (3) Promote policies that support renewable energy consumption to improve energy security. (4) Strengthen infrastructure to ensure universal access to electricity. (5) Implement targeted economic strategies to address the decline in GDP per capita.
 - **Models:** forecasting = None (best of 0); explanation = Random forest (best of 7); writer = ollama (qwen2.5:7b)
-
-### [India's Economic Growth and Fossil CO2 Emissions: Relative Decoupling and the Coal Gap](research/climate-energy/india-growth-emissions-decoupling/2026-12-10_34f5ca)
-
-`climate-energy` · 2026-12-10 · [PDF](research/climate-energy/india-growth-emissions-decoupling/2026-12-10_34f5ca/paper/paper.pdf) · [Word](research/climate-energy/india-growth-emissions-decoupling/2026-12-10_34f5ca/paper/paper.docx) · [Notebook](research/climate-energy/india-growth-emissions-decoupling/2026-12-10_34f5ca/notebook/reproduce.ipynb) · [Explainer video](explainers/climate-energy/india-growth-emissions-decoupling/2026-12-10_34f5ca/README.md) · standards 31/37 · similarity 37.58%
-
-- **Problem:** India's economic growth has been accompanied by rising CO2 emissions, challenging the country's goal of reducing emissions intensity by 45% by 2030 and 47% by 2035. Understanding the drivers of this trend is crucial to inform policy decisions.
-- **What it does:** We analyzed India's CO2 emissions, GDP, population, energy consumption, and other factors from 1990 to 2025, using panel regression and decomposition methods to identify key drivers of the emissions-GDP relationship.
-- **Answer:** India's CO2 emissions have grown faster than GDP, requiring urgent action to meet emissions intensity targets.
-- **Proposed solutions:** (1) Increase the share of low-carbon energy sources to reduce carbon intensity of energy. (2) Implement policies to improve energy efficiency and reduce energy intensity of GDP. (3) Promote sustainable urban development and public transportation to decrease reliance on coal. (4) Enhance renewable energy infrastructure to meet the 2030 and 2035 targets. (5) Strengthen enforcement of existing environmental regulations and introduce new ones to curb emissions growth.
-- **Models:** forecasting = Theta (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
-- **Accuracy:** forecasting 94.45%, explanatory 98.19%; previous study 94.75% as reported, 93.92% on the same test
 
 <!-- STUDIES:END -->
 

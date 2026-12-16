@@ -1,0 +1,19 @@
+% springerlike.sty -- fallback approximating Springer LNCS layout when llncs.cls is not installed.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{springerlike}[2026/12/02 Springer-like layout for research-engine]
+\RequirePackage[a4paper,textwidth=12.2cm,textheight=19.3cm,centering]{geometry}
+\RequirePackage[T1]{fontenc}
+\RequirePackage{mathptmx}
+\RequirePackage{titlesec}
+\RequirePackage{caption}
+\titleformat{\section}{\large\bfseries}{\thesection}{1em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{1em}{}
+\captionsetup{font=small,labelfont=bf,labelsep=period}
+\newcommand{\institute}[1]{\gdef\@institute{#1}}
+\newcommand{\email}[1]{\texttt{#1}}
+\newcommand{\keywords}[1]{\par\addvspace\baselineskip\noindent\textbf{Keywords:}\enspace\ignorespaces#1}
+\def\@institute{}
+\renewenvironment{abstract}{\small\quotation\noindent\textbf{Abstract.}\enspace}{\endquotation}
+\def\@maketitle{\newpage\null\vskip 1em\begin{center}{\Large\bfseries\@title\par}\vskip 1.2em
+  {\@author\par}\vskip 0.5em{\small\@institute\par}\end{center}\par\vskip 1em}
+\endinput
