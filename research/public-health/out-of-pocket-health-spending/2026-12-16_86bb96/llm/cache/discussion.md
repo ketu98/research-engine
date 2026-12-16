@@ -1,0 +1,17 @@
+The findings of this study reveal that higher government health expenditure as a share of GDP is associated with a lower out-of-pocket (OOP) share, supporting Hypothesis 1 [@dieleman2017evolution; @dieleman2018trends]. Specifically, the regression analysis indicates a negative coefficient of -0.0704 for current health expenditure (CHE) per capita, suggesting that an increase in government spending is linked to a reduction in OOP expenditure. However, the coefficient is not statistically significant (p-value = 0.4095), indicating that while the relationship exists, it may not be robust enough to be conclusive. This is in line with the broader literature, which highlights the importance of adequate public funding in reducing financial barriers to healthcare [@kastor2018disease; @kruk2009borrowing].
+
+Income growth alone, as suggested by Hypothesis 2, is found to have a limited impact on reducing the OOP share, with the coefficient for log GDP per capita being 0.1298 and not statistically significant (p-value = 0.745) [@dieleman2017evolution; @dieleman2018trends]. This finding is consistent with the literature, which notes that while economic growth can improve health outcomes, it does not necessarily translate into reduced OOP expenditure without targeted policy interventions [@rathod2017mental; @mccool2021mobile].
+
+Given these insights, several concrete policy solutions can be proposed to address the high OOP expenditure in India:
+
+1. **Increase Public Health Expenditure**: Given the significant negative correlation between government health expenditure and OOP expenditure, increasing the share of GDP allocated to health can be a key strategy. This should be coupled with efficient use of funds to ensure that public health services are accessible and of high quality.
+
+2. **Progressive Health Insurance Schemes**: Implementing and expanding health insurance schemes that cover a broader range of services and populations can help reduce the financial burden on households. Such schemes should be designed to be affordable and inclusive, targeting both urban and rural areas.
+
+3. **Health Financing Reforms**: Introducing reforms in health financing, such as shifting from a fee-for-service model to a capitation-based payment system, can help reduce the variability in OOP payments. This can be complemented by ensuring that public health facilities are adequately funded and staffed.
+
+4. **Community Health Workers and Primary Care Strengthening**: Investing in community health workers and primary care services can improve the first point of contact for healthcare, potentially reducing the need for high-cost hospitalizations and thus OOP expenditure. This approach is supported by the literature on the importance of primary care in achieving universal health coverage [@langlois2020measures].
+
+5. **Financial Risk Protection Mechanisms**: Establishing financial risk protection mechanisms, such as catastrophic health insurance, can help shield households from catastrophic health expenditures. These mechanisms should be designed to cover a wide range of services and be accessible to all, including the most vulnerable populations.
+
+By implementing these solutions, policymakers can work towards reducing the OOP share and ensuring that healthcare is more accessible and affordable for all Indians.

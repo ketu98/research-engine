@@ -1,0 +1,57 @@
+[
+  {
+    "indicator": "SH.XPD.OOPC.CH.ZS",
+    "label": "Out-of-pocket expenditure",
+    "unit": "% of current health expenditure",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/SH.XPD.OOPC.CH.ZS",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-16T02:20:53"
+  },
+  {
+    "indicator": "SH.XPD.CHEX.GD.ZS",
+    "label": "Current health expenditure",
+    "unit": "% of GDP",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/SH.XPD.CHEX.GD.ZS",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-16T02:20:53"
+  },
+  {
+    "indicator": "NY.GDP.PCAP.KD",
+    "label": "GDP per capita (constant 2015 US$)",
+    "unit": "US$",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/NY.GDP.PCAP.KD",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-16T02:20:53"
+  },
+  {
+    "indicator": "urban",
+    "status": "failed",
+    "error": "HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=90)"
+  },
+  {
+    "indicator": "life_exp",
+    "status": "failed",
+    "error": "worldbank unavailable"
+  }
+]

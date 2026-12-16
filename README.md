@@ -27,7 +27,18 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_42 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_43 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Out-of-Pocket Health Spending in India: Drivers, Evolution, and Policy Levers](research/public-health/out-of-pocket-health-spending/2026-12-16_86bb96)
+
+`public-health` · 2026-12-16 · [PDF](research/public-health/out-of-pocket-health-spending/2026-12-16_86bb96/paper/paper.pdf) · [Word](research/public-health/out-of-pocket-health-spending/2026-12-16_86bb96/paper/paper.docx) · [Notebook](research/public-health/out-of-pocket-health-spending/2026-12-16_86bb96/notebook/reproduce.ipynb) · [Explainer video](explainers/public-health/out-of-pocket-health-spending/2026-12-16_86bb96/README.md) · standards 30/32 · similarity 42.07%
+
+- **Problem:** In India, a significant portion of health care is financed out of pocket, despite global efforts to reduce this burden. This study examines the drivers and policy levers affecting out-of-pocket health spending to understand its evolution and identify effective interventions.
+- **What it does:** The research analyzed data from 2000 to 2023, using panel regression and machine learning models to forecast trends in out-of-pocket health spending. Comparisons were made with other countries like Bangladesh, Indonesia, and Vietnam.
+- **Answer:** India's out-of-pocket health spending has significantly reduced, but policy interventions are needed to further decrease financial burden on households.
+- **Proposed solutions:** (1) Increase government health expenditure as a share of GDP to further reduce out-of-pocket health spending. (2) Implement targeted subsidies and insurance schemes to protect vulnerable populations from high health costs. (3) Enhance primary health care services to improve access and reduce the need for expensive treatments. (4) Promote health savings accounts and community-based health financing mechanisms to improve financial protection. (5) Strengthen health information systems to monitor and evaluate the effectiveness of health financing policies.
+- **Models:** forecasting = Ridge autoregression (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
+- **Accuracy:** forecasting 87.44%, explanatory 91.38%; previous study 87.44% as reported, 87.44% on the same test
 
 ### [Jobless Growth and Youth Unemployment in India and Emerging Economies](research/labour-economics/youth-unemployment/2026-12-15_c88cc3)
 
@@ -229,16 +240,6 @@ _42 completed studies. Auto-updated after every run; full list in [research/INDE
 - **Proposed solutions:** (1) Increase the share of low-carbon energy sources to reduce carbon intensity of energy. (2) Implement policies to improve energy efficiency and reduce energy intensity of GDP. (3) Promote sustainable urban development and public transportation to decrease reliance on coal. (4) Enhance renewable energy infrastructure to meet the 2030 and 2035 targets. (5) Strengthen enforcement of existing environmental regulations and introduce new ones to curb emissions growth.
 - **Models:** forecasting = Theta (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
 - **Accuracy:** forecasting 94.45%, explanatory 98.19%; previous study 94.75% as reported, 93.92% on the same test
-
-### [Impact of Renewable Energy on Stunting and Education in India and Similar Economies](research/public-health/renewable-energy-on-stunting-and-education/2026-12-10_7a4ac2)
-
-`public-health` · 2026-12-10 · [PDF](research/public-health/renewable-energy-on-stunting-and-education/2026-12-10_7a4ac2/paper/paper.pdf) · [Word](research/public-health/renewable-energy-on-stunting-and-education/2026-12-10_7a4ac2/paper/paper.docx) · [Notebook](research/public-health/renewable-energy-on-stunting-and-education/2026-12-10_7a4ac2/notebook/reproduce.ipynb) · [Explainer video](explainers/public-health/renewable-energy-on-stunting-and-education/2026-12-10_7a4ac2/README.md) · standards 27/29 · similarity 30.97%
-
-- **Problem:** This study investigates whether increased renewable energy consumption can reduce stunting rates and improve educational outcomes in India and similar economies, addressing the critical health and education challenges in these regions.
-- **What it does:** We analyzed data from 2000 to 2023 on renewable energy consumption, stunting rates, school enrollment, and GDP growth across India and six similar economies, using statistical methods like panel regression and machine learning models.
-- **Answer:** Increased renewable energy consumption correlates with reduced stunting and improved education in India and similar economies.
-- **Proposed solutions:** (1) Increase investment in renewable energy infrastructure to reduce stunting rates. (2) Promote policies that enhance primary school enrollment through renewable energy. (3) Target countries with higher renewable energy consumption for more effective interventions. (4) Integrate renewable energy into broader health and education strategies. (5) Use machine learning models to forecast and optimize stunting reduction efforts.
-- **Models:** forecasting = None (best of 0); explanation = Country FE + trends (best of 7); writer = ollama (qwen2.5:7b)
 
 <!-- STUDIES:END -->
 

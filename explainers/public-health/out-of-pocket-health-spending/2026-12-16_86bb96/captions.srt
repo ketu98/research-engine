@@ -1,0 +1,203 @@
+1
+00:00:00,650 --> 00:00:02,207
+Health Costs in India.
+
+2
+00:00:02,557 --> 00:00:05,672
+Here is the research, explained in plain language.
+
+3
+00:00:07,050 --> 00:00:12,191
+In 2000, 71.7% of health costs were paid out of pocket.
+
+4
+00:00:12,541 --> 00:00:17,597
+By 2023, it was 43.9%, but still too high.
+
+5
+00:00:17,947 --> 00:00:24,027
+In 2023, out-of-pocket spending in India stood at 43.9%.
+
+6
+00:00:24,377 --> 00:00:28,793
+And current health expenditure is 3.3% of GDP.
+
+7
+00:00:30,150 --> 00:00:33,627
+High costs make it hard for families to pay medical bills.
+
+8
+00:00:33,977 --> 00:00:37,348
+Fewer people should have to pay so much out of their own pockets.
+
+9
+00:00:38,717 --> 00:00:41,789
+Many Indians pay too much for health care. Why?
+
+10
+00:00:42,139 --> 00:00:44,848
+How can we help more people afford medical bills?
+
+11
+00:00:46,217 --> 00:00:49,395
+Here is what the study actually did, step by step.
+
+12
+00:00:49,745 --> 00:00:53,543
+It collected 24 years of official data from the World Bank.
+
+13
+00:00:53,893 --> 00:00:56,986
+It put India side by side with 6 other countries.
+
+14
+00:00:57,336 --> 00:01:02,328
+It measured how fast things changed, and whether the change is real or just noise.
+
+15
+00:01:02,678 --> 00:01:06,390
+It tested which factors move out-of-pocket spending up or down.
+
+16
+00:01:06,740 --> 00:01:12,073
+And it made 9 forecasting models compete, then used the most accurate one to look ahead.
+
+17
+00:01:13,450 --> 00:01:15,797
+First, a quick guide to what was measured.
+
+18
+00:01:16,147 --> 00:01:19,091
+percentage of health costs paid by individuals
+
+19
+00:01:19,441 --> 00:01:23,409
+Current health expenditure is measured in % of GDP.
+
+20
+00:01:23,759 --> 00:01:30,201
+GDP per capita (constant 2015 US$) is measured in US$.
+
+21
+00:01:30,551 --> 00:01:34,861
+Urban population is measured in % of total population.
+
+22
+00:01:36,217 --> 00:01:38,073
+The first finding is the trend.
+
+23
+00:01:38,423 --> 00:01:47,767
+In 2000, out-of-pocket spending was 71.7%. By 2023 it was 43.9%.
+
+24
+00:01:48,117 --> 00:01:52,938
+So over 23 years, it fell by 27.8 percentage points.
+
+25
+00:01:54,317 --> 00:01:57,325
+Next, the study compared India with other countries.
+
+26
+00:01:57,675 --> 00:02:02,773
+In 2023, India was the second-highest of the 7 countries.
+
+27
+00:02:03,123 --> 00:02:10,035
+Bangladesh was highest at 79.3%, and Thailand was lowest at 9.9%.
+
+28
+00:02:11,417 --> 00:02:16,281
+The study then tested what goes with out-of-pocket spending rising or falling.
+
+29
+00:02:16,631 --> 00:02:24,204
+It compared changes inside each country over time, so fixed differences between countries do not distort the picture.
+
+30
+00:02:24,554 --> 00:02:31,786
+For current health expenditure, the study found no clear link once each country's own differences were taken into account.
+
+31
+00:02:32,136 --> 00:02:39,432
+For GDP per capita, the study found no clear link once each country's own differences were taken into account.
+
+32
+00:02:40,783 --> 00:02:42,831
+Finally, the study looked ahead.
+
+33
+00:02:43,181 --> 00:02:53,187
+Its best model expects about 33.9% by 2033, lower than the 43.9% of 2023.
+
+34
+00:02:53,537 --> 00:02:59,105
+The likely range is between 23.2% and 49.5%.
+
+35
+00:03:00,483 --> 00:03:05,689
+How reliable is that forecast? The study made 9 forecasting methods compete.
+
+36
+00:03:06,039 --> 00:03:10,049
+Each had to predict years it had not seen, like a practice exam.
+
+37
+00:03:10,399 --> 00:03:17,119
+The winner, a regression on the series' own past values, was off by about 12.6% on average.
+
+38
+00:03:17,469 --> 00:03:21,373
+Simply extending the past trend was off by about 14%.
+
+39
+00:03:22,750 --> 00:03:25,715
+Out-of-pocket spending has dropped, but not enough.
+
+40
+00:03:26,065 --> 00:03:29,543
+India still has high health costs compared to other countries.
+
+41
+00:03:30,917 --> 00:03:34,351
+Based on these findings, the study proposes solutions.
+
+42
+00:03:34,701 --> 00:03:39,928
+no clear link to GDP per capita. More government money can help lower costs.
+
+43
+00:03:40,278 --> 00:03:44,886
+protect vulnerable populations. Help poor people pay for health care.
+
+44
+00:03:45,236 --> 00:03:49,396
+reduce expensive treatments. Better basic care can save money.
+
+45
+00:03:50,750 --> 00:03:52,201
+A few honest limits.
+
+46
+00:03:52,551 --> 00:03:57,159
+The study finds patterns in the data; it does not prove what causes what.
+
+47
+00:03:57,509 --> 00:04:01,498
+It compares only 7 countries, so some results are uncertain.
+
+48
+00:04:01,848 --> 00:04:07,373
+And forecasts assume the past pattern continues, so new policies can change the outcome.
+
+49
+00:04:08,750 --> 00:04:12,142
+Government spending and better care can reduce health costs.
+
+50
+00:04:12,492 --> 00:04:16,268
+The full paper, with all the data and methods, is in this folder.
+
+51
+00:04:16,618 --> 00:04:19,733
+Research by Aniket Ghosh. Thanks for watching.
