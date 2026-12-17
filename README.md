@@ -27,7 +27,18 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_47 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_48 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Jobless Growth and Youth Unemployment in India and Emerging Economies](research/labour-economics/youth-unemployment/2026-12-17_4cb42f)
+
+`labour-economics` · 2026-12-17 · [PDF](research/labour-economics/youth-unemployment/2026-12-17_4cb42f/paper/paper.pdf) · [Word](research/labour-economics/youth-unemployment/2026-12-17_4cb42f/paper/paper.docx) · [Notebook](research/labour-economics/youth-unemployment/2026-12-17_4cb42f/notebook/reproduce.ipynb) · [Explainer video](explainers/labour-economics/youth-unemployment/2026-12-17_4cb42f/README.md) · standards 30/32 · similarity 48.36%
+
+- **Problem:** Youth unemployment remains high in India and emerging economies despite economic growth, a phenomenon known as jobless growth. This issue is particularly critical as it affects the future workforce and social stability.
+- **What it does:** We analyzed data from 1995 to 2024, using World Bank WDI to examine the relationship between GDP growth, tertiary education enrolment, and female labour-force participation on youth unemployment rates in India and six other emerging economies.
+- **Answer:** Jobless growth persists in India and emerging economies, driven by weak GDP-youth unemployment link and rising tertiary enrolment.
+- **Proposed solutions:** (1) Implement policies that link educational programs to job creation to reduce educated youth unemployment. (2) Increase female labour-force participation to leverage the potential of female workers. (3) Focus on economic growth strategies that directly impact youth employment. (4) Develop targeted interventions to address the specific challenges faced by emerging economies. (5) Enhance predictive models to better forecast and mitigate youth unemployment trends.
+- **Models:** forecasting = Theta (best of 9); explanation = Gradient boosting (best of 7); writer = ollama (qwen2.5:7b)
+- **Accuracy:** forecasting 83.49%, explanatory 83.25%; previous study 83.49% as reported, 83.49% on the same test
 
 ### [Growth, Inflation, and Debt Sustainability in Emerging Markets: Evidence from IND](research/macroeconomics/public-debt-sustainability/2026-12-17_cd5705)
 
@@ -232,16 +243,6 @@ _47 completed studies. Auto-updated after every run; full list in [research/INDE
 - **Proposed solutions:** (1) Increase sanitation access to reduce stunting by 0.47% for every 1% increase in sanitation services. (2) Address undernourishment more effectively to reduce stunting, given its stronger impact on stunting prevalence. (3) Boost economic growth to further reduce stunting, as higher GDP per capita is associated with a 0.29% decrease in stunting prevalence. (4) Implement targeted interventions to reduce undernourishment, as it declines faster than stunting. (5) Focus on countries like Bangladesh, Ethiopia, and Indonesia, which have shown significant improvements in reducing stunting.
 - **Models:** forecasting = Gradient-boosting AR (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
 - **Accuracy:** forecasting 99.27%, explanatory 97.27%; previous study 99.27% as reported, 99.27% on the same test
-
-### [Impact of Digital Access on Agricultural Productivity and Stunting in India and Similar Economies](research/agriculture/digital-access-agricultural-productivity-stunting/2026-12-11_556d3e)
-
-`agriculture` · 2026-12-11 · [PDF](research/agriculture/digital-access-agricultural-productivity-stunting/2026-12-11_556d3e/paper/paper.pdf) · [Word](research/agriculture/digital-access-agricultural-productivity-stunting/2026-12-11_556d3e/paper/paper.docx) · [Notebook](research/agriculture/digital-access-agricultural-productivity-stunting/2026-12-11_556d3e/notebook/reproduce.ipynb) · [Explainer video](explainers/agriculture/digital-access-agricultural-productivity-stunting/2026-12-11_556d3e/README.md) · standards 28/29 · similarity 30.4%
-
-- **Problem:** This study investigates how digital access impacts agricultural productivity and stunting in India and similar economies, addressing the relevance of digital infrastructure in development.
-- **What it does:** The research analyzed data on digital access, agricultural productivity, and health indicators from 2000 to 2023 across India and six other countries, using statistical models to assess correlations and impacts.
-- **Answer:** Digital access significantly boosts agricultural productivity and reduces stunting in India and similar economies.
-- **Proposed solutions:** (1) Increase investment in digital infrastructure to enhance agricultural productivity. (2) Promote digital literacy programs to improve Internet usage and its benefits. (3) Implement policies to boost mobile subscription rates for better connectivity. (4) Monitor and support the growth of agricultural technology to leverage digital tools. (5) Integrate digital health interventions to reduce stunting rates.
-- **Models:** forecasting = None (best of 0); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
 
 <!-- STUDIES:END -->
 

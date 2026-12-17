@@ -1,0 +1,243 @@
+{
+  "similarity_index_pct": 48.36,
+  "largest_single_source_pct": 27.28,
+  "words_checked": 3131,
+  "sources_checked": 73,
+  "per_source": [
+    {
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-15_c88cc3",
+      "matched_words": 854,
+      "pct": 27.28
+    },
+    {
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-09_3369fc",
+      "matched_words": 849,
+      "pct": 27.12
+    },
+    {
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-12_9840ec",
+      "matched_words": 834,
+      "pct": 26.64
+    },
+    {
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-04_fd2b6b",
+      "matched_words": 812,
+      "pct": 25.93
+    },
+    {
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-12_28bb26",
+      "matched_words": 463,
+      "pct": 14.79
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-16_7597c6",
+      "matched_words": 443,
+      "pct": 14.15
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-14_68849e",
+      "matched_words": 430,
+      "pct": 13.73
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-12_556969",
+      "matched_words": 413,
+      "pct": 13.19
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-02_d2b935",
+      "matched_words": 409,
+      "pct": 13.06
+    },
+    {
+      "source": "own-paper:macroeconomics/public-debt-sustainability/2026-12-08_237540",
+      "matched_words": 405,
+      "pct": 12.94
+    },
+    {
+      "source": "own-paper:macroeconomics/public-debt-sustainability/2026-12-11_8ad571",
+      "matched_words": 399,
+      "pct": 12.74
+    },
+    {
+      "source": "own-paper:macroeconomics/public-debt-sustainability/2026-12-04_477d15",
+      "matched_words": 398,
+      "pct": 12.71
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-16_86bb96",
+      "matched_words": 396,
+      "pct": 12.65
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-07_2bbdb7",
+      "matched_words": 395,
+      "pct": 12.62
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-11_1eed74",
+      "matched_words": 393,
+      "pct": 12.55
+    }
+  ],
+  "paraphrase_flags": [
+    {
+      "sentence": "Jobless Growth and Youth Unemployment in India and Emerging Economies\n\nThis study examines youth unemployment (15-24) in India and six other emerging economies, focusing on the relationship between GDP growth, tertiary enrolment, and female labour-force participation.",
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-09_3369fc",
+      "match": "Jobless Growth and Youth Unemployment in India and Emerging Economies\n\nThis study investigates the persistence of youth unemployment (15-24) in India and six other emerging economies, focusing on the relationship between GDP growth, tertiary school enrolment, and female labour-force participation.",
+      "cosine": 0.851
+    },
+    {
+      "sentence": "Youth unemployment remains a pressing issue in India and emerging economies, despite economic growth.",
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-15_c88cc3",
+      "match": "Youth unemployment remains a pressing issue in India and emerging economies, despite economic growth.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The role of tertiary education and female participation in the labor market is also a recurring theme.",
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-04_fd2b6b",
+      "match": "The role of tertiary education and female participation in the labor market is a recurring theme.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The study assembles an annual country panel for India and 6 comparator economies (Bangladesh, Indonesia, Viet Nam, Brazil, South Africa, Egypt, Arab Rep.) covering 1995--2024.",
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-04_fd2b6b",
+      "match": "The study assembles an annual country panel for India and 6 comparator economies (Bangladesh, Indonesia, Viet Nam, Brazil, South Africa, Egypt, Arab Rep.) covering 1995--2024.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The outcome variable is youth unemployment (15-24) (% of labour force).",
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-04_fd2b6b",
+      "match": "The outcome variable is youth unemployment (15-24) (% of labour force).",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "All series were retrieved programmatically from World Bank WDI; Table lists each series, its unit, coverage and source.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "All series were retrieved programmatically from World Bank WDI; Table lists each series, its unit, coverage and source.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Raw downloads, the processed panel and the provenance log are archived with the paper for reproducibility.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "Raw downloads, the processed panel and the provenance log are archived with the paper for reproducibility.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Long-run trends are estimated by ordinary least squares of each country's outcome on calendar year, with heteroskedasticity- and autocorrelation-consistent (HAC) standard errors.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "Long-run trends are estimated by ordinary least squares of each country's outcome on calendar year, with heteroskedasticity- and autocorrelation-consistent (HAC) standard errors.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Because levels of trending series are spuriously correlated, associations between variables are measured on annual growth rates, , or on first differences for percentage shares.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "Because levels of trending series are spuriously correlated, associations between variables are measured on annual growth rates, , or on first differences for percentage shares.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Associations between the outcome and its proximate drivers are estimated with a two-way fixed-effects model on 158 country-year observations (1995--2024):\n\nwhere  and  are country and year effects, continuous drivers enter in logarithms (coefficients are elasticities) and percentage shares enter in levels.",
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-04_fd2b6b",
+      "match": "Associations between the outcome and its proximate drivers are estimated with a two-way fixed-effects model on 158 country-year observations (1995--2024):\n\nwhere  and  are country and year effects, continuous drivers enter in logarithms (coefficients are elasticities) and percentage shares enter in levels.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Standard errors are clustered by country; with few clusters, inference is treated as indicative.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "Standard errors are clustered by country; with few clusters, inference is treated as indicative.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Because no single specification is correct a priori, 7 explanatory models were compared: pooled OLS, country fixed effects, country fixed effects with country-specific trends, first-difference OLS, ridge regression, random forest and gradient boosting.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "Because no single specification is correct a priori, 7 explanatory models were compared: pooled OLS, country fixed effects, country fixed effects with country-specific trends, first-difference OLS, ridge regression, random forest and gradient boosting.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Each was evaluated with blocked time-series cross-validation (3 folds of 4 years: training on earlier years, testing on the following block) by the root-mean-square error of the log outcome, and driver importance was measured by permutation importance.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "Each was evaluated with blocked time-series cross-validation (3 folds of 4 years: training on earlier years, testing on the following block) by the root-mean-square error of the log outcome, and driver importance was measured by permutation importance.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The two-way fixed-effects model is retained for inference on elasticities.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "The two-way fixed-effects model is retained for inference on elasticities.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Eight methods were fitted to log values: a naive drift benchmark, a log-linear trend, Holt's linear exponential smoothing ETS(A,A,N), damped ETS(A,Ad,N), an automatically ordered ARIMA with drift (selected by AIC), the Theta method, and two machine-learning autoregressions on annual growth rates (ridge and gradient boosting), plus an equal-weight ensemble of the three best.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "Eight methods were fitted to log values: a naive drift benchmark, a log-linear trend, Holt's linear exponential smoothing ETS(A,A,N), damped ETS(A,Ad,N), an automatically ordered ARIMA with drift (selected by AIC), the Theta method, and two machine-learning autoregressions on annual growth rates (ridge and gradient boosting), plus an equal-weight ensemble of the three best.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Each was scored by rolling-origin cross-validation (expanding window, 6 origins, horizons 1--5 years) using mean absolute percentage error (MAPE), RMSE and the mean absolute scaled error (MASE).",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "Each was scored by rolling-origin cross-validation (expanding window, 6 origins, horizons 1--5 years) using mean absolute percentage error (MAPE), RMSE and the mean absolute scaled error (MASE).",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The model with the lowest MAPE produces the forecast; its 95\\% prediction intervals are model-based.",
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-04_fd2b6b",
+      "match": "The model with the lowest MAPE produces the forecast; its 95\\% prediction intervals are model-based.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The same competition selects the projection model for emissions intensity.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "The same competition selects the projection model for emissions intensity.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "illustrates the trends in youth unemployment and GDP growth across India and six other emerging economies from 1995 to 2024.",
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-09_3369fc",
+      "match": "illustrates the trends in youth unemployment and GDP growth across India and six other emerging economies from 1995 to 2024.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The tertiary school enrolment rate has seen a significant increase, from 5.48% in 1995 to 34.42% in 2024, indicating a 28.94 percentage point rise.",
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-04_fd2b6b",
+      "match": "The tertiary school enrolment rate has seen a significant increase from 5.48% in 1995 to 34.42% in 2024, indicating a 28.94 percentage point rise.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Female labour-force participation has also shown a modest increase, from 31.33% to 32.42% over the same period.",
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-04_fd2b6b",
+      "match": "Female labour-force participation has also shown a modest increase, rising from 31.33% to 32.42% over the same period.",
+      "cosine": 0.891
+    },
+    {
+      "sentence": "This model was selected based on the RMSE of the log outcome in a blocked time-series cross-validation scheme.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-07_2bbdb7",
+      "match": "This model was selected based on the RMSE of the log outcome using a blocked time-series cross-validation scheme.",
+      "cosine": 0.863
+    },
+    {
+      "sentence": "Measured as 100% minus the cross-validated MAPE, the selected forecasting model (Theta) is 83.49% accurate on held-out years, against 82.74% for the naive drift baseline; the selected explanatory model (Gradient boosting) reaches 83.25%; The previous study of this topic (2026-12-15, Theta) reported 83.49%; re-scored on the same test, its model reaches 83.49% (Table).",
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-12_9840ec",
+      "match": "Measured as 100% minus the cross-validated MAPE, the selected forecasting model (Theta) is 83.49% accurate on held-out years, against 82.74% for the naive drift baseline; the selected explanatory model (Gradient boosting) reaches 83.25%; The previous study of this topic (2026-12-09, Theta) reported 83.49%; re-scored on the same test, its model reaches 83.49% (Table).",
+      "cosine": 0.96
+    },
+    {
+      "sentence": "This result is consistent with the broader literature, such as , which suggests that while economic growth can create jobs, it does not necessarily reduce unemployment, especially among the youth.",
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-12_9840ec",
+      "match": "These results are consistent with the broader literature, such as , which suggests that while economic growth can create jobs, it does not necessarily reduce unemployment, especially among educated youth.",
+      "cosine": 0.835
+    },
+    {
+      "sentence": "The second hypothesis, that rising tertiary enrolment without matching demand raises educated youth unemployment (H2), is also supported.",
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-12_9840ec",
+      "match": "The second hypothesis, which posits that rising tertiary enrolment without matching demand raises educated youth unemployment (H2), is supported by the data.",
+      "cosine": 0.856
+    },
+    {
+      "sentence": "Increase Female Labour-Force Participation: Increasing female labour-force participation can help reduce overall unemployment rates.",
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-04_fd2b6b",
+      "match": "Increase Female Labour Force Participation: Policies aimed at increasing female labour force participation can help reduce overall unemployment rates.",
+      "cosine": 0.894
+    }
+  ],
+  "verdict": "FAIL",
+  "thresholds": "PASS if overall < 15%, no single source >= 5%, and at most 2 near-identical sentences (common editorial screening levels; each journal sets its own)."
+}
