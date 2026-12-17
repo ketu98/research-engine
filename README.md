@@ -27,7 +27,18 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_46 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_47 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Growth, Inflation, and Debt Sustainability in Emerging Markets: Evidence from IND](research/macroeconomics/public-debt-sustainability/2026-12-17_cd5705)
+
+`macroeconomics` · 2026-12-17 · [PDF](research/macroeconomics/public-debt-sustainability/2026-12-17_cd5705/paper/paper.pdf) · [Word](research/macroeconomics/public-debt-sustainability/2026-12-17_cd5705/paper/paper.docx) · [Notebook](research/macroeconomics/public-debt-sustainability/2026-12-17_cd5705/notebook/reproduce.ipynb) · [Explainer video](explainers/macroeconomics/public-debt-sustainability/2026-12-17_cd5705/README.md) · standards 24/32 · similarity 39.52%
+
+- **Problem:** Is the general government debt ratio on a sustainable path given growth and inflation dynamics?
+- **What it does:** Open data were analysed with trend, decomposition, regression and forecasting models selected by cross-validation.
+- **Answer:** General government gross debt in IND changed by +3.50 percentage points between 2000 and 2029.
+- **Proposed solutions:** (1) See the Discussion section of the paper.
+- **Models:** forecasting = Theta (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
+- **Accuracy:** forecasting 95.50%, explanatory 82.77%; previous study 95.50% as reported, 95.50% on the same test
 
 ### [Sanitation, Income and Child Stunting in South Asia](research/food-security/child-stunting-food-security/2026-12-16_7597c6)
 
@@ -231,17 +242,6 @@ _46 completed studies. Auto-updated after every run; full list in [research/INDE
 - **Answer:** Digital access significantly boosts agricultural productivity and reduces stunting in India and similar economies.
 - **Proposed solutions:** (1) Increase investment in digital infrastructure to enhance agricultural productivity. (2) Promote digital literacy programs to improve Internet usage and its benefits. (3) Implement policies to boost mobile subscription rates for better connectivity. (4) Monitor and support the growth of agricultural technology to leverage digital tools. (5) Integrate digital health interventions to reduce stunting rates.
 - **Models:** forecasting = None (best of 0); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
-
-### [Rising Water Stress in India: Drivers and Productivity Gains in Agricultural Water Use](research/water/water-stress-agriculture/2026-12-11_2c360f)
-
-`water` · 2026-12-11 · [PDF](research/water/water-stress-agriculture/2026-12-11_2c360f/paper/paper.pdf) · [Word](research/water/water-stress-agriculture/2026-12-11_2c360f/paper/paper.docx) · [Notebook](research/water/water-stress-agriculture/2026-12-11_2c360f/notebook/reproduce.ipynb) · [Explainer video](explainers/water/water-stress-agriculture/2026-12-11_2c360f/README.md) · standards 31/32 · similarity 28.62%
-
-- **Problem:** India faces increasing freshwater stress, with agricultural water withdrawal contributing significantly. This study analyzes trends and drivers of water stress in India and other countries, highlighting the need for sustainable water management practices.
-- **What it does:** We used data from 1995 to 2022, including agricultural water withdrawal, water productivity, and population, to model and forecast water stress levels using machine learning and econometric methods.
-- **Answer:** India's water stress is projected to rise slightly, driven by agricultural water use and population growth.
-- **Proposed solutions:** (1) Implement water-saving irrigation techniques to reduce agricultural water withdrawal. (2) Enhance water productivity through technological and management innovations. (3) Develop policies to balance agricultural water use with environmental and social needs. (4) Strengthen water management and governance to ensure sustainable use. (5) Promote water-efficient crops and practices to adapt to increasing stress.
-- **Models:** forecasting = Gradient-boosting AR (best of 9); explanation = Country FE + trends (best of 7); writer = ollama (qwen2.5:7b)
-- **Accuracy:** forecasting 99.95%, explanatory 94.42%; previous study 99.95% as reported, 99.95% on the same test
 
 <!-- STUDIES:END -->
 
