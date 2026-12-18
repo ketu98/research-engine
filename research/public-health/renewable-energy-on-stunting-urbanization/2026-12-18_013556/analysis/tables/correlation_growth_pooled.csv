@@ -1,0 +1,4 @@
+indicator,sh_sta_stnt_me_zs,sh_xpd_chex_gd_zs,eg_fec_rnew_zs
+sh_sta_stnt_me_zs,1.0,-0.021506187713301587,0.02235483728508768
+sh_xpd_chex_gd_zs,-0.021506187713301587,1.0,0.20822966961965025
+eg_fec_rnew_zs,0.02235483728508768,0.20822966961965025,1.0

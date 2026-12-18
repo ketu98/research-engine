@@ -2,7 +2,11 @@
 
 Plain-language video explainers of every study in [research/](../research), for readers with no technical background. Each folder has the video (with captions), subtitles, the script and the paper.
 
-_49 explainers. Auto-updated after every run._
+_50 explainers. Auto-updated after every run._
+
+### [Renewable Energy and Stunting](public-health/renewable-energy-on-stunting-urbanization/2026-12-18_013556/README.md)
+
+`public-health` · 2026-12-18 · [Watch](public-health/renewable-energy-on-stunting-urbanization/2026-12-18_013556/explainer.mp4) · [Vertical](public-health/renewable-energy-on-stunting-urbanization/2026-12-18_013556/explainer_vertical.mp4) · [Captions](public-health/renewable-energy-on-stunting-urbanization/2026-12-18_013556/captions.srt) · [Script](public-health/renewable-energy-on-stunting-urbanization/2026-12-18_013556/script.md) · [Paper](public-health/renewable-energy-on-stunting-urbanization/2026-12-18_013556/paper.pdf)
 
 ### [Health Costs in India](public-health/out-of-pocket-health-spending/2026-12-18_ade66c/README.md)
 

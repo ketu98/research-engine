@@ -1,0 +1,526 @@
+{
+  "focus_country": "IND",
+  "focus_name": "India",
+  "countries": {
+    "BGR": "Bulgaria",
+    "BRA": "Brazil",
+    "CHN": "China",
+    "IND": "India",
+    "PAK": "Pakistan",
+    "RUS": "Russian Federation",
+    "ZAF": "South Africa"
+  },
+  "target": "sh_sta_stnt_me_zs",
+  "indicators": {
+    "sh_sta_stnt_me_zs": {
+      "label": "Prevalence of stunting, height for age",
+      "unit": "% of children under 5"
+    },
+    "sh_xpd_chex_gd_zs": {
+      "label": "Current health expenditure",
+      "unit": "% of GDP"
+    },
+    "eg_fec_rnew_zs": {
+      "label": "Renewable energy consumption",
+      "unit": "% of total final energy consumption"
+    },
+    "sl_urm_totl_in_zs": {
+      "label": "Urban population",
+      "unit": "% of total population"
+    },
+    "ag_lnd_frst_zs": {
+      "label": "Forest area",
+      "unit": "% of land area"
+    }
+  },
+  "coverage": {
+    "ag_lnd_frst_zs": {
+      "countries": 7,
+      "years": [
+        2000,
+        2023
+      ],
+      "obs": 168
+    },
+    "eg_fec_rnew_zs": {
+      "countries": 7,
+      "years": [
+        2000,
+        2021
+      ],
+      "obs": 154
+    },
+    "sh_sta_stnt_me_zs": {
+      "countries": 7,
+      "years": [
+        2000,
+        2023
+      ],
+      "obs": 168
+    },
+    "sh_xpd_chex_gd_zs": {
+      "countries": 7,
+      "years": [
+        2000,
+        2023
+      ],
+      "obs": 168
+    },
+    "sl_urm_totl_in_zs": {
+      "countries": 7,
+      "years": [
+        2000,
+        2023
+      ],
+      "obs": 168
+    }
+  },
+  "descriptive": {
+    "focus": [
+      {
+        "indicator": "sh_sta_stnt_me_zs",
+        "label": "Prevalence of stunting, height for age",
+        "unit": "% of children under 5",
+        "first_year": 2000,
+        "first_value": 362.0,
+        "last_year": 2023,
+        "last_value": 80.0,
+        "change_pct": null,
+        "change_pp": -282.0,
+        "cagr_pct": null,
+        "mean": 194.0,
+        "sd": 89.1228,
+        "n": 24
+      },
+      {
+        "indicator": "sh_xpd_chex_gd_zs",
+        "label": "Current health expenditure",
+        "unit": "% of GDP",
+        "first_year": 2000,
+        "first_value": 4.1057,
+        "last_year": 2023,
+        "last_value": 3.3394,
+        "change_pct": null,
+        "change_pp": -0.77,
+        "cagr_pct": null,
+        "mean": 3.569,
+        "sd": 0.4022,
+        "n": 24
+      },
+      {
+        "indicator": "eg_fec_rnew_zs",
+        "label": "Renewable energy consumption",
+        "unit": "% of total final energy consumption",
+        "first_year": 2000,
+        "first_value": 46.9,
+        "last_year": 2021,
+        "last_value": 34.9,
+        "change_pct": null,
+        "change_pp": -12.0,
+        "cagr_pct": null,
+        "mean": 38.5045,
+        "sd": 5.2891,
+        "n": 22
+      },
+      {
+        "indicator": "sl_urm_totl_in_zs",
+        "label": "Urban population",
+        "unit": "% of total population",
+        "first_year": 2000,
+        "first_value": 7.589,
+        "last_year": 2023,
+        "last_value": 4.172,
+        "change_pct": null,
+        "change_pp": -3.42,
+        "cagr_pct": null,
+        "mean": 7.2718,
+        "sd": 0.9245,
+        "n": 24
+      },
+      {
+        "indicator": "ag_lnd_frst_zs",
+        "label": "Forest area",
+        "unit": "% of land area",
+        "first_year": 2000,
+        "first_value": 22.7335,
+        "last_year": 2023,
+        "last_value": 24.4071,
+        "change_pct": null,
+        "change_pp": 1.67,
+        "cagr_pct": null,
+        "mean": 23.5645,
+        "sd": 0.5543,
+        "n": 24
+      }
+    ],
+    "latest_by_country": [
+      {
+        "iso3": "PAK",
+        "country": "Pakistan",
+        "sh_sta_stnt_me_zs": 155.0,
+        "sh_sta_stnt_me_zs_year": 2023,
+        "sh_xpd_chex_gd_zs": 2.5199,
+        "sh_xpd_chex_gd_zs_year": 2023,
+        "eg_fec_rnew_zs": 41.6,
+        "eg_fec_rnew_zs_year": 2021,
+        "sl_urm_totl_in_zs": 5.237,
+        "sl_urm_totl_in_zs_year": 2023,
+        "ag_lnd_frst_zs": 4.0874,
+        "ag_lnd_frst_zs_year": 2023
+      },
+      {
+        "iso3": "ZAF",
+        "country": "South Africa",
+        "sh_sta_stnt_me_zs": 118.0,
+        "sh_sta_stnt_me_zs_year": 2023,
+        "sh_xpd_chex_gd_zs": 8.9097,
+        "sh_xpd_chex_gd_zs_year": 2023,
+        "eg_fec_rnew_zs": 9.7,
+        "eg_fec_rnew_zs_year": 2021,
+        "sl_urm_totl_in_zs": 32.098,
+        "sl_urm_totl_in_zs_year": 2023,
+        "ag_lnd_frst_zs": 18.7177,
+        "ag_lnd_frst_zs_year": 2023
+      },
+      {
+        "iso3": "IND",
+        "country": "India",
+        "sh_sta_stnt_me_zs": 80.0,
+        "sh_sta_stnt_me_zs_year": 2023,
+        "sh_xpd_chex_gd_zs": 3.3394,
+        "sh_xpd_chex_gd_zs_year": 2023,
+        "eg_fec_rnew_zs": 34.9,
+        "eg_fec_rnew_zs_year": 2021,
+        "sl_urm_totl_in_zs": 4.172,
+        "sl_urm_totl_in_zs_year": 2023,
+        "ag_lnd_frst_zs": 24.4071,
+        "ag_lnd_frst_zs_year": 2023
+      },
+      {
+        "iso3": "BRA",
+        "country": "Brazil",
+        "sh_sta_stnt_me_zs": 67.0,
+        "sh_sta_stnt_me_zs_year": 2023,
+        "sh_xpd_chex_gd_zs": 9.7309,
+        "sh_xpd_chex_gd_zs_year": 2023,
+        "eg_fec_rnew_zs": 46.5,
+        "eg_fec_rnew_zs_year": 2021,
+        "sl_urm_totl_in_zs": 7.947,
+        "sl_urm_totl_in_zs_year": 2023,
+        "ag_lnd_frst_zs": 58.9364,
+        "ag_lnd_frst_zs_year": 2023
+      },
+      {
+        "iso3": "CHN",
+        "country": "China",
+        "sh_sta_stnt_me_zs": 16.0,
+        "sh_sta_stnt_me_zs_year": 2023,
+        "sh_xpd_chex_gd_zs": 5.9439,
+        "sh_xpd_chex_gd_zs_year": 2023,
+        "eg_fec_rnew_zs": 15.2,
+        "eg_fec_rnew_zs_year": 2021,
+        "sl_urm_totl_in_zs": 4.67,
+        "sl_urm_totl_in_zs_year": 2023,
+        "ag_lnd_frst_zs": 23.8524,
+        "ag_lnd_frst_zs_year": 2023
+      },
+      {
+        "iso3": "RUS",
+        "country": "Russian Federation",
+        "sh_sta_stnt_me_zs": 9.0,
+        "sh_sta_stnt_me_zs_year": 2023,
+        "sh_xpd_chex_gd_zs": 7.0444,
+        "sh_xpd_chex_gd_zs_year": 2023,
+        "eg_fec_rnew_zs": 3.5,
+        "eg_fec_rnew_zs_year": 2021,
+        "sl_urm_totl_in_zs": 3.076,
+        "sl_urm_totl_in_zs_year": 2023,
+        "ag_lnd_frst_zs": 50.7393,
+        "ag_lnd_frst_zs_year": 2023
+      },
+      {
+        "iso3": "BGR",
+        "country": "Bulgaria",
+        "sh_sta_stnt_me_zs": 6.0,
+        "sh_sta_stnt_me_zs_year": 2023,
+        "sh_xpd_chex_gd_zs": 7.9185,
+        "sh_xpd_chex_gd_zs_year": 2023,
+        "eg_fec_rnew_zs": 20.4,
+        "eg_fec_rnew_zs_year": 2021,
+        "sl_urm_totl_in_zs": 4.319,
+        "sl_urm_totl_in_zs_year": 2023,
+        "ag_lnd_frst_zs": 36.2362,
+        "ag_lnd_frst_zs_year": 2023
+      }
+    ]
+  },
+  "trend": {
+    "BGR": {
+      "country": "Bulgaria",
+      "slope_per_year": -0.4226,
+      "ci95": [
+        -0.6211,
+        -0.2241
+      ],
+      "p_value": 3e-05,
+      "r2": 0.676,
+      "recent10_slope": 0.1636,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "BRA": {
+      "country": "Brazil",
+      "slope_per_year": 0.7561,
+      "ci95": [
+        -0.4363,
+        1.9485
+      ],
+      "p_value": 0.21393,
+      "r2": 0.123,
+      "recent10_slope": 4.3515,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "CHN": {
+      "country": "China",
+      "slope_per_year": -1.6039,
+      "ci95": [
+        -1.7776,
+        -1.4302
+      ],
+      "p_value": 0.0,
+      "r2": 0.978,
+      "recent10_slope": -1.1939,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "IND": {
+      "country": "India",
+      "slope_per_year": -12.0809,
+      "ci95": [
+        -14.4436,
+        -9.7182
+      ],
+      "p_value": 0.0,
+      "r2": 0.919,
+      "recent10_slope": -3.9879,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "PAK": {
+      "country": "Pakistan",
+      "slope_per_year": -10.5535,
+      "ci95": [
+        -13.0393,
+        -8.0677
+      ],
+      "p_value": 0.0,
+      "r2": 0.901,
+      "recent10_slope": -4.9758,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "RUS": {
+      "country": "Russian Federation",
+      "slope_per_year": -1.7004,
+      "ci95": [
+        -2.2168,
+        -1.184
+      ],
+      "p_value": 0.0,
+      "r2": 0.828,
+      "recent10_slope": -0.1273,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "ZAF": {
+      "country": "South Africa",
+      "slope_per_year": -5.963,
+      "ci95": [
+        -9.3738,
+        -2.5523
+      ],
+      "p_value": 0.00061,
+      "r2": 0.552,
+      "recent10_slope": -2.1212,
+      "years": [
+        2000,
+        2023
+      ]
+    }
+  },
+  "correlation": {
+    "method": "Pearson correlation of annual log-growth rates (first differences for % shares)",
+    "pooled": {
+      "sh_sta_stnt_me_zs": {
+        "sh_sta_stnt_me_zs": 1.0,
+        "sh_xpd_chex_gd_zs": -0.022,
+        "eg_fec_rnew_zs": 0.022
+      },
+      "sh_xpd_chex_gd_zs": {
+        "sh_sta_stnt_me_zs": -0.022,
+        "sh_xpd_chex_gd_zs": 1.0,
+        "eg_fec_rnew_zs": 0.208
+      },
+      "eg_fec_rnew_zs": {
+        "sh_sta_stnt_me_zs": 0.022,
+        "sh_xpd_chex_gd_zs": 0.208,
+        "eg_fec_rnew_zs": 1.0
+      }
+    },
+    "focus_with_target": {
+      "sh_xpd_chex_gd_zs": 0.061,
+      "eg_fec_rnew_zs": 0.139
+    },
+    "pooled_with_target": {
+      "sh_xpd_chex_gd_zs": -0.022,
+      "eg_fec_rnew_zs": 0.022
+    },
+    "spearman_pooled_with_target": {
+      "sh_xpd_chex_gd_zs": 0.073,
+      "eg_fec_rnew_zs": 0.227
+    },
+    "n_obs": 161
+  },
+  "panel_regression": {
+    "model": "two-way fixed effects OLS: log sh_sta_stnt_me_zs on drivers, country and year effects; standard errors clustered by country",
+    "dependent": "log sh_sta_stnt_me_zs",
+    "coefficients": [
+      {
+        "term": "Current health expenditure (pp)",
+        "id": "sh_xpd_chex_gd_zs",
+        "coef": 0.1285,
+        "se": 0.0392,
+        "p_value": 0.001,
+        "ci95": [
+          0.0517,
+          0.2052
+        ]
+      },
+      {
+        "term": "Renewable energy consumption (pp)",
+        "id": "eg_fec_rnew_zs",
+        "coef": 0.0023,
+        "se": 0.011,
+        "p_value": 0.8374,
+        "ci95": [
+          -0.0194,
+          0.0239
+        ]
+      }
+    ],
+    "n_obs": 154,
+    "n_countries": 7,
+    "years": [
+      2000,
+      2021
+    ],
+    "r2_within": 0.1,
+    "r2_overall": 0.9804,
+    "note": "Few clusters: treat p-values as indicative."
+  },
+  "regression_models": {
+    "leaderboard": [
+      {
+        "model": "first_difference_ols",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.1796,
+        "mape": 10.674,
+        "rank": 1
+      },
+      {
+        "model": "gradient_boosting",
+        "family": "machine learning",
+        "folds": 3,
+        "rmse_log": 0.198,
+        "mape": 16.395,
+        "rank": 2
+      },
+      {
+        "model": "random_forest",
+        "family": "machine learning",
+        "folds": 3,
+        "rmse_log": 0.2476,
+        "mape": 23.203,
+        "rank": 3
+      },
+      {
+        "model": "country_fe_with_trends",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.2726,
+        "mape": 18.885,
+        "rank": 4
+      },
+      {
+        "model": "ridge_fe",
+        "family": "regularised linear",
+        "folds": 3,
+        "rmse_log": 0.4253,
+        "mape": 44.718,
+        "rank": 5
+      },
+      {
+        "model": "country_fixed_effects",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.4294,
+        "mape": 45.97,
+        "rank": 6
+      },
+      {
+        "model": "pooled_ols",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 1.0334,
+        "mape": 128.346,
+        "rank": 7
+      }
+    ],
+    "best": "first_difference_ols",
+    "selection_metric": "RMSE of log outcome, blocked time-series CV",
+    "cv": {
+      "folds": 3,
+      "block_years": 4,
+      "scheme": "train on earlier years, test on next block"
+    },
+    "importance_model": "gradient_boosting",
+    "permutation_importance": [
+      {
+        "driver": "eg_fec_rnew_zs",
+        "importance": 0.40422
+      },
+      {
+        "driver": "sh_xpd_chex_gd_zs",
+        "importance": 0.31038
+      }
+    ]
+  },
+  "accuracy": {
+    "definition": "Accuracy = 100% minus the mean absolute percentage error (MAPE) on held-out years in cross-validation",
+    "explanatory": {
+      "model": "First-difference OLS",
+      "model_id": "first_difference_ols",
+      "mape_pct": 10.674,
+      "accuracy_pct": 89.33
+    },
+    "explanatory_benchmark": {
+      "model": "Pooled OLS",
+      "accuracy_pct": -28.35
+    }
+  },
+  "model_selection_file": "analysis/model_selection.json"
+}

@@ -1,0 +1,85 @@
+{
+  "slug": "renewable-energy-on-stunting-urbanization",
+  "domain": "public-health",
+  "title": "Impact of Renewable Energy on Stunting and Urbanization in India and Similar Economies",
+  "question": "How does renewable energy consumption affect stunting and urbanization in India and similar economies?",
+  "hypotheses": [
+    "H1: Higher renewable energy consumption is associated with lower stunting rates.",
+    "H2: Higher renewable energy consumption is associated with increased urbanization."
+  ],
+  "focus_country": "IND",
+  "comparators": [
+    "BGR",
+    "CHN",
+    "PAK",
+    "RUS",
+    "ZAF",
+    "BRA"
+  ],
+  "years": [
+    2000,
+    2023
+  ],
+  "indicators": [
+    {
+      "id": "sh_sta_stnt_me_zs",
+      "label": "Prevalence of stunting, height for age",
+      "unit": "% of children under 5",
+      "source": "worldbank",
+      "code": "SH.STA.MMRT",
+      "role": "target"
+    },
+    {
+      "id": "sh_xpd_chex_gd_zs",
+      "label": "Current health expenditure",
+      "unit": "% of GDP",
+      "source": "worldbank",
+      "code": "SH.XPD.CHEX.GD.ZS",
+      "role": "driver"
+    },
+    {
+      "id": "eg_fec_rnew_zs",
+      "label": "Renewable energy consumption",
+      "unit": "% of total final energy consumption",
+      "source": "worldbank",
+      "code": "EG.FEC.RNEW.ZS",
+      "role": "driver"
+    },
+    {
+      "id": "sl_urm_totl_in_zs",
+      "label": "Urban population",
+      "unit": "% of total population",
+      "source": "worldbank",
+      "code": "SL.UEM.TOTL.ZS",
+      "role": "context"
+    },
+    {
+      "id": "ag_lnd_frst_zs",
+      "label": "Forest area",
+      "unit": "% of land area",
+      "source": "worldbank",
+      "code": "AG.LND.FRST.ZS",
+      "role": "context"
+    }
+  ],
+  "analyses": [
+    "descriptive",
+    "trend",
+    "correlation",
+    "panel_regression"
+  ],
+  "keywords": [
+    "renewable energy",
+    "stunting",
+    "urbanization",
+    "India",
+    "public health"
+  ],
+  "literature_queries": [
+    "renewable energy and stunting",
+    "renewable energy and urbanization",
+    "India renewable energy impact"
+  ],
+  "seed_references": [],
+  "topic_input": "Impact of Renewable Energy on Stunting and Urbanization in India and Similar Economies"
+}

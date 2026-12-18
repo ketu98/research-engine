@@ -1,0 +1,155 @@
+iso3,country,year,value,indicator
+BGR,Bulgaria,2021,20.4,eg_fec_rnew_zs
+BGR,Bulgaria,2020,21.1,eg_fec_rnew_zs
+BGR,Bulgaria,2019,19.3,eg_fec_rnew_zs
+BGR,Bulgaria,2018,19.6,eg_fec_rnew_zs
+BGR,Bulgaria,2017,17.1,eg_fec_rnew_zs
+BGR,Bulgaria,2016,17.7,eg_fec_rnew_zs
+BGR,Bulgaria,2015,17.9,eg_fec_rnew_zs
+BGR,Bulgaria,2014,17.1,eg_fec_rnew_zs
+BGR,Bulgaria,2013,18.2,eg_fec_rnew_zs
+BGR,Bulgaria,2012,15.6,eg_fec_rnew_zs
+BGR,Bulgaria,2011,13.2,eg_fec_rnew_zs
+BGR,Bulgaria,2010,14.3,eg_fec_rnew_zs
+BGR,Bulgaria,2009,11.6,eg_fec_rnew_zs
+BGR,Bulgaria,2008,9.9,eg_fec_rnew_zs
+BGR,Bulgaria,2007,8.8,eg_fec_rnew_zs
+BGR,Bulgaria,2006,10.0,eg_fec_rnew_zs
+BGR,Bulgaria,2005,9.8,eg_fec_rnew_zs
+BGR,Bulgaria,2004,9.6,eg_fec_rnew_zs
+BGR,Bulgaria,2003,9.2,eg_fec_rnew_zs
+BGR,Bulgaria,2002,8.7,eg_fec_rnew_zs
+BGR,Bulgaria,2001,7.2,eg_fec_rnew_zs
+BGR,Bulgaria,2000,8.0,eg_fec_rnew_zs
+BRA,Brazil,2021,46.5,eg_fec_rnew_zs
+BRA,Brazil,2020,50.0,eg_fec_rnew_zs
+BRA,Brazil,2019,47.5,eg_fec_rnew_zs
+BRA,Brazil,2018,46.9,eg_fec_rnew_zs
+BRA,Brazil,2017,45.3,eg_fec_rnew_zs
+BRA,Brazil,2016,45.4,eg_fec_rnew_zs
+BRA,Brazil,2015,43.7,eg_fec_rnew_zs
+BRA,Brazil,2014,41.7,eg_fec_rnew_zs
+BRA,Brazil,2013,42.3,eg_fec_rnew_zs
+BRA,Brazil,2012,43.5,eg_fec_rnew_zs
+BRA,Brazil,2011,45.2,eg_fec_rnew_zs
+BRA,Brazil,2010,46.8,eg_fec_rnew_zs
+BRA,Brazil,2009,48.9,eg_fec_rnew_zs
+BRA,Brazil,2008,47.0,eg_fec_rnew_zs
+BRA,Brazil,2007,47.2,eg_fec_rnew_zs
+BRA,Brazil,2006,46.7,eg_fec_rnew_zs
+BRA,Brazil,2005,46.1,eg_fec_rnew_zs
+BRA,Brazil,2004,45.2,eg_fec_rnew_zs
+BRA,Brazil,2003,45.1,eg_fec_rnew_zs
+BRA,Brazil,2002,42.9,eg_fec_rnew_zs
+BRA,Brazil,2001,41.3,eg_fec_rnew_zs
+BRA,Brazil,2000,42.7,eg_fec_rnew_zs
+CHN,China,2021,15.2,eg_fec_rnew_zs
+CHN,China,2020,14.9,eg_fec_rnew_zs
+CHN,China,2019,14.3,eg_fec_rnew_zs
+CHN,China,2018,13.5,eg_fec_rnew_zs
+CHN,China,2017,13.1,eg_fec_rnew_zs
+CHN,China,2016,12.6,eg_fec_rnew_zs
+CHN,China,2015,12.2,eg_fec_rnew_zs
+CHN,China,2014,11.9,eg_fec_rnew_zs
+CHN,China,2013,11.5,eg_fec_rnew_zs
+CHN,China,2012,11.5,eg_fec_rnew_zs
+CHN,China,2011,11.3,eg_fec_rnew_zs
+CHN,China,2010,12.3,eg_fec_rnew_zs
+CHN,China,2009,13.4,eg_fec_rnew_zs
+CHN,China,2008,14.1,eg_fec_rnew_zs
+CHN,China,2007,14.9,eg_fec_rnew_zs
+CHN,China,2006,16.4,eg_fec_rnew_zs
+CHN,China,2005,17.4,eg_fec_rnew_zs
+CHN,China,2004,20.2,eg_fec_rnew_zs
+CHN,China,2003,23.9,eg_fec_rnew_zs
+CHN,China,2002,27.0,eg_fec_rnew_zs
+CHN,China,2001,28.4,eg_fec_rnew_zs
+CHN,China,2000,29.6,eg_fec_rnew_zs
+IND,India,2021,34.9,eg_fec_rnew_zs
+IND,India,2020,36.1,eg_fec_rnew_zs
+IND,India,2019,33.5,eg_fec_rnew_zs
+IND,India,2018,32.9,eg_fec_rnew_zs
+IND,India,2017,32.5,eg_fec_rnew_zs
+IND,India,2016,33.0,eg_fec_rnew_zs
+IND,India,2015,33.4,eg_fec_rnew_zs
+IND,India,2014,33.9,eg_fec_rnew_zs
+IND,India,2013,34.9,eg_fec_rnew_zs
+IND,India,2012,34.8,eg_fec_rnew_zs
+IND,India,2011,35.0,eg_fec_rnew_zs
+IND,India,2010,36.2,eg_fec_rnew_zs
+IND,India,2009,37.4,eg_fec_rnew_zs
+IND,India,2008,39.4,eg_fec_rnew_zs
+IND,India,2007,41.5,eg_fec_rnew_zs
+IND,India,2006,43.2,eg_fec_rnew_zs
+IND,India,2005,44.2,eg_fec_rnew_zs
+IND,India,2004,44.9,eg_fec_rnew_zs
+IND,India,2003,45.6,eg_fec_rnew_zs
+IND,India,2002,45.8,eg_fec_rnew_zs
+IND,India,2001,47.1,eg_fec_rnew_zs
+IND,India,2000,46.9,eg_fec_rnew_zs
+PAK,Pakistan,2021,41.6,eg_fec_rnew_zs
+PAK,Pakistan,2020,42.7,eg_fec_rnew_zs
+PAK,Pakistan,2019,45.9,eg_fec_rnew_zs
+PAK,Pakistan,2018,43.4,eg_fec_rnew_zs
+PAK,Pakistan,2017,42.1,eg_fec_rnew_zs
+PAK,Pakistan,2016,43.7,eg_fec_rnew_zs
+PAK,Pakistan,2015,45.9,eg_fec_rnew_zs
+PAK,Pakistan,2014,47.2,eg_fec_rnew_zs
+PAK,Pakistan,2013,48.1,eg_fec_rnew_zs
+PAK,Pakistan,2012,47.2,eg_fec_rnew_zs
+PAK,Pakistan,2011,46.8,eg_fec_rnew_zs
+PAK,Pakistan,2010,47.4,eg_fec_rnew_zs
+PAK,Pakistan,2009,46.4,eg_fec_rnew_zs
+PAK,Pakistan,2008,46.6,eg_fec_rnew_zs
+PAK,Pakistan,2007,44.9,eg_fec_rnew_zs
+PAK,Pakistan,2006,47.0,eg_fec_rnew_zs
+PAK,Pakistan,2005,48.0,eg_fec_rnew_zs
+PAK,Pakistan,2004,47.9,eg_fec_rnew_zs
+PAK,Pakistan,2003,50.1,eg_fec_rnew_zs
+PAK,Pakistan,2002,51.4,eg_fec_rnew_zs
+PAK,Pakistan,2001,51.5,eg_fec_rnew_zs
+PAK,Pakistan,2000,51.0,eg_fec_rnew_zs
+RUS,Russian Federation,2021,3.5,eg_fec_rnew_zs
+RUS,Russian Federation,2020,3.7,eg_fec_rnew_zs
+RUS,Russian Federation,2019,3.2,eg_fec_rnew_zs
+RUS,Russian Federation,2018,3.2,eg_fec_rnew_zs
+RUS,Russian Federation,2017,3.2,eg_fec_rnew_zs
+RUS,Russian Federation,2016,3.4,eg_fec_rnew_zs
+RUS,Russian Federation,2015,3.2,eg_fec_rnew_zs
+RUS,Russian Federation,2014,3.3,eg_fec_rnew_zs
+RUS,Russian Federation,2013,3.6,eg_fec_rnew_zs
+RUS,Russian Federation,2012,3.2,eg_fec_rnew_zs
+RUS,Russian Federation,2011,3.2,eg_fec_rnew_zs
+RUS,Russian Federation,2010,3.3,eg_fec_rnew_zs
+RUS,Russian Federation,2009,3.6,eg_fec_rnew_zs
+RUS,Russian Federation,2008,3.3,eg_fec_rnew_zs
+RUS,Russian Federation,2007,3.7,eg_fec_rnew_zs
+RUS,Russian Federation,2006,3.5,eg_fec_rnew_zs
+RUS,Russian Federation,2005,3.6,eg_fec_rnew_zs
+RUS,Russian Federation,2004,3.5,eg_fec_rnew_zs
+RUS,Russian Federation,2003,3.3,eg_fec_rnew_zs
+RUS,Russian Federation,2002,3.5,eg_fec_rnew_zs
+RUS,Russian Federation,2001,3.6,eg_fec_rnew_zs
+RUS,Russian Federation,2000,3.5,eg_fec_rnew_zs
+ZAF,South Africa,2021,9.7,eg_fec_rnew_zs
+ZAF,South Africa,2020,9.8,eg_fec_rnew_zs
+ZAF,South Africa,2019,8.7,eg_fec_rnew_zs
+ZAF,South Africa,2018,8.0,eg_fec_rnew_zs
+ZAF,South Africa,2017,7.9,eg_fec_rnew_zs
+ZAF,South Africa,2016,7.8,eg_fec_rnew_zs
+ZAF,South Africa,2015,7.6,eg_fec_rnew_zs
+ZAF,South Africa,2014,7.6,eg_fec_rnew_zs
+ZAF,South Africa,2013,7.8,eg_fec_rnew_zs
+ZAF,South Africa,2012,8.3,eg_fec_rnew_zs
+ZAF,South Africa,2011,9.0,eg_fec_rnew_zs
+ZAF,South Africa,2010,9.4,eg_fec_rnew_zs
+ZAF,South Africa,2009,9.2,eg_fec_rnew_zs
+ZAF,South Africa,2008,9.7,eg_fec_rnew_zs
+ZAF,South Africa,2007,8.7,eg_fec_rnew_zs
+ZAF,South Africa,2006,9.3,eg_fec_rnew_zs
+ZAF,South Africa,2005,9.7,eg_fec_rnew_zs
+ZAF,South Africa,2004,11.0,eg_fec_rnew_zs
+ZAF,South Africa,2003,11.8,eg_fec_rnew_zs
+ZAF,South Africa,2002,13.3,eg_fec_rnew_zs
+ZAF,South Africa,2001,15.0,eg_fec_rnew_zs
+ZAF,South Africa,2000,16.2,eg_fec_rnew_zs

@@ -1,0 +1,33 @@
+2026-12-18 18:26:08,824 INFO research_engine.llm: LLM provider 'gemini' not available
+2026-12-18 18:26:08,824 INFO research_engine.llm: LLM provider 'groq' not available
+2026-12-18 18:26:09,051 WARNING research_engine.llm: GitHub Models probe failed: GitHub Models returned non-JSON (text/plain): 'OK\r\n'
+2026-12-18 18:26:09,052 INFO research_engine.llm: LLM provider 'github' not available
+2026-12-18 18:26:09,052 INFO research_engine.llm: LLM provider: ollama (qwen2.5:7b) -> fallbacks template
+2026-12-18 18:26:09,052 INFO research_engine: Study: Impact of Renewable Energy on Stunting and Urbanization in India and Similar Economies
+2026-12-18 18:27:36,762 INFO research_engine.sources: Fetched sh_sta_stnt_me_zs   168 rows from World Bank WDI
+2026-12-18 18:29:00,101 INFO research_engine.sources: Fetched sh_xpd_chex_gd_zs   168 rows from World Bank WDI
+2026-12-18 18:29:43,049 INFO research_engine.sources: Fetched eg_fec_rnew_zs     154 rows from World Bank WDI
+2026-12-18 18:30:51,234 INFO research_engine.sources: Fetched sl_urm_totl_in_zs   168 rows from World Bank WDI
+2026-12-18 18:32:14,221 INFO research_engine.sources: Fetched ag_lnd_frst_zs     168 rows from World Bank WDI
+2026-12-18 18:32:15,419 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-18 18:32:30,523 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-18 18:33:00,641 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-18 18:34:00,782 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'renewable energy and stunting' (HTTPError)
+2026-12-18 18:34:02,437 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-18 18:34:17,560 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-18 18:34:47,687 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-18 18:35:47,850 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'renewable energy and urbanization' (HTTPError)
+2026-12-18 18:35:50,708 INFO research_engine: References: 25 (0 curated)
+2026-12-18 18:35:53,133 INFO research_engine: Figures: 2
+2026-12-18 19:33:09,179 WARNING research_engine: Removed 3 sentence(s) with unsupported numbers
+2026-12-18 19:35:44,754 INFO phonemizer: initializing backend espeak-1.52.0
+2026-12-18 19:35:48,746 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-18 19:35:50,562 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-18 19:36:09,032 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-18 19:36:11,680 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-18 19:36:14,584 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-18 19:36:16,367 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-18 19:36:20,185 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-18 19:36:35,727 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-18 19:41:46,295 INFO research_engine.explainer: Explainer videos: explainers/public-health/renewable-energy-on-stunting-urbanization/2026-12-18_013556 (188 s, landscape, portrait)
+2026-12-18 19:41:46,332 INFO research_engine: Done: research/public-health/renewable-energy-on-stunting-urbanization/2026-12-18_013556

@@ -1,0 +1,165 @@
+{
+  "similarity_index_pct": 36.2,
+  "largest_single_source_pct": 19.02,
+  "words_checked": 2561,
+  "sources_checked": 75,
+  "per_source": [
+    {
+      "source": "own-paper:public-health/renewable-energy-on-stunting-and-education/2026-12-10_7a4ac2",
+      "matched_words": 487,
+      "pct": 19.02
+    },
+    {
+      "source": "own-paper:public-health/renewable-energy-on-stunting-education/2026-12-10_2bfab0",
+      "matched_words": 457,
+      "pct": 17.84
+    },
+    {
+      "source": "own-paper:public-health/renewable-energy-economic-growth-stunting/2026-12-08_8c95be",
+      "matched_words": 400,
+      "pct": 15.62
+    },
+    {
+      "source": "own-paper:economic-development/renewable-energy-economic-growth-urbanization-india/2026-12-10_41923c",
+      "matched_words": 388,
+      "pct": 15.15
+    },
+    {
+      "source": "own-paper:economic-development/renewable-energy-youth-unemployment/2026-12-14_f35b37",
+      "matched_words": 385,
+      "pct": 15.03
+    },
+    {
+      "source": "own-paper:public-health/digital-access-on-stunting-and-cereal-yield/2026-12-14_2e75a1",
+      "matched_words": 346,
+      "pct": 13.51
+    },
+    {
+      "source": "own-paper:public-health/digital-access-impact-stunting-education/2026-12-13_b869fc",
+      "matched_words": 330,
+      "pct": 12.89
+    },
+    {
+      "source": "own-paper:environment/digital-access-forest-cover-deforestation/2026-12-15_865666",
+      "matched_words": 327,
+      "pct": 12.77
+    },
+    {
+      "source": "own-paper:public-health/digital-access-child-health/2026-12-09_a344a4",
+      "matched_words": 323,
+      "pct": 12.61
+    },
+    {
+      "source": "own-paper:public-health/renewable-energy-on-stunting-child-health/2026-12-07_7ccda5",
+      "matched_words": 316,
+      "pct": 12.34
+    },
+    {
+      "source": "own-paper:agriculture/digital-access-agricultural-productivity-stunting/2026-12-11_556d3e",
+      "matched_words": 305,
+      "pct": 11.91
+    },
+    {
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-12_9840ec",
+      "matched_words": 300,
+      "pct": 11.71
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-12_556969",
+      "matched_words": 295,
+      "pct": 11.52
+    },
+    {
+      "source": "own-paper:economic-development/digital-access-manufacturing-growth-poverty/2026-12-05_d00230",
+      "matched_words": 292,
+      "pct": 11.4
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-16_86bb96",
+      "matched_words": 288,
+      "pct": 11.25
+    }
+  ],
+  "paraphrase_flags": [
+    {
+      "sentence": "The outcome variable is prevalence of stunting, height for age (% of children under 5).",
+      "source": "own-paper:public-health/renewable-energy-on-stunting-and-education/2026-12-10_7a4ac2",
+      "match": "The outcome variable is prevalence of stunting, height for age (% of children under 5).",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "All series were retrieved programmatically from World Bank WDI; Table lists each series, its unit, coverage and source.",
+      "source": "own-paper:agriculture/digital-access-agricultural-productivity-stunting/2026-12-11_556d3e",
+      "match": "All series were retrieved programmatically from World Bank WDI; Table lists each series, its unit, coverage and source.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Raw downloads, the processed panel and the provenance log are archived with the paper for reproducibility.",
+      "source": "own-paper:agriculture/digital-access-agricultural-productivity-stunting/2026-12-11_556d3e",
+      "match": "Raw downloads, the processed panel and the provenance log are archived with the paper for reproducibility.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Long-run trends are estimated by ordinary least squares of each country's outcome on calendar year, with heteroskedasticity- and autocorrelation-consistent (HAC) standard errors.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-12_28bb26",
+      "match": "Long-run trends are estimated by ordinary least squares of each country's outcome on calendar year, with heteroskedasticity- and autocorrelation-consistent (HAC) standard errors.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Because levels of trending series are spuriously correlated, associations between variables are measured on annual growth rates, , or on first differences for percentage shares.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-12_28bb26",
+      "match": "Because levels of trending series are spuriously correlated, associations between variables are measured on annual growth rates, , or on first differences for percentage shares.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Associations between the outcome and its proximate drivers are estimated with a two-way fixed-effects model on 154 country-year observations (2000--2021):\n\nwhere  and  are country and year effects, continuous drivers enter in logarithms (coefficients are elasticities) and percentage shares enter in levels.",
+      "source": "own-paper:public-health/renewable-energy-on-stunting-and-education/2026-12-10_7a4ac2",
+      "match": "Associations between the outcome and its proximate drivers are estimated with a two-way fixed-effects model on 154 country-year observations (2000--2021):\n\nwhere  and  are country and year effects, continuous drivers enter in logarithms (coefficients are elasticities) and percentage shares enter in levels.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Standard errors are clustered by country; with few clusters, inference is treated as indicative.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-12_28bb26",
+      "match": "Standard errors are clustered by country; with few clusters, inference is treated as indicative.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Because no single specification is correct a priori, 7 explanatory models were compared: pooled OLS, country fixed effects, country fixed effects with country-specific trends, first-difference OLS, ridge regression, random forest and gradient boosting.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-12_28bb26",
+      "match": "Because no single specification is correct a priori, 7 explanatory models were compared: pooled OLS, country fixed effects, country fixed effects with country-specific trends, first-difference OLS, ridge regression, random forest and gradient boosting.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Each was evaluated with blocked time-series cross-validation (3 folds of 4 years: training on earlier years, testing on the following block) by the root-mean-square error of the log outcome, and driver importance was measured by permutation importance.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-12_28bb26",
+      "match": "Each was evaluated with blocked time-series cross-validation (3 folds of 4 years: training on earlier years, testing on the following block) by the root-mean-square error of the log outcome, and driver importance was measured by permutation importance.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The two-way fixed-effects model is retained for inference on elasticities.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-12_28bb26",
+      "match": "The two-way fixed-effects model is retained for inference on elasticities.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Table provides a descriptive analysis of the key indicators for each country.",
+      "source": "own-paper:public-health/digital-access-on-stunting-and-cereal-yield/2026-12-14_2e75a1",
+      "match": "Table provides a descriptive analysis of the key indicators for each country.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "In the panel regression analysis, the model employed a two-way fixed effects ordinary least squares (OLS) approach to estimate the impact of drivers on stunting, controlling for country and year effects, with standard errors clustered by country Table.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-11_1eed74",
+      "match": "In the panel regression analysis, the model utilized a two-way fixed effects ordinary least squares (OLS) approach to estimate the impact of the drivers on log stunting, controlling for country and year effects, with standard errors clustered by country (Table Table).",
+      "cosine": 0.817
+    },
+    {
+      "sentence": "Hypothesis H1, which posits that higher renewable energy consumption is associated with lower stunting rates, is supported by the data.",
+      "source": "own-paper:public-health/renewable-energy-on-stunting-education/2026-12-10_2bfab0",
+      "match": "Hypothesis H1, which posits that higher renewable energy consumption is associated with lower stunting rates, is supported by the data.",
+      "cosine": 1.0
+    }
+  ],
+  "verdict": "FAIL",
+  "thresholds": "PASS if overall < 15%, no single source >= 5%, and at most 2 near-identical sentences (common editorial screening levels; each journal sets its own)."
+}

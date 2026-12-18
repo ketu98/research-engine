@@ -1,0 +1,167 @@
+1
+00:00:00,650 --> 00:00:02,506
+Renewable Energy and Stunting.
+
+2
+00:00:02,856 --> 00:00:05,971
+Here is the research, explained in plain language.
+
+3
+00:00:07,350 --> 00:00:10,059
+Many children are still too short for their age.
+
+4
+00:00:10,409 --> 00:00:12,351
+We need to find better solutions.
+
+5
+00:00:12,701 --> 00:00:17,330
+In 2023, stunting rates in India stood at 80%.
+
+6
+00:00:17,680 --> 00:00:22,096
+And current health expenditure is 3.3% of GDP.
+
+7
+00:00:23,450 --> 00:00:25,349
+Better health means stronger kids.
+
+8
+00:00:25,699 --> 00:00:27,555
+More energy means cleaner air.
+
+9
+00:00:28,917 --> 00:00:32,031
+Fewer children are stunted in India now. Why?
+
+10
+00:00:32,381 --> 00:00:35,048
+Is it the renewable energy or something else?
+
+11
+00:00:36,417 --> 00:00:39,595
+Here is what the study actually did, step by step.
+
+12
+00:00:39,945 --> 00:00:43,743
+It collected 24 years of official data from the World Bank.
+
+13
+00:00:44,093 --> 00:00:47,186
+It put India side by side with 6 other countries.
+
+14
+00:00:47,536 --> 00:00:52,528
+It measured how fast things changed, and whether the change is real or just noise.
+
+15
+00:00:52,878 --> 00:00:56,206
+It tested which factors move stunting rates up or down.
+
+16
+00:00:57,583 --> 00:00:59,930
+First, a quick guide to what was measured.
+
+17
+00:01:00,280 --> 00:01:02,883
+Percentage of children too short for their age
+
+18
+00:01:03,233 --> 00:01:07,201
+Current health expenditure is measured in % of GDP.
+
+19
+00:01:07,551 --> 00:01:13,311
+Renewable energy consumption is measured in % of total final energy consumption.
+
+20
+00:01:14,683 --> 00:01:16,539
+The first finding is the trend.
+
+21
+00:01:16,889 --> 00:01:24,569
+In 2000, stunting rates was 362%. By 2023 it was 80%.
+
+22
+00:01:24,919 --> 00:01:29,741
+So over 23 years, it fell by 282 percentage points.
+
+23
+00:01:31,117 --> 00:01:34,125
+Next, the study compared India with other countries.
+
+24
+00:01:34,475 --> 00:01:39,424
+In 2023, India was the third-highest of the 7 countries.
+
+25
+00:01:39,774 --> 00:01:46,067
+Pakistan was highest at 155%, and Bulgaria was lowest at 6%.
+
+26
+00:01:47,450 --> 00:01:51,759
+The study then tested what goes with stunting rates rising or falling.
+
+27
+00:01:52,109 --> 00:01:59,683
+It compared changes inside each country over time, so fixed differences between countries do not distort the picture.
+
+28
+00:02:00,033 --> 00:02:05,131
+When current health expenditure rose within a country, stunting rates tended to go up.
+
+29
+00:02:05,481 --> 00:02:12,991
+For renewable energy consumption, the study found no clear link once each country's own differences were taken into account.
+
+30
+00:02:14,350 --> 00:02:16,483
+Health spending helps more than energy.
+
+31
+00:02:16,833 --> 00:02:18,519
+Urban growth matters too.
+
+32
+00:02:19,883 --> 00:02:23,318
+Based on these findings, the study proposes solutions.
+
+33
+00:02:23,668 --> 00:02:27,999
+Higher spending lowers stunting. More money for doctors and medicine.
+
+34
+00:02:28,349 --> 00:02:33,383
+Energy has no clear link to stunting. Cleaner energy helps the environment.
+
+35
+00:02:33,733 --> 00:02:38,043
+Growth doesn’t help stunting. Build better cities, not just energy.
+
+36
+00:02:39,417 --> 00:02:40,867
+A few honest limits.
+
+37
+00:02:41,217 --> 00:02:45,825
+The study finds patterns in the data; it does not prove what causes what.
+
+38
+00:02:46,175 --> 00:02:50,165
+It compares only 7 countries, so some results are uncertain.
+
+39
+00:02:50,515 --> 00:02:56,040
+And forecasts assume the past pattern continues, so new policies can change the outcome.
+
+40
+00:02:57,417 --> 00:02:59,913
+Health spending is key to fighting stunting.
+
+41
+00:03:00,263 --> 00:03:04,039
+The full paper, with all the data and methods, is in this folder.
+
+42
+00:03:04,389 --> 00:03:07,503
+Research by Aniket Ghosh. Thanks for watching.
