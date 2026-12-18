@@ -27,7 +27,18 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_48 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_49 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Out-of-Pocket Health Spending in India: Drivers, Evolution, and Policy Implications](research/public-health/out-of-pocket-health-spending/2026-12-18_ade66c)
+
+`public-health` · 2026-12-18 · [PDF](research/public-health/out-of-pocket-health-spending/2026-12-18_ade66c/paper/paper.pdf) · [Word](research/public-health/out-of-pocket-health-spending/2026-12-18_ade66c/paper/paper.docx) · [Notebook](research/public-health/out-of-pocket-health-spending/2026-12-18_ade66c/notebook/reproduce.ipynb) · [Explainer video](explainers/public-health/out-of-pocket-health-spending/2026-12-18_ade66c/README.md) · standards 29/32 · similarity 41.83%
+
+- **Problem:** In India, a large share of health care is financed out of pocket, despite global trends showing a decrease. This study examines why this share remains high and how public financing can be improved.
+- **What it does:** The researchers used World Bank data from 2000 to 2023 to analyze out-of-pocket health expenditure as a percentage of current health expenditure, alongside GDP per capita and other indicators, across several countries including India.
+- **Answer:** India's out-of-pocket health expenditure has significantly decreased, but public health financing needs improvement.
+- **Proposed solutions:** (1) Increase government health expenditure to lower the out-of-pocket share, as seen in other countries. (2) Implement policies that accelerate income growth to reduce the out-of-pocket share more effectively. (3) Enhance public health financing mechanisms to better support lower-income households. (4) Focus on improving life expectancy through public health interventions, even though it has not significantly reduced out-of-pocket spending. (5) Continue monitoring and adjusting policies to ensure a faster reduction in out-of-pocket health expenditure.
+- **Models:** forecasting = Ridge autoregression (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
+- **Accuracy:** forecasting 87.44%, explanatory 91.38%; previous study 87.44% as reported, 87.44% on the same test
 
 ### [Jobless Growth and Youth Unemployment in India and Emerging Economies](research/labour-economics/youth-unemployment/2026-12-17_4cb42f)
 
@@ -232,17 +243,6 @@ _48 completed studies. Auto-updated after every run; full list in [research/INDE
 - **Proposed solutions:** (1) See the Discussion section of the paper.
 - **Models:** forecasting = Theta (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
 - **Accuracy:** forecasting 95.50%, explanatory 82.77%; previous study 95.50% as reported, 95.50% on the same test
-
-### [Sanitation, Income and Child Stunting in South Asia](research/food-security/child-stunting-food-security/2026-12-11_1eed74)
-
-`food-security` · 2026-12-11 · [PDF](research/food-security/child-stunting-food-security/2026-12-11_1eed74/paper/paper.pdf) · [Word](research/food-security/child-stunting-food-security/2026-12-11_1eed74/paper/paper.docx) · [Notebook](research/food-security/child-stunting-food-security/2026-12-11_1eed74/notebook/reproduce.ipynb) · [Explainer video](explainers/food-security/child-stunting-food-security/2026-12-11_1eed74/README.md) · standards 30/32 · similarity 36.72%
-
-- **Problem:** Child stunting remains a significant public health issue in South Asia, particularly in India, with a prevalence of 32.8% among under-5s in 2023. This study investigates the factors driving stunting, focusing on sanitation access, undernourishment, and income levels across multiple countries.
-- **What it does:** We analyzed data from 2000 to 2023 on seven South Asian countries, using panel regression and machine learning models to understand the impact of sanitation, undernourishment, and income on stunting prevalence.
-- **Answer:** Improving sanitation access is the most effective way to reduce child stunting in South Asia.
-- **Proposed solutions:** (1) Increase sanitation access to reduce stunting by 0.47% for every 1% increase in sanitation services. (2) Address undernourishment more effectively to reduce stunting, given its stronger impact on stunting prevalence. (3) Boost economic growth to further reduce stunting, as higher GDP per capita is associated with a 0.29% decrease in stunting prevalence. (4) Implement targeted interventions to reduce undernourishment, as it declines faster than stunting. (5) Focus on countries like Bangladesh, Ethiopia, and Indonesia, which have shown significant improvements in reducing stunting.
-- **Models:** forecasting = Gradient-boosting AR (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
-- **Accuracy:** forecasting 99.27%, explanatory 97.27%; previous study 99.27% as reported, 99.27% on the same test
 
 <!-- STUDIES:END -->
 

@@ -1,0 +1,3 @@
+term,id,coef,se,p_value,ci95
+Current health expenditure (pp),che_gdp,-0.0704,0.0853,0.4095,"[-0.2375, 0.0968]"
+log GDP per capita (constant 2015 US$),gdp_pc,0.1298,0.3991,0.745,"[-0.6523, 0.9119]"

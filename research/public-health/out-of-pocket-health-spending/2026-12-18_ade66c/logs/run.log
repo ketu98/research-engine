@@ -1,0 +1,41 @@
+2026-12-18 06:53:36,506 INFO research_engine.llm: LLM provider 'gemini' not available
+2026-12-18 06:53:36,506 INFO research_engine.llm: LLM provider 'groq' not available
+2026-12-18 06:53:36,740 WARNING research_engine.llm: GitHub Models probe failed: GitHub Models returned non-JSON (text/plain): 'OK\r\n'
+2026-12-18 06:53:36,741 INFO research_engine.llm: LLM provider 'github' not available
+2026-12-18 06:53:36,741 INFO research_engine.llm: LLM provider: ollama (qwen2.5:7b) -> fallbacks template
+2026-12-18 06:53:36,741 INFO research_engine: Study: Out-of-Pocket Health Spending in India: Drivers and Policy Levers
+2026-12-18 06:53:36,745 INFO research_engine.sources: Fetched oop_share          168 rows from World Bank WDI
+2026-12-18 06:53:36,747 INFO research_engine.sources: Fetched che_gdp            168 rows from World Bank WDI
+2026-12-18 06:53:36,748 INFO research_engine.sources: Fetched gdp_pc             168 rows from World Bank WDI
+2026-12-18 06:53:36,912 INFO research_engine.sources: Retrying https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/SP.URB.TOTL.IN.ZS in 15s (HTTPError)
+2026-12-18 06:53:52,057 INFO research_engine.sources: Retrying https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/SP.URB.TOTL.IN.ZS in 30s (HTTPError)
+2026-12-18 06:54:22,192 INFO research_engine.sources: Retrying https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/SP.URB.TOTL.IN.ZS in 60s (HTTPError)
+2026-12-18 06:55:22,341 WARNING research_engine.sources: Indicator urban (worldbank:SP.URB.TOTL.IN.ZS) failed: HTTP 502
+2026-12-18 06:55:22,484 INFO research_engine.sources: Retrying https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/SP.DYN.LE00.IN in 15s (HTTPError)
+2026-12-18 06:55:37,634 INFO research_engine.sources: Retrying https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/SP.DYN.LE00.IN in 30s (HTTPError)
+2026-12-18 06:56:07,783 INFO research_engine.sources: Retrying https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/SP.DYN.LE00.IN in 60s (HTTPError)
+2026-12-18 06:57:58,403 INFO research_engine.sources: Fetched life_exp           168 rows from World Bank WDI
+2026-12-18 06:57:58,477 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-18 06:58:13,548 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-18 06:58:43,602 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-18 06:59:43,680 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'out-of-pocket health expenditure India catastrophic' (HTTPError)
+2026-12-18 06:59:43,695 INFO research_engine: References: 25 (0 curated)
+2026-12-18 06:59:47,891 INFO research_engine: Figures: 4
+2026-12-18 07:43:32,740 WARNING research_engine: Removed 1 sentence(s) with unsupported numbers
+2026-12-18 07:45:34,883 INFO phonemizer: initializing backend espeak-1.52.0
+2026-12-18 07:45:37,680 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-18 07:45:39,355 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-18 07:45:52,880 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-18 07:45:56,413 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-18 07:45:58,817 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-18 07:46:01,056 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-18 07:46:02,473 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-18 07:46:05,646 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-18 07:46:12,112 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-18 07:46:14,688 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-18 07:46:17,629 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-18 07:46:18,779 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-18 07:46:20,554 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-18 07:46:28,938 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-18 07:51:33,129 INFO research_engine.explainer: Explainer videos: explainers/public-health/out-of-pocket-health-spending/2026-12-18_ade66c (250 s, landscape, portrait)
+2026-12-18 07:51:33,157 INFO research_engine: Done: research/public-health/out-of-pocket-health-spending/2026-12-18_ade66c
