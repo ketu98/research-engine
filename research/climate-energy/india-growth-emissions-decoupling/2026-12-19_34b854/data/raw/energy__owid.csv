@@ -1,0 +1,246 @@
+iso3,country,year,value,indicator
+BRA,Brazil,1990,1562.972,energy
+BRA,Brazil,1991,1624.042,energy
+BRA,Brazil,1992,1652.104,energy
+BRA,Brazil,1993,1730.256,energy
+BRA,Brazil,1994,1806.904,energy
+BRA,Brazil,1995,1913.031,energy
+BRA,Brazil,1996,2030.631,energy
+BRA,Brazil,1997,2149.204,energy
+BRA,Brazil,1998,2239.432,energy
+BRA,Brazil,1999,2269.971,energy
+BRA,Brazil,2000,2364.255,energy
+BRA,Brazil,2001,2304.051,energy
+BRA,Brazil,2002,2351.535,energy
+BRA,Brazil,2003,2386.334,energy
+BRA,Brazil,2004,2503.373,energy
+BRA,Brazil,2005,2569.063,energy
+BRA,Brazil,2006,2641.583,energy
+BRA,Brazil,2007,2810.543,energy
+BRA,Brazil,2008,2936.354,energy
+BRA,Brazil,2009,2925.52,energy
+BRA,Brazil,2010,3188.735,energy
+BRA,Brazil,2011,3316.323,energy
+BRA,Brazil,2012,3408.335,energy
+BRA,Brazil,2013,3500.955,energy
+BRA,Brazil,2014,3575.635,energy
+BRA,Brazil,2015,3535.438,energy
+BRA,Brazil,2016,3451.454,energy
+BRA,Brazil,2017,3477.629,energy
+BRA,Brazil,2018,3486.378,energy
+BRA,Brazil,2019,3567.019,energy
+BRA,Brazil,2020,3422.429,energy
+BRA,Brazil,2021,3581.199,energy
+BRA,Brazil,2022,3731.718,energy
+BRA,Brazil,2023,3853.746,energy
+BRA,Brazil,2024,3919.054,energy
+CHN,China,1990,7938.25,energy
+CHN,China,1991,8337.61,energy
+CHN,China,1992,8773.708,energy
+CHN,China,1993,9457.634,energy
+CHN,China,1994,10048.812,energy
+CHN,China,1995,10352.658,energy
+CHN,China,1996,10907.45,energy
+CHN,China,1997,10981.134,energy
+CHN,China,1998,11000.566,energy
+CHN,China,1999,11386.068,energy
+CHN,China,2000,11800.284,energy
+CHN,China,2001,12470.063,energy
+CHN,China,2002,13580.491,energy
+CHN,China,2003,15818.756,energy
+CHN,China,2004,18509.137,energy
+CHN,China,2005,21027.164,energy
+CHN,China,2006,23048.334,energy
+CHN,China,2007,25049.576,energy
+CHN,China,2008,26020.463,energy
+CHN,China,2009,27158.898,energy
+CHN,China,2010,29055.609,energy
+CHN,China,2011,31336.537,energy
+CHN,China,2012,32624.18,energy
+CHN,China,2013,33852.566,energy
+CHN,China,2014,34729.066,energy
+CHN,China,2015,35135.988,energy
+CHN,China,2016,35277.711,energy
+CHN,China,2017,36649.383,energy
+CHN,China,2018,38409.82,energy
+CHN,China,2019,40188.723,energy
+CHN,China,2020,41493.891,energy
+CHN,China,2021,43847.18,energy
+CHN,China,2022,44516.492,energy
+CHN,China,2023,47072.012,energy
+CHN,China,2024,48987.102,energy
+DEU,Germany,1990,4192.642,energy
+DEU,Germany,1991,4090.643,energy
+DEU,Germany,1992,4009.338,energy
+DEU,Germany,1993,3991.527,energy
+DEU,Germany,1994,3954.172,energy
+DEU,Germany,1995,3974.795,energy
+DEU,Germany,1996,4105.846,energy
+DEU,Germany,1997,4053.187,energy
+DEU,Germany,1998,4019.632,energy
+DEU,Germany,1999,3963.56,energy
+DEU,Germany,2000,3988.179,energy
+DEU,Germany,2001,4062.799,energy
+DEU,Germany,2002,4011.723,energy
+DEU,Germany,2003,4010.471,energy
+DEU,Germany,2004,4009.893,energy
+DEU,Germany,2005,3962.635,energy
+DEU,Germany,2006,4062.387,energy
+DEU,Germany,2007,3893.423,energy
+DEU,Germany,2008,3934.666,energy
+DEU,Germany,2009,3692.178,energy
+DEU,Germany,2010,3847.151,energy
+DEU,Germany,2011,3710.585,energy
+DEU,Germany,2012,3761.916,energy
+DEU,Germany,2013,3868.517,energy
+DEU,Germany,2014,3710.465,energy
+DEU,Germany,2015,3780.86,energy
+DEU,Germany,2016,3841.451,energy
+DEU,Germany,2017,3949.556,energy
+DEU,Germany,2018,3845.414,energy
+DEU,Germany,2019,3753.704,energy
+DEU,Germany,2020,3498.915,energy
+DEU,Germany,2021,3598.492,energy
+DEU,Germany,2022,3455.45,energy
+DEU,Germany,2023,3178.886,energy
+DEU,Germany,2024,3195.441,energy
+IND,India,1990,2300.701,energy
+IND,India,1991,2427.663,energy
+IND,India,1992,2552.772,energy
+IND,India,1993,2616.248,energy
+IND,India,1994,2757.121,energy
+IND,India,1995,2963.118,energy
+IND,India,1996,3081.631,energy
+IND,India,1997,3252.01,energy
+IND,India,1998,3449.497,energy
+IND,India,1999,3546.363,energy
+IND,India,2000,3725.401,energy
+IND,India,2001,3740.874,energy
+IND,India,2002,3870.809,energy
+IND,India,2003,4008.71,energy
+IND,India,2004,4352.651,energy
+IND,India,2005,4608.417,energy
+IND,India,2006,4854.867,energy
+IND,India,2007,5268.96,energy
+IND,India,2008,5576.529,energy
+IND,India,2009,5988.39,energy
+IND,India,2010,6247.89,energy
+IND,India,2011,6587.01,energy
+IND,India,2012,6937.768,energy
+IND,India,2013,7163.062,energy
+IND,India,2014,7652.732,energy
+IND,India,2015,7892.49,energy
+IND,India,2016,8262.856,energy
+IND,India,2017,8571.671,energy
+IND,India,2018,9063.36,energy
+IND,India,2019,9281.595,energy
+IND,India,2020,8792.22,energy
+IND,India,2021,9544.969,energy
+IND,India,2022,10059.478,energy
+IND,India,2023,10827.859,energy
+IND,India,2024,11336.057,energy
+IDN,Indonesia,1990,600.179,energy
+IDN,Indonesia,1991,652.938,energy
+IDN,Indonesia,1992,716.86,energy
+IDN,Indonesia,1993,763.843,energy
+IDN,Indonesia,1994,799.647,energy
+IDN,Indonesia,1995,870.284,energy
+IDN,Indonesia,1996,933.146,energy
+IDN,Indonesia,1997,1012.695,energy
+IDN,Indonesia,1998,995.569,energy
+IDN,Indonesia,1999,1086.986,energy
+IDN,Indonesia,2000,1164.199,energy
+IDN,Indonesia,2001,1246.685,energy
+IDN,Indonesia,2002,1281.019,energy
+IDN,Indonesia,2003,1391.678,energy
+IDN,Indonesia,2004,1376.724,energy
+IDN,Indonesia,2005,1416.892,energy
+IDN,Indonesia,2006,1441.128,energy
+IDN,Indonesia,2007,1546.681,energy
+IDN,Indonesia,2008,1564.584,energy
+IDN,Indonesia,2009,1607.271,energy
+IDN,Indonesia,2010,1739.49,energy
+IDN,Indonesia,2011,1837.594,energy
+IDN,Indonesia,2012,1937.146,energy
+IDN,Indonesia,2013,1824.511,energy
+IDN,Indonesia,2014,1856.634,energy
+IDN,Indonesia,2015,1896.461,energy
+IDN,Indonesia,2016,1884.228,energy
+IDN,Indonesia,2017,2023.711,energy
+IDN,Indonesia,2018,2131.562,energy
+IDN,Indonesia,2019,2253.939,energy
+IDN,Indonesia,2020,2116.31,energy
+IDN,Indonesia,2021,2196.681,energy
+IDN,Indonesia,2022,2749.242,energy
+IDN,Indonesia,2023,2785.135,energy
+IDN,Indonesia,2024,2984.731,energy
+GBR,United Kingdom,1990,2508.393,energy
+GBR,United Kingdom,1991,2561.217,energy
+GBR,United Kingdom,1992,2545.327,energy
+GBR,United Kingdom,1993,2574.725,energy
+GBR,United Kingdom,1994,2543.823,energy
+GBR,United Kingdom,1995,2552.545,energy
+GBR,United Kingdom,1996,2676.295,energy
+GBR,United Kingdom,1997,2629.999,energy
+GBR,United Kingdom,1998,2651.618,energy
+GBR,United Kingdom,1999,2639.219,energy
+GBR,United Kingdom,2000,2664.116,energy
+GBR,United Kingdom,2001,2691.806,energy
+GBR,United Kingdom,2002,2630.84,energy
+GBR,United Kingdom,2003,2668.734,energy
+GBR,United Kingdom,2004,2690.652,energy
+GBR,United Kingdom,2005,2712.682,energy
+GBR,United Kingdom,2006,2678.337,energy
+GBR,United Kingdom,2007,2604.192,energy
+GBR,United Kingdom,2008,2558.816,energy
+GBR,United Kingdom,2009,2422.812,energy
+GBR,United Kingdom,2010,2475.146,energy
+GBR,United Kingdom,2011,2332.188,energy
+GBR,United Kingdom,2012,2375.146,energy
+GBR,United Kingdom,2013,2388.473,energy
+GBR,United Kingdom,2014,2255.708,energy
+GBR,United Kingdom,2015,2279.467,energy
+GBR,United Kingdom,2016,2246.922,energy
+GBR,United Kingdom,2017,2251.043,energy
+GBR,United Kingdom,2018,2246.424,energy
+GBR,United Kingdom,2019,2192.985,energy
+GBR,United Kingdom,2020,1982.843,energy
+GBR,United Kingdom,2021,1990.967,energy
+GBR,United Kingdom,2022,2009.944,energy
+GBR,United Kingdom,2023,1929.626,energy
+GBR,United Kingdom,2024,1936.96,energy
+USA,United States,1990,22609.195,energy
+USA,United States,1991,22579.719,energy
+USA,United States,1992,22913.111,energy
+USA,United States,1993,23396.387,energy
+USA,United States,1994,23824.131,energy
+USA,United States,1995,24343.418,energy
+USA,United States,1996,25165.373,energy
+USA,United States,1997,25354.096,energy
+USA,United States,1998,25513.363,energy
+USA,United States,1999,25965.076,energy
+USA,United States,2000,26546.236,energy
+USA,United States,2001,25918.357,energy
+USA,United States,2002,26297.27,energy
+USA,United States,2003,26383.084,energy
+USA,United States,2004,26899.117,energy
+USA,United States,2005,26912.564,energy
+USA,United States,2006,26699.963,energy
+USA,United States,2007,27066.711,energy
+USA,United States,2008,26407.25,energy
+USA,United States,2009,25110.527,energy
+USA,United States,2010,25953.547,energy
+USA,United States,2011,25729.088,energy
+USA,United States,2012,25047.367,energy
+USA,United States,2013,25728.629,energy
+USA,United States,2014,25995.914,energy
+USA,United States,2015,25747.426,energy
+USA,United States,2016,25727.051,energy
+USA,United States,2017,25822.156,energy
+USA,United States,2018,26768.988,energy
+USA,United States,2019,26578.494,energy
+USA,United States,2020,24630.395,energy
+USA,United States,2021,25956.828,energy
+USA,United States,2022,26512.51,energy
+USA,United States,2023,26216.545,energy
+USA,United States,2024,26528.611,energy

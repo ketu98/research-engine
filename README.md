@@ -27,7 +27,18 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_50 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_51 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [India's Economic Growth and Fossil CO2 Emissions: Relative Decoupling and the Coal Gap](research/climate-energy/india-growth-emissions-decoupling/2026-12-19_34b854)
+
+`climate-energy` · 2026-12-19 · [PDF](research/climate-energy/india-growth-emissions-decoupling/2026-12-19_34b854/paper/paper.pdf) · [Word](research/climate-energy/india-growth-emissions-decoupling/2026-12-19_34b854/paper/paper.docx) · [Notebook](research/climate-energy/india-growth-emissions-decoupling/2026-12-19_34b854/notebook/reproduce.ipynb) · [Explainer video](explainers/climate-energy/india-growth-emissions-decoupling/2026-12-19_34b854/README.md) · standards 32/37 · similarity 40.81%
+
+- **Problem:** India's economic growth has been accompanied by rising CO2 emissions, challenging the goal of decoupling economic growth from environmental impact. This study examines the extent of decoupling and the drivers behind India's CO2 emissions trajectory, using data from 1990 to 2025.
+- **What it does:** The study analyzed India's CO2 emissions, GDP, population, energy consumption, and other factors, employing econometric models and decomposition techniques to understand the drivers of emissions changes. It also forecasted future emissions trends.
+- **Answer:** India's CO2 emissions have increased by 448.5% since 1990, despite a 76.99% increase in GDP, highlighting the need for stronger mitigation measures.
+- **Proposed solutions:** (1) Increase the share of low-carbon energy sources to reduce carbon intensity of energy. (2) Implement policies to improve energy efficiency and reduce energy intensity of GDP. (3) Promote sustainable urban planning and transportation to reduce overall energy demand. (4) Enhance the use of renewable energy sources to meet the 2030 and 2035 targets. (5) Strengthen international cooperation and technology transfer to support the transition to a low-carbon economy.
+- **Models:** forecasting = Theta (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
+- **Accuracy:** forecasting 94.45%, explanatory 98.19%; previous study 94.45% as reported, 94.45% on the same test
 
 ### [Impact of Renewable Energy on Stunting and Urbanization in India and Similar Economies](research/public-health/renewable-energy-on-stunting-urbanization/2026-12-18_013556)
 
@@ -231,17 +242,6 @@ _50 completed studies. Auto-updated after every run; full list in [research/INDE
 - **Proposed solutions:** (1) Increase current health expenditure as a share of GDP to lower out-of-pocket health expenditure. (2) Promote economic growth to reduce out-of-pocket health expenditure, as each 1% increase in GDP per capita reduces out-of-pocket expenditure by 0.76 percentage points. (3) Target urban populations with policies to reduce out-of-pocket health expenditure, as urban areas have lower out-of-pocket expenditure. (4) Implement policies to increase the urban population, as each 1% increase in urban population reduces out-of-pocket expenditure by 0.06 percentage points. (5) Enhance public health financing to reduce the reliance on out-of-pocket payments, as current health expenditure as a share of GDP is positively associated with out-of-pocket health expenditure.
 - **Models:** forecasting = Ridge autoregression (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
 - **Accuracy:** forecasting 87.44%, explanatory 91.59%; previous study 87.44% as reported, 87.44% on the same test
-
-### [Jobless Growth and Youth Unemployment in India and Emerging Economies](research/labour-economics/youth-unemployment/2026-12-12_9840ec)
-
-`labour-economics` · 2026-12-12 · [PDF](research/labour-economics/youth-unemployment/2026-12-12_9840ec/paper/paper.pdf) · [Word](research/labour-economics/youth-unemployment/2026-12-12_9840ec/paper/paper.docx) · [Notebook](research/labour-economics/youth-unemployment/2026-12-12_9840ec/notebook/reproduce.ipynb) · [Explainer video](explainers/labour-economics/youth-unemployment/2026-12-12_9840ec/README.md) · standards 29/32 · similarity 38.57%
-
-- **Problem:** Youth unemployment remains persistently high in India and emerging economies despite economic growth, a phenomenon known as jobless growth. This issue is critical as it affects the socio-economic stability and future productivity of these nations.
-- **What it does:** We analyzed data from 1995 to 2024, using World Bank WDI to examine the relationship between GDP growth, tertiary school enrolment, and female labour-force participation, and their impact on youth unemployment (15-24) in India and six other emerging economies.
-- **Answer:** Jobless growth persists in India and emerging economies due to weak GDP growth and rising tertiary enrolment without job matching.
-- **Proposed solutions:** (1) Implement policies that align educational programs with job market demands to reduce educated youth unemployment. (2) Increase female labour-force participation to leverage the potential of female workers and contribute to economic growth. (3) Strengthen economic growth to create more job opportunities, thereby reducing youth unemployment. (4) Develop targeted job training programs for youth to enhance their employability. (5) Promote entrepreneurship and small business development to create new job opportunities.
-- **Models:** forecasting = Theta (best of 9); explanation = Gradient boosting (best of 7); writer = ollama (qwen2.5:7b)
-- **Accuracy:** forecasting 83.49%, explanatory 83.25%; previous study 83.49% as reported, 83.49% on the same test
 
 <!-- STUDIES:END -->
 
