@@ -27,7 +27,18 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_52 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_53 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Sanitation, Income and Child Stunting in South Asia](research/food-security/child-stunting-food-security/2026-12-20_d03fe1)
+
+`food-security` · 2026-12-20 · [PDF](research/food-security/child-stunting-food-security/2026-12-20_d03fe1/paper/paper.pdf) · [Word](research/food-security/child-stunting-food-security/2026-12-20_d03fe1/paper/paper.docx) · [Notebook](research/food-security/child-stunting-food-security/2026-12-20_d03fe1/notebook/reproduce.ipynb) · [Explainer video](explainers/food-security/child-stunting-food-security/2026-12-20_d03fe1/README.md) · standards 25/32 · similarity 45.63%
+
+- **Problem:** Child stunting remains a significant public health issue in South Asia, particularly in countries like India, where over 30% of under-5 children are stunted. This study investigates the factors driving stunting, focusing on sanitation access, income, and undernourishment.
+- **What it does:** We analyzed data from 2000 to 2023 for seven South Asian countries, including India, using a panel regression model to understand the impact of sanitation, income, and undernourishment on stunting prevalence.
+- **Answer:** Improving sanitation access is the most effective strategy to reduce child stunting in South Asia.
+- **Proposed solutions:** (1) Increase investment in sanitation infrastructure to achieve the 1% decrease in stunting for every 1% increase in sanitation services. (2) Implement targeted nutrition programs to address the 25.3% correlation between undernourishment and stunting. (3) Promote economic growth, though more robust measures are needed to significantly reduce stunting rates. (4) Focus on improving sanitation services, as they have the strongest impact on reducing stunting rates. (5) Monitor and evaluate the effectiveness of sanitation and nutrition interventions to ensure they meet their targets.
+- **Models:** forecasting = Gradient-boosting AR (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
+- **Accuracy:** forecasting 99.27%, explanatory 97.27%; previous study 99.27% as reported, 99.27% on the same test
 
 ### [Evolution and Drivers of Water Stress in India: A Panel Regression and Forecasting Analysis](research/water/water-stress-agriculture/2026-12-20_89df92)
 
@@ -231,17 +242,6 @@ _52 completed studies. Auto-updated after every run; full list in [research/INDE
 - **Proposed solutions:** (1) Enhance water management practices to reduce agricultural water withdrawal. (2) Increase investment in water-saving technologies to boost water productivity. (3) Implement policies to curb population growth and manage water resources more efficiently. (4) Develop and enforce water conservation measures in agricultural sectors. (5) Promote sustainable irrigation methods and improve water-use efficiency in farming.
 - **Models:** forecasting = Gradient-boosting AR (best of 9); explanation = Country FE + trends (best of 7); writer = ollama (qwen2.5:7b)
 - **Accuracy:** forecasting 99.95%, explanatory 94.42%; previous study 99.95% as reported, 99.95% on the same test
-
-### [India's Economic Growth and CO2 Emissions: Relative Decoupling, Coal Dependence, and Future Trajectories](research/climate-energy/india-growth-emissions-decoupling/2026-12-12_28bb26)
-
-`climate-energy` · 2026-12-12 · [PDF](research/climate-energy/india-growth-emissions-decoupling/2026-12-12_28bb26/paper/paper.pdf) · [Word](research/climate-energy/india-growth-emissions-decoupling/2026-12-12_28bb26/paper/paper.docx) · [Notebook](research/climate-energy/india-growth-emissions-decoupling/2026-12-12_28bb26/notebook/reproduce.ipynb) · [Explainer video](explainers/climate-energy/india-growth-emissions-decoupling/2026-12-12_28bb26/README.md) · standards 31/37 · similarity 36.68%
-
-- **Problem:** India's economic growth has been accompanied by rising CO2 emissions, challenging the goal of decoupling economic growth from environmental impact. This study examines the extent of decoupling and the drivers behind India's CO2 emissions trends since 1990, using data from 7 countries including India, China, and the United States.
-- **What it does:** The study analyzed CO2 emissions, GDP, population, and energy consumption data from 1990 to 2025 using panel regression and Kaya identity decomposition. It also forecasted future emissions trends and evaluated the accuracy of various forecasting models.
-- **Answer:** India's CO2 emissions have increased by 448.5% since 1990, despite a 76.99% increase in GDP, highlighting the need for stronger decoupling measures.
-- **Proposed solutions:** (1) Increase the share of low-carbon energy sources to reduce the carbon intensity of energy, thereby decoupling emissions from economic growth. (2) Implement policies to improve energy efficiency and reduce the energy intensity of GDP, which has shown a significant improvement in recent years. (3) Enhance the enforcement of existing emission reduction targets and introduce new measures to ensure that the 2030 and 2035 targets are met. (4) Promote the use of renewable energy to decrease reliance on coal, which has contributed significantly to the increase in CO2 emissions. (5) Strengthen international cooperation and technology transfer to support India's transition to a low-carbon economy.
-- **Models:** forecasting = Theta (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
-- **Accuracy:** forecasting 94.45%, explanatory 98.19%; previous study 94.45% as reported, 94.45% on the same test
 
 <!-- STUDIES:END -->
 

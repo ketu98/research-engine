@@ -1,0 +1,34 @@
+2026-12-20 17:58:55,123 INFO research_engine.llm: LLM provider 'gemini' not available
+2026-12-20 17:58:55,123 INFO research_engine.llm: LLM provider 'groq' not available
+2026-12-20 17:58:55,242 WARNING research_engine.llm: GitHub Models probe failed: GitHub Models returned non-JSON (text/plain): 'OK\r\n'
+2026-12-20 17:58:55,243 INFO research_engine.llm: LLM provider 'github' not available
+2026-12-20 17:58:55,243 INFO research_engine.llm: LLM provider: ollama (qwen2.5:7b) -> fallbacks template
+2026-12-20 17:58:55,243 INFO research_engine: Study: Sanitation, Income and Child Stunting in South Asia
+2026-12-20 17:59:01,529 INFO research_engine.sources: Fetched stunting           168 rows from World Bank WDI
+2026-12-20 17:59:04,057 INFO research_engine.sources: Fetched undernourish       161 rows from World Bank WDI
+2026-12-20 17:59:07,386 INFO research_engine.sources: Fetched sanitation         168 rows from World Bank WDI
+2026-12-20 17:59:08,964 INFO research_engine.sources: Fetched gdp_pc             168 rows from World Bank WDI
+2026-12-20 17:59:09,560 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-20 17:59:24,703 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-20 17:59:54,881 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-20 18:00:55,054 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'India stunting determinants' (HTTPError)
+2026-12-20 18:00:55,646 INFO research_engine: References: 25 (0 curated)
+2026-12-20 18:00:59,799 INFO research_engine: Figures: 4
+2026-12-20 18:36:04,243 WARNING research_engine: Removed 6 sentence(s) with unsupported numbers
+2026-12-20 18:37:25,640 INFO phonemizer: initializing backend espeak-1.52.0
+2026-12-20 18:37:27,713 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-20 18:37:28,935 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-20 18:37:40,712 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-20 18:37:42,555 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-20 18:37:44,177 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-20 18:37:45,880 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-20 18:37:46,987 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-20 18:37:49,524 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-20 18:37:56,454 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-20 18:37:58,597 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-20 18:38:00,906 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-20 18:38:01,796 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-20 18:38:03,423 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-20 18:38:10,152 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-20 18:42:51,170 INFO research_engine.explainer: Explainer videos: explainers/food-security/child-stunting-food-security/2026-12-20_d03fe1 (258 s, landscape, portrait)
+2026-12-20 18:42:51,221 INFO research_engine: Done: research/food-security/child-stunting-food-security/2026-12-20_d03fe1
