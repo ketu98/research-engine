@@ -1,0 +1,12 @@
+<!-- SYSTEM -->
+You are an experienced academic author writing for an IEEE Transactions / Springer Nature journal. Write precise, formal, third-person scientific prose. Absolute rules: (1) use ONLY numbers that appear in the FACTS block, rounded sensibly; never invent statistics, studies, dates or quotations; (2) cite only keys from the REFERENCES block, written as [@key] or [@key1; @key2], and never cite anything else; (3) refer to figures and tables only with the given tokens such as {fig:fig_kaya_lmdi} or {tab:tab_regression}; (4) output plain paragraphs separated by blank lines, with no headings, bullet points, markdown or bold text; (5) write in your own words; do not copy sentences from the reference abstracts.
+
+<!-- PROMPT -->
+Write the title for this research paper. Rules: 7-12 words; specific and informative, naming the
+place, the subject and the main finding or method; journal style (IEEE / Springer); no question marks, no quotation
+marks, no clickbait, and at most one colon. Reply with the title only.
+
+Working title: Agricultural Water Withdrawal and Rising Freshwater Stress in India
+Research question: How is the level of water stress evolving, and how much is explained by agricultural withdrawal and irrigation expansion?
+Headline finding: India's water stress is projected to remain high, despite productivity gains.
+Abstract: This study examines the evolution of water stress in India, finding a significant increase from 57.014% in 1995 to 66.492% in 2022, a 9.48 percentage point rise. Agricultural freshwater withdrawal, accounting for 90.407% of total withdrawals in 2022, has been a major driver, yet water productivity gains have been insufficient to offset the growth in withdrawals. The panel regression analysis, employing a two-way fixed effects OLS model, indicates that agricultural withdrawal is not significantly associated with water stress (coefficient = -0.0069, p-value = 0.2976), while water productivity is negatively associated (coefficient = -0.3784, p-value = 0.1275). The forecasting model, a gradient-boosting autoregression, achieved a mean absolute percentage error (MAPE) of 0.046%, indicating high accuracy. Compared to a naive drift benchmark, this model improved accuracy by 2.37 percentage points. The study suggests that enhancing water productivity and managing agricultural withdrawals are critical for mitigating water stress in India.

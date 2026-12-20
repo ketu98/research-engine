@@ -1,0 +1,43 @@
+2026-12-20 06:55:56,933 INFO research_engine.llm: LLM provider 'gemini' not available
+2026-12-20 06:55:56,934 INFO research_engine.llm: LLM provider 'groq' not available
+2026-12-20 06:55:57,048 WARNING research_engine.llm: GitHub Models probe failed: GitHub Models returned non-JSON (text/plain): 'OK\r\n'
+2026-12-20 06:55:57,049 INFO research_engine.llm: LLM provider 'github' not available
+2026-12-20 06:55:57,049 INFO research_engine.llm: LLM provider: ollama (qwen2.5:7b) -> fallbacks template
+2026-12-20 06:55:57,049 INFO research_engine: Study: Agricultural Water Withdrawal and Rising Freshwater Stress in India
+2026-12-20 06:57:27,142 INFO research_engine.sources: Retrying https://api.worldbank.org/v2/country/IND;PAK;CHN;EGY;MEX;USA;AUS/indicator/ER.H2O.FWST.ZS in 15s (ReadTimeout)
+2026-12-20 06:57:42,209 INFO research_engine.sources: Fetched water_stress       196 rows from World Bank WDI
+2026-12-20 06:59:12,234 INFO research_engine.sources: Retrying https://api.worldbank.org/v2/country/IND;PAK;CHN;EGY;MEX;USA;AUS/indicator/ER.H2O.FWAG.ZS in 15s (ReadTimeout)
+2026-12-20 07:00:57,279 INFO research_engine.sources: Retrying https://api.worldbank.org/v2/country/IND;PAK;CHN;EGY;MEX;USA;AUS/indicator/ER.H2O.FWAG.ZS in 30s (ReadTimeout)
+2026-12-20 07:01:27,466 INFO research_engine.sources: Fetched agri_withdrawal    196 rows from World Bank WDI
+2026-12-20 07:02:57,498 INFO research_engine.sources: Retrying https://api.worldbank.org/v2/country/IND;PAK;CHN;EGY;MEX;USA;AUS/indicator/ER.GDP.FWTL.M3.KD in 15s (ReadTimeout)
+2026-12-20 07:04:42,650 INFO research_engine.sources: Retrying https://api.worldbank.org/v2/country/IND;PAK;CHN;EGY;MEX;USA;AUS/indicator/ER.GDP.FWTL.M3.KD in 30s (ReadTimeout)
+2026-12-20 07:06:42,738 INFO research_engine.sources: Retrying https://api.worldbank.org/v2/country/IND;PAK;CHN;EGY;MEX;USA;AUS/indicator/ER.GDP.FWTL.M3.KD in 60s (ReadTimeout)
+2026-12-20 07:07:42,776 INFO research_engine.sources: Fetched water_productivity   196 rows from World Bank WDI
+2026-12-20 07:07:42,778 INFO research_engine.sources: Fetched pop                196 rows from World Bank WDI
+2026-12-20 07:07:43,725 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-20 07:07:58,834 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-20 07:08:29,117 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-20 07:09:29,318 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'agricultural water withdrawal water stress' (HTTPError)
+2026-12-20 07:09:30,295 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-20 07:09:45,412 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-20 07:10:15,526 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-20 07:11:15,697 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'water productivity groundwater depletion India' (HTTPError)
+2026-12-20 07:11:16,057 INFO research_engine: References: 25 (0 curated)
+2026-12-20 07:11:19,199 INFO research_engine: Figures: 4
+2026-12-20 07:40:53,434 INFO phonemizer: initializing backend espeak-1.52.0
+2026-12-20 07:40:55,699 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-20 07:40:56,954 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-20 07:41:07,157 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-20 07:41:09,110 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-20 07:41:10,917 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-20 07:41:12,565 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-20 07:41:13,615 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-20 07:41:16,005 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-20 07:41:21,248 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-20 07:41:23,575 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-20 07:41:25,979 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-20 07:41:26,872 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-20 07:41:28,474 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-20 07:41:33,852 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-20 07:45:37,694 INFO research_engine.explainer: Explainer videos: explainers/water/water-stress-agriculture/2026-12-20_89df92 (241 s, landscape, portrait)
+2026-12-20 07:45:37,758 INFO research_engine: Done: research/water/water-stress-agriculture/2026-12-20_89df92
