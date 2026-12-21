@@ -27,7 +27,18 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_53 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_54 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Growth, Inflation, and Debt Dynamics in Emerging Markets: The Case of IND](research/macroeconomics/public-debt-sustainability/2026-12-21_cb3b31)
+
+`macroeconomics` · 2026-12-21 · [PDF](research/macroeconomics/public-debt-sustainability/2026-12-21_cb3b31/paper/paper.pdf) · [Word](research/macroeconomics/public-debt-sustainability/2026-12-21_cb3b31/paper/paper.docx) · [Notebook](research/macroeconomics/public-debt-sustainability/2026-12-21_cb3b31/notebook/reproduce.ipynb) · [Explainer video](explainers/macroeconomics/public-debt-sustainability/2026-12-21_cb3b31/README.md) · standards 25/32 · similarity 36.72%
+
+- **Problem:** Is the general government debt ratio on a sustainable path given growth and inflation dynamics?
+- **What it does:** Open data were analysed with trend, decomposition, regression and forecasting models selected by cross-validation.
+- **Answer:** General government gross debt in IND changed by +3.50 percentage points between 2000 and 2029.
+- **Proposed solutions:** (1) See the Discussion section of the paper.
+- **Models:** forecasting = Theta (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
+- **Accuracy:** forecasting 95.50%, explanatory 82.77%; previous study 95.50% as reported, 95.50% on the same test
 
 ### [Sanitation, Income and Child Stunting in South Asia](research/food-security/child-stunting-food-security/2026-12-20_d03fe1)
 
@@ -231,17 +242,6 @@ _53 completed studies. Auto-updated after every run; full list in [research/INDE
 - **Answer:** Digital access significantly reduces stunting and improves primary and secondary education enrollment in India and similar economies.
 - **Proposed solutions:** (1) Enhance digital infrastructure to support better health and education outcomes. (2) Increase primary and secondary school enrollment by promoting digital access. (3) Implement policies to balance the negative impact of mobile subscriptions on tertiary education. (4) Target interventions to reduce stunting by increasing digital access. (5) Promote mobile usage in ways that do not negatively impact higher education enrollment.
 - **Models:** forecasting = None (best of 0); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
-
-### [Rising Water Stress in India: Contribution of Agricultural Withdrawal and Irrigation Expansion](research/water/water-stress-agriculture/2026-12-13_1322c1)
-
-`water` · 2026-12-13 · [PDF](research/water/water-stress-agriculture/2026-12-13_1322c1/paper/paper.pdf) · [Word](research/water/water-stress-agriculture/2026-12-13_1322c1/paper/paper.docx) · [Notebook](research/water/water-stress-agriculture/2026-12-13_1322c1/notebook/reproduce.ipynb) · [Explainer video](explainers/water/water-stress-agriculture/2026-12-13_1322c1/README.md) · standards 30/32 · similarity 26.13%
-
-- **Problem:** India faces increasing freshwater stress, with agricultural water withdrawal accounting for nearly 90% of total withdrawals. The study examines how agricultural water use impacts water stress levels and whether productivity gains can offset this growth.
-- **What it does:** The research analyzed data on agricultural water withdrawal, water productivity, and population across India and six comparator countries from 1995 to 2022, using statistical and machine learning models to forecast future trends.
-- **Answer:** India's water stress has risen by 9.48 percentage points, driven by agricultural water use and population growth.
-- **Proposed solutions:** (1) Enhance water management practices to reduce agricultural water withdrawal. (2) Increase investment in water-saving technologies to boost water productivity. (3) Implement policies to curb population growth and manage water resources more efficiently. (4) Develop and enforce water conservation measures in agricultural sectors. (5) Promote sustainable irrigation methods and improve water-use efficiency in farming.
-- **Models:** forecasting = Gradient-boosting AR (best of 9); explanation = Country FE + trends (best of 7); writer = ollama (qwen2.5:7b)
-- **Accuracy:** forecasting 99.95%, explanatory 94.42%; previous study 99.95% as reported, 99.95% on the same test
 
 <!-- STUDIES:END -->
 

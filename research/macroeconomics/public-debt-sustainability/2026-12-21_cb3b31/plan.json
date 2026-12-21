@@ -1,0 +1,72 @@
+{
+  "slug": "public-debt-sustainability",
+  "domain": "macroeconomics",
+  "urgency": 4,
+  "sdg": [
+    8,
+    17
+  ],
+  "title": "Growth, Inflation and Public Debt Sustainability in Emerging Markets",
+  "question": "Is the general government debt ratio on a sustainable path given growth and inflation dynamics?",
+  "hypotheses": [
+    "H1: Nominal growth above interest costs stabilises debt ratios.",
+    "H2: Post-2020 debt levels remain structurally higher."
+  ],
+  "focus_country": "IND",
+  "comparators": [
+    "BRA",
+    "ZAF",
+    "IDN",
+    "MEX",
+    "TUR",
+    "CHN"
+  ],
+  "years": [
+    2000,
+    2029
+  ],
+  "indicators": [
+    {
+      "id": "debt",
+      "label": "General government gross debt",
+      "unit": "% of GDP",
+      "source": "imf",
+      "code": "GGXWDG_NGDP",
+      "role": "target"
+    },
+    {
+      "id": "growth",
+      "label": "Real GDP growth",
+      "unit": "%",
+      "source": "imf",
+      "code": "NGDP_RPCH",
+      "role": "driver"
+    },
+    {
+      "id": "inflation",
+      "label": "Inflation, average consumer prices",
+      "unit": "%",
+      "source": "imf",
+      "code": "PCPIPCH",
+      "role": "driver"
+    }
+  ],
+  "analyses": [
+    "descriptive",
+    "trend",
+    "correlation",
+    "panel_regression",
+    "forecast"
+  ],
+  "keywords": [
+    "public debt",
+    "fiscal sustainability",
+    "emerging markets",
+    "IMF"
+  ],
+  "literature_queries": [
+    "public debt sustainability emerging markets growth interest differential"
+  ],
+  "seed_references": [],
+  "topic_input": "Growth, Inflation and Public Debt Sustainability in Emerging Markets"
+}
