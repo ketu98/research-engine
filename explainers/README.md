@@ -2,7 +2,11 @@
 
 Plain-language video explainers of every study in [research/](../research), for readers with no technical background. Each folder has the video (with captions), subtitles, the script and the paper.
 
-_54 explainers. Auto-updated after every run._
+_55 explainers. Auto-updated after every run._
+
+### [Youth Unemployment in India](labour-economics/youth-unemployment/2026-12-21_7d124b/README.md)
+
+`labour-economics` · 2026-12-21 · [Watch](labour-economics/youth-unemployment/2026-12-21_7d124b/explainer.mp4) · [Vertical](labour-economics/youth-unemployment/2026-12-21_7d124b/explainer_vertical.mp4) · [Captions](labour-economics/youth-unemployment/2026-12-21_7d124b/captions.srt) · [Script](labour-economics/youth-unemployment/2026-12-21_7d124b/script.md) · [Paper](labour-economics/youth-unemployment/2026-12-21_7d124b/paper.pdf)
 
 ### [Debt in India](macroeconomics/public-debt-sustainability/2026-12-21_cb3b31/README.md)
 

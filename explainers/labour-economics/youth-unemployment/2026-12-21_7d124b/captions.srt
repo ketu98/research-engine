@@ -1,0 +1,207 @@
+1
+00:00:00,650 --> 00:00:02,506
+Youth Unemployment in India.
+
+2
+00:00:02,856 --> 00:00:05,971
+Here is the research, explained in plain language.
+
+3
+00:00:07,350 --> 00:00:09,675
+Youth unemployment is high in India.
+
+4
+00:00:10,025 --> 00:00:12,223
+Economic growth doesn’t help much.
+
+5
+00:00:12,573 --> 00:00:18,759
+In 2024, youth unemployment in India stood at 15.7%.
+
+6
+00:00:19,109 --> 00:00:22,693
+And gDP growth is 7.2% annual.
+
+7
+00:00:24,050 --> 00:00:26,887
+Helps understand job problems for young people.
+
+8
+00:00:27,237 --> 00:00:29,563
+Guides better policies for the future.
+
+9
+00:00:30,917 --> 00:00:33,775
+Many young people in India can’t find jobs.
+
+10
+00:00:34,125 --> 00:00:37,389
+Is education the answer? The study looks for clues.
+
+11
+00:00:38,750 --> 00:00:41,929
+Here is what the study actually did, step by step.
+
+12
+00:00:42,279 --> 00:00:45,799
+It collected 30 years of official data from the World Bank.
+
+13
+00:00:46,149 --> 00:00:49,242
+It put India side by side with 6 other countries.
+
+14
+00:00:49,592 --> 00:00:54,584
+It measured how fast things changed, and whether the change is real or just noise.
+
+15
+00:00:54,934 --> 00:00:58,582
+It tested which factors move youth unemployment up or down.
+
+16
+00:00:58,932 --> 00:01:04,265
+And it made 9 forecasting models compete, then used the most accurate one to look ahead.
+
+17
+00:01:05,617 --> 00:01:07,963
+First, a quick guide to what was measured.
+
+18
+00:01:08,313 --> 00:01:10,681
+Percentage of young people without jobs.
+
+19
+00:01:11,031 --> 00:01:13,485
+Increase in money made in the economy.
+
+20
+00:01:13,835 --> 00:01:17,291
+Tertiary school enrolment is measured in % gross.
+
+21
+00:01:17,641 --> 00:01:23,422
+Female labour-force participation is measured in % of female pop 15+.
+
+22
+00:01:24,783 --> 00:01:26,639
+The first finding is the trend.
+
+23
+00:01:26,989 --> 00:01:36,141
+In 1995, youth unemployment was 20.2%. By 2024 it was 15.7%.
+
+24
+00:01:36,491 --> 00:01:40,993
+So over 29 years, it fell by 4.5 percentage points.
+
+25
+00:01:42,350 --> 00:01:45,358
+Next, the study compared India with other countries.
+
+26
+00:01:45,708 --> 00:01:50,572
+In 2024, India was the third-highest of the 7 countries.
+
+27
+00:01:50,922 --> 00:01:57,642
+South Africa was highest at 60.2%, and Vietnam was lowest at 6.3%.
+
+28
+00:01:59,017 --> 00:02:03,774
+The study then tested what goes with youth unemployment rising or falling.
+
+29
+00:02:04,124 --> 00:02:11,697
+It compared changes inside each country over time, so fixed differences between countries do not distort the picture.
+
+30
+00:02:12,047 --> 00:02:18,874
+For GDP growth, the study found no clear link once each country's own differences were taken into account.
+
+31
+00:02:19,224 --> 00:02:26,563
+For tertiary school enrolment, the study found no clear link once each country's own differences were taken into account.
+
+32
+00:02:26,913 --> 00:02:34,977
+For female labour-force participation, the study found no clear link once each country's own differences were taken into account.
+
+33
+00:02:36,350 --> 00:02:38,398
+Finally, the study looked ahead.
+
+34
+00:02:38,748 --> 00:02:49,223
+Its best model expects about 15.8% by 2034, about the same as the 15.7% of 2024.
+
+35
+00:02:49,573 --> 00:02:54,778
+The likely range is between 11.2% and 22.3%.
+
+36
+00:02:56,150 --> 00:03:01,355
+How reliable is that forecast? The study made 9 forecasting methods compete.
+
+37
+00:03:01,705 --> 00:03:05,716
+Each had to predict years it had not seen, like a practice exam.
+
+38
+00:03:06,066 --> 00:03:12,999
+The winner, the Theta method, a classic trend model, was off by about 16.5% on average.
+
+39
+00:03:13,349 --> 00:03:18,107
+Simply extending the past trend was off by about 17.3%.
+
+40
+00:03:19,483 --> 00:03:22,278
+Education alone doesn’t solve the problem.
+
+41
+00:03:22,628 --> 00:03:24,825
+More needs to be done to create jobs.
+
+42
+00:03:26,183 --> 00:03:29,618
+Based on these findings, the study proposes solutions.
+
+43
+00:03:29,968 --> 00:03:36,368
+No clear link between education and jobs. More jobs help educated young people find work.
+
+44
+00:03:36,718 --> 00:03:41,795
+No clear link between education and jobs. Teach skills needed for jobs.
+
+45
+00:03:42,145 --> 00:03:48,460
+No clear link between women’s work and youth unemployment. More women can help find jobs for youth.
+
+46
+00:03:49,817 --> 00:03:51,267
+A few honest limits.
+
+47
+00:03:51,617 --> 00:03:56,225
+The study finds patterns in the data; it does not prove what causes what.
+
+48
+00:03:56,575 --> 00:04:00,565
+It compares only 7 countries, so some results are uncertain.
+
+49
+00:04:00,915 --> 00:04:06,440
+And forecasts assume the past pattern continues, so new policies can change the outcome.
+
+50
+00:04:07,817 --> 00:04:11,699
+Jobs for educated youth are key to solving unemployment.
+
+51
+00:04:12,049 --> 00:04:15,825
+The full paper, with all the data and methods, is in this folder.
+
+52
+00:04:16,175 --> 00:04:19,290
+Research by Aniket Ghosh. Thanks for watching.

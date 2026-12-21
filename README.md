@@ -27,7 +27,18 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_54 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_55 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Jobless Growth and Youth Unemployment in India and Emerging Economies](research/labour-economics/youth-unemployment/2026-12-21_7d124b)
+
+`labour-economics` · 2026-12-21 · [PDF](research/labour-economics/youth-unemployment/2026-12-21_7d124b/paper/paper.pdf) · [Word](research/labour-economics/youth-unemployment/2026-12-21_7d124b/paper/paper.docx) · [Notebook](research/labour-economics/youth-unemployment/2026-12-21_7d124b/notebook/reproduce.ipynb) · [Explainer video](explainers/labour-economics/youth-unemployment/2026-12-21_7d124b/README.md) · standards 27/32 · similarity 45.37%
+
+- **Problem:** Despite economic growth, youth unemployment remains persistently high in India and other emerging economies. This study investigates the role of tertiary enrolment and female labour-force participation in this phenomenon.
+- **What it does:** We analyzed data on GDP growth, tertiary enrolment, female labour-force participation, and youth unemployment from 1995 to 2024 across India and six other emerging economies, using econometric models and forecasting techniques.
+- **Answer:** Economic growth and tertiary education expansion do not sufficiently address youth unemployment in India and other emerging economies.
+- **Proposed solutions:** (1) Increase job creation in sectors that absorb educated youth to reduce unemployment. (2) Improve the alignment between tertiary education and labor market demands to enhance employability. (3) Promote policies that support female participation in the workforce to indirectly address youth unemployment. (4) Implement targeted interventions to boost economic growth that directly impact youth employment. (5) Develop and refine forecasting models to better predict and manage youth unemployment trends.
+- **Models:** forecasting = Theta (best of 9); explanation = Gradient boosting (best of 7); writer = ollama (qwen2.5:7b)
+- **Accuracy:** forecasting 83.49%, explanatory 83.09%; previous study 83.49% as reported, 83.49% on the same test
 
 ### [Growth, Inflation, and Debt Dynamics in Emerging Markets: The Case of IND](research/macroeconomics/public-debt-sustainability/2026-12-21_cb3b31)
 
@@ -232,16 +243,6 @@ _54 completed studies. Auto-updated after every run; full list in [research/INDE
 - **Proposed solutions:** (1) Increase investment in sanitation infrastructure to ensure at least 80% of the population has access to basic sanitation services. (2) Implement targeted nutrition programs to address the 11.5% undernourished population in India. (3) Promote economic growth, but focus on inclusive policies to ensure that the benefits are distributed across all socio-economic groups. (4) Accelerate the reduction in undernourishment, as it is lagging behind the reduction in stunting rates. (5) Monitor and evaluate the effectiveness of current interventions to ensure they are achieving the desired outcomes.
 - **Models:** forecasting = Gradient-boosting AR (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
 - **Accuracy:** forecasting 99.27%, explanatory 97.27%; previous study 99.27% as reported, 99.27% on the same test
-
-### [Impact of Digital Access on Stunting and Education in India and Similar Economies](research/public-health/digital-access-impact-stunting-education/2026-12-13_b869fc)
-
-`public-health` · 2026-12-13 · [PDF](research/public-health/digital-access-impact-stunting-education/2026-12-13_b869fc/paper/paper.pdf) · [Word](research/public-health/digital-access-impact-stunting-education/2026-12-13_b869fc/paper/paper.docx) · [Notebook](research/public-health/digital-access-impact-stunting-education/2026-12-13_b869fc/notebook/reproduce.ipynb) · [Explainer video](explainers/public-health/digital-access-impact-stunting-education/2026-12-13_b869fc/README.md) · standards 28/29 · similarity 30.12%
-
-- **Problem:** The study examines how digital access impacts stunting and educational outcomes in India and similar economies, addressing the critical need to understand the role of technology in public health and education.
-- **What it does:** We analyzed data on digital access, education, and stunting from 2000 to 2023 in India and six other countries, using statistical methods including panel regression and machine learning models.
-- **Answer:** Digital access significantly reduces stunting and improves primary and secondary education enrollment in India and similar economies.
-- **Proposed solutions:** (1) Enhance digital infrastructure to support better health and education outcomes. (2) Increase primary and secondary school enrollment by promoting digital access. (3) Implement policies to balance the negative impact of mobile subscriptions on tertiary education. (4) Target interventions to reduce stunting by increasing digital access. (5) Promote mobile usage in ways that do not negatively impact higher education enrollment.
-- **Models:** forecasting = None (best of 0); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
 
 <!-- STUDIES:END -->
 

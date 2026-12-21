@@ -1,0 +1,1 @@
+Jobless Growth and High Youth Unemployment in India and Emerging Economies: The Role of Tertiary Enrolment and Female Participation [{tab:tab_regression}; @worldbank2024]
