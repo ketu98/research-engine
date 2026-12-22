@@ -1,0 +1,453 @@
+[
+  {
+    "title": "Long-term (1990–2019) monitoring of forest cover changes in the humid tropics",
+    "authors": [
+      "Christelle Vancutsem",
+      "Frédéric Achard",
+      "Jean‐François Pekel",
+      "Ghislain Vieilledent",
+      "Silvia Carboni",
+      "Dario Simonetti"
+    ],
+    "year": 2021,
+    "venue": "Science Advances",
+    "doi": "10.1126/sciadv.abe1603",
+    "url": "https://doi.org/10.1126/sciadv.abe1603",
+    "abstract": "Accurate characterization of tropical moist forest changes is needed to support conservation policies and to quantify their contribution to global carbon fluxes more effectively. We document, at pantropical scale, the extent and changes (degradation, deforestation, and recovery) of these forests over the past three decades. We estimate that 17% of tropical moist forests have disappeared since 1990 with a remaining area of 1071 million hectares in 2019, from which 10% are degraded. Our study underlines the importance of the degradation process in these ecosystems, in particular, as a precursor of deforestation, and in the recent increase in tropical moist forest disturbances (natural and anthropogenic degradation or deforestation). Without a reduction of the present disturbance rates, undisturbed forests will disappear entirely in large tropical humid regions by 2050. Our study suggests that reinforcing actions are needed to prevent the initial degradation that leads to forest clearance in 45% of the cases.",
+    "cited_by": 840,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "vancutsem2021long"
+  },
+  {
+    "title": "Global characterization and monitoring of forest cover using Landsat data: opportunities and challenges",
+    "authors": [
+      "John R. G. Townshend",
+      "Jeffrey G. Masek",
+      "Chengquan Huang",
+      "Eric F. Vermote",
+      "Feng Gao",
+      "Saurabh Channan"
+    ],
+    "year": 2012,
+    "venue": "International Journal of Digital Earth",
+    "doi": "10.1080/17538947.2012.713190",
+    "url": "https://doi.org/10.1080/17538947.2012.713190",
+    "abstract": "The compilation of global Landsat data-sets and the ever-lowering costs of computing now make it feasible to monitor the Earth's land cover at Landsat resolutions of 30 m. In this article, we describe the methods to create global products of forest cover and cover change at Landsat resolutions. Nevertheless, there are many challenges in ensuring the creation of high-quality products. And we propose various ways in which the challenges can be overcome. Among the challenges are the need for atmospheric correction, incorrect calibration coefficients in some of the data-sets, the different phenologies between compilations, the need for terrain correction, the lack of consistent reference data for training and accuracy assessment, and the need for highly automated characterization and change detection. We propose and evaluate the creation and use of surface reflectance products, improved selection of scenes to reduce phenological differences, terrain illumination correction, automated training selection, and the use of information extraction procedures robust to errors in training data along with several other issues. At several stages we use Moderate Resolution Spectroradiometer data and products to assist our analysis. A global working prototype product of forest cover and forest cover change is included.",
+    "cited_by": 379,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "townshend2012global"
+  },
+  {
+    "title": "The challenges of sustainable energy transition: A focus on renewable energy",
+    "authors": [
+      "Hosam M. Saleh",
+      "Amal I. Hassan"
+    ],
+    "year": 2024,
+    "venue": "Applied Chemical Engineering",
+    "doi": "10.59429/ace.v7i2.2084",
+    "url": "https://doi.org/10.59429/ace.v7i2.2084",
+    "abstract": "Energy is both a fundamental necessity and a driving force behind human activities. Throughout history, energy consumption has steadily risen, evolving from basic needs like food and fire for early humans to complex industrial and technological requirements today. Transitioning to a sustainable energy system requires a policy framework that empowers developing nations to promote green industries, diversify their sectors, and accelerate growth while addressing climate change and related challenges. In response to the urgent need for a global transition towards sustainable energy sources, this research explores the pivotal roles of technology, research, and policy in advancing renewable energy solutions. Motivated by the growing environmental challenges associated with conventional energy sources, the primary goal of this study is to shed light on the multifaceted strategies that facilitate the widespread adoption of renewable energy and contribute to mitigating climate change. Through an extensive analysis of renewable energy technologies, research contributions, and policy frameworks, this research uncovers critical insights. Our findings reveal how technological innovations have revolutionized renewable energy sources, making them more efficient, affordable, and scalable. Furthermore, research efforts have identified new opportunities and addressed technical challenges, while also assessing the environmental and societal impacts of renewable energy adoption. Crucially, this study underscores the indispensable role of policy in driving renewable energy transitions. Governments worldwide play a pivotal role in incentivizing renewable energy development through financial incentives, regulatory mandates, and research and development support. Moreover, these policies aim to promote energy efficiency, conservation, and equitable access to sustainable solutions. The results of this research emphasize that the transition to renewable energy is not only a viable solution to climate change but also an opportunity to create green jobs, enhance energy security, and reduce greenhouse gas emissions. The potential for a sustainable future powered by renewable energy is within reach, and this study serves as a guidepost for realizing this transformative vision.",
+    "cited_by": 370,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "saleh2024challenges"
+  },
+  {
+    "title": "Global, Landsat-based forest-cover change from 1990 to 2000",
+    "authors": [
+      "Do‐Hyung Kim",
+      "Joe Sexton",
+      "Praveen Noojipady",
+      "Chengquan Huang",
+      "Anupam Anand",
+      "Saurabh Channan"
+    ],
+    "year": 2014,
+    "venue": "Remote Sensing of Environment",
+    "doi": "10.1016/j.rse.2014.08.017",
+    "url": "https://doi.org/10.1016/j.rse.2014.08.017",
+    "abstract": "Historical baselines of forest cover are needed to understand the causes and consequences of recent changes and to assess the effectiveness of land-use policies. However, historical assessment of the global distribution of forest cover and change has been lacking due to obstacles in image acquisition, computational demands, and lack of retrospective reference data for image classification. As limitations of access to imagery and computational power are overcome, the possibility is increased of an automated retrospective classification of forest cover. We used locally fit classification trees to relate hind-cast observations of “stable pixels” of forest and non-forest cover from circa-2000 to Landsat spectral measurements taken from the circa-1990 epoch of the Global Land Survey collection of Landsat images. Based on analysis of nearly 30,000 Landsat images, forest-cover change between 1990 and 2000 epochs was detected based on joint probabilities of cover in the two epochs. Assessed across a sample of areas with coincident reference data in the conterminous United States, the resulting maps achieved 93% accuracy for forest cover and 84% for forest-cover change—comparable or even higher than many previous national efforts. Global accuracy assessment likewise showed accuracy of 88% for forest-cover change. The maps depict the global distribution of gross gains and losses in forest cover, as well as their net change. The initial analysis showed strong effects of extant land use in temperate regions and land-use change in the tropics over the period, while wildfire dominated in the boreal zone. Regions of high net forest loss (e.g., Amazonia) were associated with land-use changes into agriculture, and regions of high gross gains and losses (e.g., southeastern US, Sweden) were associated with intensive forestry. These results, including the global forest cover and forest cover change datasets, will be a basis for the estimation of the efficacy of policies and analyzing correlation between forest cover change and socio-economic factors.",
+    "cited_by": 274,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "kim2014global"
+  },
+  {
+    "title": "Forest 4.0: Digitalization of forest using the Internet of Things (IoT)",
+    "authors": [
+      "Rajesh Singh",
+      "Anita Gehlot",
+      "Shaik Vaseem Akram",
+      "Amit Kumar Thakur",
+      "Dharam Buddhi",
+      "Prabin Kumar Das"
+    ],
+    "year": 2021,
+    "venue": "Journal of King Saud University - Computer and Information Sciences",
+    "doi": "10.1016/j.jksuci.2021.02.009",
+    "url": "https://doi.org/10.1016/j.jksuci.2021.02.009",
+    "abstract": "“Digitalization of forest”, as this phrase itself suggests the sustainable implementation of cutting-edge technologies into forests for improving the current trends that are being used for forest environment monitoring, data acquisition, and analysis in the field of research and development. Technologies that can be used effectively for achieving these objectives include the Internet of Things, Wireless Sensor Networks, Internet of Trees, Deep Learning, etc. In this study, we will be exploring and assimilating the limitless possibilities for technological interventions in forests to drastically improve their ecosystem. Intelligent systems for sensing, monitoring, and methods for analysis to be used in applications such as forest fire incidents, illegal logging of trees, poaching, etc. have been discussed briefly. In addition to that, generalized architectures have been proposed which can be used directly in the future for advancements in research and development related to data collection and processing applications like flora analysis, forest fire predictions, etc. without the need for any changes in forest deployment systems. Various methods for enhancement of tribal livelihood, high yield marketing of minor forest produces, and wildlife monitoring is also discussed relating to the areas concentric on the forest environment. Effective connectivity, sustained deployment of real-time sensing systems, and energy harvesting are some of the vital recommendations included and addressed in this study for aiding the proper implementation of digital networks in the forest ecosystem.",
+    "cited_by": 225,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "singh2021forest"
+  },
+  {
+    "title": "Impact of Climate Change on Forests in India",
+    "authors": [
+      "Nijavalli H. Ravindranath",
+      "NV Joshi",
+      "Raman Sukumar",
+      "Alark Saxena"
+    ],
+    "year": 2005,
+    "venue": "ePrints@IISc (Indian Institute of Science Bangalore)",
+    "doi": "10.48550/arxiv.q-bio/0511001",
+    "url": "https://doi.org/10.48550/arxiv.q-bio/0511001",
+    "abstract": "Global assessments have shown that future climate change is likely to significantly impact forest ecosystems. The present study makes an assessment of the impact of projected climate change on forest ecosystems in India. This assessment is based on climate projections of Regional Climate Model of the Hadley Centre (HadRM3) using the A2 (740 ppm CO2) and B2 (575 ppm CO2) scenarios of Special Report on Emissions Scenarios and the BIOME4 vegetation response model. The main conclusion is that under the climate projection for the year 2085, 77% and 68% of the forested grids in India are likely to experience shift in forest types under A2 and B2 scenario, respectively. Indications are a shift towards wetter forest types in the northeastern region and drier forest types in the northwestern region in the absence of human influence. Increasing atmospheric CO2 concentration and climate warming could also result in a doubling of net primary productivity under the A2 scenario and nearly 70% increase under the B2 scenario. The trends of impacts could be considered as robust but the magnitudes should be viewed with caution, due to the uncertainty in climate projections. Given the projected trends of likely impacts of climate change on forest ecosystems, it is important to incorporate climate change consideration in forest sector long-term planning process.",
+    "cited_by": 223,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "ravindranath2005impact"
+  },
+  {
+    "title": "Rohingya Refugee Crisis and Forest Cover Change in Teknaf, Bangladesh",
+    "authors": [
+      "Mohammad Mehedy Hassan",
+      "Audrey Culver Smith",
+      "Katherine Walker",
+      "Munshi Khaledur Rahman",
+      "Jane Southworth"
+    ],
+    "year": 2018,
+    "venue": "Remote Sensing",
+    "doi": "10.3390/rs10050689",
+    "url": "https://doi.org/10.3390/rs10050689",
+    "abstract": "Following a targeted campaign of violence by Myanmar military, police, and local militias, more than half a million Rohingya refugees have fled to neighboring Bangladesh since August 2017, joining thousands of others living in overcrowded settlement camps in Teknaf. To accommodate this mass influx of refugees, forestland is razed to build spontaneous settlements, resulting in an enormous threat to wildlife habitats, biodiversity, and entire ecosystems in the region. Although reports indicate that this rapid and vast expansion of refugee camps in Teknaf is causing large scale environmental destruction and degradation of forestlands, no study to date has quantified the camp expansion extent or forest cover loss. Using remotely sensed Sentinel-2A and -2B imagery and a random forest (RF) machine learning algorithm with ground observation data, we quantified the territorial expansion of refugee settlements and resulting degradation of the ecological resources surrounding the three largest concentrations of refugee camps—Kutupalong–Balukhali, Nayapara–Leda and Unchiprang—that developed between pre- and post-August of 2017. Employing RF as an image classification approach for this study with a cross-validation technique, we obtained a high overall classification accuracy of 94.53% and 95.14% for 2016 and 2017 land cover maps, respectively, with overall Kappa statistics of 0.93 and 0.94. The producer and user accuracy for forest cover ranged between 92.98–98.21% and 96.49–92.98%, respectively. Results derived from the thematic maps indicate a substantial expansion of refugee settlements in the three refugee camp study sites, with an increase of 175 to 1530 hectares between 2016 and 2017, and a net growth rate of 774%. The greatest camp expansion is observed in the Kutupalong–Balukhali site, growing from 146 ha to 1365 ha with a net increase of 1219 ha (total growth rate of 835%) in the same time period. While the refugee camps’ occupancy expanded at a rapid rate, this gain mostly occurred by replacing the forested land, degrading the forest cover surrounding the three camps by 2283 ha. Such rapid degradation of forested land has already triggered ecological problems and disturbed wildlife habitats in the area since many of these makeshift resettlement camps were set up in or near corridors for wild elephants, causing the death of several Rohingyas by elephant trampling. Hence, the findings of this study may motivate the Bangladesh government and international humanitarian organizations to develop better plans to protect the ecologically sensitive forested land and wildlife habitats surrounding the refugee camps, enable more informed management of the settlements, and assist in more sustainable resource mobilization for the Rohingya refugees.",
+    "cited_by": 199,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "hassan2018rohingya"
+  },
+  {
+    "title": "Forest Cover Change in the Western Carpathians in the Past 180 Years: A Case Study in the Orawa Region in Poland",
+    "authors": [
+      "Jacek Kozak"
+    ],
+    "year": 2003,
+    "venue": "Mountain Research and Development",
+    "doi": "10.1659/0276-4741(2003)023[0369:fccitw]2.0.co;2",
+    "url": "https://doi.org/10.1659/0276-4741(2003)023[0369:fccitw]2.0.co;2",
+    "abstract": "Since the 19th century a slow expansion of forests into previous agricultural areas has been recorded in the Carpathians. The present article analyzes forest cover change in the Orawa region of Poland, using historical maps and contemporary satellite data. Forest cover change was analyzed with reference to elevation, under the assumption that it reflects a transformation of the vertical land use system developed in the 17th and 18th centuries. For the past 180 years, the proportion of forest in the study area has increased from 25% to 40%. Forest expansion largely affected pastures cleared within the forest belt and areas located immediately above and below this belt. Changes in forest area were largely related to a decline in agriculture and have occurred along with population growth. As a result, grazing has been replaced by forestry, nature conservation, and tourism.",
+    "cited_by": 156,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "kozak2003forest"
+  },
+  {
+    "title": "Forest cover changes in the northern Carpathians in the 20th century: a slow transition",
+    "authors": [
+      "Jacek Kozak",
+      "Christine Estreguil",
+      "Mateusz Troll"
+    ],
+    "year": 2007,
+    "venue": "Journal of Land Use Science",
+    "doi": "10.1080/17474230701218244",
+    "url": "https://doi.org/10.1080/17474230701218244",
+    "abstract": "The reversal from deforestation to forest increase is named forest transition. It combines factors related to social and economic development or policies attempting to overcome the possible scarcity of timber. This study focuses on forest transition in the northern Carpathians, stretching across four countries (Czech Republic, Poland, Slovakia and Ukraine) with complex history and variability with respect to present-day economical development. Forest maps were computed for the 1930s and 1990s on the basis of available topographical and satellite data. Forest cover changes were then analysed and discussed in the context of population change and environmental conditions of the area. Between the 1930s and the 1990s net forest cover change was between 5% and 31%. The highest values (>20%) were recorded in areas which suffered post-war re-settlement and depopulation. Medium values (10–15%) were found in areas affected by the post-war gradual marginalization and depopulation. The lowest values (<10%) were noted in areas where population has increased with respect to the 1930s. In this latter case, gradual transformation of mountain agriculture related to overall social and economic changes has driven a slow forest cover increase. The forest cover increase was selective and occurred on areas less suitable to agriculture (higher and steeper). This selectiveness was less obvious in areas affected by re-settlement actions.",
+    "cited_by": 142,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "kozak2007forest"
+  },
+  {
+    "title": "The Digital Forest: Mapping a Decade of Knowledge on Technological Applications for Forest Ecosystems",
+    "authors": [
+      "Sophie A. Nitoslawski",
+      "K. Wong‐Stevens",
+      "James W.N. Steenberg",
+      "Kyle Witherspoon",
+      "Lorien Nesbitt",
+      "Cecil Cornelius Konijnendijk"
+    ],
+    "year": 2021,
+    "venue": "Earth's Future",
+    "doi": "10.1029/2021ef002123",
+    "url": "https://doi.org/10.1029/2021ef002123",
+    "abstract": "Forest ecosystem resilience is of considerable interest worldwide, particularly given the climate crisis, biodiversity loss, and recent instances of zoonotic diseases linked to deforestation and forest loss. Novel, digital‐based technologies are also increasingly ubiquitous. We provide a more comprehensive understanding of how these new technologies are being used for forest management in different sectors and contexts, and discuss potential implications and future research needs for forestry researchers, managers, and policymakers. We carried out a literature database search and scoping review to collect peer‐reviewed articles from 2010 to 2020, and developed a forest‐technology classification to identify hardware and/or software technologies and techniques, methodology used, forest management application(s), spatial and temporal context, subsequent challenges and limitations, and opportunities. A qualitative analysis revealed a strong emphasis on remote sensing‐based innovations for forest monitoring, planning, and management, where machine‐learning techniques also play an important role in data collection, processing, and analysis. Data fusion approaches are also becoming more common, enabled by open‐source data sets and data sharing practices. More emerging technologies and applications include virtual/augmented environments for understanding human‐nature relationships and behavior patterns, automated workflows for forestry operations, and urban green infrastructure mapping and ecosystem services assessments via social media and mobile tracking applications. The continued adoption of digital‐based tools will likely bring about new research questions about forest ecosystems as dynamic social, ecological, and technological landscapes, and future work should more closely examine how forestry researchers, managers, and stakeholders can anticipate and adapt to both environmental and technological uncertainty change in a forest‐ecosystem context.",
+    "cited_by": 139,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "nitoslawski2021digital"
+  },
+  {
+    "title": "The influences of renewable energy, globalization, technological innovations, and forests on emission reduction in Colombia",
+    "authors": [
+      "Asif Raihan"
+    ],
+    "year": 2023,
+    "venue": "Innovation and Green Development",
+    "doi": "10.1016/j.igd.2023.100071",
+    "url": "https://doi.org/10.1016/j.igd.2023.100071",
+    "abstract": "The utilization of fossil fuels and deforestation are the primary causes of global warming and climate change. Innovation is therefore essential to achieve green energy and sustainable development. As part of the Paris Agreement, Colombia has pledged to cut 51% of its emissions by 2030 and achieve net zero emissions by 2050. Thus, the present study examined the emission reduction potential of economic growth, renewable energy utilization, globalization, technological innovations, and forests in Colombia by employing the Dynamic Ordinary Least Squares (DOLS) technique utilizing time series data from 1990 to 2020. The empirical results revealed that a rise in economic growth is connected with a boost in emissions, while a boost in the consumption of renewable energy, technical innovation, globalization, and forest cover might cut Colombia's carbon emissions in the long run. Furthermore, a credibility test was conducted by utilizing total greenhouse gas emissions as other measurements of emission reduction. The DOLS results are stable while applying the fully modified least squares (FMOLS) and canonical cointegrating regression (CCR) techniques. This article includes policy ideas aiming at a low-carbon economy, promotion of renewable energy, financing technical innovation, globalization, and sustainable forest management to meet Colombia's goal of emission reduction.",
+    "cited_by": 102,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "raihan2023influences"
+  },
+  {
+    "title": "Forest Cover Change, Key Drivers and Community Perception in Wujig Mahgo Waren Forest of Northern Ethiopia",
+    "authors": [
+      "Negasi Solomon",
+      "Hadgu Hishe",
+      "Ted Yemoh Annang",
+      "Opoku Pabi",
+      "Isaac Kwasi Asante",
+      "Emiru Birhane"
+    ],
+    "year": 2018,
+    "venue": "Land",
+    "doi": "10.3390/land7010032",
+    "url": "https://doi.org/10.3390/land7010032",
+    "abstract": "This study assessed forest cover change from 1985 to 2016, analyzed community perception on forest cover change and its drivers, and suggested possible solutions in northern Ethiopia. Landsat images of 1985, 2000 and 2016, household interviews and focus group discussions were used. While dense forests and open forests increased by 8.2% and 32.3% respectively between 1985 and 2000, they decreased by 10.4% and 9.8% respectively from 2000 to 2016. Grasslands and cultivated land decreased in the first period by 37.3% and 5.5% but increased in the second period by 89.5% and 28.5% respectively. Fuel wood collection, cultivated land expansion, population growth; free grazing, logging for income generation and drought were the major drivers of the change reported by local communities. Soil erosion, reduction in honey bee production, flooding and drought were the most perceived impacts of the changes. Most of the farmers have a holistic understanding of forest cover change. Strengthening of forest protection, improving soil and water conservation, enrichment planting, awareness creation, payment for ecosystem services and zero grazing campaigns were mentioned as possible solutions to the current state of deforestation. In addition, concerted efforts of conservation will ensure that the forests’ ecosystems contribute to increased ecosystem services.",
+    "cited_by": 99,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "solomon2018forest"
+  },
+  {
+    "title": "Estimation of Forest Canopy Cover and Forest Fragmentation Mapping Using Landsat Satellite Data of Silabati River Basin (India)",
+    "authors": [
+      "Biswajit Bera",
+      "Soumik Saha",
+      "Sumana Bhattacharjee"
+    ],
+    "year": 2020,
+    "venue": "KN - Journal of Cartography and Geographic Information",
+    "doi": "10.1007/s42489-020-00060-1",
+    "url": "https://doi.org/10.1007/s42489-020-00060-1",
+    "abstract": "Forest is an imperative part of environment but in the recent years, forest areas are being transformed due to population expansion, unscientific urbanization and a rising trend of industrialization in some countries. Dense forests habitats have been fragmented into patch forest region. This paper attempts to find out the forest canopy or crown density and forest fragmentation areas as well as to identify the spatiotemporal changing paradigms of forest within the Silabati river basin. Forest Canopy Density and fragmentation models are an important craftsmanship to examine the health of the forest or vegetation in a given area. Various indices such as Normalize Difference Vegetation Index, Advanced Vegetation Index, Shadow Index, Bareness Index and ultimately weightage overlay analysis methods have been adopted to determine forest health or anthropogenic stress on forest habitats. Higher weight has been assigned to dense forest areas and open forest area has been given lower weight. The result shows that forest canopy or crown cover as well as forest density are radically reduced in between the time period 1998 and 2009. It is also stated that the total 116.549 km 2 areas have been degraded during 11 years period (1998–2009) with a rate of 10.59 km 2 /year. Meanwhile, 180.02 km 2 forest areas have been regained in between 2019 and 2009 with a rate of 18 km 2 /year that is possible only due to implementation of forest policies exclusively execution of participatory or joint forest management techniques.",
+    "cited_by": 71,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "bera2020estimation"
+  },
+  {
+    "title": "Forest protection in the EU's renewable energy directive and nature conservation legislation in light of the climate and biodiversity crisis – Identifying legal shortcomings and solutions",
+    "authors": [
+      "Jessica Stubenrauch",
+      "Beatrice Garske"
+    ],
+    "year": 2023,
+    "venue": "Forest Policy and Economics",
+    "doi": "10.1016/j.forpol.2023.102996",
+    "url": "https://doi.org/10.1016/j.forpol.2023.102996",
+    "abstract": "Forests ecosystems have an indispensable value for global climate and biodiversity protection. Alongside manifold other functions, forests ecosystems are important suppliers of raw materials in a post-fossil world. However, without effective legal restrictions, the increasing demand for woody biomass for energy production counteracts effective forest conservation in Europe and third countries. Against this background, this article assesses the governance effects of the EU Renewable Energy Directive and the EU nature conservation legislation, particularly the directives forming the Natura 2000 network, and the proposed Nature Restoration Law. To this end, a qualitative governance analysis is applied. In a first step the sustainability criteria of the Renewable Energy Directive are assessed regarding intra- and extraterritorial effects and their ability to avoid typical governance problems. Thereafter, to investigate achievable steering effects, EU nature conservation legislation is analysed. The legal analysis shows that typical governance problems reoccur, rendering the effectivity of the assessed command-and-control regulations too low to protect forest ecosystems in line with international climate and biodiversity targets. Only the proposed Nature Restoration Law might unfold a larger legal steering effect in the future, if a number of shortcomings are addressed. However, as typical governance problems can never be fully avoided, it remains necessary to reduce pressures on forest ecosystems by additional market-based instruments These instruments should be applied on European policy level to induce sufficiency in the private transport sector and in relation to consumption patterns for energy and food.",
+    "cited_by": 67,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "stubenrauch2023forest"
+  },
+  {
+    "title": "Forest Cover Changes in Lao Tropical Forests: Physical and Socio-Economic Factors are the Most Important Drivers",
+    "authors": [
+      "Chittana Phompila",
+      "Megan M. Lewis",
+      "Bertram Ostendorf",
+      "Kenneth D. Clarke"
+    ],
+    "year": 2017,
+    "venue": "Land",
+    "doi": "10.3390/land6020023",
+    "url": "https://doi.org/10.3390/land6020023",
+    "abstract": "Lao People’s Democratic Republic (PDR) has been experiencing significant forest depletion since the 1980s, but there is little evidence to demonstrate the major causes and underlying drivers for the forest cover changes. In this study, we investigated the relationship between forest cover decrease and increase in the south of Lao PDR between 2006 and 2012 and selected physical and socio-economic factors. We used a map of forest cover changes derived from analysis of Landsat ETM+ imagery in 2006 and 2012, together with socio-economic and physical environmental data from the national authorities. The study area has experienced noticeable forest cover changes: both forest decreases and increases were unevenly distributed throughout the region. Logistic regression models were used to test relationships between forest cover decrease or increase and selected physical and socio-economic factors. Forest clearance was associated strongly with elevation, distance to main roads and shifting cultivation practices. Meanwhile, forest cover increase was more likely to correlate with rubber plantations. Native forest and shifting cultivation lands were vulnerable to being converted into rubber plantations. This research provides much-needed information on which to base forestry policy and decision making to minimize and prevent current deforestation, as well as manage potential risks in the future.",
+    "cited_by": 57,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "phompila2017forest"
+  },
+  {
+    "title": "Renewable energy technologies for fuelwood conservation in the Indian Himalayan region",
+    "authors": [
+      "Rakesh Prasad",
+      "Sameer Maithel",
+      "Asim Mirza"
+    ],
+    "year": 2001,
+    "venue": "Sustainable Development",
+    "doi": "10.1002/sd.160",
+    "url": "https://doi.org/10.1002/sd.160",
+    "abstract": "Biomass, particularly fuelwood, is the main source of energy for cooking, water heating and space heating in rural households. On account of the exponential rise in human and livestock population, there is a tremendous pressure on forest lands, resulting in their degradation and heavy depletion of the resource. The situation is particularly serious in the fragile Himalayan ecosystem, which is facing large‐scale deforestation and soil erosion. This paper presents the current energy utilization status and the factors that influence it in rural households in villages located in central Himalayas zone in Himachal Pradesh. The paper identifies energy conservation measures and renewable energy technologies, which can be used in this area for conserving fuelwood. Results of field testing of some of these devices in the study area are also presented. Copyright © 2001 John Wiley & Sons, Ltd and ERP Environment",
+    "cited_by": 53,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "prasad2001renewable"
+  },
+  {
+    "title": "Forest inventory, assessment, and monitoring, and long-term forest observational studies, with special reference to India",
+    "authors": [
+      "V. P. Tewari"
+    ],
+    "year": 2015,
+    "venue": "Forest Science and Technology",
+    "doi": "10.1080/21580103.2015.1018962",
+    "url": "https://doi.org/10.1080/21580103.2015.1018962",
+    "abstract": "National forest assessments are attracting increasing attention owing to their role in providing information related to manifold forest functions. Large-area information is in high demand, both for the forest in its role as ecosystem and in its role as resource and service provider. Of particular current interest are forest assessment systems at national level by countries that wish to engage in the REDD+ initiative. Large-area forest monitoring has never had a prominent place on the curricula of forestry faculties in India or many other tropical countries. As a consequence, in many tropical countries, there is only very limited technical capacity for large-area forest monitoring. The discipline of “forest inventory” has developed a versatile toolbox of techniques and methods useful for national level assessments, and remote sensing technology has, over the last few decades, added some exciting options to this toolbox. This article analyzes the process of national forest monitoring and identifies key areas where national capacity may be developed. A brief description of forest assessment in India, long-term observational studies, and synergy with the national forestry inventory is also presented.",
+    "cited_by": 51,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "tewari2015forest"
+  },
+  {
+    "title": "Effect of forest cover change on ecosystem services in central highlands of Ethiopia: A case of Wof-Washa forest",
+    "authors": [
+      "Mekdes Shiferaw",
+      "Zerihun Kebebew",
+      "Dessalegn Obsi Gemeda"
+    ],
+    "year": 2023,
+    "venue": "Heliyon",
+    "doi": "10.1016/j.heliyon.2023.e18173",
+    "url": "https://doi.org/10.1016/j.heliyon.2023.e18173",
+    "abstract": "Forest provides a wide range of ecosystem services and is considered as one of the major sources of livelihood for the local people. In recent years, forest cover in developing countries has been declining due to expansion of agricultural land and increasing human demand for forest products. The declining of forest cover significantly reduces forest ecosystem services, impacting environmental health and community well-being. Although many studies have shown declining of forest cover, the impact of declining forest cover on ecosystem services is not getting much attention in Ethiopia. Therefore, this study aimed to assess the impact of forest cover change on ecosystem service values in the Wof-Washa forest over the past 47 years. This study combined geospatial techniques and socioeconomic survey methods to assess the impact of land use and land cover (LULC) change on the value of ecosystem services. Ecosystem services were estimated using the benefit transfer method and socioeconomic assessment. A total of 184 households were surveyed with structured and semi-structured questionnaires. The results revealed that the provisioning services increased, while the regulating, supportive, and cultural services decreased. We find that about US$ 2 million were reduced due to LULC change, especially due to forest cover change. As forest cover decreased, the monetary value of ecosystem services and their benefits to local people declined significantly. The results reveal that deforestation is a major challenge that can reduce the value of ecosystem services. The results of this study are vital for developing effective forest conservation strategies before irreversible damage to ecosystem services.",
+    "cited_by": 44,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "shiferaw2023effect"
+  },
+  {
+    "title": "Mapping Forest Cover and Forest Cover Change with Airborne S-Band Radar",
+    "authors": [
+      "Ramesh K. Ningthoujam",
+      "Kevin J. Tansey",
+      "Heiko Balzter",
+      "Keith Morrison",
+      "Sarah Johnson",
+      "France Gerard"
+    ],
+    "year": 2016,
+    "venue": "Remote Sensing",
+    "doi": "10.3390/rs8070577",
+    "url": "https://doi.org/10.3390/rs8070577",
+    "abstract": "Assessments of forest cover, forest carbon stocks and carbon emissions from deforestation and degradation are increasingly important components of sustainable resource management, for combating biodiversity loss and in climate mitigation policies. Satellite remote sensing provides the only means for mapping global forest cover regularly. However, forest classification with optical data is limited by its insensitivity to three-dimensional canopy structure and cloud cover obscuring many forest regions. Synthetic Aperture Radar (SAR) sensors are increasingly being used to mitigate these problems, mainly in the L-, C- and X-band domains of the electromagnetic spectrum. S-band has not been systematically studied for this purpose. In anticipation of the British built NovaSAR-S satellite mission, this study evaluates the benefits of polarimetric S-band SAR for forest characterisation. The Michigan Microwave Canopy Scattering (MIMICS-I) radiative transfer model is utilised to understand the scattering mechanisms in forest canopies at S-band. The MIMICS-I model reveals strong S-band backscatter sensitivity to the forest canopy in comparison to soil characteristics across all polarisations and incidence angles. Airborne S-band SAR imagery over the temperate mixed forest of Savernake Forest in southern England is analysed for its information content. Based on the modelling results, S-band HH- and VV-polarisation radar backscatter and the Radar Forest Degradation Index (RFDI) are used in a forest/non-forest Maximum Likelihood classification at a spatial resolution of 6 m (70% overall accuracy, κ = 0.41) and 20 m (63% overall accuracy, κ = 0.27). The conclusion is that S-band SAR such as from NovaSAR-S is likely to be suitable for monitoring forest cover and its changes.",
+    "cited_by": 43,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "ningthoujam2016mapping"
+  },
+  {
+    "title": "Bird Assemblages in a Malagasy Forest-Agricultural Frontier: Effects of Habitat Structure and Forest Cover",
+    "authors": [
+      "Ricardo Rocha",
+      "Tarmo A. Virtanen",
+      "Mar Cabeza"
+    ],
+    "year": 2015,
+    "venue": "Tropical Conservation Science",
+    "doi": "10.1177/194008291500800307",
+    "url": "https://doi.org/10.1177/194008291500800307",
+    "abstract": "Increasing global human population and per-capita food consumption are expected to exacerbate the already massive agricultural footprint in tropical ecosystems. Madagascar is home to exceptional levels of biodiversity and is in the midst of severe land-use change, mostly driven by slash-and-burn, smallholder agriculture. Understanding the consequences of these agricultural practices for Malagasy native species is therefore of the foremost importance for the conservation of the nation's biodiversity. We surveyed bird assemblages inside and surrounding Ranomafana National Park, southeastern Madagascar, obtaining nearly 1,000 records of more than 60 species. At each study point, habitat structure was characterized by its vegetation complexity, and forest cover was quantified within circles of radii of 100, 500 and 750 m. We found that species richness was higher in forest than in agricultural areas, and responses to land-use change were found to be guild-specific, with frugivores being especially depleted outside forest areas, whereas granivores had higher species richness in the agricultural matrix. The number of recorded species with forest affinities was highly associated with landscape-scale forest cover, while open area and generalist species responded mainly to site-scale habitat structure. Our results demonstrate a turnover from forest-associated species to open area and habitat generalist species in Madagascar's smallholder agricultural areas. Our study underscores the conservation value of landscape-scale forest cover and of site-scale vegetation complexity. A double-stranded conservation approach, in which both landscape-scale forest cover and vegetation complexity are preserved would benefit conservation of the island's forest avifauna.",
+    "cited_by": 39,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "rocha2015bird"
+  },
+  {
+    "title": "Forest-Cover Change and Participatory Forest Management of the Lembus Forest, Kenya",
+    "authors": [
+      "Donald Kimutai",
+      "Teiji Watanabe"
+    ],
+    "year": 2016,
+    "venue": "Environments",
+    "doi": "10.3390/environments3030020",
+    "url": "https://doi.org/10.3390/environments3030020",
+    "abstract": "Forests are a vital resource supporting the livelihoods of rural communities in Kenya. In spite of this significant role, human activities have put increased pressure on this resource, leading to continued forest-cover decline. To address forest-cover decline, the Kenyan government introduced Participatory Forest Management (PFM) through its Forest Department in the early 2000s, enabling local communities to form and register Community Forest Associations (CFAs). This study was conducted to examine the impacts of the PFM approach on the Lembus Forest-cover change. Three Landsat satellite images (Landsat 5 TM acquired on 9 January 1985; Landsat 7 ETM+ acquired on 1 February 2002; and Landsat 8 OLI (Operational Land Imager) acquired on 1 March 2015) were used to analyse forest-cover change in the 1st period (1985–2002) and the 2nd period (2002–2015). In analysing the contribution of CFAs in conservation and management of the Lembus Forest, questionnaire sheets were distributed randomly to various residents living adjacent to the Lembus Forest; 327 valid responses were obtained from heads of households. The results of the land-cover change show a decrease in the percentage of forest-cover decline from 11.2%, registered in the 1st period, to 8.2% in the 2nd period. This led to the decrease of the annual rate of the forest-cover decline from 0.4 in the 1st period to 0.2 in the 2nd period. Three CFAs operate in this area, and 75% of the respondents participated in tree planting and 16% participated in tree pruning. This type of community participation is thought to most likely be the cause of the decline of the recent decreasing annual rate of forest-cover loss in the study area. Conversely, we found out that important initiatives, such as a forest patrol, had not been implemented due to lack of funding, and that CFAs and Kenya Forest Service had not yet signed any management agreement.",
+    "cited_by": 37,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "kimutai2016forest"
+  },
+  {
+    "title": "Forest Conservation and Renewable Energy Consumption: An ARDL Approach",
+    "authors": [
+      "Pablo Ponce",
+      "María de la Cruz del Río‐Rama",
+      "José Álvarez‐García",
+      "Cristiana Oliveira"
+    ],
+    "year": 2021,
+    "venue": "Forests",
+    "doi": "10.3390/f12020255",
+    "url": "https://doi.org/10.3390/f12020255",
+    "abstract": "Deforestation shows the constant environmental degradation that occurs worldwide as a result of the growth of economic activity and the increase in population. This research examines the causal link between renewable energy consumption, GDP, GDP2, non-renewable energy price, population growth and forest area in high, middle- and low-income countries. Based on data obtained from World Development Indicators, the autoregressive distributed lag model, with a time series, is used to examine the long-term cointegration relationship between the variables. The results justify the existence of a joint long-term relationship between the variables analysed for the middle-income countries and low-income countries. When the forest area is not at its equilibrium level, the speed of adjustment is slow (0.44% and 8.7%), which is typical of the nature of this natural resource. An increase in the consumption of renewable energy is associated with an increase between 0.04 and 0.02 square kilometres of forest cover, respectively. The research does not show evidence about the equilibrium relationship in the short term. Growth in renewable energy consumption is one of the main drivers for preserving the forest area. Therefore, those responsible for making economic policies must aim their measures towards the use of clean energy.",
+    "cited_by": 32,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "ponce2021forest"
+  },
+  {
+    "title": "Identification of Successional Stages and Cover Changes of Tropical Forest Based on Digital Surface Model Analysis",
+    "authors": [
+      "Adilson Berveglieri",
+      "Antônio Maria Garcia Tommaselli",
+      "Nilton Nobuhiro Imai",
+      "Eduardo Augusto Werneck Ribeiro",
+      "Raúl Borges Guimarães",
+      "Eija Honkavaara"
+    ],
+    "year": 2016,
+    "venue": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
+    "doi": "10.1109/jstars.2016.2606320",
+    "url": "https://doi.org/10.1109/jstars.2016.2606320",
+    "abstract": "Forests are in a permanent state of change due to natural and anthropogenic processes. Long-term time series analysis makes it possible to reconstruct the forest history and perform a multitemporal analysis on the cause and effect of changes. This paper describes an approach for successional stage classification in a tropical forest based on vertical structure variations. Stereo-photogrammetry and novel image matching methods are used to produce dense digital surface models (DSMs) from optical images (historical and contemporary). An approach was developed to classify the successional stages of trees using local height variations provided by a DSM and image intensity values. Experiments were performed in a semi-deciduous tropical forest fragment located in the West of São Paulo State, Brazil. Six test sample plots and a line transect were established and field surveys were conducted to collect forest variables. These variables were used to characterize and validate five successional classes based on secondary tree species that stratify the forest canopy. The current status of the entire forest fragment was characterized using recent photogrammetric imagery, and a map of historical successional stages was established by analyzing the historical photogrammetric imagery. The investigation demonstrated that the proposed technique can be used to reconstruct the geometric structure of a forest canopy from aerial images. The successional stages can be identified and compared over time using multitemporal photogrammetric imagery and DSMs, which enables an analysis of forest cover changes. The results indicated that the successional stage has changed dramatically during the 50 years period of time.",
+    "cited_by": 32,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "berveglieri2016identification"
+  },
+  {
+    "title": "Spatio-temporal change in forest cover and carbon storage considering actual and potential forest cover in South Korea",
+    "authors": [
+      "Kijun Nam",
+      "Woo‐Kyun Lee",
+      "Moonil Kim",
+      "Doo-Ahn Kwak",
+      "Woo‐Hyuk Byun",
+      "Hangnan Yu"
+    ],
+    "year": 2015,
+    "venue": "Science China Life Sciences",
+    "doi": "10.1007/s11427-014-4773-4",
+    "url": "https://doi.org/10.1007/s11427-014-4773-4",
+    "abstract": "This study analyzes change in carbon storage by applying forest growth models and final cutting age to actual and potential forest cover for six major tree species in South Korea. Using National Forest Inventory data, the growth models were developed to estimate mean diameter at breast height, tree height, and number of trees for Pinus densiflora, Pinus koraiensis, Pinus rigida, Larix kaempferi, Castanea crenata and Quercus spp. stands. We assumed that actual forest cover in a forest type map will change into potential forest covers according to the Hydrological and Thermal Analogy Groups model. When actual forest cover reaches the final cutting age, forest volume and carbon storage are estimated by changed forest cover and its growth model. Forest volume between 2010 and 2110 would increase from 126.73 to 157.33 m(3) hm(-2). Our results also show that forest cover, volume, and carbon storage could abruptly change by 2060. This is attributed to the fact that most forests are presumed to reach final cutting age. To avoid such dramatic change, a regeneration and yield control scheme should be prepared and implemented in a way that ensures balance in forest practice and yield.",
+    "cited_by": 29,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "nam2015spatio"
+  },
+  {
+    "title": "Balancing land use for conservation, agriculture, and renewable energy",
+    "authors": [
+      "Cameryn Brock",
+      "Patrick R. Roehrdanz",
+      "Tim Beringer",
+      "Rebecca Chaplin‐Kramer",
+      "Brian J. Enquist",
+      "Amy E. Frazier"
+    ],
+    "year": 2026,
+    "venue": "Nature Communications",
+    "doi": "10.1038/s41467-026-69952-6",
+    "url": "https://doi.org/10.1038/s41467-026-69952-6",
+    "abstract": "Growing demand for food coupled with climate commitments to reduce emissions will result in more land development for agriculture and renewable energy. Simultaneously, conserving land for biodiversity and nature's contributions to people (NCP) is imperative for achieving international climate, sustainable development, and biodiversity goals. Meeting these interconnected objectives requires efficient land allocation across sectors. Here, we present a flexible, multiple-objective framework for strategically allocating land to mitigate threats to biodiversity and NCP under climate change while supporting development. Application of this framework at a global scale through country-level targets shows that if future development is planned without consideration of nature, demands for land could impact nearly 1 million km2 of high-priority conservation areas. Multi-sector planning can mitigate potential conflict, reducing carbon loss and species exposure. Our findings underscore the need to conserve critical areas for nature, reduce land demand for food and energy, and intentionally coordinate land use across sectors.",
+    "cited_by": 28,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "brock2026balancing"
+  }
+]

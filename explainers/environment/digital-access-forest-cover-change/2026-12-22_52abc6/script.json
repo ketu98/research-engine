@@ -1,0 +1,312 @@
+{
+ "title": "Forest Changes in India",
+ "paper_title": "Impact of Digital Access on Forest Cover Change in India and Similar Economies",
+ "domain": "environment",
+ "country": "India",
+ "author": "Aniket Ghosh",
+ "framing_by_ai": true,
+ "findings": {
+  "target": "forest_area",
+  "label": "Forest area",
+  "label_l": "Forest area",
+  "unit": "% of land area",
+  "country": "India",
+  "drivers": {
+   "items": [
+    {
+     "name": "Individuals using the Internet",
+     "clear": false,
+     "say": "For individuals using the Internet, the study found no clear link once each country's own differences were taken into account."
+    },
+    {
+     "name": "Mobile cellular subscriptions",
+     "clear": false,
+     "say": "For mobile cellular subscriptions, the study found no clear link once each country's own differences were taken into account."
+    },
+    {
+     "name": "Renewable energy consumption",
+     "clear": false,
+     "say": "For renewable energy consumption, the study found no clear link once each country's own differences were taken into account."
+    }
+   ],
+   "n_countries": 7
+  }
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "heading": "Forest Changes in India",
+   "sub": "How does internet or phones affect forests in India?",
+   "say": [
+    "Forest Changes in India.",
+    "Here is the research, explained in plain language."
+   ],
+   "id": "s01"
+  },
+  {
+   "kind": "stats",
+   "kicker": "The problem",
+   "heading": "The problem",
+   "stats": [],
+   "say": [
+    "Fewer trees mean less oxygen and worse air.",
+    "We need to protect forests, but how?"
+   ],
+   "id": "s02"
+  },
+  {
+   "kind": "points",
+   "kicker": "Why it matters",
+   "heading": "Why should you care?",
+   "points": [
+    "better forest rules",
+    "finds what helps"
+   ],
+   "say": [
+    "Helps make better rules for forests.",
+    "Shows what works to save trees."
+   ],
+   "reveal": [
+    1,
+    2
+   ],
+   "id": "s03"
+  },
+  {
+   "kind": "statement",
+   "kicker": "The research question",
+   "heading": "How does internet or phones affect forests in India?",
+   "say": [
+    "Forests are shrinking in India. Does internet or phones help?",
+    "We need to know to save trees."
+   ],
+   "id": "s04"
+  },
+  {
+   "kind": "flow",
+   "kicker": "How the study worked",
+   "heading": "What the study did",
+   "steps": [
+    {
+     "icon": "database",
+     "label": "24 years of official data",
+     "say": "It collected 24 years of official data from the World Bank."
+    },
+    {
+     "icon": "globe",
+     "label": "India + 6 countries",
+     "say": "It put India side by side with 6 other countries."
+    },
+    {
+     "icon": "chart-line",
+     "label": "Measured the trend",
+     "say": "It measured how fast things changed, and whether the change is real or just noise."
+    },
+    {
+     "icon": "search",
+     "label": "Tested what moves it",
+     "say": "It tested which factors move Forest area up or down."
+    }
+   ],
+   "say": [
+    "Here is what the study actually did, step by step.",
+    "It collected 24 years of official data from the World Bank.",
+    "It put India side by side with 6 other countries.",
+    "It measured how fast things changed, and whether the change is real or just noise.",
+    "It tested which factors move Forest area up or down."
+   ],
+   "id": "s05"
+  },
+  {
+   "kind": "points",
+   "kicker": "Key terms",
+   "heading": "What the numbers mean",
+   "points": [
+    "Forest area",
+    "Individuals using the Internet",
+    "Mobile cellular subscriptions",
+    "Renewable energy consumption"
+   ],
+   "say": [
+    "First, a quick guide to what was measured.",
+    "Land covered by trees and plants.",
+    "People using the internet.",
+    "People with phones.",
+    "Energy from nature, like sun or wind."
+   ],
+   "reveal": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "id": "s06"
+  },
+  {
+   "kind": "drivers",
+   "kicker": "Finding 3: what is linked to it",
+   "heading": "What moves Forest area?",
+   "items": [
+    {
+     "name": "Individuals using the Internet",
+     "clear": false,
+     "say": "For individuals using the Internet, the study found no clear link once each country's own differences were taken into account."
+    },
+    {
+     "name": "Mobile cellular subscriptions",
+     "clear": false,
+     "say": "For mobile cellular subscriptions, the study found no clear link once each country's own differences were taken into account."
+    },
+    {
+     "name": "Renewable energy consumption",
+     "clear": false,
+     "say": "For renewable energy consumption, the study found no clear link once each country's own differences were taken into account."
+    }
+   ],
+   "say": [
+    "The study then tested what goes with Forest area rising or falling.",
+    "It compared changes inside each country over time, so fixed differences between countries do not distort the picture.",
+    "For individuals using the Internet, the study found no clear link once each country's own differences were taken into account.",
+    "For mobile cellular subscriptions, the study found no clear link once each country's own differences were taken into account.",
+    "For renewable energy consumption, the study found no clear link once each country's own differences were taken into account."
+   ],
+   "id": "s07"
+  },
+  {
+   "kind": "points",
+   "kicker": "What it means",
+   "heading": "So what does this tell us?",
+   "points": [
+    "no clear link",
+    "need new ideas"
+   ],
+   "say": [
+    "Internet, phones, and energy use don’t clearly help.",
+    "We need other ways to save forests."
+   ],
+   "reveal": [
+    1,
+    2
+   ],
+   "id": "s08"
+  },
+  {
+   "kind": "solutions",
+   "kicker": "The solutions",
+   "heading": "How the study suggests fixing it",
+   "items": [
+    {
+     "short": "Promote digital tools",
+     "because": "No clear link with forests",
+     "say": "Use digital tools to spread forest love."
+    },
+    {
+     "short": "Incentivize green energy",
+     "because": "No clear link with forests",
+     "say": "Use more clean energy to save trees."
+    },
+    {
+     "short": "Target high internet areas",
+     "because": "No clear link with forests",
+     "say": "Focus on internet-heavy places."
+    }
+   ],
+   "say": [
+    "Based on these findings, the study proposes solutions.",
+    "No clear link with forests. Use digital tools to spread forest love.",
+    "No clear link with forests. Use more clean energy to save trees.",
+    "No clear link with forests. Focus on internet-heavy places."
+   ],
+   "id": "s09"
+  },
+  {
+   "kind": "points",
+   "kicker": "Keep in mind",
+   "heading": "The limits of this study",
+   "points": [
+    "Links, not proof of cause",
+    "Only 7 countries compared",
+    "Forecasts assume the past continues"
+   ],
+   "say": [
+    "A few honest limits.",
+    "The study finds patterns in the data; it does not prove what causes what.",
+    "It compares only 7 countries, so some results are uncertain.",
+    "And forecasts assume the past pattern continues, so new policies can change the outcome."
+   ],
+   "reveal": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "id": "s10"
+  },
+  {
+   "kind": "end",
+   "kicker": "The takeaway",
+   "heading": "Find new ways to save forests, since internet and phones don’t clearly help.",
+   "say": [
+    "Find new ways to save forests, since internet and phones don’t clearly help.",
+    "The full paper, with all the data and methods, is in this folder.",
+    "Research by Aniket Ghosh. Thanks for watching."
+   ],
+   "id": "s11"
+  }
+ ],
+ "series": {
+  "years": [
+   2000,
+   2001,
+   2002,
+   2003,
+   2004,
+   2005,
+   2006,
+   2007,
+   2008,
+   2009,
+   2010,
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023
+  ],
+  "values": [
+   22.7334950003195,
+   22.7975675957473,
+   22.8616401911751,
+   22.9257127866029,
+   22.9897853820307,
+   23.0538579774586,
+   23.1179305728864,
+   23.1820031683142,
+   23.246075763742,
+   23.3101483591698,
+   23.3742209545976,
+   23.4638216864714,
+   23.5534224183453,
+   23.6430231502191,
+   23.732623882093,
+   23.8222246139668,
+   23.9218482505323,
+   24.0214718870977,
+   24.1210955236631,
+   24.2207191602286,
+   24.320342796794,
+   24.3492679579845,
+   24.378193119175,
+   24.4071182803655
+  ]
+ }
+}

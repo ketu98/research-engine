@@ -1,0 +1,31 @@
+2026-12-22 20:09:20,060 INFO research_engine.llm: LLM provider 'gemini' not available
+2026-12-22 20:09:20,060 INFO research_engine.llm: LLM provider 'groq' not available
+2026-12-22 20:09:20,195 WARNING research_engine.llm: GitHub Models probe failed: GitHub Models returned non-JSON (text/plain): 'OK\r\n'
+2026-12-22 20:09:20,196 INFO research_engine.llm: LLM provider 'github' not available
+2026-12-22 20:09:20,196 INFO research_engine.llm: LLM provider: ollama (qwen2.5:7b) -> fallbacks template
+2026-12-22 20:09:20,196 INFO research_engine: Study: Impact of Digital Access on Forest Cover Change in India and Similar Economies
+2026-12-22 20:09:20,201 INFO research_engine.sources: Fetched forest_area        168 rows from World Bank WDI
+2026-12-22 20:09:20,203 INFO research_engine.sources: Fetched internet_users     168 rows from World Bank WDI
+2026-12-22 20:09:20,204 INFO research_engine.sources: Fetched mobile_subscriptions   168 rows from World Bank WDI
+2026-12-22 20:09:20,550 INFO research_engine.sources: Fetched renewable_energy   154 rows from World Bank WDI
+2026-12-22 20:09:20,551 INFO research_engine.sources: Fetched gdp_per_capita     168 rows from World Bank WDI
+2026-12-22 20:09:20,760 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-22 20:09:35,942 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-22 20:10:06,066 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-22 20:11:06,237 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'digital access and forest cover change' (HTTPError)
+2026-12-22 20:11:07,108 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-22 20:11:22,288 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-22 20:11:52,472 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-22 20:12:52,601 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'renewable energy and forest conservation' (HTTPError)
+2026-12-22 20:12:53,939 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-22 20:13:09,113 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-22 20:13:39,284 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-22 20:14:39,487 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'India forest cover and digital indicators' (HTTPError)
+2026-12-22 20:14:40,045 INFO research_engine: References: 25 (0 curated)
+2026-12-22 20:14:41,715 INFO research_engine: Figures: 2
+2026-12-22 20:50:59,073 WARNING research_engine: Removed 3 sentence(s) with unsupported numbers
+2026-12-22 20:52:52,586 INFO phonemizer: initializing backend espeak-1.52.0
+2026-12-22 20:53:08,722 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-22 20:53:23,546 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-22 20:56:47,840 INFO research_engine.explainer: Explainer videos: explainers/environment/digital-access-forest-cover-change/2026-12-22_52abc6 (155 s, landscape, portrait)
+2026-12-22 20:56:47,874 INFO research_engine: Done: research/environment/digital-access-forest-cover-change/2026-12-22_52abc6

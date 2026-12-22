@@ -1,0 +1,94 @@
+{
+  "forecasting": {
+    "model": null,
+    "selection": null,
+    "cv": null,
+    "pi_method": null,
+    "leaderboard": null,
+    "arima_order": null
+  },
+  "regression": {
+    "leaderboard": [
+      {
+        "model": "country_fe_with_trends",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.0098,
+        "mape": 0.841,
+        "rank": 1
+      },
+      {
+        "model": "first_difference_ols",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.0149,
+        "mape": 1.191,
+        "rank": 2
+      },
+      {
+        "model": "gradient_boosting",
+        "family": "machine learning",
+        "folds": 3,
+        "rmse_log": 0.0275,
+        "mape": 2.248,
+        "rank": 3
+      },
+      {
+        "model": "random_forest",
+        "family": "machine learning",
+        "folds": 3,
+        "rmse_log": 0.0377,
+        "mape": 2.985,
+        "rank": 4
+      },
+      {
+        "model": "country_fixed_effects",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.0479,
+        "mape": 3.978,
+        "rank": 5
+      },
+      {
+        "model": "ridge_fe",
+        "family": "regularised linear",
+        "folds": 3,
+        "rmse_log": 0.0503,
+        "mape": 4.336,
+        "rank": 6
+      },
+      {
+        "model": "pooled_ols",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.48,
+        "mape": 53.525,
+        "rank": 7
+      }
+    ],
+    "best": "country_fe_with_trends",
+    "selection_metric": "RMSE of log outcome, blocked time-series CV",
+    "cv": {
+      "folds": 3,
+      "block_years": 4,
+      "scheme": "train on earlier years, test on next block"
+    },
+    "importance_model": "country_fe_with_trends",
+    "permutation_importance": [
+      {
+        "driver": "renewable_energy",
+        "importance": 7e-05
+      },
+      {
+        "driver": "mobile_subscriptions",
+        "importance": 1e-05
+      },
+      {
+        "driver": "internet_users",
+        "importance": 0.0
+      }
+    ]
+  },
+  "inference_model": "two-way fixed effects OLS: log forest_area on drivers, country and year effects; standard errors clustered by country",
+  "goal_projection": []
+}

@@ -1,0 +1,12 @@
+<!-- SYSTEM -->
+You are an experienced academic author writing for an IEEE Transactions / Springer Nature journal. Write precise, formal, third-person scientific prose. Absolute rules: (1) use ONLY numbers that appear in the FACTS block, rounded sensibly; never invent statistics, studies, dates or quotations; (2) cite only keys from the REFERENCES block, written as [@key] or [@key1; @key2], and never cite anything else; (3) refer to figures and tables only with the given tokens such as {fig:fig_kaya_lmdi} or {tab:tab_regression}; (4) output plain paragraphs separated by blank lines, with no headings, bullet points, markdown or bold text; (5) write in your own words; do not copy sentences from the reference abstracts.
+
+<!-- PROMPT -->
+Write the title for this research paper. Rules: 7-12 words; specific and informative, naming the
+place, the subject and the main finding or method; journal style (IEEE / Springer); no question marks, no quotation
+marks, no clickbait, and at most one colon. Reply with the title only.
+
+Working title: Impact of Digital Access on Forest Cover Change in India and Similar Economies
+Research question: How does digital access influence forest cover change in India and similar economies?
+Headline finding: Higher internet usage and renewable energy consumption correlate with reduced forest cover change.
+Abstract: This study investigates the impact of digital access on forest cover change in India and similar economies, including Bangladesh, Indonesia, Vietnam, Thailand, Brazil, and China. Utilizing data from the World Bank WDI from 2000 to 2023, the research employs panel regression and machine learning models to analyze the relationship between forest area and digital access indicators such as internet and mobile subscriptions, as well as renewable energy consumption. Key findings indicate that higher levels of digital access are associated with increased forest cover change, with a coefficient of 0.002 for individuals using the Internet per 100 people [1]. Mobile cellular subscriptions show a non-significant effect, while renewable energy consumption is significantly linked to increased forest cover change, with a coefficient of -0.0032 [1]. The best-performing model, country fixed effects with trends, achieves an accuracy of 99.16% [1]. Comparatively, a pooled OLS model yields an accuracy of only 46.48% [1]. These results suggest that policies promoting renewable energy and digital access could potentially mitigate forest cover loss, although the exact mechanisms require further investig

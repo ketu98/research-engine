@@ -1,0 +1,143 @@
+1
+00:00:00,650 --> 00:00:02,399
+Forest Changes in India.
+
+2
+00:00:02,749 --> 00:00:05,864
+Here is the research, explained in plain language.
+
+3
+00:00:07,217 --> 00:00:09,990
+Fewer trees mean less oxygen and worse air.
+
+4
+00:00:10,340 --> 00:00:12,367
+We need to protect forests, but how?
+
+5
+00:00:13,717 --> 00:00:15,850
+Helps make better rules for forests.
+
+6
+00:00:16,200 --> 00:00:18,077
+Shows what works to save trees.
+
+7
+00:00:19,450 --> 00:00:23,333
+Forests are shrinking in India. Does internet or phones help?
+
+8
+00:00:23,683 --> 00:00:25,453
+We need to know to save trees.
+
+9
+00:00:26,817 --> 00:00:29,995
+Here is what the study actually did, step by step.
+
+10
+00:00:30,345 --> 00:00:34,143
+It collected 24 years of official data from the World Bank.
+
+11
+00:00:34,493 --> 00:00:37,586
+It put India side by side with 6 other countries.
+
+12
+00:00:37,936 --> 00:00:42,928
+It measured how fast things changed, and whether the change is real or just noise.
+
+13
+00:00:43,278 --> 00:00:46,627
+It tested which factors move Forest area up or down.
+
+14
+00:00:47,983 --> 00:00:50,330
+First, a quick guide to what was measured.
+
+15
+00:00:50,680 --> 00:00:52,813
+Land covered by trees and plants.
+
+16
+00:00:53,163 --> 00:00:54,699
+People using the internet.
+
+17
+00:00:55,049 --> 00:00:56,329
+People with phones.
+
+18
+00:00:56,679 --> 00:00:59,389
+Energy from nature, like sun or wind.
+
+19
+00:01:00,750 --> 00:01:05,017
+The study then tested what goes with Forest area rising or falling.
+
+20
+00:01:05,367 --> 00:01:12,940
+It compared changes inside each country over time, so fixed differences between countries do not distort the picture.
+
+21
+00:01:13,290 --> 00:01:20,885
+For individuals using the Internet, the study found no clear link once each country's own differences were taken into account.
+
+22
+00:01:21,235 --> 00:01:28,936
+For mobile cellular subscriptions, the study found no clear link once each country's own differences were taken into account.
+
+23
+00:01:29,286 --> 00:01:36,795
+For renewable energy consumption, the study found no clear link once each country's own differences were taken into account.
+
+24
+00:01:38,150 --> 00:01:41,499
+Internet, phones, and energy use don’t clearly help.
+
+25
+00:01:41,849 --> 00:01:43,940
+We need other ways to save forests.
+
+26
+00:01:45,317 --> 00:01:48,751
+Based on these findings, the study proposes solutions.
+
+27
+00:01:49,101 --> 00:01:53,581
+No clear link with forests. Use digital tools to spread forest love.
+
+28
+00:01:53,931 --> 00:01:58,198
+No clear link with forests. Use more clean energy to save trees.
+
+29
+00:01:58,548 --> 00:02:02,687
+No clear link with forests. Focus on internet-heavy places.
+
+30
+00:02:04,050 --> 00:02:05,501
+A few honest limits.
+
+31
+00:02:05,851 --> 00:02:10,459
+The study finds patterns in the data; it does not prove what causes what.
+
+32
+00:02:10,809 --> 00:02:14,798
+It compares only 7 countries, so some results are uncertain.
+
+33
+00:02:15,148 --> 00:02:20,673
+And forecasts assume the past pattern continues, so new policies can change the outcome.
+
+34
+00:02:22,050 --> 00:02:26,466
+Find new ways to save forests, since internet and phones don’t clearly help.
+
+35
+00:02:26,816 --> 00:02:30,592
+The full paper, with all the data and methods, is in this folder.
+
+36
+00:02:30,942 --> 00:02:34,057
+Research by Aniket Ghosh. Thanks for watching.

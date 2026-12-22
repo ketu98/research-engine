@@ -2,7 +2,11 @@
 
 Plain-language video explainers of every study in [research/](../research), for readers with no technical background. Each folder has the video (with captions), subtitles, the script and the paper.
 
-_56 explainers. Auto-updated after every run._
+_57 explainers. Auto-updated after every run._
+
+### [Forest Changes in India](environment/digital-access-forest-cover-change/2026-12-22_52abc6/README.md)
+
+`environment` · 2026-12-22 · [Watch](environment/digital-access-forest-cover-change/2026-12-22_52abc6/explainer.mp4) · [Vertical](environment/digital-access-forest-cover-change/2026-12-22_52abc6/explainer_vertical.mp4) · [Captions](environment/digital-access-forest-cover-change/2026-12-22_52abc6/captions.srt) · [Script](environment/digital-access-forest-cover-change/2026-12-22_52abc6/script.md) · [Paper](environment/digital-access-forest-cover-change/2026-12-22_52abc6/paper.pdf)
 
 ### [Forest Cover in India](environment/digital-access-forest-cover/2026-12-22_b08d0f/README.md)
 

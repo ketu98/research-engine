@@ -1,0 +1,374 @@
+{
+  "focus_country": "IND",
+  "focus_name": "India",
+  "countries": {
+    "BGD": "Bangladesh",
+    "BRA": "Brazil",
+    "CHN": "China",
+    "IDN": "Indonesia",
+    "IND": "India",
+    "THA": "Thailand",
+    "VNM": "Viet Nam"
+  },
+  "target": "forest_area",
+  "indicators": {
+    "forest_area": {
+      "label": "Forest area",
+      "unit": "% of land area"
+    },
+    "internet_users": {
+      "label": "Individuals using the Internet",
+      "unit": "% of population"
+    },
+    "mobile_subscriptions": {
+      "label": "Mobile cellular subscriptions",
+      "unit": "per 100 people"
+    },
+    "renewable_energy": {
+      "label": "Renewable energy consumption",
+      "unit": "% of total final energy consumption"
+    },
+    "gdp_per_capita": {
+      "label": "GDP per capita (constant 2015 US$)",
+      "unit": "US$"
+    }
+  },
+  "coverage": {
+    "forest_area": {
+      "countries": 7,
+      "years": [
+        2000,
+        2023
+      ],
+      "obs": 168
+    },
+    "gdp_per_capita": {
+      "countries": 7,
+      "years": [
+        2000,
+        2023
+      ],
+      "obs": 168
+    },
+    "internet_users": {
+      "countries": 7,
+      "years": [
+        2000,
+        2023
+      ],
+      "obs": 168
+    },
+    "mobile_subscriptions": {
+      "countries": 7,
+      "years": [
+        2000,
+        2023
+      ],
+      "obs": 168
+    },
+    "renewable_energy": {
+      "countries": 7,
+      "years": [
+        2000,
+        2021
+      ],
+      "obs": 154
+    }
+  },
+  "trend": {
+    "BGD": {
+      "country": "Bangladesh",
+      "slope_per_year": -0.0145,
+      "ci95": [
+        -0.0173,
+        -0.0118
+      ],
+      "p_value": 0.0,
+      "r2": 0.924,
+      "recent10_slope": -0.0076,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "BRA": {
+      "country": "Brazil",
+      "slope_per_year": -0.3381,
+      "ci95": [
+        -0.3569,
+        -0.3192
+      ],
+      "p_value": 0.0,
+      "r2": 0.991,
+      "recent10_slope": -0.3308,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "CHN": {
+      "country": "China",
+      "slope_per_year": 0.2184,
+      "ci95": [
+        0.2077,
+        0.2291
+      ],
+      "p_value": 0.0,
+      "r2": 0.995,
+      "recent10_slope": 0.1841,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "IDN": {
+      "country": "Indonesia",
+      "slope_per_year": 0.0569,
+      "ci95": [
+        0.0151,
+        0.0987
+      ],
+      "p_value": 0.00765,
+      "r2": 0.427,
+      "recent10_slope": -0.0088,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "IND": {
+      "country": "India",
+      "slope_per_year": 0.0781,
+      "ci95": [
+        0.0741,
+        0.0822
+      ],
+      "p_value": 0.0,
+      "r2": 0.993,
+      "recent10_slope": 0.0794,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "THA": {
+      "country": "Thailand",
+      "slope_per_year": -0.0,
+      "ci95": [
+        -0.0145,
+        0.0145
+      ],
+      "p_value": 0.99993,
+      "r2": 0.0,
+      "recent10_slope": -0.0036,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "VNM": {
+      "country": "Viet Nam",
+      "slope_per_year": 0.4184,
+      "ci95": [
+        0.3864,
+        0.4504
+      ],
+      "p_value": 0.0,
+      "r2": 0.989,
+      "recent10_slope": 0.3043,
+      "years": [
+        2000,
+        2023
+      ]
+    }
+  },
+  "correlation": {
+    "method": "Pearson correlation of annual log-growth rates (first differences for % shares)",
+    "pooled": {
+      "forest_area": {
+        "forest_area": 1.0,
+        "internet_users": -0.033,
+        "mobile_subscriptions": 0.179,
+        "renewable_energy": -0.26
+      },
+      "internet_users": {
+        "forest_area": -0.033,
+        "internet_users": 1.0,
+        "mobile_subscriptions": -0.37,
+        "renewable_energy": 0.142
+      },
+      "mobile_subscriptions": {
+        "forest_area": 0.179,
+        "internet_users": -0.37,
+        "mobile_subscriptions": 1.0,
+        "renewable_energy": -0.164
+      },
+      "renewable_energy": {
+        "forest_area": -0.26,
+        "internet_users": 0.142,
+        "mobile_subscriptions": -0.164,
+        "renewable_energy": 1.0
+      }
+    },
+    "focus_with_target": {
+      "internet_users": 0.053,
+      "mobile_subscriptions": -0.268,
+      "renewable_energy": 0.557
+    },
+    "pooled_with_target": {
+      "internet_users": -0.033,
+      "mobile_subscriptions": 0.179,
+      "renewable_energy": -0.26
+    },
+    "spearman_pooled_with_target": {
+      "internet_users": -0.007,
+      "mobile_subscriptions": 0.102,
+      "renewable_energy": -0.168
+    },
+    "n_obs": 161
+  },
+  "panel_regression": {
+    "model": "two-way fixed effects OLS: log forest_area on drivers, country and year effects; standard errors clustered by country",
+    "dependent": "log forest_area",
+    "coefficients": [
+      {
+        "term": "Individuals using the Internet (pp)",
+        "id": "internet_users",
+        "coef": 0.002,
+        "se": 0.0013,
+        "p_value": 0.1171,
+        "ci95": [
+          -0.0005,
+          0.0046
+        ]
+      },
+      {
+        "term": "log Mobile cellular subscriptions",
+        "id": "mobile_subscriptions",
+        "coef": 0.0044,
+        "se": 0.0142,
+        "p_value": 0.7586,
+        "ci95": [
+          -0.0235,
+          0.0322
+        ]
+      },
+      {
+        "term": "Renewable energy consumption (pp)",
+        "id": "renewable_energy",
+        "coef": -0.0032,
+        "se": 0.0017,
+        "p_value": 0.0555,
+        "ci95": [
+          -0.0064,
+          0.0001
+        ]
+      }
+    ],
+    "n_obs": 154,
+    "n_countries": 7,
+    "years": [
+      2000,
+      2021
+    ],
+    "r2_within": 0.262,
+    "r2_overall": 0.9963,
+    "note": "Few clusters: treat p-values as indicative."
+  },
+  "regression_models": {
+    "leaderboard": [
+      {
+        "model": "country_fe_with_trends",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.0098,
+        "mape": 0.841,
+        "rank": 1
+      },
+      {
+        "model": "first_difference_ols",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.0149,
+        "mape": 1.191,
+        "rank": 2
+      },
+      {
+        "model": "gradient_boosting",
+        "family": "machine learning",
+        "folds": 3,
+        "rmse_log": 0.0275,
+        "mape": 2.248,
+        "rank": 3
+      },
+      {
+        "model": "random_forest",
+        "family": "machine learning",
+        "folds": 3,
+        "rmse_log": 0.0377,
+        "mape": 2.985,
+        "rank": 4
+      },
+      {
+        "model": "country_fixed_effects",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.0479,
+        "mape": 3.978,
+        "rank": 5
+      },
+      {
+        "model": "ridge_fe",
+        "family": "regularised linear",
+        "folds": 3,
+        "rmse_log": 0.0503,
+        "mape": 4.336,
+        "rank": 6
+      },
+      {
+        "model": "pooled_ols",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.48,
+        "mape": 53.525,
+        "rank": 7
+      }
+    ],
+    "best": "country_fe_with_trends",
+    "selection_metric": "RMSE of log outcome, blocked time-series CV",
+    "cv": {
+      "folds": 3,
+      "block_years": 4,
+      "scheme": "train on earlier years, test on next block"
+    },
+    "importance_model": "country_fe_with_trends",
+    "permutation_importance": [
+      {
+        "driver": "renewable_energy",
+        "importance": 7e-05
+      },
+      {
+        "driver": "mobile_subscriptions",
+        "importance": 1e-05
+      },
+      {
+        "driver": "internet_users",
+        "importance": 0.0
+      }
+    ]
+  },
+  "accuracy": {
+    "definition": "Accuracy = 100% minus the mean absolute percentage error (MAPE) on held-out years in cross-validation",
+    "explanatory": {
+      "model": "Country FE + trends",
+      "model_id": "country_fe_with_trends",
+      "mape_pct": 0.841,
+      "accuracy_pct": 99.16
+    },
+    "explanatory_benchmark": {
+      "model": "Pooled OLS",
+      "accuracy_pct": 46.48
+    }
+  },
+  "model_selection_file": "analysis/model_selection.json"
+}

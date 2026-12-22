@@ -27,7 +27,17 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_56 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_57 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Impact of Digital Access on Forest Cover Change in India and Similar Economies](research/environment/digital-access-forest-cover-change/2026-12-22_52abc6)
+
+`environment` · 2026-12-22 · [PDF](research/environment/digital-access-forest-cover-change/2026-12-22_52abc6/paper/paper.pdf) · [Word](research/environment/digital-access-forest-cover-change/2026-12-22_52abc6/paper/paper.docx) · [Notebook](research/environment/digital-access-forest-cover-change/2026-12-22_52abc6/notebook/reproduce.ipynb) · [Explainer video](explainers/environment/digital-access-forest-cover-change/2026-12-22_52abc6/README.md) · standards 27/28 · similarity 35.41%
+
+- **Problem:** The study examines how digital access, particularly internet and mobile subscriptions, influences forest cover change in India and similar economies, addressing the relevance of digital infrastructure in environmental sustainability.
+- **What it does:** We analyzed data from 2000 to 2023 on forest area, digital access, and renewable energy consumption across India and six other countries, employing statistical methods such as panel regression and machine learning models.
+- **Answer:** Higher internet usage and renewable energy consumption correlate with reduced forest cover change.
+- **Proposed solutions:** (1) Enhance digital infrastructure to promote sustainable practices and awareness. (2) Implement policies that incentivize renewable energy adoption to reduce deforestation. (3) Target regions with high internet usage for conservation efforts to maximize impact. (4) Develop tailored strategies for countries with significant forest cover changes, such as Brazil and India. (5) Promote renewable energy consumption to mitigate environmental degradation.
+- **Models:** forecasting = None (best of 0); explanation = Country FE + trends (best of 7); writer = ollama (qwen2.5:7b)
 
 ### [Impact of Digital Access on Forest Cover Change in India and Similar Economies](research/environment/digital-access-forest-cover/2026-12-22_b08d0f)
 
@@ -232,16 +242,6 @@ _56 completed studies. Auto-updated after every run; full list in [research/INDE
 - **Answer:** Digital access improvements correlate with reduced stunting and increased cereal yield in India and similar economies.
 - **Proposed solutions:** (1) Enhancing digital access could significantly reduce stunting rates by 12.08% per year, as seen in India. (2) Improving Internet and mobile access could boost cereal yield by 57.5% over 23 years. (3) Increasing electricity access could further support the reduction in stunting and boost cereal production. (4) Investing in technology infrastructure could lead to a 3.99% decrease in stunting rates in the last decade. (5) Promoting digital literacy and access could accelerate the 57.5% increase in cereal yield.
 - **Models:** forecasting = None (best of 0); explanation = Country FE + trends (best of 7); writer = ollama (qwen2.5:7b)
-
-### [Impact of Renewable Energy on Youth Unemployment in India and Similar Economies](research/economic-development/renewable-energy-youth-unemployment/2026-12-14_f35b37)
-
-`economic-development` · 2026-12-14 · [PDF](research/economic-development/renewable-energy-youth-unemployment/2026-12-14_f35b37/paper/paper.pdf) · [Word](research/economic-development/renewable-energy-youth-unemployment/2026-12-14_f35b37/paper/paper.docx) · [Notebook](research/economic-development/renewable-energy-youth-unemployment/2026-12-14_f35b37/notebook/reproduce.ipynb) · [Explainer video](explainers/economic-development/renewable-energy-youth-unemployment/2026-12-14_f35b37/README.md) · standards 28/29 · similarity 33.96%
-
-- **Problem:** The study examines whether increased renewable energy consumption can reduce youth unemployment in India and similar economies, a critical issue given the high youth unemployment rates and the growing importance of renewable energy in these nations.
-- **What it does:** The researchers analyzed renewable energy consumption, youth unemployment, and other socio-economic factors from 2000 to 2023 in India and six other countries, using panel data and regression models to identify correlations and trends.
-- **Answer:** Increased renewable energy consumption is weakly linked to lower youth unemployment in India and similar economies.
-- **Proposed solutions:** (1) Invest in renewable energy infrastructure to potentially reduce youth unemployment. (2) Enhance education and vocational training programs to better align with the renewable energy sector. (3) Implement policies that support job creation in the renewable energy sector. (4) Increase internet access and digital literacy to improve youth employability. (5) Promote secondary school enrollment to provide more youth with the skills needed for the renewable energy workforce.
-- **Models:** forecasting = None (best of 0); explanation = Country FE (best of 7); writer = ollama (qwen2.5:7b)
 
 <!-- STUDIES:END -->
 

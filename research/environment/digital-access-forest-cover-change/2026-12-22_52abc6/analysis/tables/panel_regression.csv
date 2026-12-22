@@ -1,0 +1,4 @@
+term,id,coef,se,p_value,ci95
+Individuals using the Internet (pp),internet_users,0.002,0.0013,0.1171,"[-0.0005, 0.0046]"
+log Mobile cellular subscriptions,mobile_subscriptions,0.0044,0.0142,0.7586,"[-0.0235, 0.0322]"
+Renewable energy consumption (pp),renewable_energy,-0.0032,0.0017,0.0555,"[-0.0064, 0.0001]"
