@@ -1,0 +1,37 @@
+2026-12-22 07:52:36,175 INFO research_engine.llm: LLM provider 'gemini' not available
+2026-12-22 07:52:36,175 INFO research_engine.llm: LLM provider 'groq' not available
+2026-12-22 07:52:36,411 WARNING research_engine.llm: GitHub Models probe failed: GitHub Models returned non-JSON (text/plain): 'OK\r\n'
+2026-12-22 07:52:36,412 INFO research_engine.llm: LLM provider 'github' not available
+2026-12-22 07:52:36,412 INFO research_engine.llm: LLM provider: ollama (qwen2.5:7b) -> fallbacks template
+2026-12-22 07:52:36,412 INFO research_engine: Study: Impact of Digital Access on Forest Cover Change in India and Similar Economies
+2026-12-22 07:53:59,701 INFO research_engine.sources: Fetched forest_area        168 rows from World Bank WDI
+2026-12-22 07:54:13,450 INFO research_engine.sources: Fetched internet_access    168 rows from World Bank WDI
+2026-12-22 07:54:24,638 INFO research_engine.sources: Fetched mobile_subscriptions   168 rows from World Bank WDI
+2026-12-22 07:54:32,322 INFO research_engine.sources: Fetched gdp_growth         168 rows from World Bank WDI
+2026-12-22 07:54:38,436 INFO research_engine.sources: Fetched gdp_per_capita     168 rows from World Bank WDI
+2026-12-22 07:54:40,277 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-22 07:54:55,333 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-22 07:55:25,405 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-22 07:56:25,486 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'digital access and forest cover change' (HTTPError)
+2026-12-22 07:56:28,381 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-22 07:56:43,453 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-22 07:57:13,516 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-22 07:58:13,593 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'Internet usage and deforestation' (HTTPError)
+2026-12-22 07:58:15,085 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-22 07:58:30,164 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-22 07:59:00,225 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-22 08:00:00,297 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'mobile phone penetration and forest conservation' (HTTPError)
+2026-12-22 08:00:01,057 INFO research_engine: References: 25 (0 curated)
+2026-12-22 08:00:02,864 INFO research_engine: Figures: 2
+2026-12-22 08:38:31,238 WARNING research_engine: Removed 5 sentence(s) with unsupported numbers
+2026-12-22 08:40:28,326 INFO phonemizer: initializing backend espeak-1.52.0
+2026-12-22 08:40:31,589 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-22 08:40:33,163 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-22 08:40:50,361 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-22 08:40:52,699 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-22 08:40:54,960 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-22 08:40:56,402 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-22 08:40:59,594 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-22 08:41:14,394 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-22 08:45:50,571 INFO research_engine.explainer: Explainer videos: explainers/environment/digital-access-forest-cover/2026-12-22_b08d0f (210 s, landscape, portrait)
+2026-12-22 08:45:50,603 INFO research_engine: Done: research/environment/digital-access-forest-cover/2026-12-22_b08d0f

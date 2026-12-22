@@ -1,0 +1,4 @@
+term,id,coef,se,p_value,ci95
+Individuals using the Internet (pp),internet_access,0.0021,0.0013,0.1017,"[-0.0004, 0.0046]"
+log Mobile cellular subscriptions,mobile_subscriptions,0.0283,0.0281,0.3147,"[-0.0268, 0.0833]"
+GDP growth (annual %) (pp),gdp_growth,-0.0022,0.0024,0.3485,"[-0.0069, 0.0024]"

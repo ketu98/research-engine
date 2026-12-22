@@ -27,7 +27,17 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_55 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_56 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Impact of Digital Access on Forest Cover Change in India and Similar Economies](research/environment/digital-access-forest-cover/2026-12-22_b08d0f)
+
+`environment` · 2026-12-22 · [PDF](research/environment/digital-access-forest-cover/2026-12-22_b08d0f/paper/paper.pdf) · [Word](research/environment/digital-access-forest-cover/2026-12-22_b08d0f/paper/paper.docx) · [Notebook](research/environment/digital-access-forest-cover/2026-12-22_b08d0f/notebook/reproduce.ipynb) · [Explainer video](explainers/environment/digital-access-forest-cover/2026-12-22_b08d0f/README.md) · standards 27/29 · similarity 30.2%
+
+- **Problem:** The study examines how digital access, particularly Internet and mobile subscriptions, influences forest cover change in India and similar economies, addressing the relevance of digital infrastructure in environmental sustainability.
+- **What it does:** The researchers analyzed forest area data alongside indicators of digital access and economic growth from 2000 to 2023, using panel regression and machine learning models to assess the impact of digital access on forest cover change.
+- **Answer:** Higher digital access correlates with increased forest cover in India and similar economies.
+- **Proposed solutions:** (1) Increase digital access to promote better environmental awareness and conservation practices. (2) Implement policies that leverage digital tools for sustainable forest management and monitoring. (3) Enhance economic incentives for sustainable practices to counteract potential negative impacts of economic growth. (4) Develop targeted interventions to address the specific challenges of forest cover change in India and similar economies. (5) Utilize machine learning models to predict and mitigate negative impacts on forest cover.
+- **Models:** forecasting = None (best of 0); explanation = Country FE + trends (best of 7); writer = ollama (qwen2.5:7b)
 
 ### [Jobless Growth and Youth Unemployment in India and Emerging Economies](research/labour-economics/youth-unemployment/2026-12-21_7d124b)
 
@@ -232,17 +242,6 @@ _55 completed studies. Auto-updated after every run; full list in [research/INDE
 - **Answer:** Increased renewable energy consumption is weakly linked to lower youth unemployment in India and similar economies.
 - **Proposed solutions:** (1) Invest in renewable energy infrastructure to potentially reduce youth unemployment. (2) Enhance education and vocational training programs to better align with the renewable energy sector. (3) Implement policies that support job creation in the renewable energy sector. (4) Increase internet access and digital literacy to improve youth employability. (5) Promote secondary school enrollment to provide more youth with the skills needed for the renewable energy workforce.
 - **Models:** forecasting = None (best of 0); explanation = Country FE (best of 7); writer = ollama (qwen2.5:7b)
-
-### [Sanitation, Income, and Nutrition: Key Drivers of Child Stunting in South Asia](research/food-security/child-stunting-food-security/2026-12-14_68849e)
-
-`food-security` · 2026-12-14 · [PDF](research/food-security/child-stunting-food-security/2026-12-14_68849e/paper/paper.pdf) · [Word](research/food-security/child-stunting-food-security/2026-12-14_68849e/paper/paper.docx) · [Notebook](research/food-security/child-stunting-food-security/2026-12-14_68849e/notebook/reproduce.ipynb) · [Explainer video](explainers/food-security/child-stunting-food-security/2026-12-14_68849e/README.md) · standards 28/32 · similarity 40.1%
-
-- **Problem:** Child stunting remains a significant issue in South Asia, particularly in countries like India, where 32.8% of under-5 children are stunted. This study examines the factors influencing stunting, including sanitation access, income, and undernourishment, to understand their impact and propose solutions.
-- **What it does:** We analyzed data on stunting prevalence, undernourishment, sanitation access, and GDP per capita from 2000 to 2023 across seven South Asian countries using panel regression and gradient boosting autoregression models.
-- **Answer:** Improving sanitation access is key to reducing child stunting in India, with economic growth and nutrition also playing crucial roles.
-- **Proposed solutions:** (1) Increase investment in sanitation infrastructure to ensure at least 80% of the population has access to basic sanitation services. (2) Implement targeted nutrition programs to address the 11.5% undernourished population in India. (3) Promote economic growth, but focus on inclusive policies to ensure that the benefits are distributed across all socio-economic groups. (4) Accelerate the reduction in undernourishment, as it is lagging behind the reduction in stunting rates. (5) Monitor and evaluate the effectiveness of current interventions to ensure they are achieving the desired outcomes.
-- **Models:** forecasting = Gradient-boosting AR (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
-- **Accuracy:** forecasting 99.27%, explanatory 97.27%; previous study 99.27% as reported, 99.27% on the same test
 
 <!-- STUDIES:END -->
 

@@ -1,0 +1,6 @@
+indicator,label,unit,first_year,first_value,last_year,last_value,change_pct,change_pp,cagr_pct,mean,sd,n
+forest_area,Forest area,% of land area,2000,22.7335,2023,24.4071,,1.67,,23.5645,0.5543,24
+internet_access,Individuals using the Internet,% of population,2000,0.5275,2023,60.2523,,59.72,,16.1468,18.1868,24
+mobile_subscriptions,Mobile cellular subscriptions,per 100 people,2000,0.3381,2023,80.5632,23726.5,,26.87,50.0222,34.2907,24
+gdp_growth,GDP growth (annual %),%,2000,3.841,2023,7.3246,,3.48,,6.1792,3.1007,24
+gdp_per_capita,GDP per capita (constant 2015 US$),US$,2000,756.7041,2023,2237.1677,195.6,,4.83,1377.5695,460.4466,24

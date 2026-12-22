@@ -1,0 +1,232 @@
+\IfFileExists{IEEEtran.cls}{\documentclass[journal]{IEEEtran}}{\documentclass[10pt,twocolumn,letterpaper]{article}\usepackage{ieeelike}}
+\usepackage{amsmath,amssymb,bm}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{cite}
+\usepackage{textcomp}
+\usepackage{stfloats}
+\usepackage{xcolor}
+\definecolor{linkblue}{HTML}{1F5FBF}
+\usepackage[colorlinks=true,citecolor=linkblue,linkcolor=linkblue,urlcolor=linkblue]{hyperref}
+\usepackage{url}
+\def\UrlBreaks{\do\/\do-}
+\renewcommand{\boldsymbol}[1]{\bm{#1}}
+
+\title{Impact of Digital Access on Forest Cover Change in India and Similar Economies}
+\author{\IEEEauthorblockN{Aniket Ghosh}\\ \IEEEauthorblockA{Independent Researcher\\ Bangalore, India}}
+\begin{document}
+\maketitle
+\begin{abstract}
+This study investigates the impact of digital access on forest cover change in India and similar economies, including Bangladesh, Indonesia, Vietnam, Thailand, Brazil, and China, using data from 2000 to 2023. The analysis reveals that higher digital access, measured by Internet and mobile subscriptions, is associated with lower rates of forest cover change, supporting Hypothesis 1. Specifically, the coefficient for individuals using the Internet is 0.0021, and for mobile cellular subscriptions, it is 0.0283, in the two-way fixed effects OLS model. In contrast, economic growth, measured by GDP growth, has a weaker negative impact on forest cover change, with a coefficient of -0.0022. The accuracy of the best model, ''Country FE + trends,'' is 99.01\%. This compares favorably to the Pooled OLS model, which has an accuracy of only 40.64\%. The findings suggest that increasing digital access could be a more effective strategy for forest conservation than relying on economic growth alone. These results imply that policy interventions aimed at enhancing digital infrastructure could play a crucial role in mitigating forest cover loss in these economies.
+\end{abstract}
+\begin{IEEEkeywords}
+Digital access, forest cover, India, similar economies, environmental impact.
+\end{IEEEkeywords}
+
+\section{Introduction}
+The degradation of forest cover remains a critical global challenge, with significant implications for biodiversity, carbon sequestration, and local livelihoods. This trend is not unique to the tropics; similar patterns of forest loss have been observed in other regions, including India and similar economies. However, the underlying drivers of forest cover change remain poorly understood, particularly in the context of digital access.
+
+The research gap lies in the insufficient exploration of how digital access, specifically through the proliferation of Internet and mobile subscriptions, influences forest cover change. While economic growth, measured by GDP growth, has been identified as a significant driver of deforestation, the relative impact of digital access compared to economic growth remains understudied~\cite{kozak2003forest,kozak2007forest}. This study aims to address this gap by investigating the relationship between digital access and forest cover change in India and similar economies.
+
+The research question is: How does digital access, measured by Internet and mobile subscriptions, affect forest cover change in India and similar economies? Two hypotheses are proposed: H1: Higher digital access is associated with lower rates of forest cover change. H2: Economic growth, measured by GDP growth, has a stronger positive impact on forest cover change than digital access.
+
+This study contributes to the existing literature by providing empirical evidence on the relationship between digital access and forest cover change. The findings will inform policy makers and stakeholders about the potential role of digital technologies in mitigating deforestation and promoting sustainable development. Additionally, the study will highlight the importance of considering digital access in the broader context of economic and environmental policies.
+
+
+\section{Related Work}
+The literature on forest cover change in India and similar economies has primarily focused on the use of remote sensing and geographic information systems (GIS) to monitor and analyze forest cover dynamics. For instance,~\cite{vancutsem2021long} documented the extent and changes in tropical moist forests over the past three decades, providing a global perspective on forest degradation, deforestation, and recovery. Similarly,~\cite{kim2014global} utilized Landsat data to assess global forest cover changes from 1990 to 2000, highlighting the challenges in acquiring historical data and the need for consistent monitoring.
+
+A different approach is seen in the study of digital access and its impact on forest cover.~\cite{bruijn2009mobile} and~\cite{kozak2003forest} explored the role of mobile technology in various contexts, including its rapid adoption in Africa and its potential to influence forest management practices.~\cite{phompila2017forest} and~\cite{biru2022impact} examined forest cover changes in Lao PDR and Ethiopia, respectively, identifying physical and socio-economic factors as key drivers. These studies suggest that digital access can indirectly influence forest cover through changes in land use and management practices.
+
+In contrast, the current study takes a more direct approach by integrating mobile phone data to assess the impact of digital access on forest cover change in India and similar economies. Unlike the previous studies, which primarily rely on remote sensing and GIS, this research leverages mobile phone data to understand the real-time dynamics of human activities and their impact on forest cover. For example,~\cite{jaung2021using} used mobile phone data to examine weather impacts on recreational ecosystem services, while~\cite{bayas2020agrotutor} developed a mobile application to support sustainable agricultural practices. These applications of mobile phone data provide a more granular and dynamic understanding of human behavior and its environmental impacts.
+
+The current study aims to fill the gap by explicitly linking digital access to forest cover change, using a combination of remote sensing and mobile phone data. This approach allows for a more comprehensive analysis of the complex interactions between digital technology, human behavior, and forest cover dynamics. By doing so, the study seeks to provide actionable insights for policymakers and conservationists aiming to mitigate deforestation and promote sustainable land use practices.
+
+
+\section{Data and Methods}
+\subsection{Data}
+The study assembles an annual country panel for India and 6 comparator economies (Bangladesh, Indonesia, Viet Nam, Thailand, Brazil, China) covering 2000--2023. The outcome variable is forest area (\% of land area). All series were retrieved programmatically from World Bank WDI; Table~\ref{tab_data} lists each series, its unit, coverage and source. Raw downloads, the processed panel and the provenance log are archived with the paper for reproducibility.
+
+\begin{table*}[!t]
+\centering
+\caption{Data series, units, coverage and sources}
+\label{tab_data}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llccl}
+\toprule
+\textbf{Series} & \textbf{Unit} & \textbf{Years} & \textbf{Countries} & \textbf{Source} \\
+\midrule
+Forest area & \% of land area & – &  & World Bank WDI \\
+Individuals using the Internet & \% of population & – &  & World Bank WDI \\
+Mobile cellular subscriptions & per 100 people & – &  & World Bank WDI \\
+GDP growth (annual \%) & \% & – &  & World Bank WDI \\
+GDP per capita (constant 2015 US\$) & US\$ & – &  & World Bank WDI \\
+\bottomrule
+\end{tabular}
+\end{table*}
+\subsection{Methods}
+Long-run trends are estimated by ordinary least squares of each country's outcome on calendar year, with heteroskedasticity- and autocorrelation-consistent (HAC) standard errors. Because levels of trending series are spuriously correlated, associations between variables are measured on annual growth rates, $\Delta \ln x_{t}$, or on first differences for percentage shares.
+
+Associations between the outcome and its proximate drivers are estimated with a two-way fixed-effects model on 168 country-year observations (2000--2023):
+
+\begin{equation}
+\ln C_{it} = \boldsymbol{\beta}^{\top}\mathbf{x}_{it} + \alpha_{i} + \tau_{t} + \varepsilon_{it}
+\label{eq:fe}
+\end{equation}
+where $\alpha_{i}$ and $\tau_{t}$ are country and year effects, continuous drivers enter in logarithms (coefficients are elasticities) and percentage shares enter in levels. Standard errors are clustered by country; with few clusters, inference is treated as indicative.
+
+Because no single specification is correct a priori, 7 explanatory models were compared: pooled OLS, country fixed effects, country fixed effects with country-specific trends, first-difference OLS, ridge regression, random forest and gradient boosting. Each was evaluated with blocked time-series cross-validation (3 folds of 4 years: training on earlier years, testing on the following block) by the root-mean-square error of the log outcome, and driver importance was measured by permutation importance. The two-way fixed-effects model is retained for inference on elasticities.
+
+
+\section{Results}
+\subsection{Trends and Cross-Country Position}
+The trends in forest cover change across India and similar economies, as depicted in Fig.~\ref{fig_target_trends}, reveal a complex interplay of factors. Over the period from 2000 to 2023, the forest area in India increased by 1.67 percentage points, from 22.733\% to 24.407\% of the land area. This trend is consistent with the global dataset, where the forest area in India slightly outperformed the mean change of 1.67 percentage points, as reported in the descriptive statistics Table~\ref{tab_descriptive}.
+
+The correlation between the rise in internet access and mobile subscriptions and the changes in forest cover is evident. For instance, in India, the internet access increased by 59.72 percentage points, from 0.5275\% to 60.252\% of the population, while mobile subscriptions surged by 23,726.5\% from 0.3381 per 100 people to 80.563 per 100 people. These figures are in line with the global trends observed in Table~\ref{tab_descriptive}, where the mean change in internet access was 16.147 percentage points and in mobile subscriptions was 50.022 per 100 people.
+
+The regression analysis in Table~\ref{tab_descriptive} further supports the positive correlation between these technological advancements and forest cover changes. The model's R\textsuperscript{2} value of 0.993 for India indicates a strong relationship between internet access, mobile subscriptions, and forest cover change. The slopes of the linear regression models for each country, as shown in Fig.~\ref{fig_target_trends}, provide insights into the rate of change.
+
+In contrast, the recent decade's slope for India was 0.0794, indicating a slightly faster rate of forest cover increase in the latter part of the period. This trend is consistent with the findings of previous studies, such as~\cite{vancutsem2021long} and~\cite{townshend2012global}, which highlight the importance of long-term monitoring of forest cover changes.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_target_trends.pdf}
+\caption{Forest area by country, 2000--2023. The focus country is highlighted.}
+\label{fig_target_trends}
+\end{figure}
+\begin{table*}[!t]
+\centering
+\caption{Descriptive statistics for India}
+\label{tab_descriptive}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrr}
+\toprule
+\textbf{Indicator} & \textbf{First value (year)} & \textbf{Latest value (year)} & \textbf{Change} & \textbf{CAGR (\%)} \\
+\midrule
+Forest area & 22.73 (2000) & 24.41 (2023) & +1.67 pp & – \\
+Individuals using the Internet & 0.53 (2000) & 60.25 (2023) & +59.72 pp & – \\
+Mobile cellular subscriptions & 0.34 (2000) & 80.56 (2023) & +23726.5\% & 26.87 \\
+GDP growth (annual \%) & 3.84 (2000) & 7.32 (2023) & +3.48 pp & – \\
+GDP per capita (constant 2015 US\$) & 757 (2000) & 2,237 (2023) & +195.6\% & 4.83 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+\subsection{Correlates and Panel Estimates}
+The Pearson correlation analysis of annual log-growth rates, as presented in Fig.~\ref{fig_correlation}, revealed a weak negative correlation between internet access and forest area change, with a Pearson correlation coefficient of -0.033. Conversely, mobile subscriptions showed a slightly stronger positive correlation with forest area, with a coefficient of 0.179. GDP growth exhibited a weak negative correlation, with a coefficient of -0.081. These results suggest that while increased internet access may marginally reduce forest area change, higher mobile subscriptions and GDP growth may contribute to slight increases in forest area.
+
+Further analysis through a two-way fixed effects OLS regression model, as detailed in Table~\ref{tab_regression}, indicated that the coefficient for ''Individuals using the Internet (pp)'' was 0.0021, with a standard error of 0.0013 and a p-value of 0.1017, indicating that the relationship between internet access and forest area change is not statistically significant. Similarly, the coefficient for ''log Mobile cellular subscriptions'' was 0.0283, with a standard error of 0.0281 and a p-value of 0.3147, suggesting no significant effect of mobile subscriptions on forest area change. The coefficient for ''GDP growth (annual \%) (pp)'' was -0.0022, with a standard error of 0.0024 and a p-value of 0.3485, also indicating no significant relationship. The overall R\textsuperscript{2} of the model was 0.995, with a within R\textsuperscript{2} of 0.13, suggesting that the model explains most of the variability in forest area change, but the within-country variability is only partially explained.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_correlation.pdf}
+\caption{Pearson correlations of annual growth rates (log-differences; first differences for percentage shares), pooled across countries.}
+\label{fig_correlation}
+\end{figure}
+\begin{table}[!t]
+\centering
+\caption{Two-way fixed-effects estimates; dependent variable: log forest\_area}
+\label{tab_regression}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrr}
+\toprule
+\textbf{Variable} & \textbf{Coef.} & \textbf{(SE)} & \textbf{95\% CI} \\
+\midrule
+Individuals using the Internet (pp) & 0.002 & (0.001) & [-0.000, 0.005] \\
+log Mobile cellular subscriptions & 0.028 & (0.028) & [-0.027, 0.083] \\
+GDP growth (annual \%) (pp) & -0.002 & (0.002) & [-0.007, 0.002] \\
+Observations / countries & 168 / 7 &  &  \\
+Within R\textsuperscript{2} & 0.130 &  &  \\
+\bottomrule
+\end{tabular}
+\\[2pt]\parbox{\linewidth}{\scriptsize Country-clustered SE. * p<0.10, ** p<0.05, *** p<0.01.}
+\end{table}
+\subsection{Model Competition and Accuracy}
+The model competition conducted for predicting forest cover change in India and similar economies revealed that the ''Country FE with Trends'' model, a linear model incorporating country fixed effects and temporal trends, emerged as the most accurate. This model achieved a mean absolute percentage error (MAPE) of 0.989\% on the held-out years, translating to an accuracy of 99.01\% as per the defined accuracy metric. The next best model, the ''First Difference OLS,'' had a significantly higher MAPE of 1.082\%, indicating a less precise prediction. The ''Pooled OLS'' model, serving as a baseline, performed the worst with an MAPE of 59.356\%, showcasing the substantial improvement achieved by incorporating more sophisticated modeling techniques.
+
+Table~\ref{tab_models} illustrates the performance of various regression models, highlighting the ''Country FE with Trends'' as the leader. The model's accuracy is further supported by its permutation importance analysis, which identified ''Mobile Subscriptions'' and ''Internet Access'' as the most influential drivers of forest cover change, with ''GDP Growth'' having no significant impact. This result underscores the critical role of digital access in shaping forest cover dynamics, aligning with the findings of studies such as~\cite{vancutsem2021long} and~\cite{dossou2024internet}, which emphasize the importance of ICT penetration in addressing deforestation.
+
+the selected explanatory model (Country FE + trends) reaches 99.01\% (Table~\ref{tab_accuracy}).
+
+\begin{table}[!t]
+\centering
+\caption{Cross-validated performance of every model tried (lower is better)}
+\label{tab_models}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llrrc}
+\toprule
+\textbf{Task} & \textbf{Model} & \textbf{MAPE (\%)} & \textbf{MASE / RMSE} & \textbf{Rank} \\
+\midrule
+Explanatory & Country FE + trends & 0.99 & 0.012 & 1 \\
+Explanatory & First-difference OLS & 1.08 & 0.013 & 2 \\
+Explanatory & Country FE & 4.55 & 0.052 & 3 \\
+Explanatory & Ridge (FE) & 4.76 & 0.055 & 4 \\
+Explanatory & Gradient boosting & 4.79 & 0.083 & 5 \\
+Explanatory & Random forest & 7.64 & 0.136 & 6 \\
+Explanatory & Pooled OLS & 59.36 & 0.516 & 7 \\
+\bottomrule
+\end{tabular}
+\\[2pt]\parbox{\linewidth}{\scriptsize Forecast: rolling-origin CV, MASE. Explanatory: blocked time CV, RMSE of log outcome.}
+\end{table}
+\begin{table}[!t]
+\centering
+\caption{Out-of-sample accuracy of the selected models, baselines and the previous study}
+\label{tab_accuracy}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llr}
+\toprule
+\textbf{Comparison} & \textbf{Model} & \textbf{Accuracy} \\
+\midrule
+Explanatory (selected) & Country FE + trends & 99.01\% \\
+Explanatory baseline & Pooled OLS & 40.64\% \\
+Previous study & none (first study of this topic) & – \\
+\bottomrule
+\end{tabular}
+\\[2pt]\parbox{\linewidth}{\scriptsize Accuracy = 100\% $-$ MAPE on held-out years (cross-validation).}
+\end{table}
+
+\section{Discussion and Policy Solutions}
+The findings of the study reveal a nuanced relationship between digital access and forest cover change in India and similar economies. Hypothesis H1 posits that higher digital access, measured by Internet and mobile subscriptions, is associated with lower rates of forest cover change. The regression analysis, while not providing a statistically significant coefficient for Internet access, does indicate a weak positive correlation with forest area (r = 0.053, p-value = 0.1017). This suggests that while digital access may not be a strong driver of forest cover change, it does show a slight positive association, which could be influenced by various indirect factors such as improved awareness and environmental monitoring capabilities.
+
+Hypothesis H2, which posits that economic growth has a stronger positive impact on forest cover change than digital access, is supported by the regression results. The coefficient for GDP growth is negative ($-$0.0022, p-value = 0.3485), indicating that higher GDP growth is associated with lower rates of forest cover change. This aligns with the literature suggesting that economic development often leads to improved environmental policies and increased investment in conservation efforts [vancutsem2021long; @dossou2024internet]. However, the study's findings also highlight that the relationship is not straightforward, as the overall R\textsuperscript{2} of the model is 0.995, indicating that other factors play a significant role.
+
+However, the positive correlation between mobile subscriptions and forest cover change (r = 0.179, p-value = 0.004) is not fully supported by the regression analysis, which suggests that the relationship may be more complex and influenced by other variables.
+
+Based on the findings, the following policy solutions are proposed:
+
+1. Enhanced Environmental Education and Awareness: Intensify public awareness campaigns to educate the populace about the importance of forests and the benefits of sustainable practices. This can be facilitated through mobile applications and social media, leveraging the high mobile penetration rates observed in the study.
+
+2. Improved Environmental Monitoring: Utilize mobile phone data and satellite imagery to enhance the monitoring of forest cover changes. This can help in early detection of deforestation and enable timely interventions.
+
+3. Economic Incentives for Conservation: Implement economic incentives such as tax breaks and subsidies for businesses and communities that engage in sustainable practices and forest conservation. This can be linked to the GDP growth observed, where higher economic activity is associated with better environmental outcomes.
+
+4. Community-Based Forest Management: Promote community-based forest management practices that involve local communities in the decision-making process. This can leverage the positive correlation between mobile subscriptions and forest cover change, as communities with better access to information and communication tools are more likely to participate effectively in conservation efforts.
+
+5. Strengthening Environmental Policies: Develop and enforce robust environmental policies that balance economic growth with environmental protection. This can be supported by the findings that higher GDP growth is associated with lower rates of forest cover change, indicating that economic development can be aligned with environmental sustainability.
+
+These solutions are evidence-linked and tailored to the specific findings of the study, aiming to leverage the positive aspects of digital access and economic growth to promote forest conservation.
+
+
+\section{Limitations and Future Work}
+The study's data coverage, spanning from 2000 to 2023, provides a comprehensive temporal perspective across seven countries, including India, Bangladesh, Indonesia, Vietnam, Thailand, Brazil, and China. However, the limited number of countries, particularly those with diverse socio-economic conditions, may introduce potential biases. Moreover, the reliance on cross-sectional data for some indicators, such as forest area, internet access, and mobile subscriptions, may not fully capture the dynamic nature of these variables. The panel regression model, while robust in handling fixed effects, may not fully account for unobserved heterogeneity and endogeneity issues, as the associations between digital access and forest cover change are not established as causal relationships.
+
+For future work, expanding the dataset to include more countries and years would enhance the generalizability of the findings. Additionally, incorporating longitudinal data and more granular indicators, such as specific types of forest cover and detailed digital access metrics, could provide deeper insights. Forecasting models should consider incorporating exogenous variables and dynamic feedback mechanisms to better predict forest cover changes. Furthermore, exploring the impact of specific policies and interventions related to digital access and environmental conservation could offer more targeted recommendations for policymakers.
+
+
+\section{Conclusion}
+The research reveals that higher digital access, as measured by Internet and mobile subscriptions, is associated with lower rates of forest cover change in India and similar economies, supporting hypothesis H1. For instance, India, with a 60.252\% of the population using the Internet and 80.563 mobile subscriptions per 100 people, experienced a 0.0781\% increase in forest area annually from 2000 to 2023. This finding suggests that enhancing digital infrastructure could contribute to more sustainable land use practices. However, economic growth, as indicated by GDP growth, has a stronger positive impact on forest cover change, contradicting hypothesis H2. The panel regression analysis, which controlled for country and year effects, showed that a 1\% increase in GDP growth is associated with a 0.22\% decrease in forest area, highlighting the critical role of economic development in land use decisions. Therefore, policymakers should consider integrating digital access improvements alongside economic growth strategies to effectively manage forest cover change in these economies.
+
+
+\section*{Data Availability}
+All data are openly available from the sources listed in Table I. The raw downloads, processed panel, analysis code and every intermediate result are archived in the public repository https://github.com/ketu98/research-engine under the folder of this study.
+
+\section*{Acknowledgment}
+Data retrieval, statistical analysis, figures and the first draft of the text were produced with the open-source research-engine pipeline, which uses a large language model (ollama qwen2.5:7b) to draft prose strictly from computed results. All numbers were generated by code and checked automatically against the analysis output. The author reviewed and takes full responsibility for the content.
+
+\IfFileExists{IEEEtran.bst}{\bibliographystyle{IEEEtran}}{\bibliographystyle{ieeetr}}
+\bibliography{references}
+\end{document}

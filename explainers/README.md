@@ -2,7 +2,11 @@
 
 Plain-language video explainers of every study in [research/](../research), for readers with no technical background. Each folder has the video (with captions), subtitles, the script and the paper.
 
-_55 explainers. Auto-updated after every run._
+_56 explainers. Auto-updated after every run._
+
+### [Forest Cover in India](environment/digital-access-forest-cover/2026-12-22_b08d0f/README.md)
+
+`environment` · 2026-12-22 · [Watch](environment/digital-access-forest-cover/2026-12-22_b08d0f/explainer.mp4) · [Vertical](environment/digital-access-forest-cover/2026-12-22_b08d0f/explainer_vertical.mp4) · [Captions](environment/digital-access-forest-cover/2026-12-22_b08d0f/captions.srt) · [Script](environment/digital-access-forest-cover/2026-12-22_b08d0f/script.md) · [Paper](environment/digital-access-forest-cover/2026-12-22_b08d0f/paper.pdf)
 
 ### [Youth Unemployment in India](labour-economics/youth-unemployment/2026-12-21_7d124b/README.md)
 

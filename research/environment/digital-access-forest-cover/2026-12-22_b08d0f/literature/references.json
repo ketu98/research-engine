@@ -1,0 +1,454 @@
+[
+  {
+    "title": "Long-term (1990–2019) monitoring of forest cover changes in the humid tropics",
+    "authors": [
+      "Christelle Vancutsem",
+      "Frédéric Achard",
+      "Jean‐François Pekel",
+      "Ghislain Vieilledent",
+      "Silvia Carboni",
+      "Dario Simonetti"
+    ],
+    "year": 2021,
+    "venue": "Science Advances",
+    "doi": "10.1126/sciadv.abe1603",
+    "url": "https://doi.org/10.1126/sciadv.abe1603",
+    "abstract": "Accurate characterization of tropical moist forest changes is needed to support conservation policies and to quantify their contribution to global carbon fluxes more effectively. We document, at pantropical scale, the extent and changes (degradation, deforestation, and recovery) of these forests over the past three decades. We estimate that 17% of tropical moist forests have disappeared since 1990 with a remaining area of 1071 million hectares in 2019, from which 10% are degraded. Our study underlines the importance of the degradation process in these ecosystems, in particular, as a precursor of deforestation, and in the recent increase in tropical moist forest disturbances (natural and anthropogenic degradation or deforestation). Without a reduction of the present disturbance rates, undisturbed forests will disappear entirely in large tropical humid regions by 2050. Our study suggests that reinforcing actions are needed to prevent the initial degradation that leads to forest clearance in 45% of the cases.",
+    "cited_by": 840,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "vancutsem2021long"
+  },
+  {
+    "title": "Global characterization and monitoring of forest cover using Landsat data: opportunities and challenges",
+    "authors": [
+      "John R. G. Townshend",
+      "Jeffrey G. Masek",
+      "Chengquan Huang",
+      "Eric F. Vermote",
+      "Feng Gao",
+      "Saurabh Channan"
+    ],
+    "year": 2012,
+    "venue": "International Journal of Digital Earth",
+    "doi": "10.1080/17538947.2012.713190",
+    "url": "https://doi.org/10.1080/17538947.2012.713190",
+    "abstract": "The compilation of global Landsat data-sets and the ever-lowering costs of computing now make it feasible to monitor the Earth's land cover at Landsat resolutions of 30 m. In this article, we describe the methods to create global products of forest cover and cover change at Landsat resolutions. Nevertheless, there are many challenges in ensuring the creation of high-quality products. And we propose various ways in which the challenges can be overcome. Among the challenges are the need for atmospheric correction, incorrect calibration coefficients in some of the data-sets, the different phenologies between compilations, the need for terrain correction, the lack of consistent reference data for training and accuracy assessment, and the need for highly automated characterization and change detection. We propose and evaluate the creation and use of surface reflectance products, improved selection of scenes to reduce phenological differences, terrain illumination correction, automated training selection, and the use of information extraction procedures robust to errors in training data along with several other issues. At several stages we use Moderate Resolution Spectroradiometer data and products to assist our analysis. A global working prototype product of forest cover and forest cover change is included.",
+    "cited_by": 379,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "townshend2012global"
+  },
+  {
+    "title": "Global, Landsat-based forest-cover change from 1990 to 2000",
+    "authors": [
+      "Do‐Hyung Kim",
+      "Joe Sexton",
+      "Praveen Noojipady",
+      "Chengquan Huang",
+      "Anupam Anand",
+      "Saurabh Channan"
+    ],
+    "year": 2014,
+    "venue": "Remote Sensing of Environment",
+    "doi": "10.1016/j.rse.2014.08.017",
+    "url": "https://doi.org/10.1016/j.rse.2014.08.017",
+    "abstract": "Historical baselines of forest cover are needed to understand the causes and consequences of recent changes and to assess the effectiveness of land-use policies. However, historical assessment of the global distribution of forest cover and change has been lacking due to obstacles in image acquisition, computational demands, and lack of retrospective reference data for image classification. As limitations of access to imagery and computational power are overcome, the possibility is increased of an automated retrospective classification of forest cover. We used locally fit classification trees to relate hind-cast observations of “stable pixels” of forest and non-forest cover from circa-2000 to Landsat spectral measurements taken from the circa-1990 epoch of the Global Land Survey collection of Landsat images. Based on analysis of nearly 30,000 Landsat images, forest-cover change between 1990 and 2000 epochs was detected based on joint probabilities of cover in the two epochs. Assessed across a sample of areas with coincident reference data in the conterminous United States, the resulting maps achieved 93% accuracy for forest cover and 84% for forest-cover change—comparable or even higher than many previous national efforts. Global accuracy assessment likewise showed accuracy of 88% for forest-cover change. The maps depict the global distribution of gross gains and losses in forest cover, as well as their net change. The initial analysis showed strong effects of extant land use in temperate regions and land-use change in the tropics over the period, while wildfire dominated in the boreal zone. Regions of high net forest loss (e.g., Amazonia) were associated with land-use changes into agriculture, and regions of high gross gains and losses (e.g., southeastern US, Sweden) were associated with intensive forestry. These results, including the global forest cover and forest cover change datasets, will be a basis for the estimation of the efficacy of policies and analyzing correlation between forest cover change and socio-economic factors.",
+    "cited_by": 274,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "kim2014global"
+  },
+  {
+    "title": "Mobile Phones: The New Talking Drums of Everyday Africa",
+    "authors": [
+      "Mirjam de Bruijn",
+      "Francis B. Nyamnjoh",
+      "Inge Brinkman"
+    ],
+    "year": 2009,
+    "venue": "Langaa RPCIG eBooks",
+    "doi": "10.2307/j.ctvk3gmgv",
+    "url": "https://doi.org/10.2307/j.ctvk3gmgv",
+    "abstract": "'We cannot imagine life now without a mobile phone' is a frequent comment when Africans are asked about mobile phones. They have become part and parcel of the communication landscape in many urban and rural areas of Africa and the growth of mobile telephony is amazing: from 1 in 50 people being users in 2000 to 1 in 3 in 2008. Such growth is impressive but it does not even begin to tell us about the many ways in which mobile phones are being appropriated by Africans and how they are transforming or are being transformed by society in Africa. This volume ventures into such appropriation and mutual shaping. Rich in theoretical innovation and empirical substantiation, it brings together reflections on developments around the mobile phone by scholars of six African countries (Burkina Faso, Cameroon, Ghana, Mali, Sudan and Tanzania) who explore the economic, social and cultural contexts in which the mobile phone is being adopted, adapted and harnessed by mobile Africa.",
+    "cited_by": 189,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "bruijn2009mobile"
+  },
+  {
+    "title": "Forest Cover Change in the Western Carpathians in the Past 180 Years: A Case Study in the Orawa Region in Poland",
+    "authors": [
+      "Jacek Kozak"
+    ],
+    "year": 2003,
+    "venue": "Mountain Research and Development",
+    "doi": "10.1659/0276-4741(2003)023[0369:fccitw]2.0.co;2",
+    "url": "https://doi.org/10.1659/0276-4741(2003)023[0369:fccitw]2.0.co;2",
+    "abstract": "Since the 19th century a slow expansion of forests into previous agricultural areas has been recorded in the Carpathians. The present article analyzes forest cover change in the Orawa region of Poland, using historical maps and contemporary satellite data. Forest cover change was analyzed with reference to elevation, under the assumption that it reflects a transformation of the vertical land use system developed in the 17th and 18th centuries. For the past 180 years, the proportion of forest in the study area has increased from 25% to 40%. Forest expansion largely affected pastures cleared within the forest belt and areas located immediately above and below this belt. Changes in forest area were largely related to a decline in agriculture and have occurred along with population growth. As a result, grazing has been replaced by forestry, nature conservation, and tourism.",
+    "cited_by": 156,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "kozak2003forest"
+  },
+  {
+    "title": "Forest cover changes in the northern Carpathians in the 20th century: a slow transition",
+    "authors": [
+      "Jacek Kozak",
+      "Christine Estreguil",
+      "Mateusz Troll"
+    ],
+    "year": 2007,
+    "venue": "Journal of Land Use Science",
+    "doi": "10.1080/17474230701218244",
+    "url": "https://doi.org/10.1080/17474230701218244",
+    "abstract": "The reversal from deforestation to forest increase is named forest transition. It combines factors related to social and economic development or policies attempting to overcome the possible scarcity of timber. This study focuses on forest transition in the northern Carpathians, stretching across four countries (Czech Republic, Poland, Slovakia and Ukraine) with complex history and variability with respect to present-day economical development. Forest maps were computed for the 1930s and 1990s on the basis of available topographical and satellite data. Forest cover changes were then analysed and discussed in the context of population change and environmental conditions of the area. Between the 1930s and the 1990s net forest cover change was between 5% and 31%. The highest values (>20%) were recorded in areas which suffered post-war re-settlement and depopulation. Medium values (10–15%) were found in areas affected by the post-war gradual marginalization and depopulation. The lowest values (<10%) were noted in areas where population has increased with respect to the 1930s. In this latter case, gradual transformation of mountain agriculture related to overall social and economic changes has driven a slow forest cover increase. The forest cover increase was selective and occurred on areas less suitable to agriculture (higher and steeper). This selectiveness was less obvious in areas affected by re-settlement actions.",
+    "cited_by": 142,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "kozak2007forest"
+  },
+  {
+    "title": "Forest Cover Change, Key Drivers and Community Perception in Wujig Mahgo Waren Forest of Northern Ethiopia",
+    "authors": [
+      "Negasi Solomon",
+      "Hadgu Hishe",
+      "Ted Yemoh Annang",
+      "Opoku Pabi",
+      "Isaac Kwasi Asante",
+      "Emiru Birhane"
+    ],
+    "year": 2018,
+    "venue": "Land",
+    "doi": "10.3390/land7010032",
+    "url": "https://doi.org/10.3390/land7010032",
+    "abstract": "This study assessed forest cover change from 1985 to 2016, analyzed community perception on forest cover change and its drivers, and suggested possible solutions in northern Ethiopia. Landsat images of 1985, 2000 and 2016, household interviews and focus group discussions were used. While dense forests and open forests increased by 8.2% and 32.3% respectively between 1985 and 2000, they decreased by 10.4% and 9.8% respectively from 2000 to 2016. Grasslands and cultivated land decreased in the first period by 37.3% and 5.5% but increased in the second period by 89.5% and 28.5% respectively. Fuel wood collection, cultivated land expansion, population growth; free grazing, logging for income generation and drought were the major drivers of the change reported by local communities. Soil erosion, reduction in honey bee production, flooding and drought were the most perceived impacts of the changes. Most of the farmers have a holistic understanding of forest cover change. Strengthening of forest protection, improving soil and water conservation, enrichment planting, awareness creation, payment for ecosystem services and zero grazing campaigns were mentioned as possible solutions to the current state of deforestation. In addition, concerted efforts of conservation will ensure that the forests’ ecosystems contribute to increased ecosystem services.",
+    "cited_by": 99,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "solomon2018forest"
+  },
+  {
+    "title": "A 24-hour population distribution dataset based on mobile phone data from Helsinki Metropolitan Area, Finland",
+    "authors": [
+      "Claudia Bergroth",
+      "Olle Järv",
+      "Henrikki Tenkanen",
+      "Matti Manninen",
+      "Tuuli Toivonen"
+    ],
+    "year": 2022,
+    "venue": "Scientific Data",
+    "doi": "10.1038/s41597-021-01113-4",
+    "url": "https://doi.org/10.1038/s41597-021-01113-4",
+    "abstract": "In this article, we present temporally dynamic population distribution data from the Helsinki Metropolitan Area, Finland, at the level of 250 m by 250 m statistical grid cells. An hourly population distribution dataset is provided for regular workdays (Mon - Thu), Saturdays and Sundays. The data are based on aggregated mobile phone data collected by the biggest mobile network operator in Finland. Mobile phone data are assigned to statistical grid cells using an advanced dasymetric interpolation method based on ancillary data about land cover, buildings and a time use survey. The dataset is validated by comparing population register data from Statistics Finland for night hours and a daytime workplace registry. The resulting 24-hour population data can be used to reveal the temporal dynamics of the city, and examine population variations relevant to spatial accessibility analyses, crisis management, planning and beyond.",
+    "cited_by": 93,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "bergroth2022hour"
+  },
+  {
+    "title": "Mobile phone communication in effective human elephant–conflict management in Laikipia County, Kenya",
+    "authors": [
+      "M. Graham",
+      "William M. Adams",
+      "Gabriel N. Kahiro"
+    ],
+    "year": 2011,
+    "venue": "Oryx",
+    "doi": "10.1017/s0030605311001104",
+    "url": "https://doi.org/10.1017/s0030605311001104",
+    "abstract": "Human–elephant conflict is a significant problem in Africa, undermining biodiversity conservation and development efforts. Early warning of crop raiding and a coordinated response from landholders and wildlife authorities are important for effective management of this conflict. Mobile phones have spread rapidly in rural Africa and could potentially be used to improve communication and increase the effectiveness of responses to crop raids by elephants. We analyse changes in patterns of communication around human–elephant conflict incidents before and after the arrival of mobile phone technology in Laikipia County in north-central Kenya, and the performance of mobile phone communication in a trial at three sites. We show that mobile phones can improve communication and reduce human–elephant conflict where there is good mobile coverage and widespread adoption. Conservation projects have much to gain from engaging with mobile phone technology.",
+    "cited_by": 78,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "graham2011mobile"
+  },
+  {
+    "title": "Forest Cover Changes in Lao Tropical Forests: Physical and Socio-Economic Factors are the Most Important Drivers",
+    "authors": [
+      "Chittana Phompila",
+      "Megan M. Lewis",
+      "Bertram Ostendorf",
+      "Kenneth D. Clarke"
+    ],
+    "year": 2017,
+    "venue": "Land",
+    "doi": "10.3390/land6020023",
+    "url": "https://doi.org/10.3390/land6020023",
+    "abstract": "Lao People’s Democratic Republic (PDR) has been experiencing significant forest depletion since the 1980s, but there is little evidence to demonstrate the major causes and underlying drivers for the forest cover changes. In this study, we investigated the relationship between forest cover decrease and increase in the south of Lao PDR between 2006 and 2012 and selected physical and socio-economic factors. We used a map of forest cover changes derived from analysis of Landsat ETM+ imagery in 2006 and 2012, together with socio-economic and physical environmental data from the national authorities. The study area has experienced noticeable forest cover changes: both forest decreases and increases were unevenly distributed throughout the region. Logistic regression models were used to test relationships between forest cover decrease or increase and selected physical and socio-economic factors. Forest clearance was associated strongly with elevation, distance to main roads and shifting cultivation practices. Meanwhile, forest cover increase was more likely to correlate with rubber plantations. Native forest and shifting cultivation lands were vulnerable to being converted into rubber plantations. This research provides much-needed information on which to base forestry policy and decision making to minimize and prevent current deforestation, as well as manage potential risks in the future.",
+    "cited_by": 57,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "phompila2017forest"
+  },
+  {
+    "title": "Effect of forest cover change on ecosystem services in central highlands of Ethiopia: A case of Wof-Washa forest",
+    "authors": [
+      "Mekdes Shiferaw",
+      "Zerihun Kebebew",
+      "Dessalegn Obsi Gemeda"
+    ],
+    "year": 2023,
+    "venue": "Heliyon",
+    "doi": "10.1016/j.heliyon.2023.e18173",
+    "url": "https://doi.org/10.1016/j.heliyon.2023.e18173",
+    "abstract": "Forest provides a wide range of ecosystem services and is considered as one of the major sources of livelihood for the local people. In recent years, forest cover in developing countries has been declining due to expansion of agricultural land and increasing human demand for forest products. The declining of forest cover significantly reduces forest ecosystem services, impacting environmental health and community well-being. Although many studies have shown declining of forest cover, the impact of declining forest cover on ecosystem services is not getting much attention in Ethiopia. Therefore, this study aimed to assess the impact of forest cover change on ecosystem service values in the Wof-Washa forest over the past 47 years. This study combined geospatial techniques and socioeconomic survey methods to assess the impact of land use and land cover (LULC) change on the value of ecosystem services. Ecosystem services were estimated using the benefit transfer method and socioeconomic assessment. A total of 184 households were surveyed with structured and semi-structured questionnaires. The results revealed that the provisioning services increased, while the regulating, supportive, and cultural services decreased. We find that about US$ 2 million were reduced due to LULC change, especially due to forest cover change. As forest cover decreased, the monetary value of ecosystem services and their benefits to local people declined significantly. The results reveal that deforestation is a major challenge that can reduce the value of ecosystem services. The results of this study are vital for developing effective forest conservation strategies before irreversible damage to ecosystem services.",
+    "cited_by": 44,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "shiferaw2023effect"
+  },
+  {
+    "title": "Mapping Forest Cover and Forest Cover Change with Airborne S-Band Radar",
+    "authors": [
+      "Ramesh K. Ningthoujam",
+      "Kevin J. Tansey",
+      "Heiko Balzter",
+      "Keith Morrison",
+      "Sarah Johnson",
+      "France Gerard"
+    ],
+    "year": 2016,
+    "venue": "Remote Sensing",
+    "doi": "10.3390/rs8070577",
+    "url": "https://doi.org/10.3390/rs8070577",
+    "abstract": "Assessments of forest cover, forest carbon stocks and carbon emissions from deforestation and degradation are increasingly important components of sustainable resource management, for combating biodiversity loss and in climate mitigation policies. Satellite remote sensing provides the only means for mapping global forest cover regularly. However, forest classification with optical data is limited by its insensitivity to three-dimensional canopy structure and cloud cover obscuring many forest regions. Synthetic Aperture Radar (SAR) sensors are increasingly being used to mitigate these problems, mainly in the L-, C- and X-band domains of the electromagnetic spectrum. S-band has not been systematically studied for this purpose. In anticipation of the British built NovaSAR-S satellite mission, this study evaluates the benefits of polarimetric S-band SAR for forest characterisation. The Michigan Microwave Canopy Scattering (MIMICS-I) radiative transfer model is utilised to understand the scattering mechanisms in forest canopies at S-band. The MIMICS-I model reveals strong S-band backscatter sensitivity to the forest canopy in comparison to soil characteristics across all polarisations and incidence angles. Airborne S-band SAR imagery over the temperate mixed forest of Savernake Forest in southern England is analysed for its information content. Based on the modelling results, S-band HH- and VV-polarisation radar backscatter and the Radar Forest Degradation Index (RFDI) are used in a forest/non-forest Maximum Likelihood classification at a spatial resolution of 6 m (70% overall accuracy, κ = 0.41) and 20 m (63% overall accuracy, κ = 0.27). The conclusion is that S-band SAR such as from NovaSAR-S is likely to be suitable for monitoring forest cover and its changes.",
+    "cited_by": 43,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "ningthoujam2016mapping"
+  },
+  {
+    "title": "Forest-Cover Change and Participatory Forest Management of the Lembus Forest, Kenya",
+    "authors": [
+      "Donald Kimutai",
+      "Teiji Watanabe"
+    ],
+    "year": 2016,
+    "venue": "Environments",
+    "doi": "10.3390/environments3030020",
+    "url": "https://doi.org/10.3390/environments3030020",
+    "abstract": "Forests are a vital resource supporting the livelihoods of rural communities in Kenya. In spite of this significant role, human activities have put increased pressure on this resource, leading to continued forest-cover decline. To address forest-cover decline, the Kenyan government introduced Participatory Forest Management (PFM) through its Forest Department in the early 2000s, enabling local communities to form and register Community Forest Associations (CFAs). This study was conducted to examine the impacts of the PFM approach on the Lembus Forest-cover change. Three Landsat satellite images (Landsat 5 TM acquired on 9 January 1985; Landsat 7 ETM+ acquired on 1 February 2002; and Landsat 8 OLI (Operational Land Imager) acquired on 1 March 2015) were used to analyse forest-cover change in the 1st period (1985–2002) and the 2nd period (2002–2015). In analysing the contribution of CFAs in conservation and management of the Lembus Forest, questionnaire sheets were distributed randomly to various residents living adjacent to the Lembus Forest; 327 valid responses were obtained from heads of households. The results of the land-cover change show a decrease in the percentage of forest-cover decline from 11.2%, registered in the 1st period, to 8.2% in the 2nd period. This led to the decrease of the annual rate of the forest-cover decline from 0.4 in the 1st period to 0.2 in the 2nd period. Three CFAs operate in this area, and 75% of the respondents participated in tree planting and 16% participated in tree pruning. This type of community participation is thought to most likely be the cause of the decline of the recent decreasing annual rate of forest-cover loss in the study area. Conversely, we found out that important initiatives, such as a forest patrol, had not been implemented due to lack of funding, and that CFAs and Kenya Forest Service had not yet signed any management agreement.",
+    "cited_by": 37,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "kimutai2016forest"
+  },
+  {
+    "title": "Using mobile phone data to examine weather impacts on recreational ecosystem services in an urban protected area",
+    "authors": [
+      "Wanggi Jaung",
+      "Luis Roman Carrasco"
+    ],
+    "year": 2021,
+    "venue": "Scientific Reports",
+    "doi": "10.1038/s41598-021-85185-7",
+    "url": "https://doi.org/10.1038/s41598-021-85185-7",
+    "abstract": "Mobile phone big data can offer new opportunities for identifying weather impacts on recreational ecosystem services in protected areas. This could be useful to assess how climate change could affect recreational ecosystem services. To explore these opportunities, we utilize mobile phone data and examine impacts of tropical weather (temperature, rainfall, and wind) and holidays on visitor numbers and stay time in an urban protected area in Singapore. These impacts were analyzed by visitors' home regions and ethnic groups as well. The study results showed that rising temperatures below 31.7 °C had positive impacts on visitor numbers, in contrast to the common perception that cooler temperatures would be always preferred for outdoor activities in a tropical region. Meanwhile, these rising temperatures reduced visitor stay time in the protected area. Rain and wind had limited impacts on visitors. Compared to the weather variables, holidays had bigger impacts on visitors, particularly the Chinese group and those visitors living not close to the protected area. The study results highlight several advantages of mobile phone data application to analyzing weather impacts on public use of urban protected areas.",
+    "cited_by": 36,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "jaung2021using"
+  },
+  {
+    "title": "Identification of Successional Stages and Cover Changes of Tropical Forest Based on Digital Surface Model Analysis",
+    "authors": [
+      "Adilson Berveglieri",
+      "Antônio Maria Garcia Tommaselli",
+      "Nilton Nobuhiro Imai",
+      "Eduardo Augusto Werneck Ribeiro",
+      "Raúl Borges Guimarães",
+      "Eija Honkavaara"
+    ],
+    "year": 2016,
+    "venue": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
+    "doi": "10.1109/jstars.2016.2606320",
+    "url": "https://doi.org/10.1109/jstars.2016.2606320",
+    "abstract": "Forests are in a permanent state of change due to natural and anthropogenic processes. Long-term time series analysis makes it possible to reconstruct the forest history and perform a multitemporal analysis on the cause and effect of changes. This paper describes an approach for successional stage classification in a tropical forest based on vertical structure variations. Stereo-photogrammetry and novel image matching methods are used to produce dense digital surface models (DSMs) from optical images (historical and contemporary). An approach was developed to classify the successional stages of trees using local height variations provided by a DSM and image intensity values. Experiments were performed in a semi-deciduous tropical forest fragment located in the West of São Paulo State, Brazil. Six test sample plots and a line transect were established and field surveys were conducted to collect forest variables. These variables were used to characterize and validate five successional classes based on secondary tree species that stratify the forest canopy. The current status of the entire forest fragment was characterized using recent photogrammetric imagery, and a map of historical successional stages was established by analyzing the historical photogrammetric imagery. The investigation demonstrated that the proposed technique can be used to reconstruct the geometric structure of a forest canopy from aerial images. The successional stages can be identified and compared over time using multitemporal photogrammetric imagery and DSMs, which enables an analysis of forest cover changes. The results indicated that the successional stage has changed dramatically during the 50 years period of time.",
+    "cited_by": 32,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "berveglieri2016identification"
+  },
+  {
+    "title": "Spatio-temporal change in forest cover and carbon storage considering actual and potential forest cover in South Korea",
+    "authors": [
+      "Kijun Nam",
+      "Woo‐Kyun Lee",
+      "Moonil Kim",
+      "Doo-Ahn Kwak",
+      "Woo‐Hyuk Byun",
+      "Hangnan Yu"
+    ],
+    "year": 2015,
+    "venue": "Science China Life Sciences",
+    "doi": "10.1007/s11427-014-4773-4",
+    "url": "https://doi.org/10.1007/s11427-014-4773-4",
+    "abstract": "This study analyzes change in carbon storage by applying forest growth models and final cutting age to actual and potential forest cover for six major tree species in South Korea. Using National Forest Inventory data, the growth models were developed to estimate mean diameter at breast height, tree height, and number of trees for Pinus densiflora, Pinus koraiensis, Pinus rigida, Larix kaempferi, Castanea crenata and Quercus spp. stands. We assumed that actual forest cover in a forest type map will change into potential forest covers according to the Hydrological and Thermal Analogy Groups model. When actual forest cover reaches the final cutting age, forest volume and carbon storage are estimated by changed forest cover and its growth model. Forest volume between 2010 and 2110 would increase from 126.73 to 157.33 m(3) hm(-2). Our results also show that forest cover, volume, and carbon storage could abruptly change by 2060. This is attributed to the fact that most forests are presumed to reach final cutting age. To avoid such dramatic change, a regeneration and yield control scheme should be prepared and implemented in a way that ensures balance in forest practice and yield.",
+    "cited_by": 29,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "nam2015spatio"
+  },
+  {
+    "title": "An Overview of Deforestation Causes and Its Environmental Hazards in Khyber Pukhtunkhwa",
+    "authors": [
+      "Muhammad Tariq",
+      "Riffat Aziz"
+    ],
+    "year": 2015,
+    "venue": "Journals & Books Hosting (International Knowledge Sharing Platform)",
+    "doi": "",
+    "url": "https://openalex.org/W1583491855",
+    "abstract": "The current review study is design to highlight the facts, main causes and impacts of deforestation and forest degradation in Khyber Puthtunkhwa, Pakistan. This study is based on literature review. According to the findings of the current study the people are dependent on these forests and contribute to deforestation in one of different ways. The study shows that the extensive deforestation in Khyber Pukhtunkhwa occurred for household needs such as cooking, furniture, heating, earning etc. Another growing cause is the role of black marketing and stake holders on these forests. Meanwhile the ineffective management and ignorance of the forest department is one of the major contributing factors in deforestation. In addition to this, the nonscientific grazing is a key point in the deforestation. Unemployment and poverty is another attractive factor in the degradation of these forests. The most adverse impacts of deforestation in Pakistan are flooding, climatic changes, land sliding, land degradation, soil erosion and desertification. The underlying causes of deforestation in Pakistan need the attention of government authority to resolve these causes, implementing strong rules regulations in order to mitigate the adverse impacts of deforestation and save this ecosystem.",
+    "cited_by": 28,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "tariq2015overview"
+  },
+  {
+    "title": "AgroTutor: A Mobile Phone Application Supporting Sustainable Agricultural Intensification",
+    "authors": [
+      "Juan Carlos Laso Bayas",
+      "Andrea Gardeazabal",
+      "Mathias Karner",
+      "Christian Folberth",
+      "Luis Vargas-Rojas",
+      "Rastislav Skalský"
+    ],
+    "year": 2020,
+    "venue": "Sustainability",
+    "doi": "10.3390/su12229309",
+    "url": "https://doi.org/10.3390/su12229309",
+    "abstract": "Traditional agricultural extension services rely on extension workers, especially in countries with large agricultural areas. In order to increase adoption of sustainable agriculture, the recommendations given by such services must be adapted to local conditions and be provided in a timely manner. The AgroTutor mobile application was built to provide highly specific and timely agricultural recommendations to farmers across Mexico and complement the work of extension agents. At the same time, AgroTutor provides direct contributions to the United Nations Sustainable Development Goals, either by advancing their implementation or providing local data systems to measure and monitor specific indicators such as the proportion of agricultural area under productive and sustainable agriculture. The application is freely available and allows farmers to geo-locate and register plots and the crops grown there, using the phone’s built-in GPS, or alternatively, on top of very high-resolution imagery. Once a crop and some basic data such as planting date and cultivar type have been registered, the application provides targeted information such as weather, potential and historical yield, financial benchmarking information, data-driven recommendations, and commodity price forecasts. Farmers are also encouraged to contribute in-situ information, e.g., soils, management, and yield data. The information can then be used by crop models, which, in turn, send tailored results back to the farmers. Initial feedback from farmers and extension agents has already improved some of the application’s characteristics. More enhancements are planned for inclusion in the future to increase the application’s function as a decision support tool.",
+    "cited_by": 27,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "bayas2020agrotutor"
+  },
+  {
+    "title": "Do internet and mobile usage affect the democracy-economic growth nexus in Africa?",
+    "authors": [
+      "Toyo Amègnonna Marcel Dossou",
+      "Kihumuro Jotham",
+      "Kouessi Pascal Dossou",
+      "Emmanuelle Ndomandji Kambaye",
+      "Simplice Anutechia Asongu",
+      "Alastaire Sèna Alinsato"
+    ],
+    "year": 2024,
+    "venue": "Information Development",
+    "doi": "10.1177/02666669231223136",
+    "url": "https://doi.org/10.1177/02666669231223136",
+    "abstract": "Recently, many studies have examined the ICT-economic growth relationship and the democracy-economic growth linkage with conflicting results. However, the study on the moderating effect of internet and mobile usage on the democracy-economic growth relationship is very scanty. This study, therefore, contributes to the economic development literature by examining the impact of internet and mobile usage on the democracy-economic growth relationship in 26 African economies over the period 2000–2020. The panel corrected standard errors (PCSE) estimation technique has been applied. The results show that improving the democratic system in Africa can foster economic growth. Moreover, the result reveals that increasing internet and mobile usage can improves economic growth in Africa. Furthermore, the results reveal that the interaction between internet and mobile usage and democracy can boost economic growth in Africa. Policy implications regarding the moderating effect of internet and mobile usage on the democracy-economic growth nexus are discussed.",
+    "cited_by": 26,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "dossou2024internet"
+  },
+  {
+    "title": "To see and be seen: Technological change and power in deforestation driving global value chains",
+    "authors": [
+      "Caleb Tyrell Gallemore",
+      "Izabela Delabre",
+      "Kristjan Jespersen",
+      "Ting Liu"
+    ],
+    "year": 2022,
+    "venue": "Global Networks",
+    "doi": "10.1111/glob.12383",
+    "url": "https://doi.org/10.1111/glob.12383",
+    "abstract": "New digital tools for monitoring forest‐ and land‐cover change have made it easier for civil society actors to call firms to account for deforestation. In response, companies in deforestation‐linked global value chains (GVCs) have turned to these technologies themselves. In contrast to many case analyses of technology in GVCs, which focus on how technology changes production processes, forcing governance to adapt, forest‐monitoring technologies change governance directly. Synthesising work on transaction characteristics and power relations in GVCs to address this novel situation, we argue that monitoring technologies’ effects on GVCs will likely depend on their accessibility. Proprietary technologies favour large‐scale operations and already established lead firms, while open technologies could support democratization. Treating forest‐ and value‐chain information as a public good could support more inclusive, equitable and sustainable value chains.",
+    "cited_by": 19,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "gallemore2022seen"
+  },
+  {
+    "title": "Understanding tourism travel behavior by combining revealed preference survey and mobile phone data",
+    "authors": [
+      "Yigang Li",
+      "Enjian Yao",
+      "Yang Yang",
+      "Binbin V. Li"
+    ],
+    "year": 2025,
+    "venue": "Transportation Research Part A: Policy and Practice",
+    "doi": "10.1016/j.tra.2025.104408",
+    "url": "https://doi.org/10.1016/j.tra.2025.104408",
+    "abstract": "Tourism transportation is an indispensable element in tourism activities, serving as the premise for the emergence and development of tourism. Understanding the travel modes and path choice behaviors of tourists is the first step toward enhancing tourism transportation. An increasing amount of mobile phone (MP) data containing abundant information has been widely accumulated with the aid of information and communication technology. However, its limitations in capturing the travel modes of tourists and factors affecting their travel behavior (e.g., travel attitudes of travelers) restrict its further application. By contrast, revealed preference (RP) survey data collected through questionnaires include these factors. Nevertheless, from the perspective of dataset size, passive data sources such as MP data provide larger datasets than conventional questionnaire surveys (e.g., RP surveys). Therefore, this study proposes a set of new approaches for estimating the travel modes and path choices of tourists by combining the RP survey and MP data. The joint estimation of the two datasets based on a nested model structure with balanced parameters can adapt to different scales of the two datasets. Furthermore, we investigated tourists’ concerns regarding comfort and environmental protection and constructed a hybrid choice model (HCM) to quantify their impact. The travel process of tourists was more accurately reflected by introducing the stochastic transfer waiting time extracted from the MP data, and the performance of the estimation method was improved. The proposed model, findings, and discussion provide a basis for establishing policy measures, thereby contributing to improving the service quality and modal share of public transportation.",
+    "cited_by": 15,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "li2025understanding"
+  },
+  {
+    "title": "Impact of deforestation in Ethiopia",
+    "authors": [
+      "Kasu Hailu Biru"
+    ],
+    "year": 2022,
+    "venue": "Journal of the Selva Andina Biosphere",
+    "doi": "10.36610/j.jsab.2022.100200086x",
+    "url": "https://doi.org/10.36610/j.jsab.2022.100200086x",
+    "abstract": "Ethiopia is an agrarian country with a notable topographic variety from 110m below sea level at Dalol Depression to 4620m above sea stage at Mount Ras Dashin. Because of its topographic variation and area within the tropics, Ethiopia has diverse weather situations and the ensuing numerous ecosystems. As an end result, the country Is nicely endowed in natural resources. However, deforestation has long gone for the closing five decades. Forests which were above 40 % of the country’s landmass in the beginning of 20th century are reduced into 2.36 % in 2000. Deforestation has many negative consequences including the loss of biodiversity, climate change, and degradation of soils, disruption of hydrological cycles, desertification, economic loss, and social conflicts. The rate of deforestation is often bogged down considerably and its negative socioeconomic and environmental impacts are often minimized through improved protection and management of the remaining forests, well-targeted socio-economic improvement initiative, and via policy and organization reforms. Developing countries, like Ethiopia, are highly susceptible to the impacts of global climate change due to their limited potential to mitigate and adapt. Therefore, the subsequent mitigation measures are mandatory to save lots of the country. These are providing energy sources, conserving the remaining natural forests, market planta-tions, and regeneration of abandoned agricultural fields.",
+    "cited_by": 14,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "biru2022impact"
+  },
+  {
+    "title": "Causes of deforestation and climatic changes in Dir Kohistan",
+    "authors": [
+      "Muhammad Tariq",
+      "Muhammad Rashid",
+      "Wajid Rashid"
+    ],
+    "year": 2014,
+    "venue": "Journal of Pharmacy and Alternative Medicine",
+    "doi": "",
+    "url": "https://openalex.org/W1568291738",
+    "abstract": "Pakistan is on 2nd position among those countries, where deforestation rate is very high. The current work is design to highlight the facts, real causes and impacts of deforestation and forest degradation in “Dir Kohistan” of K.P.K Pakistan, by incorporating the view of local people through a questionnaire. According to this survey about 83% of the local people are dependent on these forests and contribute to deforestation in one of different ways regardless of any rule regulation. The current study shows that the extensive deforestation in the mention area occurs for household needs (cooking, furniture, heating, earning etc). Another growing cause is the cutting of these forests for livestock purposes. Along this the nonscientific grazing is a key point in the deforestation. Unemployment and poverty is another attractive factor in the degradation of these forests. However the role of black marketing and role of stake holders on these forests should not be neglected in deforestation. Meanwhile the ineffective management and ignorance of the forest department is one of the major contributing factors in deforestation. This study also highlights the climatic changes in Dir Kohistan, since 1983 to 2012. The climatic data of mention area assimilated through survey, online source and meteorological station. The climatic data show that there is increase in temperature (0.33°C), decrease in rainfall (148.2mm) and humidity (1.4%). The underlying causes of deforestation in “Dir Kohistan” need the attention of government authority to resolve these causes, implementing strong rules regulations in order to mitigate the climatic changes and save this ecosystem.",
+    "cited_by": 11,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "tariq2014causes"
+  },
+  {
+    "title": "The Deforestation of L2",
+    "authors": [
+      "James McCauley",
+      "Mingjie Zhao",
+      "Ethan J. Jackson",
+      "Barath Raghavan",
+      "Sylvia Ratnasamy",
+      "Scott J. Shenker"
+    ],
+    "year": 2016,
+    "venue": "ACM SIGCOMM Conference (SIGCOMM)",
+    "doi": "10.1145/2934872.2934877",
+    "url": "https://doi.org/10.1145/2934872.2934877",
+    "abstract": "A major staple of layer 2 has long been the combination of flood-and-learn Ethernet switches with some variant of the Spanning Tree Protocol. However, STP has significant shortcomings -- chiefly, that it throws away network capacity by removing links, and that it can be relatively slow to reconverge after topology changes. In recent years, attempts to rectify these shortcomings have been made by either making L2 look more like L3 (notably TRILL and SPB, which both incorporate L3-like routing) or by replacing L2 switches with \"L3 switching\" hardware and extending IP all the way to the host. In this paper, we examine an alternate point in the L2 design space, which is simple (in that it is a single data plane mechanism with no separate control plane), converges quickly, delivers packets during convergence, utilizes all available links, and can be extended to support both equal-cost multipath and efficient multicast.",
+    "cited_by": 10,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "mccauley2016deforestation"
+  },
+  {
+    "title": "The Impact of ICT Penetration on Deforestation: A Panel Data Evidence",
+    "authors": [
+      "Rasim Yılmaz",
+      "Cüneyt Koyuncu"
+    ],
+    "year": 2019,
+    "venue": "Review of Economic Perspectives",
+    "doi": "10.2478/revecp-2019-0018",
+    "url": "https://doi.org/10.2478/revecp-2019-0018",
+    "abstract": "A growing number of case studies and reports suggest that Information and Communication Technologies (ICT) play an important role in fighting against deforestation, and the penetration of ICT help decrease deforestation in a different part of world’s forests. The aim of this study is to test whether diffusion of ICT contributes to decreasing in deforestation in the world. For this purpose, the effect of ICT penetration on deforestation is estimated by using bivariate and multivariate fixed time effect models. In the sample selection process, those countries having 2% or more forest area as a percentage of total land area we included in our analysis. The largest sample includes 174 countries. The period under study is between 1991 and 2012. It is found that ICT penetration is significantly and negatively associated with deforestation. The results are robust to the inclusion of a number of control variables as well as different indicators of ICT penetration and deforestation as such all available four ICT indicators and two deforestation indicators are used. To avoid potential spurious regression problems in the analyses, the original models are re-estimated by using the stationary forms of all independent and dependent variables. A strong negative correlation between ICT indicators and deforestation indicators is also supported by the findings of re-estimated bivariate and multivariate models. Empirical evidence at the macro level provided in this paper confirms the results mentioned in the case studies.",
+    "cited_by": 9,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "ylmaz2019impact"
+  }
+]

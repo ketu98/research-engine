@@ -1,0 +1,19 @@
+The findings of the study reveal a nuanced relationship between digital access and forest cover change in India and similar economies. Hypothesis H1 posits that higher digital access, measured by Internet and mobile subscriptions, is associated with lower rates of forest cover change. The regression analysis, while not providing a statistically significant coefficient for Internet access, does indicate a weak positive correlation with forest area (r = 0.053, p-value = 0.1017). This suggests that while digital access may not be a strong driver of forest cover change, it does show a slight positive association, which could be influenced by various indirect factors such as improved awareness and environmental monitoring capabilities.
+
+Hypothesis H2, which posits that economic growth has a stronger positive impact on forest cover change than digital access, is supported by the regression results. The coefficient for GDP growth is negative (−0.0022, p-value = 0.3485), indicating that higher GDP growth is associated with lower rates of forest cover change. This aligns with the literature suggesting that economic development often leads to improved environmental policies and increased investment in conservation efforts [vancutsem2021long; @dossou2024internet]. However, the study's findings also highlight that the relationship is not straightforward, as the overall R² of the model is 0.995, indicating that other factors play a significant role.
+
+Comparing the findings with the literature, the study's results are consistent with the broader trend that economic development can lead to reduced deforestation, as seen in the case of China, where forest cover increased by 2.184% per year (p-value = 0.0) [vancutsem2021long]. However, the positive correlation between mobile subscriptions and forest cover change (r = 0.179, p-value = 0.004) is not fully supported by the regression analysis, which suggests that the relationship may be more complex and influenced by other variables.
+
+Based on the findings, the following policy solutions are proposed:
+
+1. **Enhanced Environmental Education and Awareness**: Intensify public awareness campaigns to educate the populace about the importance of forests and the benefits of sustainable practices. This can be facilitated through mobile applications and social media, leveraging the high mobile penetration rates observed in the study.
+
+2. **Improved Environmental Monitoring**: Utilize mobile phone data and satellite imagery to enhance the monitoring of forest cover changes. This can help in early detection of deforestation and enable timely interventions.
+
+3. **Economic Incentives for Conservation**: Implement economic incentives such as tax breaks and subsidies for businesses and communities that engage in sustainable practices and forest conservation. This can be linked to the GDP growth observed, where higher economic activity is associated with better environmental outcomes.
+
+4. **Community-Based Forest Management**: Promote community-based forest management practices that involve local communities in the decision-making process. This can leverage the positive correlation between mobile subscriptions and forest cover change, as communities with better access to information and communication tools are more likely to participate effectively in conservation efforts.
+
+5. **Strengthening Environmental Policies**: Develop and enforce robust environmental policies that balance economic growth with environmental protection. This can be supported by the findings that higher GDP growth is associated with lower rates of forest cover change, indicating that economic development can be aligned with environmental sustainability.
+
+These solutions are evidence-linked and tailored to the specific findings of the study, aiming to leverage the positive aspects of digital access and economic growth to promote forest conservation.

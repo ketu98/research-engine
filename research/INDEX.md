@@ -41,6 +41,7 @@ Every study produced by research-engine, grouped by domain. Regenerated after ea
 
 | Date | Title | Status | Similarity | Standards | Files |
 |---|---|---|---|---|---|
+| 2026-12-22 | Impact of Digital Access on Forest Cover Change in India and Similar Economies | complete | 30.2% | 27/29 | [PDF](environment/digital-access-forest-cover/2026-12-22_b08d0f/paper/paper.pdf) · [Word](environment/digital-access-forest-cover/2026-12-22_b08d0f/paper/paper.docx) · [folder](environment/digital-access-forest-cover/2026-12-22_b08d0f) |
 | 2026-12-15 | Impact of Digital Access on Forest Cover and Deforestation in India and Similar Economies | complete | 32.4% | 28/29 | [PDF](environment/digital-access-forest-cover-deforestation/2026-12-15_865666/paper/paper.pdf) · [Word](environment/digital-access-forest-cover-deforestation/2026-12-15_865666/paper/paper.docx) · [folder](environment/digital-access-forest-cover-deforestation/2026-12-15_865666) |
 | 2026-12-15 | Impact of Digital Access on Forest Cover and Biodiversity in India and Similar Economies | complete | 27.3% | 26/29 | [PDF](environment/digital-access-forest-cover-biodiversity/2026-12-15_4b538a/paper/paper.pdf) · [Word](environment/digital-access-forest-cover-biodiversity/2026-12-15_4b538a/paper/paper.docx) · [folder](environment/digital-access-forest-cover-biodiversity/2026-12-15_4b538a) |
 

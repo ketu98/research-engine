@@ -1,0 +1,553 @@
+{
+  "focus_country": "IND",
+  "focus_name": "India",
+  "countries": {
+    "BGD": "Bangladesh",
+    "BRA": "Brazil",
+    "CHN": "China",
+    "IDN": "Indonesia",
+    "IND": "India",
+    "THA": "Thailand",
+    "VNM": "Viet Nam"
+  },
+  "target": "forest_area",
+  "indicators": {
+    "forest_area": {
+      "label": "Forest area",
+      "unit": "% of land area"
+    },
+    "internet_access": {
+      "label": "Individuals using the Internet",
+      "unit": "% of population"
+    },
+    "mobile_subscriptions": {
+      "label": "Mobile cellular subscriptions",
+      "unit": "per 100 people"
+    },
+    "gdp_growth": {
+      "label": "GDP growth (annual %)",
+      "unit": "%"
+    },
+    "gdp_per_capita": {
+      "label": "GDP per capita (constant 2015 US$)",
+      "unit": "US$"
+    }
+  },
+  "coverage": {
+    "forest_area": {
+      "countries": 7,
+      "years": [
+        2000,
+        2023
+      ],
+      "obs": 168
+    },
+    "gdp_growth": {
+      "countries": 7,
+      "years": [
+        2000,
+        2023
+      ],
+      "obs": 168
+    },
+    "gdp_per_capita": {
+      "countries": 7,
+      "years": [
+        2000,
+        2023
+      ],
+      "obs": 168
+    },
+    "internet_access": {
+      "countries": 7,
+      "years": [
+        2000,
+        2023
+      ],
+      "obs": 168
+    },
+    "mobile_subscriptions": {
+      "countries": 7,
+      "years": [
+        2000,
+        2023
+      ],
+      "obs": 168
+    }
+  },
+  "descriptive": {
+    "focus": [
+      {
+        "indicator": "forest_area",
+        "label": "Forest area",
+        "unit": "% of land area",
+        "first_year": 2000,
+        "first_value": 22.7335,
+        "last_year": 2023,
+        "last_value": 24.4071,
+        "change_pct": null,
+        "change_pp": 1.67,
+        "cagr_pct": null,
+        "mean": 23.5645,
+        "sd": 0.5543,
+        "n": 24
+      },
+      {
+        "indicator": "internet_access",
+        "label": "Individuals using the Internet",
+        "unit": "% of population",
+        "first_year": 2000,
+        "first_value": 0.5275,
+        "last_year": 2023,
+        "last_value": 60.2523,
+        "change_pct": null,
+        "change_pp": 59.72,
+        "cagr_pct": null,
+        "mean": 16.1468,
+        "sd": 18.1868,
+        "n": 24
+      },
+      {
+        "indicator": "mobile_subscriptions",
+        "label": "Mobile cellular subscriptions",
+        "unit": "per 100 people",
+        "first_year": 2000,
+        "first_value": 0.3381,
+        "last_year": 2023,
+        "last_value": 80.5632,
+        "change_pct": 23726.5,
+        "change_pp": null,
+        "cagr_pct": 26.87,
+        "mean": 50.0222,
+        "sd": 34.2907,
+        "n": 24
+      },
+      {
+        "indicator": "gdp_growth",
+        "label": "GDP growth (annual %)",
+        "unit": "%",
+        "first_year": 2000,
+        "first_value": 3.841,
+        "last_year": 2023,
+        "last_value": 7.3246,
+        "change_pct": null,
+        "change_pp": 3.48,
+        "cagr_pct": null,
+        "mean": 6.1792,
+        "sd": 3.1007,
+        "n": 24
+      },
+      {
+        "indicator": "gdp_per_capita",
+        "label": "GDP per capita (constant 2015 US$)",
+        "unit": "US$",
+        "first_year": 2000,
+        "first_value": 756.7041,
+        "last_year": 2023,
+        "last_value": 2237.1677,
+        "change_pct": 195.6,
+        "change_pp": null,
+        "cagr_pct": 4.83,
+        "mean": 1377.5695,
+        "sd": 460.4466,
+        "n": 24
+      }
+    ],
+    "latest_by_country": [
+      {
+        "iso3": "BRA",
+        "country": "Brazil",
+        "forest_area": 58.9364,
+        "forest_area_year": 2023,
+        "internet_access": 84.1506,
+        "internet_access_year": 2023,
+        "mobile_subscriptions": 101.0203,
+        "mobile_subscriptions_year": 2023,
+        "gdp_growth": 3.2417,
+        "gdp_growth_year": 2023,
+        "gdp_per_capita": 9288.027,
+        "gdp_per_capita_year": 2023
+      },
+      {
+        "iso3": "IDN",
+        "country": "Indonesia",
+        "forest_area": 50.6266,
+        "forest_area_year": 2023,
+        "internet_access": 69.2084,
+        "internet_access_year": 2023,
+        "mobile_subscriptions": 125.2382,
+        "mobile_subscriptions_year": 2023,
+        "gdp_growth": 5.0488,
+        "gdp_growth_year": 2023,
+        "gdp_per_capita": 4192.644,
+        "gdp_per_capita_year": 2023
+      },
+      {
+        "iso3": "VNM",
+        "country": "Viet Nam",
+        "forest_area": 47.044,
+        "forest_area_year": 2023,
+        "internet_access": 78.08,
+        "internet_access_year": 2023,
+        "mobile_subscriptions": 130.9914,
+        "mobile_subscriptions_year": 2023,
+        "gdp_growth": 4.9787,
+        "gdp_growth_year": 2023,
+        "gdp_per_capita": 3772.3603,
+        "gdp_per_capita_year": 2023
+      },
+      {
+        "iso3": "THA",
+        "country": "Thailand",
+        "forest_area": 38.9977,
+        "forest_area_year": 2023,
+        "internet_access": 89.5353,
+        "internet_access_year": 2023,
+        "mobile_subscriptions": 168.6428,
+        "mobile_subscriptions_year": 2023,
+        "gdp_growth": 2.2488,
+        "gdp_growth_year": 2023,
+        "gdp_per_capita": 6423.991,
+        "gdp_per_capita_year": 2023
+      },
+      {
+        "iso3": "IND",
+        "country": "India",
+        "forest_area": 24.4071,
+        "forest_area_year": 2023,
+        "internet_access": 60.2523,
+        "internet_access_year": 2023,
+        "mobile_subscriptions": 80.5632,
+        "mobile_subscriptions_year": 2023,
+        "gdp_growth": 7.3246,
+        "gdp_growth_year": 2023,
+        "gdp_per_capita": 2237.1677,
+        "gdp_per_capita_year": 2023
+      },
+      {
+        "iso3": "CHN",
+        "country": "China",
+        "forest_area": 23.8524,
+        "forest_area_year": 2023,
+        "internet_access": 77.4827,
+        "internet_access_year": 2023,
+        "mobile_subscriptions": 128.247,
+        "mobile_subscriptions_year": 2023,
+        "gdp_growth": 5.416,
+        "gdp_growth_year": 2023,
+        "gdp_per_capita": 12483.9791,
+        "gdp_per_capita_year": 2023
+      },
+      {
+        "iso3": "BGD",
+        "country": "Bangladesh",
+        "forest_area": 14.4073,
+        "forest_area_year": 2023,
+        "internet_access": 44.5027,
+        "internet_access_year": 2023,
+        "mobile_subscriptions": 111.2809,
+        "mobile_subscriptions_year": 2023,
+        "gdp_growth": 5.7751,
+        "gdp_growth_year": 2023,
+        "gdp_per_capita": 1885.3773,
+        "gdp_per_capita_year": 2023
+      }
+    ]
+  },
+  "trend": {
+    "BGD": {
+      "country": "Bangladesh",
+      "slope_per_year": -0.0145,
+      "ci95": [
+        -0.0173,
+        -0.0118
+      ],
+      "p_value": 0.0,
+      "r2": 0.924,
+      "recent10_slope": -0.0076,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "BRA": {
+      "country": "Brazil",
+      "slope_per_year": -0.3381,
+      "ci95": [
+        -0.3569,
+        -0.3192
+      ],
+      "p_value": 0.0,
+      "r2": 0.991,
+      "recent10_slope": -0.3308,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "CHN": {
+      "country": "China",
+      "slope_per_year": 0.2184,
+      "ci95": [
+        0.2077,
+        0.2291
+      ],
+      "p_value": 0.0,
+      "r2": 0.995,
+      "recent10_slope": 0.1841,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "IDN": {
+      "country": "Indonesia",
+      "slope_per_year": 0.0569,
+      "ci95": [
+        0.0151,
+        0.0987
+      ],
+      "p_value": 0.00765,
+      "r2": 0.427,
+      "recent10_slope": -0.0088,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "IND": {
+      "country": "India",
+      "slope_per_year": 0.0781,
+      "ci95": [
+        0.0741,
+        0.0822
+      ],
+      "p_value": 0.0,
+      "r2": 0.993,
+      "recent10_slope": 0.0794,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "THA": {
+      "country": "Thailand",
+      "slope_per_year": -0.0,
+      "ci95": [
+        -0.0145,
+        0.0145
+      ],
+      "p_value": 0.99993,
+      "r2": 0.0,
+      "recent10_slope": -0.0036,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "VNM": {
+      "country": "Viet Nam",
+      "slope_per_year": 0.4184,
+      "ci95": [
+        0.3864,
+        0.4504
+      ],
+      "p_value": 0.0,
+      "r2": 0.989,
+      "recent10_slope": 0.3043,
+      "years": [
+        2000,
+        2023
+      ]
+    }
+  },
+  "correlation": {
+    "method": "Pearson correlation of annual log-growth rates (first differences for % shares)",
+    "pooled": {
+      "forest_area": {
+        "forest_area": 1.0,
+        "internet_access": -0.033,
+        "mobile_subscriptions": 0.179,
+        "gdp_growth": -0.081
+      },
+      "internet_access": {
+        "forest_area": -0.033,
+        "internet_access": 1.0,
+        "mobile_subscriptions": -0.37,
+        "gdp_growth": -0.121
+      },
+      "mobile_subscriptions": {
+        "forest_area": 0.179,
+        "internet_access": -0.37,
+        "mobile_subscriptions": 1.0,
+        "gdp_growth": 0.076
+      },
+      "gdp_growth": {
+        "forest_area": -0.081,
+        "internet_access": -0.121,
+        "mobile_subscriptions": 0.076,
+        "gdp_growth": 1.0
+      }
+    },
+    "focus_with_target": {
+      "internet_access": 0.053,
+      "mobile_subscriptions": -0.268,
+      "gdp_growth": -0.451
+    },
+    "pooled_with_target": {
+      "internet_access": -0.033,
+      "mobile_subscriptions": 0.179,
+      "gdp_growth": -0.081
+    },
+    "spearman_pooled_with_target": {
+      "internet_access": -0.007,
+      "mobile_subscriptions": 0.102,
+      "gdp_growth": 0.004
+    },
+    "n_obs": 161
+  },
+  "panel_regression": {
+    "model": "two-way fixed effects OLS: log forest_area on drivers, country and year effects; standard errors clustered by country",
+    "dependent": "log forest_area",
+    "coefficients": [
+      {
+        "term": "Individuals using the Internet (pp)",
+        "id": "internet_access",
+        "coef": 0.0021,
+        "se": 0.0013,
+        "p_value": 0.1017,
+        "ci95": [
+          -0.0004,
+          0.0046
+        ]
+      },
+      {
+        "term": "log Mobile cellular subscriptions",
+        "id": "mobile_subscriptions",
+        "coef": 0.0283,
+        "se": 0.0281,
+        "p_value": 0.3147,
+        "ci95": [
+          -0.0268,
+          0.0833
+        ]
+      },
+      {
+        "term": "GDP growth (annual %) (pp)",
+        "id": "gdp_growth",
+        "coef": -0.0022,
+        "se": 0.0024,
+        "p_value": 0.3485,
+        "ci95": [
+          -0.0069,
+          0.0024
+        ]
+      }
+    ],
+    "n_obs": 168,
+    "n_countries": 7,
+    "years": [
+      2000,
+      2023
+    ],
+    "r2_within": 0.13,
+    "r2_overall": 0.995,
+    "note": "Few clusters: treat p-values as indicative."
+  },
+  "regression_models": {
+    "leaderboard": [
+      {
+        "model": "country_fe_with_trends",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.012,
+        "mape": 0.989,
+        "rank": 1
+      },
+      {
+        "model": "first_difference_ols",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.0134,
+        "mape": 1.082,
+        "rank": 2
+      },
+      {
+        "model": "country_fixed_effects",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.052,
+        "mape": 4.548,
+        "rank": 3
+      },
+      {
+        "model": "ridge_fe",
+        "family": "regularised linear",
+        "folds": 3,
+        "rmse_log": 0.0551,
+        "mape": 4.759,
+        "rank": 4
+      },
+      {
+        "model": "gradient_boosting",
+        "family": "machine learning",
+        "folds": 3,
+        "rmse_log": 0.0832,
+        "mape": 4.795,
+        "rank": 5
+      },
+      {
+        "model": "random_forest",
+        "family": "machine learning",
+        "folds": 3,
+        "rmse_log": 0.1356,
+        "mape": 7.641,
+        "rank": 6
+      },
+      {
+        "model": "pooled_ols",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.5159,
+        "mape": 59.356,
+        "rank": 7
+      }
+    ],
+    "best": "country_fe_with_trends",
+    "selection_metric": "RMSE of log outcome, blocked time-series CV",
+    "cv": {
+      "folds": 3,
+      "block_years": 4,
+      "scheme": "train on earlier years, test on next block"
+    },
+    "importance_model": "country_fe_with_trends",
+    "permutation_importance": [
+      {
+        "driver": "mobile_subscriptions",
+        "importance": 5e-05
+      },
+      {
+        "driver": "internet_access",
+        "importance": 0.0
+      },
+      {
+        "driver": "gdp_growth",
+        "importance": 0.0
+      }
+    ]
+  },
+  "accuracy": {
+    "definition": "Accuracy = 100% minus the mean absolute percentage error (MAPE) on held-out years in cross-validation",
+    "explanatory": {
+      "model": "Country FE + trends",
+      "model_id": "country_fe_with_trends",
+      "mape_pct": 0.989,
+      "accuracy_pct": 99.01
+    },
+    "explanatory_benchmark": {
+      "model": "Pooled OLS",
+      "accuracy_pct": 40.64
+    }
+  },
+  "model_selection_file": "analysis/model_selection.json"
+}

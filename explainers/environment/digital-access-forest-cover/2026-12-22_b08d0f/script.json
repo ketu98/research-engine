@@ -1,0 +1,421 @@
+{
+ "title": "Forest Cover in India",
+ "paper_title": "Impact of Digital Access on Forest Cover Change in India and Similar Economies",
+ "domain": "environment",
+ "country": "India",
+ "author": "Aniket Ghosh",
+ "framing_by_ai": true,
+ "findings": {
+  "target": "forest_area",
+  "label": "Forest area",
+  "label_l": "forest area",
+  "unit": "% of land area",
+  "country": "India",
+  "trend": {
+   "indicator": "forest_area",
+   "label": "Forest area",
+   "unit": "% of land area",
+   "first_year": 2000,
+   "first_value": 22.7335,
+   "last_year": 2023,
+   "last_value": 24.4071,
+   "change_pct": null,
+   "change_pp": 1.67,
+   "cagr_pct": null,
+   "mean": 23.5645,
+   "sd": 0.5543,
+   "n": 24,
+   "first": "22.7%",
+   "last": "24.4%",
+   "change": "rose by 1.7 percentage points"
+  },
+  "compare": {
+   "rows": [
+    [
+     "Brazil",
+     58.9364,
+     false
+    ],
+    [
+     "Indonesia",
+     50.6266,
+     false
+    ],
+    [
+     "Vietnam",
+     47.044,
+     false
+    ],
+    [
+     "Thailand",
+     38.9977,
+     false
+    ],
+    [
+     "India",
+     24.4071,
+     true
+    ],
+    [
+     "China",
+     23.8524,
+     false
+    ],
+    [
+     "Bangladesh",
+     14.4073,
+     false
+    ]
+   ],
+   "year": 2023,
+   "rank": 5,
+   "n": 7,
+   "top": [
+    "Brazil",
+    "58.9%"
+   ],
+   "bottom": [
+    "Bangladesh",
+    "14.4%"
+   ]
+  },
+  "drivers": {
+   "items": [
+    {
+     "name": "Individuals using the Internet",
+     "clear": false,
+     "say": "For individuals using the Internet, the study found no clear link once each country's own differences were taken into account."
+    },
+    {
+     "name": "Mobile cellular subscriptions",
+     "clear": false,
+     "say": "For mobile cellular subscriptions, the study found no clear link once each country's own differences were taken into account."
+    },
+    {
+     "name": "GDP growth",
+     "clear": false,
+     "say": "For GDP growth, the study found no clear link once each country's own differences were taken into account."
+    }
+   ],
+   "n_countries": 7
+  }
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "heading": "Forest Cover in India",
+   "sub": "How does internet and mobile use affect forests in India?",
+   "say": [
+    "Forest Cover in India.",
+    "Here is the research, explained in plain language."
+   ],
+   "id": "s01"
+  },
+  {
+   "kind": "stats",
+   "kicker": "The problem",
+   "heading": "The problem",
+   "stats": [
+    {
+     "value": 24.4071,
+     "unit": "% of land area",
+     "label": "Forest area in India, 2023",
+     "icon": null,
+     "say": "In 2023, forest area in India stood at 24.4%."
+    },
+    {
+     "value": 60.2523,
+     "unit": "%",
+     "label": "Individuals using the Internet (of population), 2023",
+     "icon": null,
+     "say": "And individuals using the Internet is 60.3% of population."
+    }
+   ],
+   "say": [
+    "In India, forests are growing, but slowly.",
+    "Other countries have much more forest cover.",
+    "In 2023, forest area in India stood at 24.4%.",
+    "And individuals using the Internet is 60.3% of population."
+   ],
+   "id": "s02"
+  },
+  {
+   "kind": "points",
+   "kicker": "Why it matters",
+   "heading": "Why should you care?",
+   "points": [
+    "cleaner air",
+    "more animals"
+   ],
+   "say": [
+    "Better forests mean cleaner air and more animals.",
+    "More people online could help protect nature."
+   ],
+   "reveal": [
+    1,
+    2
+   ],
+   "id": "s03"
+  },
+  {
+   "kind": "statement",
+   "kicker": "The research question",
+   "heading": "How does internet and mobile use affect forests in India?",
+   "say": [
+    "Forests are shrinking worldwide, but what’s happening in India?",
+    "Is more internet and mobile use helping or hurting forests?"
+   ],
+   "id": "s04"
+  },
+  {
+   "kind": "flow",
+   "kicker": "How the study worked",
+   "heading": "What the study did",
+   "steps": [
+    {
+     "icon": "database",
+     "label": "24 years of official data",
+     "say": "It collected 24 years of official data from the World Bank."
+    },
+    {
+     "icon": "globe",
+     "label": "India + 6 countries",
+     "say": "It put India side by side with 6 other countries."
+    },
+    {
+     "icon": "chart-line",
+     "label": "Measured the trend",
+     "say": "It measured how fast things changed, and whether the change is real or just noise."
+    },
+    {
+     "icon": "search",
+     "label": "Tested what moves it",
+     "say": "It tested which factors move forest area up or down."
+    }
+   ],
+   "say": [
+    "Here is what the study actually did, step by step.",
+    "It collected 24 years of official data from the World Bank.",
+    "It put India side by side with 6 other countries.",
+    "It measured how fast things changed, and whether the change is real or just noise.",
+    "It tested which factors move forest area up or down."
+   ],
+   "id": "s05"
+  },
+  {
+   "kind": "points",
+   "kicker": "Key terms",
+   "heading": "What the numbers mean",
+   "points": [
+    "Forest area",
+    "Individuals using the Internet",
+    "Mobile cellular subscriptions",
+    "GDP growth"
+   ],
+   "say": [
+    "First, a quick guide to what was measured.",
+    "Percentage of land covered by trees, like a big green blanket.",
+    "Individuals using the Internet is measured in % of population.",
+    "Mobile cellular subscriptions is measured in per 100 people.",
+    "GDP growth (annual %) is measured in %."
+   ],
+   "reveal": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "id": "s06"
+  },
+  {
+   "kind": "chart",
+   "chart": "trend",
+   "kicker": "Finding 1: the trend",
+   "heading": "Forest area in India",
+   "say": [
+    "The first finding is the trend.",
+    "In 2000, forest area was 22.7%. By 2023 it was 24.4%.",
+    "So over 23 years, it rose by 1.7 percentage points."
+   ],
+   "id": "s07"
+  },
+  {
+   "kind": "chart",
+   "chart": "compare",
+   "kicker": "Finding 2: compared with others",
+   "heading": "Where India stands (2023)",
+   "say": [
+    "Next, the study compared India with other countries.",
+    "In 2023, India was the 5th-highest of the 7 countries.",
+    "Brazil was highest at 58.9%, and Bangladesh was lowest at 14.4%."
+   ],
+   "id": "s08"
+  },
+  {
+   "kind": "drivers",
+   "kicker": "Finding 3: what is linked to it",
+   "heading": "What moves forest area?",
+   "items": [
+    {
+     "name": "Individuals using the Internet",
+     "clear": false,
+     "say": "For individuals using the Internet, the study found no clear link once each country's own differences were taken into account."
+    },
+    {
+     "name": "Mobile cellular subscriptions",
+     "clear": false,
+     "say": "For mobile cellular subscriptions, the study found no clear link once each country's own differences were taken into account."
+    },
+    {
+     "name": "GDP growth",
+     "clear": false,
+     "say": "For GDP growth, the study found no clear link once each country's own differences were taken into account."
+    }
+   ],
+   "say": [
+    "The study then tested what goes with forest area rising or falling.",
+    "It compared changes inside each country over time, so fixed differences between countries do not distort the picture.",
+    "For individuals using the Internet, the study found no clear link once each country's own differences were taken into account.",
+    "For mobile cellular subscriptions, the study found no clear link once each country's own differences were taken into account.",
+    "For GDP growth, the study found no clear link once each country's own differences were taken into account."
+   ],
+   "id": "s09"
+  },
+  {
+   "kind": "points",
+   "kicker": "What it means",
+   "heading": "So what does this tell us?",
+   "points": [
+    "no clear link",
+    "other factors matter"
+   ],
+   "say": [
+    "Internet and mobile use don’t seem to help or hurt forests.",
+    "Other things might be more important."
+   ],
+   "reveal": [
+    1,
+    2
+   ],
+   "id": "s10"
+  },
+  {
+   "kind": "solutions",
+   "kicker": "The solutions",
+   "heading": "How the study suggests fixing it",
+   "items": [
+    {
+     "short": "Increase digital access",
+     "because": "Better awareness and tools",
+     "say": "More people online can spread forest love."
+    },
+    {
+     "short": "Use digital tools",
+     "because": "For better forest management",
+     "say": "Apps can help watch over forests."
+    },
+    {
+     "short": "Economic incentives",
+     "because": "To protect forests",
+     "say": "Make it worth saving trees."
+    }
+   ],
+   "say": [
+    "Based on these findings, the study proposes solutions.",
+    "Better awareness and tools. More people online can spread forest love.",
+    "For better forest management. Apps can help watch over forests.",
+    "To protect forests. Make it worth saving trees."
+   ],
+   "id": "s11"
+  },
+  {
+   "kind": "points",
+   "kicker": "Keep in mind",
+   "heading": "The limits of this study",
+   "points": [
+    "Links, not proof of cause",
+    "Only 7 countries compared",
+    "Forecasts assume the past continues"
+   ],
+   "say": [
+    "A few honest limits.",
+    "The study finds patterns in the data; it does not prove what causes what.",
+    "It compares only 7 countries, so some results are uncertain.",
+    "And forecasts assume the past pattern continues, so new policies can change the outcome."
+   ],
+   "reveal": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "id": "s12"
+  },
+  {
+   "kind": "end",
+   "kicker": "The takeaway",
+   "heading": "More digital tools might help protect India’s forests.",
+   "say": [
+    "More digital tools might help protect India’s forests.",
+    "The full paper, with all the data and methods, is in this folder.",
+    "Research by Aniket Ghosh. Thanks for watching."
+   ],
+   "id": "s13"
+  }
+ ],
+ "series": {
+  "years": [
+   2000,
+   2001,
+   2002,
+   2003,
+   2004,
+   2005,
+   2006,
+   2007,
+   2008,
+   2009,
+   2010,
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023
+  ],
+  "values": [
+   22.7334950003195,
+   22.7975675957473,
+   22.8616401911751,
+   22.9257127866029,
+   22.9897853820307,
+   23.0538579774586,
+   23.1179305728864,
+   23.1820031683142,
+   23.246075763742,
+   23.3101483591698,
+   23.3742209545976,
+   23.4638216864714,
+   23.5534224183453,
+   23.6430231502191,
+   23.732623882093,
+   23.8222246139668,
+   23.9218482505323,
+   24.0214718870977,
+   24.1210955236631,
+   24.2207191602286,
+   24.320342796794,
+   24.3492679579845,
+   24.378193119175,
+   24.4071182803655
+  ]
+ }
+}

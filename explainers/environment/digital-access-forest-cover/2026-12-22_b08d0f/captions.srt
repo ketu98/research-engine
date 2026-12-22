@@ -1,0 +1,175 @@
+1
+00:00:00,650 --> 00:00:02,271
+Forest Cover in India.
+
+2
+00:00:02,621 --> 00:00:05,736
+Here is the research, explained in plain language.
+
+3
+00:00:07,117 --> 00:00:09,805
+In India, forests are growing, but slowly.
+
+4
+00:00:10,155 --> 00:00:12,800
+Other countries have much more forest cover.
+
+5
+00:00:13,150 --> 00:00:18,590
+In 2023, forest area in India stood at 24.4%.
+
+6
+00:00:18,940 --> 00:00:23,911
+And individuals using the Internet is 60.3% of population.
+
+7
+00:00:25,283 --> 00:00:28,398
+Better forests mean cleaner air and more animals.
+
+8
+00:00:28,748 --> 00:00:31,543
+More people online could help protect nature.
+
+9
+00:00:32,917 --> 00:00:36,671
+Forests are shrinking worldwide, but what’s happening in India?
+
+10
+00:00:37,021 --> 00:00:40,648
+Is more internet and mobile use helping or hurting forests?
+
+11
+00:00:42,017 --> 00:00:45,195
+Here is what the study actually did, step by step.
+
+12
+00:00:45,545 --> 00:00:49,343
+It collected 24 years of official data from the World Bank.
+
+13
+00:00:49,693 --> 00:00:52,786
+It put India side by side with 6 other countries.
+
+14
+00:00:53,136 --> 00:00:58,128
+It measured how fast things changed, and whether the change is real or just noise.
+
+15
+00:00:58,478 --> 00:01:01,827
+It tested which factors move forest area up or down.
+
+16
+00:01:03,183 --> 00:01:05,530
+First, a quick guide to what was measured.
+
+17
+00:01:05,880 --> 00:01:09,912
+Percentage of land covered by trees, like a big green blanket.
+
+18
+00:01:10,262 --> 00:01:14,678
+Individuals using the Internet is measured in % of population.
+
+19
+00:01:15,028 --> 00:01:19,359
+Mobile cellular subscriptions is measured in per 100 people.
+
+20
+00:01:19,709 --> 00:01:23,506
+GDP growth (annual %) is measured in %.
+
+21
+00:01:24,883 --> 00:01:26,739
+The first finding is the trend.
+
+22
+00:01:27,089 --> 00:01:35,665
+In 2000, forest area was 22.7%. By 2023 it was 24.4%.
+
+23
+00:01:36,015 --> 00:01:40,645
+So over 23 years, it rose by 1.7 percentage points.
+
+24
+00:01:42,017 --> 00:01:45,025
+Next, the study compared India with other countries.
+
+25
+00:01:45,375 --> 00:01:50,345
+In 2023, India was the 5th-highest of the 7 countries.
+
+26
+00:01:50,695 --> 00:01:57,693
+Brazil was highest at 58.9%, and Bangladesh was lowest at 14.4%.
+
+27
+00:01:59,050 --> 00:02:03,317
+The study then tested what goes with forest area rising or falling.
+
+28
+00:02:03,667 --> 00:02:11,240
+It compared changes inside each country over time, so fixed differences between countries do not distort the picture.
+
+29
+00:02:11,590 --> 00:02:19,185
+For individuals using the Internet, the study found no clear link once each country's own differences were taken into account.
+
+30
+00:02:19,535 --> 00:02:27,236
+For mobile cellular subscriptions, the study found no clear link once each country's own differences were taken into account.
+
+31
+00:02:27,586 --> 00:02:34,413
+For GDP growth, the study found no clear link once each country's own differences were taken into account.
+
+32
+00:02:35,783 --> 00:02:39,495
+Internet and mobile use don’t seem to help or hurt forests.
+
+33
+00:02:39,845 --> 00:02:42,000
+Other things might be more important.
+
+34
+00:02:43,350 --> 00:02:46,785
+Based on these findings, the study proposes solutions.
+
+35
+00:02:47,135 --> 00:02:51,657
+Better awareness and tools. More people online can spread forest love.
+
+36
+00:02:52,007 --> 00:02:56,039
+For better forest management. Apps can help watch over forests.
+
+37
+00:02:56,389 --> 00:02:59,419
+To protect forests. Make it worth saving trees.
+
+38
+00:03:00,783 --> 00:03:02,234
+A few honest limits.
+
+39
+00:03:02,584 --> 00:03:07,192
+The study finds patterns in the data; it does not prove what causes what.
+
+40
+00:03:07,542 --> 00:03:11,531
+It compares only 7 countries, so some results are uncertain.
+
+41
+00:03:11,881 --> 00:03:17,407
+And forecasts assume the past pattern continues, so new policies can change the outcome.
+
+42
+00:03:18,783 --> 00:03:22,133
+More digital tools might help protect India’s forests.
+
+43
+00:03:22,483 --> 00:03:26,259
+The full paper, with all the data and methods, is in this folder.
+
+44
+00:03:26,609 --> 00:03:29,723
+Research by Aniket Ghosh. Thanks for watching.
