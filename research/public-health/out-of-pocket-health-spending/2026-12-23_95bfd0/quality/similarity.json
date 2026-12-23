@@ -1,0 +1,255 @@
+{
+  "similarity_index_pct": 50.59,
+  "largest_single_source_pct": 32.46,
+  "words_checked": 3044,
+  "sources_checked": 83,
+  "per_source": [
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-06_ceb300",
+      "matched_words": 988,
+      "pct": 32.46
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-12_556969",
+      "matched_words": 849,
+      "pct": 27.89
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-16_86bb96",
+      "matched_words": 825,
+      "pct": 27.1
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-02_d2b935",
+      "matched_words": 810,
+      "pct": 26.61
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-18_ade66c",
+      "matched_words": 767,
+      "pct": 25.2
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-09_737427",
+      "matched_words": 656,
+      "pct": 21.55
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-20_d03fe1",
+      "matched_words": 456,
+      "pct": 14.98
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-14_68849e",
+      "matched_words": 453,
+      "pct": 14.88
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-16_7597c6",
+      "matched_words": 437,
+      "pct": 14.36
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "matched_words": 433,
+      "pct": 14.22
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-11_1eed74",
+      "matched_words": 432,
+      "pct": 14.19
+    },
+    {
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-12_9840ec",
+      "matched_words": 426,
+      "pct": 13.99
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-07_2bbdb7",
+      "matched_words": 424,
+      "pct": 13.93
+    },
+    {
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-04_fd2b6b",
+      "matched_words": 414,
+      "pct": 13.6
+    },
+    {
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-09_3369fc",
+      "matched_words": 413,
+      "pct": 13.57
+    }
+  ],
+  "paraphrase_flags": [
+    {
+      "sentence": "Out-of-Pocket Health Spending in India: Drivers, Evolution, and Policy Implications\n\nThis study investigates the drivers of out-of-pocket (OOP) health spending in India, comparing it with six other countries: Bangladesh, Indonesia, Vietnam, Thailand, Brazil, and China.",
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-06_ceb300",
+      "match": "Out-of-Pocket Health Spending in India: Drivers, Evolution, and Policy Implications\n\nThis study investigates the drivers of out-of-pocket (OOP) health spending in India, comparing it with six other countries: Bangladesh, Indonesia, Vietnam, Thailand, Brazil, and China.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "A forecasting model, ridge autoregression, achieved an accuracy of 87.44% (MAPE 12.56%), outperforming a naive drift benchmark by 1.38 percentage points.",
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-06_ceb300",
+      "match": "The forecasting model, a ridge autoregression, achieved an accuracy of 87.44%, outperforming the naive drift benchmark by 1.38 percentage points.",
+      "cosine": 0.816
+    },
+    {
+      "sentence": "Hypotheses H1 and H2 are proposed: H1 suggests that higher government health expenditure as a share of GDP is associated with a lower out-of-pocket share, while H2 posits that income growth alone reduces the out-of-pocket share only slowly.",
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-09_737427",
+      "match": "Hypotheses H1 and H2 are proposed: H1 suggests that higher government health expenditure as a share of GDP is associated with a lower OOP share, while H2 posits that income growth alone reduces the OOP share only slowly.",
+      "cosine": 0.83
+    },
+    {
+      "sentence": "The findings will inform policymakers and stakeholders about the potential benefits of increasing government health expenditure and the need for sustained income growth to achieve financial risk protection in India.",
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-06_ceb300",
+      "match": "The findings will inform policymakers and stakeholders about the potential impact of increasing government health expenditure and the need for sustained income growth to achieve financial risk protection.",
+      "cosine": 0.86
+    },
+    {
+      "sentence": "This study differs from the existing literature by focusing specifically on the drivers and policy levers associated with OOPE in India.",
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-12_556969",
+      "match": "This study differs from the existing literature by focusing specifically on the drivers and policy levers associated with OOPE in India, using a more granular approach.",
+      "cosine": 0.856
+    },
+    {
+      "sentence": "The study assembles an annual country panel for India and 6 comparator economies (Bangladesh, Indonesia, Viet Nam, Thailand, Brazil, China) covering 2000--2023.",
+      "source": "own-paper:agriculture/digital-access-agricultural-productivity-stunting/2026-12-11_556d3e",
+      "match": "The study assembles an annual country panel for India and 6 comparator economies (Bangladesh, Indonesia, Viet Nam, Thailand, Brazil, China) covering 2000--2023.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The outcome variable is out-of-pocket expenditure (% of current health expenditure).",
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-02_d2b935",
+      "match": "The outcome variable is out-of-pocket expenditure (% of current health expenditure).",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "All series were retrieved programmatically from World Bank WDI; Table lists each series, its unit, coverage and source.",
+      "source": "own-paper:agriculture/digital-access-agricultural-productivity-stunting/2026-12-11_556d3e",
+      "match": "All series were retrieved programmatically from World Bank WDI; Table lists each series, its unit, coverage and source.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Raw downloads, the processed panel and the provenance log are archived with the paper for reproducibility.",
+      "source": "own-paper:agriculture/digital-access-agricultural-productivity-stunting/2026-12-11_556d3e",
+      "match": "Raw downloads, the processed panel and the provenance log are archived with the paper for reproducibility.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Long-run trends are estimated by ordinary least squares of each country's outcome on calendar year, with heteroskedasticity- and autocorrelation-consistent (HAC) standard errors.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-12_28bb26",
+      "match": "Long-run trends are estimated by ordinary least squares of each country's outcome on calendar year, with heteroskedasticity- and autocorrelation-consistent (HAC) standard errors.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Because levels of trending series are spuriously correlated, associations between variables are measured on annual growth rates, , or on first differences for percentage shares.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-12_28bb26",
+      "match": "Because levels of trending series are spuriously correlated, associations between variables are measured on annual growth rates, , or on first differences for percentage shares.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Associations between the outcome and its proximate drivers are estimated with a two-way fixed-effects model on 168 country-year observations (2000--2023):\n\nwhere  and  are country and year effects, continuous drivers enter in logarithms (coefficients are elasticities) and percentage shares enter in levels.",
+      "source": "own-paper:agriculture/digital-access-agricultural-productivity-stunting/2026-12-11_556d3e",
+      "match": "Associations between the outcome and its proximate drivers are estimated with a two-way fixed-effects model on 168 country-year observations (2000--2023):\n\nwhere  and  are country and year effects, continuous drivers enter in logarithms (coefficients are elasticities) and percentage shares enter in levels.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Standard errors are clustered by country; with few clusters, inference is treated as indicative.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-12_28bb26",
+      "match": "Standard errors are clustered by country; with few clusters, inference is treated as indicative.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Because no single specification is correct a priori, 7 explanatory models were compared: pooled OLS, country fixed effects, country fixed effects with country-specific trends, first-difference OLS, ridge regression, random forest and gradient boosting.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-12_28bb26",
+      "match": "Because no single specification is correct a priori, 7 explanatory models were compared: pooled OLS, country fixed effects, country fixed effects with country-specific trends, first-difference OLS, ridge regression, random forest and gradient boosting.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Each was evaluated with blocked time-series cross-validation (3 folds of 4 years: training on earlier years, testing on the following block) by the root-mean-square error of the log outcome, and driver importance was measured by permutation importance.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-12_28bb26",
+      "match": "Each was evaluated with blocked time-series cross-validation (3 folds of 4 years: training on earlier years, testing on the following block) by the root-mean-square error of the log outcome, and driver importance was measured by permutation importance.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The two-way fixed-effects model is retained for inference on elasticities.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-12_28bb26",
+      "match": "The two-way fixed-effects model is retained for inference on elasticities.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Eight methods were fitted to log values: a naive drift benchmark, a log-linear trend, Holt's linear exponential smoothing ETS(A,A,N), damped ETS(A,Ad,N), an automatically ordered ARIMA with drift (selected by AIC), the Theta method, and two machine-learning autoregressions on annual growth rates (ridge and gradient boosting), plus an equal-weight ensemble of the three best.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-12_28bb26",
+      "match": "Eight methods were fitted to log values: a naive drift benchmark, a log-linear trend, Holt's linear exponential smoothing ETS(A,A,N), damped ETS(A,Ad,N), an automatically ordered ARIMA with drift (selected by AIC), the Theta method, and two machine-learning autoregressions on annual growth rates (ridge and gradient boosting), plus an equal-weight ensemble of the three best.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Each was scored by rolling-origin cross-validation (expanding window, 6 origins, horizons 1--5 years) using mean absolute percentage error (MAPE), RMSE and the mean absolute scaled error (MASE).",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-12_28bb26",
+      "match": "Each was scored by rolling-origin cross-validation (expanding window, 6 origins, horizons 1--5 years) using mean absolute percentage error (MAPE), RMSE and the mean absolute scaled error (MASE).",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The model with the lowest MAPE produces the forecast; its 95\\% prediction intervals are split-conformal (95th percentile of absolute rolling-origin CV errors).",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-16_7597c6",
+      "match": "The model with the lowest MAPE produces the forecast; its 95\\% prediction intervals are split-conformal (95th percentile of absolute rolling-origin CV errors).",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The same competition selects the projection model for emissions intensity.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-12_28bb26",
+      "match": "The same competition selects the projection model for emissions intensity.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "illustrates the trends in out-of-pocket (OOP) health expenditure as a percentage of current health expenditure in India from 2000 to 2023.",
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-18_ade66c",
+      "match": "illustrates the trends in out-of-pocket (OOP) expenditure as a percentage of current health expenditure (CHE) in India from 2000 to 2023.",
+      "cosine": 0.824
+    },
+    {
+      "sentence": "Table provides a descriptive analysis of key indicators for India, including current health expenditure (CHE) as a percentage of GDP, GDP per capita, urban population, and life expectancy at birth.",
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-06_ceb300",
+      "match": "Table provides a descriptive analysis of key indicators for India, including current health expenditure (CHE) as a percentage of GDP, GDP per capita, urban population, and life expectancy at birth.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The CHE as a percentage of GDP decreased from 4.106% in 2000 to 3.339% in 2023, a reduction of 0.77 percentage points.",
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-02_d2b935",
+      "match": "For instance, the current health expenditure (CHE) as a percentage of GDP has decreased from 4.106% in 2000 to 3.339% in 2023, a reduction of 0.77 percentage points.",
+      "cosine": 0.893
+    },
+    {
+      "sentence": "Life expectancy at birth improved from 62.749 years to 72.003 years, a 14.7% increase with a CAGR of 0.6%.",
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-02_d2b935",
+      "match": "Life expectancy at birth has improved from 62.749 years to 72.003 years, a 14.7% increase, with a CAGR of 0.6%.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The forecast for out-of-pocket health spending in India was generated using a ridge autoregression model, selected based on the mean MAPE over rolling-origin folds.",
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-12_556969",
+      "match": "The forecast for out-of-pocket health spending in India was generated using a ridge autoregression model, selected based on the mean MAPE over rolling-origin folds.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The model's predictions indicate that the mean out-of-pocket health spending in 2033 is estimated at 33.91, with a 95% confidence interval ranging from 23.22 to 49.51.",
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-12_556969",
+      "match": "The forecast indicates that the mean out-of-pocket health spending in 2033 is estimated at 33.91%, with a 95% confidence interval ranging from 23.22% to 49.51%.",
+      "cosine": 0.836
+    },
+    {
+      "sentence": "The findings from the study indicate that higher government health expenditure as a share of GDP is associated with a lower out-of-pocket (OOP) share, supporting Hypothesis 1 .",
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-16_86bb96",
+      "match": "The findings of this study reveal that higher government health expenditure as a share of GDP is associated with a lower out-of-pocket (OOP) share, supporting Hypothesis 1 .",
+      "cosine": 0.827
+    },
+    {
+      "sentence": "The analysis reveals that out-of-pocket (OOP) health expenditure in India has significantly decreased from 71.702% in 2000 to 43.885% in 2023, a reduction of 27.82 percentage points.",
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-12_556969",
+      "match": "The out-of-pocket (OOP) expenditure in India has significantly decreased from 71.702% of current health expenditure in 2000 to 43.885% in 2023, a reduction of 27.82 percentage points.",
+      "cosine": 0.817
+    }
+  ],
+  "verdict": "FAIL",
+  "thresholds": "PASS if overall < 15%, no single source >= 5%, and at most 2 near-identical sentences (common editorial screening levels; each journal sets its own)."
+}

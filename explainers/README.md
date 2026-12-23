@@ -2,7 +2,11 @@
 
 Plain-language video explainers of every study in [research/](../research), for readers with no technical background. Each folder has the video (with captions), subtitles, the script and the paper.
 
-_57 explainers. Auto-updated after every run._
+_58 explainers. Auto-updated after every run._
+
+### [India's Health Spending](public-health/out-of-pocket-health-spending/2026-12-23_95bfd0/README.md)
+
+`public-health` · 2026-12-23 · [Watch](public-health/out-of-pocket-health-spending/2026-12-23_95bfd0/explainer.mp4) · [Vertical](public-health/out-of-pocket-health-spending/2026-12-23_95bfd0/explainer_vertical.mp4) · [Captions](public-health/out-of-pocket-health-spending/2026-12-23_95bfd0/captions.srt) · [Script](public-health/out-of-pocket-health-spending/2026-12-23_95bfd0/script.md) · [Paper](public-health/out-of-pocket-health-spending/2026-12-23_95bfd0/paper.pdf)
 
 ### [Forest Changes in India](environment/digital-access-forest-cover-change/2026-12-22_52abc6/README.md)
 
