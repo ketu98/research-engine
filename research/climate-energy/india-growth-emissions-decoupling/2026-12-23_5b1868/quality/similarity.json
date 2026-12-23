@@ -1,0 +1,291 @@
+{
+  "similarity_index_pct": 48.72,
+  "largest_single_source_pct": 32.86,
+  "words_checked": 3360,
+  "sources_checked": 84,
+  "per_source": [
+    {
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-06_3ffe00",
+      "matched_words": 1104,
+      "pct": 32.86
+    },
+    {
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-16_381edb",
+      "matched_words": 1056,
+      "pct": 31.43
+    },
+    {
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-10_34f5ca",
+      "matched_words": 1022,
+      "pct": 30.42
+    },
+    {
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-19_34b854",
+      "matched_words": 902,
+      "pct": 26.85
+    },
+    {
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-12_28bb26",
+      "matched_words": 887,
+      "pct": 26.4
+    },
+    {
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-02_e793bd",
+      "matched_words": 617,
+      "pct": 18.36
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-09_737427",
+      "matched_words": 412,
+      "pct": 12.26
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-14_68849e",
+      "matched_words": 406,
+      "pct": 12.08
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-23_95bfd0",
+      "matched_words": 403,
+      "pct": 11.99
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-18_ade66c",
+      "matched_words": 402,
+      "pct": 11.96
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-20_d03fe1",
+      "matched_words": 392,
+      "pct": 11.67
+    },
+    {
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-04_fd2b6b",
+      "matched_words": 391,
+      "pct": 11.64
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-11_1eed74",
+      "matched_words": 390,
+      "pct": 11.61
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-07_2bbdb7",
+      "matched_words": 390,
+      "pct": 11.61
+    },
+    {
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-09_3369fc",
+      "matched_words": 389,
+      "pct": 11.58
+    }
+  ],
+  "paraphrase_flags": [
+    {
+      "sentence": "On current trends, India is projected to meet its 2030 emissions-intensity target, but absolute emissions will continue to rise, suggesting the target alone is insufficient to bend the emissions curve.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-16_381edb",
+      "match": "On current trends, India is projected to meet its 2030 emissions-intensity target, but absolute emissions continue to rise, suggesting that the target alone is insufficient to bend the emissions curve.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The urgent need to decouple economic growth from CO2 emissions is a global imperative, with India standing as a critical case study.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-19_34b854",
+      "match": "The urgent need to decouple economic growth from carbon emissions is a global imperative, with India standing as a critical case study.",
+      "cosine": 0.912
+    },
+    {
+      "sentence": "Hypotheses H1 posits that India shows relative (weak) but not absolute decoupling of CO2 from GDP.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-10_34f5ca",
+      "match": "Hypothesis H1 posits that India shows relative (weak) but not absolute decoupling of CO2 from GDP.",
+      "cosine": 0.909
+    },
+    {
+      "sentence": "Hypothesis H2 suggests that falling energy intensity of GDP is the primary offsetting driver, while carbon intensity of energy has barely improved due to coal dependence.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-10_34f5ca",
+      "match": "Hypothesis H2 suggests that falling energy intensity of GDP is the main offsetting driver, while carbon intensity of energy has barely improved due to coal dependence.",
+      "cosine": 0.869
+    },
+    {
+      "sentence": "The study assembles an annual country panel for India and 6 comparator economies (China, United States, United Kingdom, Germany, Brazil, Indonesia) covering 1990--2025.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-12_28bb26",
+      "match": "The study assembles an annual country panel for India and 6 comparator economies (China, United States, United Kingdom, Germany, Brazil, Indonesia) covering 1990--2025.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The outcome variable is co2 emissions (Mt CO2).",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-12_28bb26",
+      "match": "The outcome variable is co2 emissions (Mt CO2).",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Explanatory and context indicators were retrieved programmatically from Our World in Data ; GDP is expressed in constant international dollars at purchasing-power parity , and emissions and energy series follow the Global Carbon Project and the Energy Institute .",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-12_28bb26",
+      "match": "Explanatory and context indicators were retrieved programmatically from Our World in Data ; GDP is expressed in constant international dollars at purchasing-power parity , and emissions and energy series follow the Global Carbon Project and the Energy Institute .",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Table lists every series, its unit, coverage and source.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-12_28bb26",
+      "match": "Table lists every series, its unit, coverage and source.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Raw downloads, the processed panel and the provenance log are archived with the paper to make the analysis fully reproducible.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-12_28bb26",
+      "match": "Raw downloads, the processed panel and the provenance log are archived with the paper to make the analysis fully reproducible.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Long-run trends are estimated by ordinary least squares of each country's outcome on calendar year, with heteroskedasticity- and autocorrelation-consistent (HAC) standard errors.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-12_28bb26",
+      "match": "Long-run trends are estimated by ordinary least squares of each country's outcome on calendar year, with heteroskedasticity- and autocorrelation-consistent (HAC) standard errors.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Because levels of trending series are spuriously correlated, associations between variables are measured on annual growth rates, , or on first differences for percentage shares.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-12_28bb26",
+      "match": "Because levels of trending series are spuriously correlated, associations between variables are measured on annual growth rates, , or on first differences for percentage shares.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Decoupling is classified with the Tapio elasticity , computed over five-year periods and over the full window:\n\nwhere  is the outcome and  is GDP.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-12_28bb26",
+      "match": "Decoupling is classified with the Tapio elasticity , computed over five-year periods and over the full window:\n\nwhere  is the outcome and  is GDP.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "With positive growth,  (falling emissions) is strong (absolute) decoupling,  weak (relative) decoupling,  expansive coupling and  expansive negative decoupling.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-12_28bb26",
+      "match": "With positive growth,  (falling emissions) is strong (absolute) decoupling,  weak (relative) decoupling,  expansive coupling and  expansive negative decoupling.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Drivers are separated with the Kaya identity , which writes emissions as the product of population , affluence , energy intensity  and carbon intensity of energy :\n\nThe change  is decomposed additively with the logarithmic mean Divisia index (LMDI-I) , which leaves no residual:\n\nfor each factor , so that the four effects sum exactly to .",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-12_28bb26",
+      "match": "Drivers are separated with the Kaya identity , which writes emissions as the product of population , affluence , energy intensity  and carbon intensity of energy :\n\nThe change  is decomposed additively with the logarithmic mean Divisia index (LMDI-I) , which leaves no residual:\n\nfor each factor , so that the four effects sum exactly to .",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Associations between the outcome and its proximate drivers are estimated with a two-way fixed-effects model on 231 country-year observations (1990--2022):\n\nwhere  and  are country and year effects, continuous drivers enter in logarithms (coefficients are elasticities) and percentage shares enter in levels.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-12_28bb26",
+      "match": "Associations between the outcome and its proximate drivers are estimated with a two-way fixed-effects model on 231 country-year observations (1990--2022):\n\nwhere  and  are country and year effects, continuous drivers enter in logarithms (coefficients are elasticities) and percentage shares enter in levels.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Standard errors are clustered by country; with few clusters, inference is treated as indicative.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-12_28bb26",
+      "match": "Standard errors are clustered by country; with few clusters, inference is treated as indicative.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Because no single specification is correct a priori, 7 explanatory models were compared: pooled OLS, country fixed effects, country fixed effects with country-specific trends, first-difference OLS, ridge regression, random forest and gradient boosting.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-12_28bb26",
+      "match": "Because no single specification is correct a priori, 7 explanatory models were compared: pooled OLS, country fixed effects, country fixed effects with country-specific trends, first-difference OLS, ridge regression, random forest and gradient boosting.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Each was evaluated with blocked time-series cross-validation (3 folds of 4 years: training on earlier years, testing on the following block) by the root-mean-square error of the log outcome, and driver importance was measured by permutation importance.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-12_28bb26",
+      "match": "Each was evaluated with blocked time-series cross-validation (3 folds of 4 years: training on earlier years, testing on the following block) by the root-mean-square error of the log outcome, and driver importance was measured by permutation importance.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The two-way fixed-effects model is retained for inference on elasticities.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-12_28bb26",
+      "match": "The two-way fixed-effects model is retained for inference on elasticities.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Eight methods were fitted to log values: a naive drift benchmark, a log-linear trend, Holt's linear exponential smoothing ETS(A,A,N), damped ETS(A,Ad,N), an automatically ordered ARIMA with drift (selected by AIC), the Theta method, and two machine-learning autoregressions on annual growth rates (ridge and gradient boosting), plus an equal-weight ensemble of the three best.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-12_28bb26",
+      "match": "Eight methods were fitted to log values: a naive drift benchmark, a log-linear trend, Holt's linear exponential smoothing ETS(A,A,N), damped ETS(A,Ad,N), an automatically ordered ARIMA with drift (selected by AIC), the Theta method, and two machine-learning autoregressions on annual growth rates (ridge and gradient boosting), plus an equal-weight ensemble of the three best.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Each was scored by rolling-origin cross-validation (expanding window, 6 origins, horizons 1--5 years) using mean absolute percentage error (MAPE), RMSE and the mean absolute scaled error (MASE).",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-12_28bb26",
+      "match": "Each was scored by rolling-origin cross-validation (expanding window, 6 origins, horizons 1--5 years) using mean absolute percentage error (MAPE), RMSE and the mean absolute scaled error (MASE).",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The model with the lowest MAPE produces the forecast; its 95\\% prediction intervals are split-conformal (95th percentile of absolute rolling-origin CV errors of the ensemble members).",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-02_e793bd",
+      "match": "The model with the lowest MAPE produces the forecast; its 95\\% prediction intervals are split-conformal (95th percentile of absolute rolling-origin CV errors of the ensemble members).",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The same competition selects the projection model for emissions intensity.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-12_28bb26",
+      "match": "The same competition selects the projection model for emissions intensity.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Finally, the emissions intensity of GDP, , is compared with national targets.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-12_28bb26",
+      "match": "Finally, the emissions intensity of GDP, , is compared with national targets.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "For a target reduction  relative to base year  to be reached in year  from the latest year , the required compound annual change is\n\nwhich is compared with the historical rate and with an ETS projection of .",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-12_28bb26",
+      "match": "For a target reduction  relative to base year  to be reached in year  from the latest year , the required compound annual change is\n\nwhich is compared with the historical rate and with an ETS projection of .",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Table provides a descriptive analysis of the key indicators for India.",
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-12_9840ec",
+      "match": "Table provides a descriptive analysis of the key indicators.",
+      "cosine": 0.916
+    },
+    {
+      "sentence": "The degree of decoupling between India's economic growth and CO2 emissions was analyzed using the Tapio (2005) elasticity method, which calculates the elasticity of CO2 emissions with respect to GDP over various periods.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-16_381edb",
+      "match": "The degree of decoupling between India's economic growth and CO2 emissions was analyzed using the Tapio (2005) elasticity method, which calculates the elasticity of CO2 emissions with respect to GDP over 5-year periods and the entire 1990-2022 window.",
+      "cosine": 0.82
+    },
+    {
+      "sentence": "The findings of this study support the hypotheses that India has shown relative but not absolute decoupling of CO2 emissions from GDP growth since 1990, with energy intensity being the main offsetting driver, and that the current trajectory is consistent with India's 2030 emissions-intensity target, but absolute emissions continue to rise.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-16_381edb",
+      "match": "The findings of this study support the hypotheses that India has shown relative but not absolute decoupling of CO2 emissions from GDP growth since 1990, with energy intensity being the main offsetting driver, and that the current trajectory is consistent with India's 2030 emissions-intensity target, but absolute emissions continue to rise.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "This supports H2, which suggests that falling energy intensity is the main offsetting driver, while carbon intensity of energy has barely improved due to coal dependence.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-06_3ffe00",
+      "match": "H2 suggests that falling energy intensity of GDP is the main offsetting driver, while carbon intensity of energy has barely improved due to coal dependence.",
+      "cosine": 0.879
+    },
+    {
+      "sentence": "Based on these findings, the following concrete solutions are proposed:\n\n1.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-06_3ffe00",
+      "match": "Based on these findings, the following concrete solutions are proposed:\n\n1.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Enhance Energy Efficiency: Policies should focus on improving energy efficiency across all sectors, particularly in the industrial and transportation sectors, to further reduce energy intensity of GDP.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-06_3ffe00",
+      "match": "Enhance Energy Efficiency: Policies should focus on improving energy efficiency across all sectors, particularly in the industrial and transportation sectors.",
+      "cosine": 0.92
+    },
+    {
+      "sentence": "This approach is supported by the literature, such as , which highlights the effectiveness of carbon pricing in driving emissions reductions.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-10_34f5ca",
+      "match": "This approach is supported by the literature, such as , which highlights the effectiveness of carbon pricing in driving emissions reductions.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The study on India's growth and CO2 emissions faces several limitations.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-10_34f5ca",
+      "match": "The study on India's growth and CO2 emissions faces several limitations.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "India's economic growth has shown relative decoupling from CO2 emissions since 1990, with a 76.99% increase in CO2 emissions compared to a 498.3% growth in GDP.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-10_34f5ca",
+      "match": "India's economic growth has shown relative decoupling from fossil CO2 emissions since 1990, with a 76.99% increase in CO2 emissions compared to a 498.3% growth in GDP.",
+      "cosine": 0.93
+    }
+  ],
+  "verdict": "FAIL",
+  "thresholds": "PASS if overall < 15%, no single source >= 5%, and at most 2 near-identical sentences (common editorial screening levels; each journal sets its own)."
+}

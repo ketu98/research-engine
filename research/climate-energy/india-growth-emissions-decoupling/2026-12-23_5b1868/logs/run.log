@@ -1,0 +1,56 @@
+2026-12-23 19:54:39,462 INFO research_engine.llm: LLM provider 'gemini' not available
+2026-12-23 19:54:39,462 INFO research_engine.llm: LLM provider 'groq' not available
+2026-12-23 19:54:39,507 WARNING research_engine.llm: GitHub Models probe failed: GitHub Models returned non-JSON (text/plain): 'OK\r\n'
+2026-12-23 19:54:39,508 INFO research_engine.llm: LLM provider 'github' not available
+2026-12-23 19:54:39,508 INFO research_engine.llm: LLM provider: ollama (qwen2.5:7b) -> fallbacks template
+2026-12-23 19:54:39,508 INFO research_engine: Study: India's Growth and CO2 Emissions: Relative Decoupling and the Coal Gap
+2026-12-23 19:54:41,423 INFO research_engine.sources: Fetched co2                252 rows from Our World in Data
+2026-12-23 19:54:41,532 INFO research_engine.sources: Fetched gdp                231 rows from Our World in Data
+2026-12-23 19:54:41,627 INFO research_engine.sources: Fetched population         252 rows from Our World in Data
+2026-12-23 19:54:41,731 INFO research_engine.sources: Fetched energy             245 rows from Our World in Data
+2026-12-23 19:54:41,829 INFO research_engine.sources: Fetched coal_co2           252 rows from Our World in Data
+2026-12-23 19:54:41,925 INFO research_engine.sources: Fetched co2_per_capita     252 rows from Our World in Data
+2026-12-23 19:54:42,056 INFO research_engine.sources: Fetched renew_share        245 rows from Our World in Data
+2026-12-23 19:54:42,110 INFO research_engine.sources: Fetched coal_share         245 rows from Our World in Data
+2026-12-23 19:54:42,165 INFO research_engine.sources: Fetched lowcarbon_elec     251 rows from Our World in Data
+2026-12-23 19:54:43,215 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-23 19:54:58,341 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-23 19:55:28,524 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-23 19:56:28,696 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'decoupling economic growth CO2 emissions India' (HTTPError)
+2026-12-23 19:56:29,790 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-23 19:56:44,907 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-23 19:57:15,006 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-23 19:58:15,188 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'Kaya identity LMDI decomposition CO2 emissions emerging economies' (HTTPError)
+2026-12-23 19:58:16,789 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-23 19:58:31,969 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-23 19:59:02,078 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-23 20:00:04,574 INFO research_engine: References: 25 (17 curated)
+2026-12-23 20:00:27,113 INFO research_engine: Figures: 8
+2026-12-23 22:18:35,999 WARNING research_engine: Removed 3 sentence(s) with unsupported numbers
+2026-12-23 22:22:04,085 INFO phonemizer: initializing backend espeak-1.52.0
+2026-12-23 22:22:11,251 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-23 22:22:15,088 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-23 22:22:26,600 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-23 22:22:40,768 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-23 22:22:42,726 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-23 22:22:49,801 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-23 22:22:55,294 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-23 22:22:59,814 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-23 22:23:03,519 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-23 22:23:08,051 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-23 22:23:15,437 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-23 22:23:17,312 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-23 22:23:19,765 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-23 22:23:22,514 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-23 22:23:27,271 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-23 22:23:43,285 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-23 22:23:48,738 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-23 22:23:51,249 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-23 22:23:56,905 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-23 22:24:04,005 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-23 22:24:11,187 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-23 22:24:13,309 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-23 22:24:16,500 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-23 22:24:35,068 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-23 22:34:15,549 INFO research_engine.explainer: Explainer videos: explainers/climate-energy/india-growth-emissions-decoupling/2026-12-23_5b1868 (346 s, landscape, portrait)
+2026-12-23 22:34:15,608 INFO research_engine: Done: research/climate-energy/india-growth-emissions-decoupling/2026-12-23_5b1868
