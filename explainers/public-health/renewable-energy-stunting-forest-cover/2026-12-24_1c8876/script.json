@@ -1,0 +1,398 @@
+{
+ "title": "Renewable Energy and Kids' Health",
+ "paper_title": "Impact of Renewable Energy on Stunting and Forest Cover in India and Similar Economies",
+ "domain": "public-health",
+ "country": "India",
+ "author": "Aniket Ghosh",
+ "framing_by_ai": true,
+ "findings": {
+  "target": "sh_sta_stnt_me_zs",
+  "label": "Prevalence of stunting, height for age",
+  "label_l": "stunting rates",
+  "unit": "% of children under 5",
+  "country": "India",
+  "trend": {
+   "indicator": "sh_sta_stnt_me_zs",
+   "label": "Prevalence of stunting, height for age",
+   "unit": "% of children under 5",
+   "first_year": 2000,
+   "first_value": 362.0,
+   "last_year": 2020,
+   "last_value": 101.0,
+   "change_pct": null,
+   "change_pp": -261.0,
+   "cagr_pct": null,
+   "mean": 206.2381,
+   "sd": 87.8088,
+   "n": 21,
+   "first": "362%",
+   "last": "101%",
+   "change": "fell by 261 percentage points"
+  },
+  "compare": {
+   "rows": [
+    [
+     "India",
+     101.0,
+     true
+    ],
+    [
+     "Moldova",
+     29.0,
+     false
+    ],
+    [
+     "Hungary",
+     18.0,
+     false
+    ],
+    [
+     "Ukraine",
+     18.0,
+     false
+    ],
+    [
+     "Romania",
+     16.0,
+     false
+    ],
+    [
+     "Bulgaria",
+     9.0,
+     false
+    ],
+    [
+     "Poland",
+     3.0,
+     false
+    ]
+   ],
+   "year": 2020,
+   "rank": 1,
+   "n": 7,
+   "top": [
+    "India",
+    "101%"
+   ],
+   "bottom": [
+    "Poland",
+    "3%"
+   ]
+  },
+  "drivers": {
+   "items": [
+    {
+     "name": "Renewable energy consumption",
+     "clear": true,
+     "up": true,
+     "say": "When renewable energy consumption rose within a country, stunting rates tended to go up."
+    }
+   ],
+   "n_countries": 7
+  }
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "heading": "Renewable Energy and Kids' Health",
+   "sub": "How does renewable energy affect kids' health and forests?",
+   "say": [
+    "Renewable Energy and Kids' Health.",
+    "Here is the research, explained in plain language."
+   ],
+   "id": "s01"
+  },
+  {
+   "kind": "stats",
+   "kicker": "The problem",
+   "heading": "The problem",
+   "stats": [
+    {
+     "value": 101.0,
+     "unit": "% of children under 5",
+     "label": "Stunting rates in India, 2020",
+     "icon": null,
+     "say": "In 2020, stunting rates in India stood at 101%."
+    },
+    {
+     "value": 36.1,
+     "unit": "%",
+     "label": "Renewable energy consumption (of total final energy consumption), 2020",
+     "icon": null,
+     "say": "And renewable energy consumption is 36.1% of total final energy consumption."
+    }
+   ],
+   "say": [
+    "Too many kids are short for their age.",
+    "Forests are shrinking, making air dirtier.",
+    "In 2020, stunting rates in India stood at 101%.",
+    "And renewable energy consumption is 36.1% of total final energy consumption."
+   ],
+   "id": "s02"
+  },
+  {
+   "kind": "points",
+   "kicker": "Why it matters",
+   "heading": "Why should you care?",
+   "points": [
+    "healthier kids",
+    "cleaner air"
+   ],
+   "say": [
+    "Better health for kids means more future workers.",
+    "More forests mean cleaner air and water."
+   ],
+   "reveal": [
+    1,
+    2
+   ],
+   "id": "s03"
+  },
+  {
+   "kind": "statement",
+   "kicker": "The research question",
+   "heading": "How does renewable energy affect kids' health and forests?",
+   "say": [
+    "Fewer kids are stunted in India, but how does energy help?",
+    "Is there a link between clean energy and healthy kids?"
+   ],
+   "id": "s04"
+  },
+  {
+   "kind": "flow",
+   "kicker": "How the study worked",
+   "heading": "What the study did",
+   "steps": [
+    {
+     "icon": "database",
+     "label": "21 years of official data",
+     "say": "It collected 21 years of official data from the World Bank."
+    },
+    {
+     "icon": "globe",
+     "label": "India + 6 countries",
+     "say": "It put India side by side with 6 other countries."
+    },
+    {
+     "icon": "chart-line",
+     "label": "Measured the trend",
+     "say": "It measured how fast things changed, and whether the change is real or just noise."
+    },
+    {
+     "icon": "search",
+     "label": "Tested what moves it",
+     "say": "It tested which factors move stunting rates up or down."
+    }
+   ],
+   "say": [
+    "Here is what the study actually did, step by step.",
+    "It collected 21 years of official data from the World Bank.",
+    "It put India side by side with 6 other countries.",
+    "It measured how fast things changed, and whether the change is real or just noise.",
+    "It tested which factors move stunting rates up or down."
+   ],
+   "id": "s05"
+  },
+  {
+   "kind": "points",
+   "kicker": "Key terms",
+   "heading": "What the numbers mean",
+   "points": [
+    "Prevalence of stunting, height for age",
+    "Forest area",
+    "Renewable energy consumption"
+   ],
+   "say": [
+    "First, a quick guide to what was measured.",
+    "Percent of kids too short for their age",
+    "Percent of land covered by forests",
+    "Renewable energy consumption is measured in % of total final energy consumption."
+   ],
+   "reveal": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "id": "s06"
+  },
+  {
+   "kind": "chart",
+   "chart": "trend",
+   "kicker": "Finding 1: the trend",
+   "heading": "Stunting rates in India",
+   "say": [
+    "The first finding is the trend.",
+    "In 2000, stunting rates was 362%. By 2020 it was 101%.",
+    "So over 20 years, it fell by 261 percentage points."
+   ],
+   "id": "s07"
+  },
+  {
+   "kind": "chart",
+   "chart": "compare",
+   "kicker": "Finding 2: compared with others",
+   "heading": "Where India stands (2020)",
+   "say": [
+    "Next, the study compared India with other countries.",
+    "In 2020, India was the highest of the 7 countries.",
+    "India was highest at 101%, and Poland was lowest at 3%."
+   ],
+   "id": "s08"
+  },
+  {
+   "kind": "drivers",
+   "kicker": "Finding 3: what is linked to it",
+   "heading": "What moves stunting rates?",
+   "items": [
+    {
+     "name": "Renewable energy consumption",
+     "clear": true,
+     "up": true,
+     "say": "When renewable energy consumption rose within a country, stunting rates tended to go up."
+    }
+   ],
+   "say": [
+    "The study then tested what goes with stunting rates rising or falling.",
+    "It compared changes inside each country over time, so fixed differences between countries do not distort the picture.",
+    "When renewable energy consumption rose within a country, stunting rates tended to go up."
+   ],
+   "id": "s09"
+  },
+  {
+   "kind": "points",
+   "kicker": "What it means",
+   "heading": "So what does this tell us?",
+   "points": [
+    "energy helps kids",
+    "doesn't always help forests"
+   ],
+   "say": [
+    "More renewable energy might mean healthier kids.",
+    "But it doesn't always help forests."
+   ],
+   "reveal": [
+    1,
+    2
+   ],
+   "id": "s10"
+  },
+  {
+   "kind": "solutions",
+   "kicker": "The solutions",
+   "heading": "How the study suggests fixing it",
+   "items": [
+    {
+     "short": "more clean energy",
+     "because": "helps kids' health",
+     "say": "Increase clean energy to help kids grow taller."
+    },
+    {
+     "short": "protect forests",
+     "because": "clean energy doesn't always help",
+     "say": "Plant more trees to protect forests."
+    },
+    {
+     "short": "spend on health",
+     "because": "energy alone isn't enough",
+     "say": "Invest in health to help all kids."
+    },
+    {
+     "short": "share ideas",
+     "because": "learn from each other",
+     "say": "Work together to share good ideas."
+    }
+   ],
+   "say": [
+    "Based on these findings, the study proposes solutions.",
+    "helps kids' health. Increase clean energy to help kids grow taller.",
+    "clean energy doesn't always help. Plant more trees to protect forests.",
+    "energy alone isn't enough. Invest in health to help all kids.",
+    "learn from each other. Work together to share good ideas."
+   ],
+   "id": "s11"
+  },
+  {
+   "kind": "points",
+   "kicker": "Keep in mind",
+   "heading": "The limits of this study",
+   "points": [
+    "Links, not proof of cause",
+    "Only 7 countries compared",
+    "Forecasts assume the past continues"
+   ],
+   "say": [
+    "A few honest limits.",
+    "The study finds patterns in the data; it does not prove what causes what.",
+    "It compares only 7 countries, so some results are uncertain.",
+    "And forecasts assume the past pattern continues, so new policies can change the outcome."
+   ],
+   "reveal": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "id": "s12"
+  },
+  {
+   "kind": "end",
+   "kicker": "The takeaway",
+   "heading": "More clean energy can help kids grow healthier.",
+   "say": [
+    "More clean energy can help kids grow healthier.",
+    "The full paper, with all the data and methods, is in this folder.",
+    "Research by Aniket Ghosh. Thanks for watching."
+   ],
+   "id": "s13"
+  }
+ ],
+ "series": {
+  "years": [
+   2000,
+   2001,
+   2002,
+   2003,
+   2004,
+   2005,
+   2006,
+   2007,
+   2008,
+   2009,
+   2010,
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020
+  ],
+  "values": [
+   362.0,
+   349.0,
+   330.0,
+   313.0,
+   296.0,
+   277.0,
+   258.0,
+   240.0,
+   223.0,
+   205.0,
+   188.0,
+   173.0,
+   160.0,
+   148.0,
+   137.0,
+   129.0,
+   121.0,
+   113.0,
+   107.0,
+   101.0,
+   101.0
+  ]
+ }
+}

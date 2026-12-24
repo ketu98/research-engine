@@ -1,0 +1,2 @@
+term,id,coef,se,p_value,ci95
+Renewable energy consumption (pp),eg_fec_rnew_zs,0.0176,0.0043,0.0,"[0.0091, 0.0261]"

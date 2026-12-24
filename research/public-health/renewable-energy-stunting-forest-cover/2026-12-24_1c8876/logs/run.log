@@ -1,0 +1,45 @@
+2026-12-24 19:45:00,847 INFO research_engine.llm: LLM provider 'gemini' not available
+2026-12-24 19:45:00,847 INFO research_engine.llm: LLM provider 'groq' not available
+2026-12-24 19:45:01,057 WARNING research_engine.llm: GitHub Models probe failed: GitHub Models returned non-JSON (text/plain): 'OK\r\n'
+2026-12-24 19:45:01,057 INFO research_engine.llm: LLM provider 'github' not available
+2026-12-24 19:45:01,057 INFO research_engine.llm: LLM provider: ollama (qwen2.5:7b) -> fallbacks template
+2026-12-24 19:45:01,057 INFO research_engine: Study: Impact of Renewable Energy on Stunting and Forest Cover in India and Similar Economies
+2026-12-24 19:45:19,992 INFO research_engine.sources: Fetched sh_sta_stnt_me_zs   147 rows from World Bank WDI
+2026-12-24 19:45:24,704 INFO research_engine.sources: Fetched ag_lnd_frst_zs     147 rows from World Bank WDI
+2026-12-24 19:46:54,818 INFO research_engine.sources: Retrying https://api.worldbank.org/v2/country/IND;BGR;HUN;MDA;POL;ROM;UKR/indicator/EG.FEC.RNEW.ZS in 15s (ReadTimeout)
+2026-12-24 19:47:10,740 INFO research_engine.sources: Fetched eg_fec_rnew_zs     147 rows from World Bank WDI
+2026-12-24 19:47:12,130 INFO research_engine.sources: Fetched sh_xpd_chex_gd_zs   147 rows from World Bank WDI
+2026-12-24 19:47:15,401 INFO research_engine.sources: Fetched sp_dyn_le00_in     147 rows from World Bank WDI
+2026-12-24 19:47:16,520 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-24 19:47:31,795 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-24 19:48:01,950 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-24 19:49:02,110 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'renewable energy stunting impact' (HTTPError)
+2026-12-24 19:49:04,670 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-24 19:49:19,805 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-24 19:49:49,952 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-24 19:50:50,142 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'renewable energy forest cover impact' (HTTPError)
+2026-12-24 19:51:36,234 INFO research_engine.sources: Retrying https://export.arxiv.org/api/query in 15s (HTTPError)
+2026-12-24 19:51:51,432 INFO research_engine.sources: Retrying https://export.arxiv.org/api/query in 30s (HTTPError)
+2026-12-24 19:52:52,314 INFO research_engine.sources: Retrying https://export.arxiv.org/api/query in 60s (HTTPError)
+2026-12-24 19:53:52,543 WARNING research_engine.sources.literature: arxiv unavailable for 'renewable energy forest cover impact' (HTTPError)
+2026-12-24 19:53:53,807 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-24 19:54:09,001 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-24 19:54:39,135 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-24 19:55:39,308 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'India renewable energy public health' (HTTPError)
+2026-12-24 19:55:39,547 INFO research_engine.sources: Retrying https://export.arxiv.org/api/query in 15s (HTTPError)
+2026-12-24 19:56:10,136 INFO research_engine.sources: Retrying https://export.arxiv.org/api/query in 30s (HTTPError)
+2026-12-24 19:56:40,320 INFO research_engine.sources: Retrying https://export.arxiv.org/api/query in 60s (HTTPError)
+2026-12-24 19:57:55,720 WARNING research_engine.sources.literature: arxiv unavailable for 'India renewable energy public health' (HTTPError)
+2026-12-24 19:57:55,722 INFO research_engine: References: 25 (0 curated)
+2026-12-24 19:57:57,199 INFO research_engine: Figures: 2
+2026-12-24 20:26:17,148 WARNING research_engine: Removed 2 sentence(s) with unsupported numbers
+2026-12-24 20:27:42,021 INFO phonemizer: initializing backend espeak-1.52.0
+2026-12-24 20:27:44,507 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-24 20:27:45,715 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-24 20:27:57,885 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-24 20:27:59,642 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-24 20:28:02,339 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-24 20:28:04,516 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-24 20:28:13,397 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-24 20:31:44,188 INFO research_engine.explainer: Explainer videos: explainers/public-health/renewable-energy-stunting-forest-cover/2026-12-24_1c8876 (187 s, landscape, portrait)
+2026-12-24 20:31:44,235 INFO research_engine: Done: research/public-health/renewable-energy-stunting-forest-cover/2026-12-24_1c8876

@@ -1,0 +1,77 @@
+[
+  {
+    "indicator": "SH.STA.MMRT",
+    "label": "Prevalence of stunting, height for age",
+    "unit": "% of children under 5",
+    "status": "ok",
+    "rows": 147,
+    "years": [
+      2000,
+      2020
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGR;HUN;MDA;POL;ROM;UKR/indicator/SH.STA.MMRT",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-24T19:45:19"
+  },
+  {
+    "indicator": "AG.LND.FRST.ZS",
+    "label": "Forest area",
+    "unit": "% of land area",
+    "status": "ok",
+    "rows": 147,
+    "years": [
+      2000,
+      2020
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGR;HUN;MDA;POL;ROM;UKR/indicator/AG.LND.FRST.ZS",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-24T19:45:24"
+  },
+  {
+    "indicator": "EG.FEC.RNEW.ZS",
+    "label": "Renewable energy consumption",
+    "unit": "% of total final energy consumption",
+    "status": "ok",
+    "rows": 147,
+    "years": [
+      2000,
+      2020
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGR;HUN;MDA;POL;ROM;UKR/indicator/EG.FEC.RNEW.ZS",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-24T19:47:10"
+  },
+  {
+    "indicator": "SH.XPD.CHEX.GD.ZS",
+    "label": "Current health expenditure",
+    "unit": "% of GDP",
+    "status": "ok",
+    "rows": 147,
+    "years": [
+      2000,
+      2020
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGR;HUN;MDA;POL;ROM;UKR/indicator/SH.XPD.CHEX.GD.ZS",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-24T19:47:12"
+  },
+  {
+    "indicator": "SP.DYN.LE00.IN",
+    "label": "Life expectancy at birth",
+    "unit": "years",
+    "status": "ok",
+    "rows": 147,
+    "years": [
+      2000,
+      2020
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGR;HUN;MDA;POL;ROM;UKR/indicator/SP.DYN.LE00.IN",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-24T19:47:15"
+  }
+]

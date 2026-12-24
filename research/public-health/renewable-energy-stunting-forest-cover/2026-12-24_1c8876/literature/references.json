@@ -1,0 +1,433 @@
+[
+  {
+    "title": "Cost, environmental impact, and resilience of renewable energy under a changing climate: a review",
+    "authors": [
+      "Ahmed Ibrahim Osman",
+      "Lin Chen",
+      "Mingyu Yang",
+      "Goodluck Msigwa",
+      "Mohamed R. F. Farghali",
+      "Samer Fawzy"
+    ],
+    "year": 2022,
+    "venue": "Environmental Chemistry Letters",
+    "doi": "10.1007/s10311-022-01532-8",
+    "url": "https://doi.org/10.1007/s10311-022-01532-8",
+    "abstract": "Energy derived from fossil fuels contributes significantly to global climate change, accounting for more than 75% of global greenhouse gas emissions and approximately 90% of all carbon dioxide emissions. Alternative energy from renewable sources must be utilized to decarbonize the energy sector. However, the adverse effects of climate change, such as increasing temperatures, extreme winds, rising sea levels, and decreased precipitation, may impact renewable energies. Here we review renewable energies with a focus on costs, the impact of climate on renewable energies, the impact of renewable energies on the environment, economy, and on decarbonization in different countries. We focus on solar, wind, biomass, hydropower, and geothermal energy. We observe that the price of solar photovoltaic energy has declined from $0.417 in 2010 to $0.048/kilowatt-hour in 2021. Similarly, prices have declined by 68% for onshore wind, 60% for offshore wind, 68% for concentrated solar power, and 14% for biomass energy. Wind energy and hydropower production could decrease by as much as 40% in some regions due to climate change, whereas solar energy appears the least impacted energy source. Climate change can also modify biomass productivity, growth, chemical composition, and soil microbial communities. Hydroelectric power plants are the most damaging to the environment; and solar photovoltaics must be carefully installed to reduce their impact. Wind turbines and biomass power plants have a minimal environmental impact; therefore, they should be implemented extensively. Renewable energy sources could decarbonize 90% of the electricity industry by 2050, drastically reducing carbon emissions, and contributing to climate change mitigation. By establishing the zero carbon emission decarbonization concept, the future of renewable energy is promising, with the potential to replace fossil fuel-derived energy and limit global temperature rise to 1.5 °C by 2050.",
+    "cited_by": 1412,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "osman2022cost"
+  },
+  {
+    "title": "Towards Sustainable Energy: A Systematic Review of Renewable Energy Sources, Technologies, and Public Opinions",
+    "authors": [
+      "Atika Qazi",
+      "H. Fayaz",
+      "Nasrudin Abd Rahim",
+      "Glenn Hardaker",
+      "Daniyal Alghazzawi",
+      "Khaled Bashir Shaban"
+    ],
+    "year": 2019,
+    "venue": "IEEE Access",
+    "doi": "10.1109/access.2019.2906402",
+    "url": "https://doi.org/10.1109/access.2019.2906402",
+    "abstract": "The use of renewable energy resources, such as solar, wind, and biomass will not diminish their availability. Sunlight being a constant source of energy is used to meet the ever-increasing energy need. This review discusses the world's energy needs, renewable energy technologies for domestic use, and highlights public opinions on renewable energy. A systematic review of the literature was conducted from 2009 to 2018. During this process, more than 300 articles were classified and 42 papers were filtered for critical review. The literature analysis showed that despite serious efforts at all levels to reduce reliance on fossil fuels by promoting renewable energy as its alternative, fossil fuels continue to contribute 73.5% to the worldwide electricity production in 2017. Conversely, renewable sources contributed only 26.5%. Furthermore, this study highlights that the lack of public awareness is a major barrier to the acceptance of renewable energy technologies. The results of this study show that worldwide energy crises can be managed by integrating renewable energy sources in the power generation. Moreover, in order to facilitate the development of renewable energy technologies, this systematic review has highlighted the importance of public opinion and performed a real-time analysis of public tweets. This example of tweet analysis is a relatively novel initiative in a review study that will seek to direct the attention of future researchers and policymakers toward public opinion and recommend the implications to both academia and industries.",
+    "cited_by": 1406,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "qazi2019towards"
+  },
+  {
+    "title": "Renewable energy for sustainable development in India: current status, future prospects, challenges, employment, and investment opportunities",
+    "authors": [
+      "Charles Rajesh Kumar. J",
+      "M. A. Majid"
+    ],
+    "year": 2020,
+    "venue": "Energy, Sustainability and Society",
+    "doi": "10.1186/s13705-019-0232-1",
+    "url": "https://doi.org/10.1186/s13705-019-0232-1",
+    "abstract": "The primary objective for deploying renewable energy in India is to advance economic development, improve energy security, improve access to energy, and mitigate climate change. Sustainable development is possible by use of sustainable energy and by ensuring access to affordable, reliable, sustainable, and modern energy for citizens. Strong government support and the increasingly opportune economic situation have pushed India to be one of the top leaders in the world’s most attractive renewable energy markets. The government has designed policies, programs, and a liberal environment to attract foreign investments to ramp up the country in the renewable energy market at a rapid rate. It is anticipated that the renewable energy sector can create a large number of domestic jobs over the following years. This paper aims to present significant achievements, prospects, projections, generation of electricity, as well as challenges and investment and employment opportunities due to the development of renewable energy in India. In this review, we have identified the various obstacles faced by the renewable sector. The recommendations based on the review outcomes will provide useful information for policymakers, innovators, project developers, investors, industries, associated stakeholders and departments, researchers, and scientists.",
+    "cited_by": 1201,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "j2020renewable"
+  },
+  {
+    "title": "Status of solar wind renewable energy in India",
+    "authors": [
+      "Vikas Khare",
+      "Savita Nema",
+      "Prashant Baredar"
+    ],
+    "year": 2013,
+    "venue": "Renewable and Sustainable Energy Reviews",
+    "doi": "10.1016/j.rser.2013.06.018",
+    "url": "https://doi.org/10.1016/j.rser.2013.06.018",
+    "abstract": "There are some specific constraints that hinder the development of solar and wind energy system in India. However, India has adequate sunshine and balanced wind speed. Hence there is greater opportunity for extension of solar and wind energy system in the Indian scenario along with enough future scope for these renewable sources through “Grid Parity”. The aim of this paper is to present in a coherent and integrated way the major constraints hampering the development of renewable energy in India.",
+    "cited_by": 389,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "khare2013status"
+  },
+  {
+    "title": "Renewable energy present status and future potentials in India: An overview",
+    "authors": [
+      "Subhashish Dey",
+      "Anduri Sreenivasulu",
+      "G.T.N. Veerendra",
+      "K. Venkateswara Rao",
+      "Siva Shanmukha Anjaneya Babu Padavala"
+    ],
+    "year": 2022,
+    "venue": "Innovation and Green Development",
+    "doi": "10.1016/j.igd.2022.100006",
+    "url": "https://doi.org/10.1016/j.igd.2022.100006",
+    "abstract": "Energy is ability or capacity to do work. The renewable energy sources are non-conventional and environmental friendly in nature. The renewable energy technology is a direct substitute of recent technology. With the help of renewable energy we can save more energy, make better environment by the replacement of fossil fuels. In the last two to three decades the environmental related problems are more created therefore the application of renewable energy technology is highly applicable for better environmental conditions. As the world population increases therefore the energy consumptions are also increases day by day so that we need to move alternative source of energy. Accounting for different types of renewable energy, this study evaluates the energy mix evolution in relation to a country's development level (proxied by real GDP per capita). Indian renewable energy sector is the fourth most attractive renewable energy market in the world. The Government of India is committed to increase the use of clean energy sources and is already undertaking various large-scale sustainable power projects and promoting green energy highly. The relation between renewable energy and sustainable development and their future scopes are broadly discussed in this paper. The estimated results asserted that renewable energy output, energy efficiency, economic growth and carbon emissions are the significant factors of renewable energy consumption. Further, this study suggests increased investment in renewable energy output, the energy efficiency sector and environmentally related technological innovation to encourage renewable energy consumption.",
+    "cited_by": 361,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "dey2022renewable"
+  },
+  {
+    "title": "The Potential and Status of Renewable Energy Development in Malaysia",
+    "authors": [
+      "Wan Syakirah Wan Abdullah",
+      "Miszaina Osman",
+      "Mohd Zainal Abidin Ab Kadir",
+      "Renuga Verayiah"
+    ],
+    "year": 2019,
+    "venue": "Energies",
+    "doi": "10.3390/en12122437",
+    "url": "https://doi.org/10.3390/en12122437",
+    "abstract": "The Malaysian Government has set an ambitious target to achieve a higher penetration of Renewable Energy (RE) in the Malaysian energy mix. To date, Malaysia has approximately 2% of its energy coming from RE generation sources compared to the total generation mix and targets achieving 20% penetration by 2025. The current energy mix for Malaysia power generation is mainly provided by natural gas and coal. The discussion will cover the traditional sources of generation including natural gas, coal and big hydro stations. In addition, the paper will cover in depth the potential of RE in the country, challenges, and opportunities in this sector. This study can give an initial evaluation of the Malaysian energy industry, especially for RE and can initiate further research and development in this area in order to support the Government target to achieve RE target of 20% by 2025.",
+    "cited_by": 261,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "abdullah2019potential"
+  },
+  {
+    "title": "The state of renewable energy development in South Africa: An overview",
+    "authors": [
+      "Olusola Akinbami",
+      "Samuel Ranti Oke",
+      "Michael Oluwatosin Bodunrin"
+    ],
+    "year": 2021,
+    "venue": "Alexandria Engineering Journal",
+    "doi": "10.1016/j.aej.2021.03.065",
+    "url": "https://doi.org/10.1016/j.aej.2021.03.065",
+    "abstract": "The rising energy demand has started to overwhelm the existing power generating plants in South Africa. Also, the conventional electricity generating plants are largely responsible for the high greenhouse gas emissions recorded in the country. In an attempt to mitigate CO2 emissions and provide reliable electricity for its people, South Africa is gradually developing its renewable energy sector. This review chronicles electricity generation in South Africa from inception to date. It examines the current state of electricity generation and the development of the biomass, wind and solar energy industry in South Africa. Additionally, the growth of renewable energy technologies is discussed and recommendations are suggested on the steps that can further drive the integration of renewable energy technologies into the present energy mix of the country.",
+    "cited_by": 250,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "akinbami2021state"
+  },
+  {
+    "title": "Impact of renewable energy utilization and artificial intelligence in achieving sustainable development goals",
+    "authors": [
+      "M. A. Hannan",
+      "Ali Qasem Al-Shetwi",
+      "Pin Jern Ker",
+      "Rawshan Ara Begum",
+      "Muhamad Mansor",
+      "M. S. Abd Rahman"
+    ],
+    "year": 2021,
+    "venue": "Energy Reports",
+    "doi": "10.1016/j.egyr.2021.08.172",
+    "url": "https://doi.org/10.1016/j.egyr.2021.08.172",
+    "abstract": "Many countries around the world are planning to reach 100% renewable energy use by 2050. In this context and due to the recent sharp increase in RE utilization in the global energy mix along with its progressive impact on the world energy sector, the evaluation and investigation of its effect on achieving sustainable development goals are not covered sufficiently. Moreover, an assessment of the emerging role of artificial intelligence for renewable energy utilization toward achieving SDGs is conducted. A total of 17 SDGs were divided into three groups, namely, environment, society, and economy, as per the three key pillars of sustainable development. Renewable energy has a positive impact toward achieving 75 targets across all sustainable development goals by using an expert elicitation method-based consensus. However, it may negatively affect the accomplishment of the 27 targets. In addition, artificial intelligence can help renewable energy enable the attainment of 42 out of 169 targets. However, with the current exponential growth of renewable energy share and artificial intelligence development and addressing certain present limitations, this impact may cover additional targets in the future. Nevertheless, recent research foci overlook essential aspects. The exponential growth of renewable energy share and rapid evolution of artificial intelligence need to be accompanied through the requisite regulatory insight and technology regulation to cover additional targets in the future.",
+    "cited_by": 241,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "hannan2021impact"
+  },
+  {
+    "title": "The dynamic impact of non-renewable and renewable energy on carbon dioxide emissions and ecological footprint in Indonesia",
+    "authors": [
+      "Ghalieb Mutig Idroes",
+      "Irsan Hardi",
+      "Md. Hasanur Rahman",
+      "Mohd Afjal",
+      "Teuku Rizky Noviandy",
+      "Rinaldi Idroes"
+    ],
+    "year": 2024,
+    "venue": "Carbon Research",
+    "doi": "10.1007/s44246-024-00117-0",
+    "url": "https://doi.org/10.1007/s44246-024-00117-0",
+    "abstract": "The global trend of environmental degradation, marked by escalating carbon dioxide (CO 2) emissions and expanding ecological footprints, poses a significant risk to the planet and leads to global warming. This decline in the environment is primarily attributed to the extensive use of non-renewable energy sources and substantial economic activities. This study investigates the dynamic impact of non-renewable energy (coal, gas, and oil), renewable energy, economic growth, and capital formation on CO 2 emissions and the ecological footprint in Indonesia spanning from 1965–2022. Employing Fully Modified Ordinary Least Squares (FMOLS), Ordinary Least Squares (DOLS), and a robustness test with Canonical Cointegrating Regression (CCR) techniques, we seek to establish long-term associations among the studied variables. Preliminary findings, supported by our primary models, reveal that every increase in coal and gas directly results in higher CO 2 emissions but does not affect ecological footprints. Conversely, every increase in oil affects the rise of ecological footprints but not CO 2 emissions. Meanwhile, the rise in renewable energy will reduce both CO 2 emissions and ecological footprints, consequently enhancing Indonesia's environmental quality. Furthermore, increasing economic growth will increase both CO 2 emissions and ecological footprint, while the rise in capital formation reduces the ecological footprint. The Granger causality test showed unidirectional causality from CO 2 emissions to renewable energy and also revealed bidirectional causality between ecological footprint and renewable energy. This study clarifies the patterns of energy emissions in Indonesia and provides policymakers with recommendations for maintaining environmental sustainability, including investing in renewable energy use and transitioning away from non-renewable energy, given the pressing climate challenges and the goal of achieving carbon neutrality.",
+    "cited_by": 182,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "idroes2024dynamic"
+  },
+  {
+    "title": "Wind Energy Scenario, Success and Initiatives towards Renewable Energy in India—A Review",
+    "authors": [
+      "Upma Singh",
+      "Mohammad Rizwan",
+      "Hasmat Malik",
+      "Fausto Pedro García Márquez"
+    ],
+    "year": 2022,
+    "venue": "Energies",
+    "doi": "10.3390/en15062291",
+    "url": "https://doi.org/10.3390/en15062291",
+    "abstract": "Power generation using wind has been extensively utilised, with substantial capacity add-on worldwide, during recent decades. The wind power energy sector is growing, and has turned into a great source of renewable power production. In the past decades of the 21st century, the capacity of installed wind energy has almost doubled every three years. This review paper presents the crucial facets and advancement strategies that were approved and adopted by the Government of India for intensifying the country’s own power safety, by the appropriate use of existing power sources. From India’s viewpoint, wind energy is not only utilized for power production but also to provide power in a more economical way. The particulars of India’s total energy production, contributions of numerous renewable sources and their demand are also encompassed in this paper. After an exhaustive review of the literature, detailed facts have been identified about the present position of wind energy, with an emphasis on government achievements, targets, initiatives, and various strategic advances in the wind power sector. Wind power potential is discussed, which can assist renewable power companies to select efficient and productive locations. All analyses carried out in this paper will be incredibly valuable to future renewable energy investors and researchers. The current scenario of wind power production in India is also paralleled with that of other globally prominent countries.",
+    "cited_by": 151,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "singh2022wind"
+  },
+  {
+    "title": "Review of the impact of renewable energy development on the environment and nature conservation in Southeast Asia",
+    "authors": [
+      "Santi Pratiwi",
+      "Nataly Juerges"
+    ],
+    "year": 2020,
+    "venue": "Energy, Ecology and Environment",
+    "doi": "10.1007/s40974-020-00166-2",
+    "url": "https://doi.org/10.1007/s40974-020-00166-2",
+    "abstract": "Renewable energy development is growing rapidly due to vast population growth and the limited availability of fossil fuels in Southeast Asia. Located in a tropical climate and within the Ring of Fire, this region has great potential for a transition toward renewable energy utilization. However, numerous studies have found that renewable energy development has a negative impact on the environment and nature conservation. This article presents a systematic literature review of the impact of renewable energy development on the environmental and nature conservation in Southeast Asia. Based on a review of 132 papers and reports, this article finds that the most reported negative impact of renewable energy development comes from hydropower, biofuel production, and geothermal power plants. Solar and wind power might also have a negative impact, albeit one less reported on than that of the other types of renewable energy. The impact was manifested in environmental pollution, biodiversity loss, habitat fragmentation, and wildlife extinction. Thus, renewable energy as a sustainable development priority faces some challenges. Government action in integrated policymaking will help minimize the impact of renewable energy development.",
+    "cited_by": 114,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "pratiwi2020review"
+  },
+  {
+    "title": "Renewable Energy and Land Use in India: A Vision to Facilitate Sustainable Development",
+    "authors": [
+      "Joseph M. Kiesecker",
+      "Sharon Baruch‐Mordo",
+      "Mike Heiner",
+      "Dhaval Negandhi",
+      "James R. Oakleaf",
+      "Christina Marie Kennedy"
+    ],
+    "year": 2019,
+    "venue": "Sustainability",
+    "doi": "10.3390/su12010281",
+    "url": "https://doi.org/10.3390/su12010281",
+    "abstract": "India has committed to reduce emissions with a goal to increase renewable energy production to 175 gigawatts (GW) by 2022. Achieving this objective will involve rapidly increasing the deployment of solar and wind energy, while at the same time addressing the related challenges of the financing requirements, environment impacts, and power grid integration. Developing energy on lands degraded by human activities rather than placing new infrastructure within natural habitats or areas of high production agriculture would reduce cumulative impacts and minimize land use conflicts. We estimated that converted lands have the potential capacity of 1789 GW across India, which is >10 times the 2022 goals. At the same time, the total land footprint needed to meet India’s 2022 renewable energy target is large, ranging from ~55,000 to 125,000 km2, which is roughly the size of Himachal Pradesh or Chhattisgarh, respectively. If renewable energy is advanced with the singular aim of maximizing resource potential, approximately 6700–11,900 km2 of forest land and 24,100–55,700 km2 of agricultural land could be impacted. Subsidies and incentive programs aimed at promoting low-impact renewable energy deployment and establishing mitigation obligations that raise costs for projects that create land-impacts could improve the public support for renewable energy.",
+    "cited_by": 106,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "kiesecker2019renewable"
+  },
+  {
+    "title": "Microalgae-bacteria nexus for environmental remediation and renewable energy resources: Advances, mechanisms and biotechnological applications",
+    "authors": [
+      "Rediat Abate",
+      "Yoong-Sin Oon",
+      "Yoong-Ling Oon",
+      "Yonghong Bi"
+    ],
+    "year": 2024,
+    "venue": "Heliyon",
+    "doi": "10.1016/j.heliyon.2024.e31170",
+    "url": "https://doi.org/10.1016/j.heliyon.2024.e31170",
+    "abstract": "Microalgae and bacteria, known for their resilience, rapid growth, and proximate ecological partnerships, play fundamental roles in environmental and biotechnological advancements. This comprehensive review explores the synergistic interactions between microalgae and bacteria as an innovative approach to address some of the most pressing environmental issues and the demands of clean and renewable freshwater and energy sources. Studies indicated that microalgae-bacteria consortia can considerably enhance the output of biotechnological applications; for instance, various reports showed during wastewater treatment the COD removal efficiency increased by 40%-90.5 % due to microalgae-bacteria consortia, suggesting its great potential amenability in biotechnology. This review critically synthesizes research works on the microalgae and bacteria nexus applied in the advancements of renewable energy generation, with a special focus on biohydrogen, reclamation of wastewater and desalination processes. The mechanisms of underlying interactions, the environmental factors influencing consortia performance, and the challenges and benefits of employing these bio-complexes over traditional methods are also discussed in detail. This paper also evaluates the biotechnological applications of these microorganism consortia for the augmentation of biomass production and the synthesis of valuable biochemicals. Furthermore, the review sheds light on the integration of microalgae-bacteria systems in microbial fuel cells for concurrent energy production, waste treatment, and resource recovery. This review postulates microalgae-bacteria consortia as a sustainable and efficient solution for clean water and energy, providing insights into future research directions and the potential for industrial-scale applications.",
+    "cited_by": 104,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "abate2024microalgae"
+  },
+  {
+    "title": "The influences of renewable energy, globalization, technological innovations, and forests on emission reduction in Colombia",
+    "authors": [
+      "Asif Raihan"
+    ],
+    "year": 2023,
+    "venue": "Innovation and Green Development",
+    "doi": "10.1016/j.igd.2023.100071",
+    "url": "https://doi.org/10.1016/j.igd.2023.100071",
+    "abstract": "The utilization of fossil fuels and deforestation are the primary causes of global warming and climate change. Innovation is therefore essential to achieve green energy and sustainable development. As part of the Paris Agreement, Colombia has pledged to cut 51% of its emissions by 2030 and achieve net zero emissions by 2050. Thus, the present study examined the emission reduction potential of economic growth, renewable energy utilization, globalization, technological innovations, and forests in Colombia by employing the Dynamic Ordinary Least Squares (DOLS) technique utilizing time series data from 1990 to 2020. The empirical results revealed that a rise in economic growth is connected with a boost in emissions, while a boost in the consumption of renewable energy, technical innovation, globalization, and forest cover might cut Colombia's carbon emissions in the long run. Furthermore, a credibility test was conducted by utilizing total greenhouse gas emissions as other measurements of emission reduction. The DOLS results are stable while applying the fully modified least squares (FMOLS) and canonical cointegrating regression (CCR) techniques. This article includes policy ideas aiming at a low-carbon economy, promotion of renewable energy, financing technical innovation, globalization, and sustainable forest management to meet Colombia's goal of emission reduction.",
+    "cited_by": 103,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "raihan2023influences"
+  },
+  {
+    "title": "A Survey of Renewable Energy Sources and their Contribution to Sustainable Development",
+    "authors": [
+      "Anandakumar Haldorai"
+    ],
+    "year": 2022,
+    "venue": "Journal of Enterprise and Business Intelligence",
+    "doi": "10.53759/5181/jebi202202021",
+    "url": "https://doi.org/10.53759/5181/jebi202202021",
+    "abstract": "Many nations must undergo economic growth, and this will inevitably lead to a rise in population, both of which will have consequences for the natural environment. This is due to the fact that producing energy (whether for electricity, cooling, heating or power for transportation motors and other applications) is an ecologically inefficient and wasteful activity that contributes to pollution. Considered crucial to the creation of prosperity, energy is widely recognized as an important factor in economic growth. It has a crucial role in alleviating poverty and fostering long-term growth. It has a beneficial impact on social, economic, and environmental development in areas such as livelihoods, water availability, agricultural production, health, population levels, educational equity, and addressing the needs of women and girls. Due to this, energy resources are crucial for every nation on Earth. This paper provides a discussion of the benefits to the economy, environmental effects (including on global warming), pros and cons, and methods for optimal utilization with regards to renewable energy sources and their role in sustainable development.",
+    "cited_by": 42,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "haldorai2022survey"
+  },
+  {
+    "title": "An Investigation on the Prospects, Challenges and Policy Consequences of Renewable Energy Technology Development for India’s Environmental Sustainability",
+    "authors": [
+      "Asif Raihan",
+      "Tapan Kumar Sarker",
+      "Grzegorz Zimon"
+    ],
+    "year": 2024,
+    "venue": "WSEAS TRANSACTIONS ON ENVIRONMENT AND DEVELOPMENT",
+    "doi": "10.37394/232015.2024.20.35",
+    "url": "https://doi.org/10.37394/232015.2024.20.35",
+    "abstract": "This study aims to comprehensively analyze the status and prospects of renewable energies in India. India ranks third globally in terms of renewable energy production. India’s population and economic growth are fueling increasing energy demand. Renewable energy has emerged as a viable solution for addressing the energy crisis and environmental issues, replacing fossil fuels. The Indian government is actively promoting and pursuing large-scale renewable energy projects as part of its commitment to increase the utilization of renewable energies. This paper analyzes the complexities of India’s renewable energy industry, focusing on its substantial growth and the government’s proactive efforts to promote a greener energy mix. By 2023, renewable energy sources constituted over 40% of India’s overall energy capacity, amounting to approximately 169 GW. The figure comprises 64 GW of solar electricity, 52 GW of hydropower, 42 GW of wind energy, and 11 GW of biofuels. Rajasthan possesses the greatest potential for renewable energy in India, representing approximately 20% of the nation’s overall capacity. The article explores the interdependent relationship between renewable energies and Sustainable Development Goals (SDGs), such as poverty reduction, gender equality, improved health, and environmental preservation. The research not only presents empirical data on India’s renewable energy capabilities but also offers policy recommendations to facilitate a transition from fossil fuels to renewable energies. These recommendations address economic, social, and environmental aspects. The article outlines a strategic plan for India’s sustainable energy future, emphasizing the importance of robust government regulations, private sector investments, international collaboration, and public awareness initiatives. This study contributes to the ongoing discussion on renewable energy adoption in India by providing a strategic and practical framework. This study provides valuable insights for policymakers, researchers, and industry competitors regarding energy transition and environmental sustainability.",
+    "cited_by": 33,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "raihan2024investigation"
+  },
+  {
+    "title": "Achievement of SDGS globally in biodiversity conservation and reduction of greenhouse gas emissions by using green energy and maintaining forest cover",
+    "authors": [
+      "Ramesh Prasad Bhatt"
+    ],
+    "year": 2023,
+    "venue": "GSC Advanced Research and Reviews",
+    "doi": "10.30574/gscarr.2023.17.3.0421",
+    "url": "https://doi.org/10.30574/gscarr.2023.17.3.0421",
+    "abstract": "The global partnership for sustainable development is well-positioned to combat climate change and its impacts on ecosystems and biodiversity, aligning with the Sustainable Development Goals (SDGs) on climate, oceans, marine resources, forests, biodiversity, and land degradation. This study has assessed and evaluated the status of global forests and biodiversity, greenhouse emissions, and global energy perspectives, synthesizing track progress on goals 13 and 15 targets focusing on climate change trends, forest cover, and biodiversity status. Review and analysis of global forest resource and biodiversity assessment, GHG emission inventories, verification of CO2 measurement, statistical review of world energy and renewables contributions to reduction of GHG emissions, and applying quantitative data on environmental change to identify impact and implications showed that the targeted SDG goals are able to address the issues needed to build climate resilience: maintaining forests and biodiversity, achieving zero emissions, and adopting renewables. Forests, which cover 31% of the world's land surface, provide habitat, clean air and water, and help mitigate climate change. However, 13 million hectares are lost each year, resulting in the desertification of 3.6 billion hectares. The world's tree stock has decreased slightly due to a decrease in forest area, with 8% of 8,300 animal breeds extinct and 22% on the verge of extinction, highlighting the importance of sustainable ecosystem management and biodiversity conservation. Global GHG emissions are expected to rise slightly in 2021 to 8 GtCO2e, comparable to or exceeding 2019 levels, and global temperatures could rise over 1.5°C by 2030. Human activities, including greenhouse gas emissions, contribute to global warming, with surface temperatures rising 1.1°C between 2011 and 2020. Mitigation policies expand, but warming may exceed 1.5°C by 2030. The world faces challenges in achieving climate change goals, necessitating increased ambition and implementation. Integrating climate action and sustainable development using renewable energy sources like bioenergy, solar, geothermal, hydropower, and wind is the most effective approach.",
+    "cited_by": 33,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "bhatt2023achievement"
+  },
+  {
+    "title": "Renewable energy, forest cover, export diversification, and ecological footprint: a machine learning application in moderating eco-innovations on agriculture in the BRICS-T economies",
+    "authors": [
+      "Hemachandra Padhan",
+      "Sudeshna Ghosh",
+      "Shawkat M. Hammoudeh"
+    ],
+    "year": 2023,
+    "venue": "Environmental Science and Pollution Research",
+    "doi": "10.1007/s11356-023-27973-4",
+    "url": "https://doi.org/10.1007/s11356-023-27973-4",
+    "abstract": "According to UN Climate Change Conference (UNFCCC, 2022), COP26 summit the global leaders urged the nations to develop the production capability and enhance the domestic capacity through technological progression and structural transformation. The set of BRICS-T economies (Brazil, Russia, India, China, South Africa and Turkey) account for 43 per cent of the global population and occupy around 30 per cent of land area across the global landscape in 2017. Additionally, they account for about 40 per cent of global greenhouse gas emissions in 2017. Therefore, this study investigates the role of renewable energy, export diversification on ecological footprint for BRICS-T countries over a period of 1990–2019. This study also examines the moderating effect of ecological-innovation on agriculture in BRICS-T countries. We use the parametric and non-parametric econometrics techniques to empirically imply the relationship between these series. According to Augmented Mean Group and Kernel Regularized Least Square methods, the role of economic growth, agriculture, export diversification, ecological innovation and the moderating effect of ecological innovations on agriculture impact the ecological footprint in the long-run respectively. Indeed, non-parametric time-varying panel data models with fixed effects is used to check the robustness. The policy insights have been explained in the conclusion section. JEL classification : Q57; Q2; Q55; C14; C01",
+    "cited_by": 33,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "padhan2023renewable"
+  },
+  {
+    "title": "The Impact of Renewable Energy on the Economy of Lithuania",
+    "authors": [
+      "Ignas Valodka",
+      "Gitana Valodkienė"
+    ],
+    "year": 2015,
+    "venue": "Procedia - Social and Behavioral Sciences",
+    "doi": "10.1016/j.sbspro.2015.11.414",
+    "url": "https://doi.org/10.1016/j.sbspro.2015.11.414",
+    "abstract": "The research purpose is to investigate negative and positive impacts of renewable energy sources (RES) on the economy of Lithuania on the basis of theoretical analysis, empirical investigation of significance of renewable energy for the economy and as well as possible threats for energy supply sources. The research is based on literature study, statistical and comparative research. Strategy for RES development has to be formed for a long-term period; this strategy has to be created by independent scientists not related to traditional energy producing business structures; it is necessary to involve into energy sector small investors so achieving bigger decentralized energy production based on RES expansion and parallel getting higher security of the energy sector.",
+    "cited_by": 25,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "valodka2015impact"
+  },
+  {
+    "title": "Sustainable Renewable Energy by Means of Using Residual Forest Biomass",
+    "authors": [
+      "Esperanza Mateos",
+      "Leyre Ormaetxea"
+    ],
+    "year": 2018,
+    "venue": "Energies",
+    "doi": "10.3390/en12010013",
+    "url": "https://doi.org/10.3390/en12010013",
+    "abstract": "The substitution of energy based on fossil fuel by bioenergy could be an effective solution to reduce external energy dependency, thereby promoting sustainable development. This article details a study of the use of biomass residues produced in the forestry sector as a consequence of field operations of the two predominant forest species (Pinus radiata D. Don and Ecualyptus globulus Labill) of Biscay (Spain). The potential of forest residues is estimated to be 66,600 dry Mg year − 1 . These residues would provide 1307 TJ year − 1 . Energy parameters, ultimate and proximate analyses, and the level of emissions of the forest residues are performed in order to estimate their characteristics as fuel. The research done has shown very similar values in terms of the net calorific value of the residues of P. radiata (19.45 MJ kg − 1 ) and E. globulus (19.48 MJ kg − 1 ). The determined emission factors indicate a reduction in gas emissions: CO (23–25%), CO 2 (22–25%), SO 2 (87–91%) and dust (11–38%) and an increase of 11–37% in NO x compared to hard coal. Estimation of the emission factors of the residual biomass allows the environmental impacts, that are potentially produced by biofuel, to be estimated.",
+    "cited_by": 24,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "mateos2018sustainable"
+  },
+  {
+    "title": "Turning Human Waste into Renewable Energy: Opportunities and Policy Options for India",
+    "authors": [
+      "Sacchidananda Mukherjee",
+      "Debashis Chakraborty"
+    ],
+    "year": 2016,
+    "venue": "Turkish economic review",
+    "doi": "10.1453/ter.v3i4.1099",
+    "url": "https://doi.org/10.1453/ter.v3i4.1099",
+    "abstract": "Abstract. With rise in population and the ongoing urbanisation drive, the urge to ensure energy security both for the rural and urban areas has emerged as a major challenge in India. The demand for energy has increased in all spheres of life, e.g., for cooking, cultivation, production purposes, transportation, and so on. Although through various government initiatives, adoption of liquefied petroleum gas (LPG) for cooking has increased, given the vast population, use of biofuels is expected to continue for poorer households. Generation of biogas from cattle waste in India has intensified through policies, but the same from human waste is still in a nascent stage. The present study explores the possibilities of recovering energy and nutrients from human wasteby discussing the present system of human waste collection, treatment and disposal in India, followed by the reasons behind the failures of the past initiatives (e.g., Ganga Action Plan, GAP). It further focuses on a few alternative systems and their technical feasibility. It is concluded that various ongoing policies, viz., National Mission for Clean Ganga (NMCG), ‘Swachh Bharat Mission’ (SBM)- should be coordinated for integrating collection and treatment of human waste for generation of renewable energy. Keywords. Human waste management, Urban wastewater management, Renewable energy, Resource recovery, Biogas generation, Public health management, Government policy, Technology adoption, Energy policy, India.JEL. I18, Q40, Q48.",
+    "cited_by": 17,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "mukherjee2016turning"
+  },
+  {
+    "title": "Utility-scale renewable energy job creation : an investigation of the South African Renewable Energy Independent Power Producer Procurement Programme (REIPPPP)",
+    "authors": [
+      "Sarah Reed Stands"
+    ],
+    "year": 2015,
+    "venue": "SUNScholar (Stellenbosch University)",
+    "doi": "",
+    "url": "https://openalex.org/W2135569029",
+    "abstract": "ENGLISH ABSTRACT: The South African Government developed the REIPPPP to ensure the implementation of Green Economy and job creation policies, while mitigating the current power crises with the short lead times of RE technologies. Current South African literature is ambiguous when discussing the legitimacy of the REIPPPP and the overall understanding of the programme and its associated outcomes in terms of job creation, are therefore, vague. A need therefore exists to unpack the quantitative job creation submissions of the REIPPPP and to carry out an investigation into the opportunities and challenges associated with meaningful job creation. Through a non-linear iterative exploratory design, hinging on the researcher’s position within industry, this empirical research comprises of two components. Firstly, a literature study informs the development of a meaningful job creation framework which is used to analyse the programme’s bid documentation and publicly available data. Secondly, mixed-methods are utilised to collect quantitative data from the DoE and qualitative data from job creation stakeholders. The result is an enriched understanding of the REIPPPP in terms of meaningful job creation, identifying trends, similarities and unexpected outcomes across methods. The study concludes that the programme does create meaningful jobs yet data is misaligned and currently unavailable to the public. Secondly, since job creation is a feature of South African Government development policy, a more robust emphasis is required in the REIPPPP weighting and auditing process, which includes further research of intended benefits and suggested improvements to align job creation data.",
+    "cited_by": 12,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "stands2015utility"
+  },
+  {
+    "title": "Sustainable Forests, Renewable Energy, and the Environment",
+    "authors": [
+      "Mark Nechodom",
+      "Dennis Schuetzle",
+      "David J. Ganz",
+      "and Joyce Cooper"
+    ],
+    "year": 2008,
+    "venue": "Environmental Science & Technology",
+    "doi": "10.1021/es0870350",
+    "url": "https://doi.org/10.1021/es0870350",
+    "abstract": "orests, rangelands, and grasslands play an important role in sustaining the earth's global environment. Wildland fires of high intensity have adverse effects on local, regional, and global environments. Several major studies are under way to determine how forests and wildlands can be remediated to improve their health, reduce climate change impacts, and contribute to renewable-energy goals. This article provides an overview of the Biomass to Energy project, a California study that explores the economic, environmental, and energy trade-offs of forest remediation strategies designed to reduce the occurrence and severity of wildfires. The study uses life-cycle assessment (LCA) tools to quantify the potential environmental risks and benefits associated with forest remediation and to determine whether the waste biomass generated from forest remediation processes can be economically converted to renewable electricity and fuels with a resulting positive benefit to the environment. Life-cycle assessment tools can help scientists quantify potential environmental risks and benefits of forest remediation and determine whether waste biomass can be converted to renewable energy economically.",
+    "cited_by": 11,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "nechodom2008sustainable"
+  },
+  {
+    "title": "Food Security and Renewable Energy : Insights",
+    "authors": [
+      "Eric Owusu Asamoah"
+    ],
+    "year": 2020,
+    "venue": "International Journal of Scientific Research in Science, Engineering and Technology",
+    "doi": "10.32628/ijsrset207625",
+    "url": "https://doi.org/10.32628/ijsrset207625",
+    "abstract": "The world’s increasing population together with the amount of calories needed to meet dietary requirements has intensified food security concerns. As a result, the world’s energy demand has correspondingly risen mainly due to the preference for sophisticated food production-(usually energy–demanding), as well as mechanization of the food supply chain. Renewable energy has been pivotal in meeting the above demands by means of energy for food processing, storage and transport. The surge in food prices has gained widespread consideration. Many factors such as cost of farm inputs, climatic patterns and land tenure systems account for the food price increases observed in recent decades. There is also common knowledge that renewable energy particularly –bioenergy as being a cause of the above. The quest for a safer energy against conventional fossil fuels has made first generation biofuels the go-to option resulting in competition for resources that would have otherwise been used to produce food or consumed as food. Hence the food price increments. Bioenergy production may have a variable effect on food prices. Whereas the cultivation of first generation bioenergy crops can increase prices, it could also be the catalyst to induce investment in agriculture to increase crop yields that would ultimately stabilize prices. In the situation where resources for staple crops are shifted to bioenergy feedstock, staple food prices would soar due to shortages. This suggests many people are likely to remain in perpetual hunger unless crops yields are enough to meet the dimensions of food security –availability, access, utilization and stability. Food security and bioenergy have positive synergies as stated earlier. For example, while higher prices may boost local economies, bioenergy could strengthen food availability, access, utilization and stability to ensure food security. Additionally, bioenergy could mitigate energy deficiencies especially in the countryside. Proper management would be essential to ensure bioenergy production does not occur at the detriment of local livelihoods –notably food production and its consumption.",
+    "cited_by": 9,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "asamoah2020food"
+  },
+  {
+    "title": "The Impact of Remittances on Renewable and Non-renewable Energy Consumption in Jamaica",
+    "authors": [
+      "Simin Seury",
+      "Adian A. McFarlane",
+      "Amanjot Singh"
+    ],
+    "year": 2023,
+    "venue": "Global Business Review",
+    "doi": "10.1177/09721509231196968",
+    "url": "https://doi.org/10.1177/09721509231196968",
+    "abstract": "Using annual data from 1980 to 2019, we explore the impact of remittance inflows (remittances) on renewable and non-renewable energy consumption in Jamaica. We apply statistically adequate vector error correction and vector autoregression models. There are two primary findings. First, we find that an increase in remittances is associated with a decrease in renewable energy consumption within an error correction model, which suggests a long-run negative relationship between remittances and renewable energy consumption. Second, an increase in remittances is associated with an increase in non-renewable energy consumption in the short run; no cointegrating relationship is detected. One implication of our finding is that Jamaica could strengthen policies that encourage the consumption of renewables while discouraging the consumption of non-renewables. These policies should apply to not only remittance-receiving households but also energy consumers in general to enhance the uptake of renewable energy.",
+    "cited_by": 8,
+    "type": "article",
+    "via": "OpenAlex",
+    "key": "seury2023impact"
+  }
+]

@@ -1,0 +1,1 @@
+Impact of Renewable Energy on Stunting and Forest Cover in India and Similar Economies: Evidence from 2000 to 2020 [1]

@@ -1,0 +1,6 @@
+indicator,label,unit,first_year,first_value,last_year,last_value,change_pct,change_pp,cagr_pct,mean,sd,n
+sh_sta_stnt_me_zs,"Prevalence of stunting, height for age",% of children under 5,2000,362.0,2020,101.0,,-261.0,,206.2381,87.8088,21
+ag_lnd_frst_zs,Forest area,% of land area,2000,22.7335,2020,24.3203,,1.59,,23.4482,0.4897,21
+eg_fec_rnew_zs,Renewable energy consumption,% of total final energy consumption,2000,46.9,2020,36.1,,-10.8,,38.6762,5.3566,21
+sh_xpd_chex_gd_zs,Current health expenditure,% of GDP,2000,4.1057,2020,3.3415,,-0.76,,3.5987,0.4225,21
+sp_dyn_le00_in,Life expectancy at birth,years,2000,62.749,2020,70.156,11.8,,0.56,67.0429,2.5807,21

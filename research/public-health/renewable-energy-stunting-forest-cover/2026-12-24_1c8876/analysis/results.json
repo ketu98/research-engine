@@ -1,0 +1,511 @@
+{
+  "focus_country": "IND",
+  "focus_name": "India",
+  "countries": {
+    "BGR": "Bulgaria",
+    "HUN": "Hungary",
+    "IND": "India",
+    "MDA": "Moldova",
+    "POL": "Poland",
+    "ROU": "Romania",
+    "UKR": "Ukraine"
+  },
+  "target": "sh_sta_stnt_me_zs",
+  "indicators": {
+    "sh_sta_stnt_me_zs": {
+      "label": "Prevalence of stunting, height for age",
+      "unit": "% of children under 5"
+    },
+    "ag_lnd_frst_zs": {
+      "label": "Forest area",
+      "unit": "% of land area"
+    },
+    "eg_fec_rnew_zs": {
+      "label": "Renewable energy consumption",
+      "unit": "% of total final energy consumption"
+    },
+    "sh_xpd_chex_gd_zs": {
+      "label": "Current health expenditure",
+      "unit": "% of GDP"
+    },
+    "sp_dyn_le00_in": {
+      "label": "Life expectancy at birth",
+      "unit": "years"
+    }
+  },
+  "coverage": {
+    "ag_lnd_frst_zs": {
+      "countries": 7,
+      "years": [
+        2000,
+        2020
+      ],
+      "obs": 147
+    },
+    "eg_fec_rnew_zs": {
+      "countries": 7,
+      "years": [
+        2000,
+        2020
+      ],
+      "obs": 147
+    },
+    "sh_sta_stnt_me_zs": {
+      "countries": 7,
+      "years": [
+        2000,
+        2020
+      ],
+      "obs": 147
+    },
+    "sh_xpd_chex_gd_zs": {
+      "countries": 7,
+      "years": [
+        2000,
+        2020
+      ],
+      "obs": 147
+    },
+    "sp_dyn_le00_in": {
+      "countries": 7,
+      "years": [
+        2000,
+        2020
+      ],
+      "obs": 147
+    }
+  },
+  "descriptive": {
+    "focus": [
+      {
+        "indicator": "sh_sta_stnt_me_zs",
+        "label": "Prevalence of stunting, height for age",
+        "unit": "% of children under 5",
+        "first_year": 2000,
+        "first_value": 362.0,
+        "last_year": 2020,
+        "last_value": 101.0,
+        "change_pct": null,
+        "change_pp": -261.0,
+        "cagr_pct": null,
+        "mean": 206.2381,
+        "sd": 87.8088,
+        "n": 21
+      },
+      {
+        "indicator": "ag_lnd_frst_zs",
+        "label": "Forest area",
+        "unit": "% of land area",
+        "first_year": 2000,
+        "first_value": 22.7335,
+        "last_year": 2020,
+        "last_value": 24.3203,
+        "change_pct": null,
+        "change_pp": 1.59,
+        "cagr_pct": null,
+        "mean": 23.4482,
+        "sd": 0.4897,
+        "n": 21
+      },
+      {
+        "indicator": "eg_fec_rnew_zs",
+        "label": "Renewable energy consumption",
+        "unit": "% of total final energy consumption",
+        "first_year": 2000,
+        "first_value": 46.9,
+        "last_year": 2020,
+        "last_value": 36.1,
+        "change_pct": null,
+        "change_pp": -10.8,
+        "cagr_pct": null,
+        "mean": 38.6762,
+        "sd": 5.3566,
+        "n": 21
+      },
+      {
+        "indicator": "sh_xpd_chex_gd_zs",
+        "label": "Current health expenditure",
+        "unit": "% of GDP",
+        "first_year": 2000,
+        "first_value": 4.1057,
+        "last_year": 2020,
+        "last_value": 3.3415,
+        "change_pct": null,
+        "change_pp": -0.76,
+        "cagr_pct": null,
+        "mean": 3.5987,
+        "sd": 0.4225,
+        "n": 21
+      },
+      {
+        "indicator": "sp_dyn_le00_in",
+        "label": "Life expectancy at birth",
+        "unit": "years",
+        "first_year": 2000,
+        "first_value": 62.749,
+        "last_year": 2020,
+        "last_value": 70.156,
+        "change_pct": 11.8,
+        "change_pp": null,
+        "cagr_pct": 0.56,
+        "mean": 67.0429,
+        "sd": 2.5807,
+        "n": 21
+      }
+    ],
+    "latest_by_country": [
+      {
+        "iso3": "IND",
+        "country": "India",
+        "sh_sta_stnt_me_zs": 101.0,
+        "sh_sta_stnt_me_zs_year": 2020,
+        "ag_lnd_frst_zs": 24.3203,
+        "ag_lnd_frst_zs_year": 2020,
+        "eg_fec_rnew_zs": 36.1,
+        "eg_fec_rnew_zs_year": 2020,
+        "sh_xpd_chex_gd_zs": 3.3415,
+        "sh_xpd_chex_gd_zs_year": 2020,
+        "sp_dyn_le00_in": 70.156,
+        "sp_dyn_le00_in_year": 2020
+      },
+      {
+        "iso3": "MDA",
+        "country": "Moldova",
+        "sh_sta_stnt_me_zs": 29.0,
+        "sh_sta_stnt_me_zs_year": 2020,
+        "ag_lnd_frst_zs": 11.3488,
+        "ag_lnd_frst_zs_year": 2020,
+        "eg_fec_rnew_zs": 22.3,
+        "eg_fec_rnew_zs_year": 2020,
+        "sh_xpd_chex_gd_zs": 7.0048,
+        "sh_xpd_chex_gd_zs_year": 2020,
+        "sp_dyn_le00_in": 69.914,
+        "sp_dyn_le00_in_year": 2020
+      },
+      {
+        "iso3": "HUN",
+        "country": "Hungary",
+        "sh_sta_stnt_me_zs": 18.0,
+        "sh_sta_stnt_me_zs_year": 2020,
+        "ag_lnd_frst_zs": 22.54,
+        "ag_lnd_frst_zs_year": 2020,
+        "eg_fec_rnew_zs": 14.8,
+        "eg_fec_rnew_zs_year": 2020,
+        "sh_xpd_chex_gd_zs": 7.2305,
+        "sh_xpd_chex_gd_zs_year": 2020,
+        "sp_dyn_le00_in": 75.4195,
+        "sp_dyn_le00_in_year": 2020
+      },
+      {
+        "iso3": "UKR",
+        "country": "Ukraine",
+        "sh_sta_stnt_me_zs": 18.0,
+        "sh_sta_stnt_me_zs_year": 2020,
+        "ag_lnd_frst_zs": 17.0866,
+        "ag_lnd_frst_zs_year": 2020,
+        "eg_fec_rnew_zs": 8.7,
+        "eg_fec_rnew_zs_year": 2020,
+        "sh_xpd_chex_gd_zs": 7.5622,
+        "sh_xpd_chex_gd_zs_year": 2020,
+        "sp_dyn_le00_in": 73.283,
+        "sp_dyn_le00_in_year": 2020
+      },
+      {
+        "iso3": "ROU",
+        "country": "Romania",
+        "sh_sta_stnt_me_zs": 16.0,
+        "sh_sta_stnt_me_zs_year": 2020,
+        "ag_lnd_frst_zs": 30.1158,
+        "ag_lnd_frst_zs_year": 2020,
+        "eg_fec_rnew_zs": 24.1,
+        "eg_fec_rnew_zs_year": 2020,
+        "sh_xpd_chex_gd_zs": 6.2096,
+        "sh_xpd_chex_gd_zs_year": 2020,
+        "sp_dyn_le00_in": 74.2537,
+        "sp_dyn_le00_in_year": 2020
+      },
+      {
+        "iso3": "BGR",
+        "country": "Bulgaria",
+        "sh_sta_stnt_me_zs": 9.0,
+        "sh_sta_stnt_me_zs_year": 2020,
+        "ag_lnd_frst_zs": 35.888,
+        "ag_lnd_frst_zs_year": 2020,
+        "eg_fec_rnew_zs": 21.1,
+        "eg_fec_rnew_zs_year": 2020,
+        "sh_xpd_chex_gd_zs": 8.4406,
+        "sh_xpd_chex_gd_zs_year": 2020,
+        "sp_dyn_le00_in": 73.3561,
+        "sp_dyn_le00_in_year": 2020
+      },
+      {
+        "iso3": "POL",
+        "country": "Poland",
+        "sh_sta_stnt_me_zs": 3.0,
+        "sh_sta_stnt_me_zs_year": 2020,
+        "ag_lnd_frst_zs": 30.9156,
+        "ag_lnd_frst_zs_year": 2020,
+        "eg_fec_rnew_zs": 16.1,
+        "eg_fec_rnew_zs_year": 2020,
+        "sh_xpd_chex_gd_zs": 6.4274,
+        "sh_xpd_chex_gd_zs_year": 2020,
+        "sp_dyn_le00_in": 76.4,
+        "sp_dyn_le00_in_year": 2020
+      }
+    ]
+  },
+  "trend": {
+    "BGR": {
+      "country": "Bulgaria",
+      "slope_per_year": -0.5494,
+      "ci95": [
+        -0.7315,
+        -0.3672
+      ],
+      "p_value": 0.0,
+      "r2": 0.813,
+      "recent10_slope": 0.0121,
+      "years": [
+        2000,
+        2020
+      ]
+    },
+    "HUN": {
+      "country": "Hungary",
+      "slope_per_year": 0.0857,
+      "ci95": [
+        -0.0153,
+        0.1867
+      ],
+      "p_value": 0.09628,
+      "r2": 0.197,
+      "recent10_slope": 0.2667,
+      "years": [
+        2000,
+        2020
+      ]
+    },
+    "IND": {
+      "country": "India",
+      "slope_per_year": -13.9403,
+      "ci95": [
+        -15.6904,
+        -12.1901
+      ],
+      "p_value": 0.0,
+      "r2": 0.97,
+      "recent10_slope": -8.1576,
+      "years": [
+        2000,
+        2020
+      ]
+    },
+    "MDA": {
+      "country": "Moldova",
+      "slope_per_year": -0.6299,
+      "ci95": [
+        -1.0838,
+        -0.176
+      ],
+      "p_value": 0.00653,
+      "r2": 0.498,
+      "recent10_slope": 0.6667,
+      "years": [
+        2000,
+        2020
+      ]
+    },
+    "POL": {
+      "country": "Poland",
+      "slope_per_year": -0.2039,
+      "ci95": [
+        -0.2927,
+        -0.1151
+      ],
+      "p_value": 1e-05,
+      "r2": 0.731,
+      "recent10_slope": 0.0545,
+      "years": [
+        2000,
+        2020
+      ]
+    },
+    "ROU": {
+      "country": "Romania",
+      "slope_per_year": -1.3857,
+      "ci95": [
+        -1.7206,
+        -1.0508
+      ],
+      "p_value": 0.0,
+      "r2": 0.9,
+      "recent10_slope": -0.5455,
+      "years": [
+        2000,
+        2020
+      ]
+    },
+    "UKR": {
+      "country": "Ukraine",
+      "slope_per_year": -0.8117,
+      "ci95": [
+        -0.9291,
+        -0.6943
+      ],
+      "p_value": 0.0,
+      "r2": 0.935,
+      "recent10_slope": -0.4545,
+      "years": [
+        2000,
+        2020
+      ]
+    }
+  },
+  "correlation": {
+    "method": "Pearson correlation of annual log-growth rates (first differences for % shares)",
+    "pooled": {
+      "sh_sta_stnt_me_zs": {
+        "sh_sta_stnt_me_zs": 1.0,
+        "ag_lnd_frst_zs": 0.01,
+        "eg_fec_rnew_zs": 0.277
+      },
+      "ag_lnd_frst_zs": {
+        "sh_sta_stnt_me_zs": 0.01,
+        "ag_lnd_frst_zs": 1.0,
+        "eg_fec_rnew_zs": 0.08
+      },
+      "eg_fec_rnew_zs": {
+        "sh_sta_stnt_me_zs": 0.277,
+        "ag_lnd_frst_zs": 0.08,
+        "eg_fec_rnew_zs": 1.0
+      }
+    },
+    "focus_with_target": {
+      "ag_lnd_frst_zs": 0.884,
+      "eg_fec_rnew_zs": 0.792
+    },
+    "pooled_with_target": {
+      "ag_lnd_frst_zs": 0.01,
+      "eg_fec_rnew_zs": 0.277
+    },
+    "spearman_pooled_with_target": {
+      "ag_lnd_frst_zs": -0.138,
+      "eg_fec_rnew_zs": 0.346
+    },
+    "n_obs": 140
+  },
+  "panel_regression": {
+    "model": "two-way fixed effects OLS: log sh_sta_stnt_me_zs on drivers, country and year effects; standard errors clustered by country",
+    "dependent": "log sh_sta_stnt_me_zs",
+    "coefficients": [
+      {
+        "term": "Renewable energy consumption (pp)",
+        "id": "eg_fec_rnew_zs",
+        "coef": 0.0176,
+        "se": 0.0043,
+        "p_value": 0.0,
+        "ci95": [
+          0.0091,
+          0.0261
+        ]
+      }
+    ],
+    "n_obs": 147,
+    "n_countries": 7,
+    "years": [
+      2000,
+      2020
+    ],
+    "r2_within": 0.2,
+    "r2_overall": 0.9855,
+    "note": "Few clusters: treat p-values as indicative."
+  },
+  "regression_models": {
+    "leaderboard": [
+      {
+        "model": "first_difference_ols",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.1616,
+        "mape": 10.694,
+        "rank": 1
+      },
+      {
+        "model": "country_fe_with_trends",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.1939,
+        "mape": 12.633,
+        "rank": 2
+      },
+      {
+        "model": "random_forest",
+        "family": "machine learning",
+        "folds": 3,
+        "rmse_log": 0.2124,
+        "mape": 18.876,
+        "rank": 3
+      },
+      {
+        "model": "gradient_boosting",
+        "family": "machine learning",
+        "folds": 3,
+        "rmse_log": 0.2511,
+        "mape": 24.002,
+        "rank": 4
+      },
+      {
+        "model": "country_fixed_effects",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.4226,
+        "mape": 46.304,
+        "rank": 5
+      },
+      {
+        "model": "ridge_fe",
+        "family": "regularised linear",
+        "folds": 3,
+        "rmse_log": 0.5356,
+        "mape": 66.709,
+        "rank": 6
+      },
+      {
+        "model": "pooled_ols",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 1.0945,
+        "mape": 204.951,
+        "rank": 7
+      }
+    ],
+    "best": "first_difference_ols",
+    "selection_metric": "RMSE of log outcome, blocked time-series CV",
+    "cv": {
+      "folds": 3,
+      "block_years": 4,
+      "scheme": "train on earlier years, test on next block"
+    },
+    "importance_model": "country_fe_with_trends",
+    "permutation_importance": [
+      {
+        "driver": "eg_fec_rnew_zs",
+        "importance": 0.0001
+      }
+    ]
+  },
+  "accuracy": {
+    "definition": "Accuracy = 100% minus the mean absolute percentage error (MAPE) on held-out years in cross-validation",
+    "explanatory": {
+      "model": "First-difference OLS",
+      "model_id": "first_difference_ols",
+      "mape_pct": 10.694,
+      "accuracy_pct": 89.31
+    },
+    "explanatory_benchmark": {
+      "model": "Pooled OLS",
+      "accuracy_pct": -104.95
+    }
+  },
+  "model_selection_file": "analysis/model_selection.json"
+}

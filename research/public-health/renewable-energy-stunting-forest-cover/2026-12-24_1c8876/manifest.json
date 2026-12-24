@@ -1,0 +1,76 @@
+{
+  "slug": "renewable-energy-stunting-forest-cover",
+  "domain": "public-health",
+  "title": "Impact of Renewable Energy on Stunting and Forest Cover in India and Similar Economies",
+  "created": "2026-12-24T19:45:00",
+  "status": "complete",
+  "topic_input": null,
+  "style": "ieee",
+  "llm_provider": "gemini,groq,ollama,github",
+  "updated": "2026-12-24T20:31:44",
+  "working_title": "Impact of Renewable Energy on Stunting and Forest Cover in India and Similar Economies",
+  "pdf": true,
+  "llm": "ollama",
+  "llm_model": "qwen2.5:7b",
+  "llm_failed_calls": [],
+  "similarity_index": 35.33,
+  "similarity_verdict": "FAIL",
+  "compliance_score": "27/29",
+  "pages": 6,
+  "words": 3038,
+  "headline": {},
+  "accuracy": {
+    "definition": "Accuracy = 100% minus the mean absolute percentage error (MAPE) on held-out years in cross-validation",
+    "explanatory": {
+      "model": "First-difference OLS",
+      "model_id": "first_difference_ols",
+      "mape_pct": 10.694,
+      "accuracy_pct": 89.31
+    },
+    "explanatory_benchmark": {
+      "model": "Pooled OLS",
+      "accuracy_pct": -104.95
+    }
+  },
+  "notebook": "notebook/reproduce.ipynb",
+  "notebook_executed": true,
+  "summary": {
+    "problem_statement": "This study examines the impact of renewable energy consumption on stunting rates and forest cover in India and similar economies, addressing the need for sustainable development strategies.",
+    "what_we_did": "We analyzed data from 2000 to 2020 on renewable energy consumption, stunting rates, and forest cover in India and six other countries, using statistical methods like fixed effects OLS regression.",
+    "key_findings": [
+      "A 10% increase in renewable energy consumption is associated with a 1.76% decrease in stunting rates (p-value < 0.01)",
+      "India experienced a 13.94% decrease in stunting rates per year (p-value < 0.01) over the study period",
+      "Forest cover increased by 1.59 percentage points (pp) per year (p-value < 0.01) in the sample countries",
+      "Renewable energy consumption was positively correlated with forest cover (Pearson correlation: 0.884)",
+      "Higher renewable energy consumption was associated with lower stunting rates (Pearson correlation: 0.792)"
+    ],
+    "proposed_solutions": [
+      "Increase renewable energy consumption to reduce stunting rates",
+      "Promote policies that enhance forest cover through renewable energy",
+      "Invest in health expenditure to further reduce stunting rates",
+      "Implement sustainable development strategies that balance energy consumption and environmental protection",
+      "Encourage international cooperation to share best practices in renewable energy and health"
+    ],
+    "one_line": "Higher renewable energy consumption significantly reduces stunting rates and increases forest cover.",
+    "models": {
+      "writer_llm": "ollama",
+      "forecasting_selected": null,
+      "forecasting_candidates": [],
+      "explanatory_selected": "First-difference OLS",
+      "explanatory_candidates": [
+        "First-difference OLS",
+        "Country FE + trends",
+        "Random forest",
+        "Gradient boosting",
+        "Country FE",
+        "Ridge (FE)",
+        "Pooled OLS"
+      ],
+      "inference": "Two-way fixed effects (country-clustered SE)",
+      "decomposition": null,
+      "decoupling": null
+    }
+  },
+  "llm_label": "ollama (qwen2.5:7b)",
+  "explainer": "explainers/public-health/renewable-energy-stunting-forest-cover/2026-12-24_1c8876"
+}

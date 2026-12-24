@@ -27,7 +27,17 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_60 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_61 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Impact of Renewable Energy on Stunting and Forest Cover in India and Similar Economies](research/public-health/renewable-energy-stunting-forest-cover/2026-12-24_1c8876)
+
+`public-health` · 2026-12-24 · [PDF](research/public-health/renewable-energy-stunting-forest-cover/2026-12-24_1c8876/paper/paper.pdf) · [Word](research/public-health/renewable-energy-stunting-forest-cover/2026-12-24_1c8876/paper/paper.docx) · [Notebook](research/public-health/renewable-energy-stunting-forest-cover/2026-12-24_1c8876/notebook/reproduce.ipynb) · [Explainer video](explainers/public-health/renewable-energy-stunting-forest-cover/2026-12-24_1c8876/README.md) · standards 27/29 · similarity 35.33%
+
+- **Problem:** This study examines the impact of renewable energy consumption on stunting rates and forest cover in India and similar economies, addressing the need for sustainable development strategies.
+- **What it does:** We analyzed data from 2000 to 2020 on renewable energy consumption, stunting rates, and forest cover in India and six other countries, using statistical methods like fixed effects OLS regression.
+- **Answer:** Higher renewable energy consumption significantly reduces stunting rates and increases forest cover.
+- **Proposed solutions:** (1) Increase renewable energy consumption to reduce stunting rates (2) Promote policies that enhance forest cover through renewable energy (3) Invest in health expenditure to further reduce stunting rates (4) Implement sustainable development strategies that balance energy consumption and environmental protection (5) Encourage international cooperation to share best practices in renewable energy and health
+- **Models:** forecasting = None (best of 0); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
 
 ### [Evolution of Water Stress in India: Drivers and Productivity Gains, 1995-2022](research/water/water-stress-agriculture/2026-12-24_2980aa)
 
@@ -234,17 +244,6 @@ _60 completed studies. Auto-updated after every run; full list in [research/INDE
 - **Proposed solutions:** (1) Increase job creation in sectors that absorb educated youth, reducing the mismatch between tertiary enrolment and job demand. (2) Promote policies that enhance the employability of female graduates, leveraging their participation in the labour force. (3) Strengthen economic growth drivers to indirectly reduce youth unemployment, as GDP growth has a weak but positive impact. (4) Implement targeted interventions to improve the skills of youth, making them more attractive to employers. (5) Develop and implement predictive models to forecast youth unemployment trends, enabling proactive policy responses.
 - **Models:** forecasting = Theta (best of 9); explanation = Gradient boosting (best of 7); writer = ollama (qwen2.5:7b)
 - **Accuracy:** forecasting 83.49%, explanatory 83.25%; previous study 83.49% as reported, 83.49% on the same test
-
-### [Growth, Inflation, and Public Debt Sustainability in Emerging Markets: Evidence from IND](research/macroeconomics/public-debt-sustainability/2026-12-15_593aa6)
-
-`macroeconomics` · 2026-12-15 · [PDF](research/macroeconomics/public-debt-sustainability/2026-12-15_593aa6/paper/paper.pdf) · [Word](research/macroeconomics/public-debt-sustainability/2026-12-15_593aa6/paper/paper.docx) · [Notebook](research/macroeconomics/public-debt-sustainability/2026-12-15_593aa6/notebook/reproduce.ipynb) · [Explainer video](explainers/macroeconomics/public-debt-sustainability/2026-12-15_593aa6/README.md) · standards 25/32 · similarity 32.74%
-
-- **Problem:** Is the general government debt ratio on a sustainable path given growth and inflation dynamics?
-- **What it does:** Open data were analysed with trend, decomposition, regression and forecasting models selected by cross-validation.
-- **Answer:** General government gross debt in IND changed by +3.50 percentage points between 2000 and 2029.
-- **Proposed solutions:** (1) See the Discussion section of the paper.
-- **Models:** forecasting = Theta (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
-- **Accuracy:** forecasting 95.50%, explanatory 82.77%; previous study 95.50% as reported, 95.50% on the same test
 
 <!-- STUDIES:END -->
 

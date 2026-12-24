@@ -2,7 +2,11 @@
 
 Plain-language video explainers of every study in [research/](../research), for readers with no technical background. Each folder has the video (with captions), subtitles, the script and the paper.
 
-_60 explainers. Auto-updated after every run._
+_61 explainers. Auto-updated after every run._
+
+### [Renewable Energy and Kids' Health](public-health/renewable-energy-stunting-forest-cover/2026-12-24_1c8876/README.md)
+
+`public-health` · 2026-12-24 · [Watch](public-health/renewable-energy-stunting-forest-cover/2026-12-24_1c8876/explainer.mp4) · [Vertical](public-health/renewable-energy-stunting-forest-cover/2026-12-24_1c8876/explainer_vertical.mp4) · [Captions](public-health/renewable-energy-stunting-forest-cover/2026-12-24_1c8876/captions.srt) · [Script](public-health/renewable-energy-stunting-forest-cover/2026-12-24_1c8876/script.md) · [Paper](public-health/renewable-energy-stunting-forest-cover/2026-12-24_1c8876/paper.pdf)
 
 ### [Water Stress in India](water/water-stress-agriculture/2026-12-24_2980aa/README.md)
 
