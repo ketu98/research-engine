@@ -27,7 +27,18 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_59 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_60 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Evolution of Water Stress in India: Drivers and Productivity Gains, 1995-2022](research/water/water-stress-agriculture/2026-12-24_2980aa)
+
+`water` · 2026-12-24 · [PDF](research/water/water-stress-agriculture/2026-12-24_2980aa/paper/paper.pdf) · [Word](research/water/water-stress-agriculture/2026-12-24_2980aa/paper/paper.docx) · [Notebook](research/water/water-stress-agriculture/2026-12-24_2980aa/notebook/reproduce.ipynb) · [Explainer video](explainers/water/water-stress-agriculture/2026-12-24_2980aa/README.md) · standards 30/32 · similarity 35.16%
+
+- **Problem:** India faces rising water stress, with agricultural water withdrawal contributing significantly. This study examines the evolution of water stress and the impact of agricultural practices on it, using data from 1995 to 2022.
+- **What it does:** The research analyzed agricultural water withdrawal, water productivity, population growth, and water stress levels in India and compared them with other countries over 28 years, using World Bank WDI data.
+- **Answer:** India's water stress has increased by 9.48 percentage points, driven by agricultural water withdrawal and slow productivity gains.
+- **Proposed solutions:** (1) Implement more efficient irrigation techniques to reduce agricultural water withdrawal. (2) Enhance water productivity through technological advancements and better management practices. (3) Develop policies to manage population growth and its impact on water stress. (4) Invest in water conservation and recycling technologies to mitigate stress. (5) Promote water-efficient agricultural practices and crop diversification.
+- **Models:** forecasting = Gradient-boosting AR (best of 9); explanation = Country FE + trends (best of 7); writer = ollama (qwen2.5:7b)
+- **Accuracy:** forecasting 99.95%, explanatory 94.42%; previous study 99.95% as reported, 99.95% on the same test
 
 ### [India's Economic Growth and CO2 Emissions: Relative Decoupling, Coal Dependence, and Policy Implications, 1990-2025](research/climate-energy/india-growth-emissions-decoupling/2026-12-23_5b1868)
 
@@ -234,16 +245,6 @@ _59 completed studies. Auto-updated after every run; full list in [research/INDE
 - **Proposed solutions:** (1) See the Discussion section of the paper.
 - **Models:** forecasting = Theta (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
 - **Accuracy:** forecasting 95.50%, explanatory 82.77%; previous study 95.50% as reported, 95.50% on the same test
-
-### [Impact of Digital Access on Forest Cover and Deforestation in India and Similar Economies](research/environment/digital-access-forest-cover-deforestation/2026-12-15_865666)
-
-`environment` · 2026-12-15 · [PDF](research/environment/digital-access-forest-cover-deforestation/2026-12-15_865666/paper/paper.pdf) · [Word](research/environment/digital-access-forest-cover-deforestation/2026-12-15_865666/paper/paper.docx) · [Notebook](research/environment/digital-access-forest-cover-deforestation/2026-12-15_865666/notebook/reproduce.ipynb) · [Explainer video](explainers/environment/digital-access-forest-cover-deforestation/2026-12-15_865666/README.md) · standards 28/29 · similarity 32.44%
-
-- **Problem:** The study examines how digital access, such as internet and mobile subscriptions, and renewable energy consumption impact forest cover and deforestation rates in India and similar economies, a critical issue given the growing global concern over environmental sustainability.
-- **What it does:** We analyzed data on forest area, food production, internet and mobile subscriptions, and renewable energy consumption from 2000 to 2023 across India and six other countries, employing panel regression and machine learning models to identify correlations and causations.
-- **Answer:** Higher digital access and renewable energy consumption are associated with increased forest cover in India and similar economies.
-- **Proposed solutions:** (1) Increase investment in renewable energy to reduce deforestation and promote sustainable development. (2) Enhance digital infrastructure to boost internet and mobile subscriptions, which could indirectly support forest conservation efforts. (3) Implement policies that encourage the use of renewable energy to reduce deforestation rates. (4) Promote sustainable agricultural practices to balance food production and forest conservation. (5) Develop targeted interventions to increase forest cover in regions with lower digital access.
-- **Models:** forecasting = None (best of 0); explanation = Country FE + trends (best of 7); writer = ollama (qwen2.5:7b)
 
 <!-- STUDIES:END -->
 

@@ -1,0 +1,39 @@
+2026-12-24 07:47:28,087 INFO research_engine.llm: LLM provider 'gemini' not available
+2026-12-24 07:47:28,088 INFO research_engine.llm: LLM provider 'groq' not available
+2026-12-24 07:47:28,420 WARNING research_engine.llm: GitHub Models probe failed: GitHub Models returned non-JSON (text/plain): 'OK\r\n'
+2026-12-24 07:47:28,421 INFO research_engine.llm: LLM provider 'github' not available
+2026-12-24 07:47:28,421 INFO research_engine.llm: LLM provider: ollama (qwen2.5:7b) -> fallbacks template
+2026-12-24 07:47:28,421 INFO research_engine: Study: Agricultural Water Withdrawal and Rising Freshwater Stress in India
+2026-12-24 07:47:28,432 INFO research_engine.sources: Fetched water_stress       196 rows from World Bank WDI
+2026-12-24 07:47:28,435 INFO research_engine.sources: Fetched agri_withdrawal    196 rows from World Bank WDI
+2026-12-24 07:47:28,437 INFO research_engine.sources: Fetched water_productivity   196 rows from World Bank WDI
+2026-12-24 07:47:29,870 INFO research_engine.sources: Fetched pop                196 rows from World Bank WDI
+2026-12-24 07:47:29,960 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-24 07:47:45,036 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-24 07:48:15,117 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-24 07:49:15,197 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'agricultural water withdrawal water stress' (HTTPError)
+2026-12-24 07:49:15,282 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-24 07:49:30,361 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-24 07:50:00,446 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-24 07:51:00,575 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'water productivity groundwater depletion India' (HTTPError)
+2026-12-24 07:51:00,578 INFO research_engine: References: 25 (0 curated)
+2026-12-24 07:51:06,254 INFO research_engine: Figures: 4
+2026-12-24 09:01:34,940 WARNING research_engine: Removed 1 sentence(s) with unsupported numbers
+2026-12-24 09:04:09,085 INFO phonemizer: initializing backend espeak-1.52.0
+2026-12-24 09:04:12,615 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-24 09:04:13,698 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-24 09:04:16,025 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-24 09:04:34,287 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-24 09:04:38,082 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-24 09:04:41,626 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-24 09:04:45,120 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-24 09:04:47,219 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-24 09:04:51,833 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-24 09:05:01,970 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-24 09:05:06,434 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-24 09:05:11,083 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-24 09:05:12,783 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-24 09:05:15,901 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-24 09:05:27,202 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-24 09:12:07,423 INFO research_engine.explainer: Explainer videos: explainers/water/water-stress-agriculture/2026-12-24_2980aa (240 s, landscape, portrait)
+2026-12-24 09:12:07,466 INFO research_engine: Done: research/water/water-stress-agriculture/2026-12-24_2980aa

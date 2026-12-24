@@ -1,0 +1,1 @@
+Evolution of Water Stress in India: Drivers and Productivity Gains, 1995-2022 [@key1]
