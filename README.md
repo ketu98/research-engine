@@ -27,7 +27,18 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_61 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_62 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Sanitation, Income and Child Stunting in South Asia](research/food-security/child-stunting-food-security/2026-12-25_7be830)
+
+`food-security` · 2026-12-25 · [PDF](research/food-security/child-stunting-food-security/2026-12-25_7be830/paper/paper.pdf) · [Word](research/food-security/child-stunting-food-security/2026-12-25_7be830/paper/paper.docx) · [Notebook](research/food-security/child-stunting-food-security/2026-12-25_7be830/notebook/reproduce.ipynb) · [Explainer video](explainers/food-security/child-stunting-food-security/2026-12-25_7be830/README.md) · standards 29/32 · similarity 48.46%
+
+- **Problem:** Child stunting is a critical public health issue in South Asia, with high prevalence rates across several countries. Understanding the factors that contribute to stunting is essential for developing effective interventions.
+- **What it does:** We analyzed data on sanitation access, income, and undernourishment from 2000 to 2023 in South Asian countries, including India, Bangladesh, Pakistan, Nepal, Indonesia, Nigeria, and Ethiopia, to identify key drivers of stunting.
+- **Answer:** Improving sanitation access significantly reduces child stunting, with a 1 percentage point increase in sanitation access associated with a 0.0047 decrease in the log of stunting.
+- **Proposed solutions:** (1) Increase sanitation access to reduce stunting, as a 1 percentage point increase in sanitation access was associated with a 0.0047 decrease in the log of stunting. (2) Address undernourishment, as it is a significant factor in stunting, though its decline is slower than stunting. (3) Enhance economic growth, as GDP per capita is associated with a 0.29 decrease in the log of stunting. (4) Implement targeted interventions in countries with lower sanitation access, such as Pakistan and Nigeria, to reduce stunting. (5) Monitor and improve sanitation services, as they have the strongest impact on reducing stunting.
+- **Models:** forecasting = Gradient-boosting AR (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
+- **Accuracy:** forecasting 99.27%, explanatory 97.27%; previous study 99.27% as reported, 99.27% on the same test
 
 ### [Impact of Renewable Energy on Stunting and Forest Cover in India and Similar Economies](research/public-health/renewable-energy-stunting-forest-cover/2026-12-24_1c8876)
 
@@ -233,17 +244,6 @@ _61 completed studies. Auto-updated after every run; full list in [research/INDE
 - **Proposed solutions:** (1) Increase government health expenditure as a share of GDP to further reduce out-of-pocket health spending. (2) Implement targeted subsidies and insurance schemes to protect vulnerable populations from high health costs. (3) Enhance primary health care services to improve access and reduce the need for expensive treatments. (4) Promote health savings accounts and community-based health financing mechanisms to improve financial protection. (5) Strengthen health information systems to monitor and evaluate the effectiveness of health financing policies.
 - **Models:** forecasting = Ridge autoregression (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
 - **Accuracy:** forecasting 87.44%, explanatory 91.38%; previous study 87.44% as reported, 87.44% on the same test
-
-### [Jobless Growth and Youth Unemployment in India and Emerging Economies](research/labour-economics/youth-unemployment/2026-12-15_c88cc3)
-
-`labour-economics` · 2026-12-15 · [PDF](research/labour-economics/youth-unemployment/2026-12-15_c88cc3/paper/paper.pdf) · [Word](research/labour-economics/youth-unemployment/2026-12-15_c88cc3/paper/paper.docx) · [Notebook](research/labour-economics/youth-unemployment/2026-12-15_c88cc3/notebook/reproduce.ipynb) · [Explainer video](explainers/labour-economics/youth-unemployment/2026-12-15_c88cc3/README.md) · standards 30/32 · similarity 38.12%
-
-- **Problem:** Youth unemployment remains high in India and other emerging economies despite economic growth, a phenomenon known as jobless growth. This issue is particularly critical as it affects the future economic and social stability of these countries.
-- **What it does:** We analyzed data on GDP growth, tertiary school enrolment, and female labour-force participation from 1995 to 2024 across India and six other emerging economies. Using statistical methods, we tested hypotheses and developed models to understand the drivers of youth unemployment.
-- **Answer:** Youth unemployment in emerging economies remains high despite economic growth, driven by mismatched tertiary education and weak GDP growth associations.
-- **Proposed solutions:** (1) Increase job creation in sectors that absorb educated youth, reducing the mismatch between tertiary enrolment and job demand. (2) Promote policies that enhance the employability of female graduates, leveraging their participation in the labour force. (3) Strengthen economic growth drivers to indirectly reduce youth unemployment, as GDP growth has a weak but positive impact. (4) Implement targeted interventions to improve the skills of youth, making them more attractive to employers. (5) Develop and implement predictive models to forecast youth unemployment trends, enabling proactive policy responses.
-- **Models:** forecasting = Theta (best of 9); explanation = Gradient boosting (best of 7); writer = ollama (qwen2.5:7b)
-- **Accuracy:** forecasting 83.49%, explanatory 83.25%; previous study 83.49% as reported, 83.49% on the same test
 
 <!-- STUDIES:END -->
 
