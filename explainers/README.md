@@ -2,7 +2,11 @@
 
 Plain-language video explainers of every study in [research/](../research), for readers with no technical background. Each folder has the video (with captions), subtitles, the script and the paper.
 
-_62 explainers. Auto-updated after every run._
+_63 explainers. Auto-updated after every run._
+
+### [Debt and Growth in India](macroeconomics/public-debt-sustainability/2026-12-25_8fdd70/README.md)
+
+`macroeconomics` · 2026-12-25 · [Watch](macroeconomics/public-debt-sustainability/2026-12-25_8fdd70/explainer.mp4) · [Vertical](macroeconomics/public-debt-sustainability/2026-12-25_8fdd70/explainer_vertical.mp4) · [Captions](macroeconomics/public-debt-sustainability/2026-12-25_8fdd70/captions.srt) · [Script](macroeconomics/public-debt-sustainability/2026-12-25_8fdd70/script.md) · [Paper](macroeconomics/public-debt-sustainability/2026-12-25_8fdd70/paper.pdf)
 
 ### [Child Stunting in India](food-security/child-stunting-food-security/2026-12-25_7be830/README.md)
 

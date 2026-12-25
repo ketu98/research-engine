@@ -27,7 +27,18 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_62 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_63 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Growth, Inflation and Public Debt Sustainability in Emerging Markets](research/macroeconomics/public-debt-sustainability/2026-12-25_8fdd70)
+
+`macroeconomics` · 2026-12-25 · [PDF](research/macroeconomics/public-debt-sustainability/2026-12-25_8fdd70/paper/paper.pdf) · [Word](research/macroeconomics/public-debt-sustainability/2026-12-25_8fdd70/paper/paper.docx) · [Notebook](research/macroeconomics/public-debt-sustainability/2026-12-25_8fdd70/notebook/reproduce.ipynb) · [Explainer video](explainers/macroeconomics/public-debt-sustainability/2026-12-25_8fdd70/README.md) · standards 26/32 · similarity 39.4%
+
+- **Problem:** Is the general government debt ratio on a sustainable path given growth and inflation dynamics?
+- **What it does:** Open data were analysed with trend, decomposition, regression and forecasting models selected by cross-validation.
+- **Answer:** General government gross debt in IND changed by +3.50 percentage points between 2000 and 2029.
+- **Proposed solutions:** (1) See the Discussion section of the paper.
+- **Models:** forecasting = Theta (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
+- **Accuracy:** forecasting 95.50%, explanatory 82.77%; previous study 95.50% as reported, 95.50% on the same test
 
 ### [Sanitation, Income and Child Stunting in South Asia](research/food-security/child-stunting-food-security/2026-12-25_7be830)
 
@@ -233,17 +244,6 @@ _62 completed studies. Auto-updated after every run; full list in [research/INDE
 - **Proposed solutions:** (1) Increase the share of low-carbon energy sources to reduce carbon intensity of energy and mitigate the coal gap. (2) Implement policies to improve energy efficiency and reduce energy intensity of GDP further. (3) Promote sustainable economic growth that prioritizes decoupling CO2 emissions from GDP growth. (4) Enhance the enforcement of existing emission reduction targets and set more stringent interim goals. (5) Invest in renewable energy and green technologies to support the transition to a low-carbon economy.
 - **Models:** forecasting = Theta (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
 - **Accuracy:** forecasting 94.45%, explanatory 98.19%; previous study 94.45% as reported, 94.45% on the same test
-
-### [Out-of-Pocket Health Spending in India: Drivers, Evolution, and Policy Levers](research/public-health/out-of-pocket-health-spending/2026-12-16_86bb96)
-
-`public-health` · 2026-12-16 · [PDF](research/public-health/out-of-pocket-health-spending/2026-12-16_86bb96/paper/paper.pdf) · [Word](research/public-health/out-of-pocket-health-spending/2026-12-16_86bb96/paper/paper.docx) · [Notebook](research/public-health/out-of-pocket-health-spending/2026-12-16_86bb96/notebook/reproduce.ipynb) · [Explainer video](explainers/public-health/out-of-pocket-health-spending/2026-12-16_86bb96/README.md) · standards 30/32 · similarity 42.07%
-
-- **Problem:** In India, a significant portion of health care is financed out of pocket, despite global efforts to reduce this burden. This study examines the drivers and policy levers affecting out-of-pocket health spending to understand its evolution and identify effective interventions.
-- **What it does:** The research analyzed data from 2000 to 2023, using panel regression and machine learning models to forecast trends in out-of-pocket health spending. Comparisons were made with other countries like Bangladesh, Indonesia, and Vietnam.
-- **Answer:** India's out-of-pocket health spending has significantly reduced, but policy interventions are needed to further decrease financial burden on households.
-- **Proposed solutions:** (1) Increase government health expenditure as a share of GDP to further reduce out-of-pocket health spending. (2) Implement targeted subsidies and insurance schemes to protect vulnerable populations from high health costs. (3) Enhance primary health care services to improve access and reduce the need for expensive treatments. (4) Promote health savings accounts and community-based health financing mechanisms to improve financial protection. (5) Strengthen health information systems to monitor and evaluate the effectiveness of health financing policies.
-- **Models:** forecasting = Ridge autoregression (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
-- **Accuracy:** forecasting 87.44%, explanatory 91.38%; previous study 87.44% as reported, 87.44% on the same test
 
 <!-- STUDIES:END -->
 

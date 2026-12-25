@@ -1,0 +1,303 @@
+{
+  "similarity_index_pct": 39.4,
+  "largest_single_source_pct": 21.41,
+  "words_checked": 4619,
+  "sources_checked": 88,
+  "per_source": [
+    {
+      "source": "own-paper:macroeconomics/public-debt-sustainability/2026-12-17_cd5705",
+      "matched_words": 989,
+      "pct": 21.41
+    },
+    {
+      "source": "own-paper:macroeconomics/public-debt-sustainability/2026-12-15_593aa6",
+      "matched_words": 906,
+      "pct": 19.61
+    },
+    {
+      "source": "own-paper:macroeconomics/public-debt-sustainability/2026-12-21_cb3b31",
+      "matched_words": 769,
+      "pct": 16.65
+    },
+    {
+      "source": "own-paper:macroeconomics/public-debt-sustainability/2026-12-04_477d15",
+      "matched_words": 766,
+      "pct": 16.58
+    },
+    {
+      "source": "own-paper:macroeconomics/public-debt-sustainability/2026-12-11_8ad571",
+      "matched_words": 761,
+      "pct": 16.48
+    },
+    {
+      "source": "own-paper:macroeconomics/public-debt-sustainability/2026-12-08_237540",
+      "matched_words": 633,
+      "pct": 13.7
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "matched_words": 386,
+      "pct": 8.36
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-20_d03fe1",
+      "matched_words": 380,
+      "pct": 8.23
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-07_2bbdb7",
+      "matched_words": 380,
+      "pct": 8.23
+    },
+    {
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-21_7d124b",
+      "matched_words": 376,
+      "pct": 8.14
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-23_95bfd0",
+      "matched_words": 375,
+      "pct": 8.12
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-12_556969",
+      "matched_words": 373,
+      "pct": 8.08
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-16_86bb96",
+      "matched_words": 370,
+      "pct": 8.01
+    },
+    {
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-15_c88cc3",
+      "matched_words": 365,
+      "pct": 7.9
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-11_1eed74",
+      "matched_words": 364,
+      "pct": 7.88
+    }
+  ],
+  "paraphrase_flags": [
+    {
+      "sentence": "YEM (Yemen): Debt of 0%, with a growth rate of 1.5% and an inflation rate of 12.0%.",
+      "source": "own-paper:macroeconomics/public-debt-sustainability/2026-12-11_8ad571",
+      "match": "YEM (Yemen): Debt of 0% with a growth rate of 1.5% and inflation of 12.0%.",
+      "cosine": 0.809
+    },
+    {
+      "sentence": "YEM (Yemen): Debt of 0%, with a growth rate of 1.5% and an inflation rate of 12.0%.",
+      "source": "own-paper:macroeconomics/public-debt-sustainability/2026-12-11_8ad571",
+      "match": "YEM (Yemen): Debt of 0% with a growth rate of 1.5% and inflation of 12.0%.",
+      "cosine": 0.809
+    },
+    {
+      "sentence": "Countries with Low Debt:\nLIE (Liechtenstein): Debt of 0.5%, with a growth rate of 1.5% and an inflation rate of 0.7%.",
+      "source": "own-paper:macroeconomics/public-debt-sustainability/2026-12-17_cd5705",
+      "match": "Countries with Low Debt:\nLIE (Liechtenstein): Debt of 0.5%, with a growth rate of 1.5% and an inflation rate of 0.7%.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "NRU (Nauru): Debt of 0.4%, with a growth rate of 2.0% and an inflation rate of 2.7%.",
+      "source": "own-paper:macroeconomics/public-debt-sustainability/2026-12-17_cd5705",
+      "match": "NRU (Nauru): Debt of 0.4%, with a growth rate of 2.0% and an inflation rate of 2.7%.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "MAC (Macau): Debt of 0.0%, with a growth rate of 3.0% and an inflation rate of 2.1%.",
+      "source": "own-paper:macroeconomics/public-debt-sustainability/2026-12-11_8ad571",
+      "match": "MAC (Macau): Debt of 0.0% with a growth rate of 3.0% and inflation of 2.1%.",
+      "cosine": 0.93
+    },
+    {
+      "sentence": "Countries with Positive Trends:\nARE (United Arab Emirates): Positive slope of 1.174 with a recent10_slope of -0.4321.",
+      "source": "own-paper:macroeconomics/public-debt-sustainability/2026-12-11_8ad571",
+      "match": "Positive Trends:\nARE (United Arab Emirates): A positive slope of 1.174 per year with a recent10_slope of -0.4321.",
+      "cosine": 0.839
+    },
+    {
+      "sentence": "AUS (Australia): Positive slope of 1.825 with a recent10_slope of -0.0636.",
+      "source": "own-paper:macroeconomics/public-debt-sustainability/2026-12-11_8ad571",
+      "match": "AUS (Australia): A positive slope of 1.825 per year with a recent10_slope of -0.0636.",
+      "cosine": 0.834
+    },
+    {
+      "sentence": "Countries with Negative Trends:\nAFG (Afghanistan): Negative slope of -9.416 with a recent10_slope of 0.1267.",
+      "source": "own-paper:macroeconomics/public-debt-sustainability/2026-12-11_8ad571",
+      "match": "Negative Trends:\nAFG (Afghanistan): A negative slope of -9.416 per year with a recent10_slope of 0.1267.",
+      "cosine": 0.828
+    },
+    {
+      "sentence": "Hypotheses H1 and H2 are proposed: H1 suggests that nominal growth above interest costs will stabilize debt ratios, while H2 posits that post-2020 debt levels will remain structurally higher.",
+      "source": "own-paper:macroeconomics/public-debt-sustainability/2026-12-21_cb3b31",
+      "match": "Hypotheses H1 and H2 are proposed: H1 suggests that nominal growth above interest costs stabilizes debt ratios, while H2 posits that post-2020 debt levels remain structurally higher.",
+      "cosine": 0.9
+    },
+    {
+      "sentence": "The literature on public debt sustainability in emerging markets has primarily focused on the interplay between debt levels, growth, and inflation dynamics.",
+      "source": "own-paper:macroeconomics/public-debt-sustainability/2026-12-04_477d15",
+      "match": "The literature on public debt sustainability in emerging markets has primarily focused on the interplay between debt levels, growth, and inflation.",
+      "cosine": 0.956
+    },
+    {
+      "sentence": "discusses the implications of low interest rates on public debt, suggesting that the current US situation, where safe interest rates are expected to remain below growth rates for a long time, is more the historical norm than the exception.",
+      "source": "ref:blanchard2019public — Public Debt and Low Interest Rates",
+      "match": "First, I show that the current US situation, in which safe interest rates are expected to remain below growth rates for a long time, is more the historical norm than the exception.",
+      "cosine": 0.818
+    },
+    {
+      "sentence": "This perspective challenges the conventional wisdom that high public debt is sustainable when interest rates are low.",
+      "source": "own-paper:macroeconomics/public-debt-sustainability/2026-12-15_593aa6",
+      "match": "This perspective challenges the conventional wisdom that high public debt is sustainable when interest rates are low.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "explores the impact of high public debt on long-run economic growth, using a panel of advanced and emerging economies over almost four decades.",
+      "source": "own-paper:macroeconomics/public-debt-sustainability/2026-12-17_cd5705",
+      "match": "explores the impact of high public debt on long-run economic growth, using a panel of advanced and emerging economies over almost four decades.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "examines the determinants of the composition of public debt in developing and emerging market countries, finding that while many variables have the expected signs, country characteristics cannot fully explain regional debt patterns.",
+      "source": "own-paper:macroeconomics/public-debt-sustainability/2026-12-21_cb3b31",
+      "match": "examines the determinants of the composition of public debt in developing and emerging market countries, finding that while many variables have the expected signs, country characteristics alone cannot fully explain regional debt dynamics.",
+      "cosine": 0.943
+    },
+    {
+      "sentence": "applies stochastic simulation methods to assess debt sustainability in emerging market economies, providing probability measures for projections of the external and public debt burden over the medium term.",
+      "source": "own-paper:macroeconomics/public-debt-sustainability/2026-12-15_593aa6",
+      "match": "applies stochastic simulation methods to assess debt sustainability in emerging market economies, providing probability measures for projections of the debt burden over the medium term.",
+      "cosine": 0.913
+    },
+    {
+      "sentence": "[2013] to allow for persistent stochastic changes in nominal interest and growth rates.",
+      "source": "ref:barrett2018interest — Interest-Growth Differentials and Debt Limits in Advanced Economies",
+      "match": "[2013] to allow for persistent stochastic changes in nominal interest and growth rates.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "reviews theoretical and empirical perspectives on fiscal sustainability and compares how advanced economies and emerging markets manage public debt risks.",
+      "source": "own-paper:macroeconomics/public-debt-sustainability/2026-12-15_593aa6",
+      "match": "reviews theoretical and empirical perspectives on fiscal sustainability and compares how advanced economies and emerging markets manage public debt.",
+      "cosine": 0.957
+    },
+    {
+      "sentence": "investigates the effect of public debt on growth, interest rates, and fiscal sustainability using a simple endogenous growth model with financial frictions and firm heterogeneity.",
+      "source": "ref:maebayashi2026sustainability — Sustainability of public debt, investment subsidies, and endogenous growth with ",
+      "match": "Abstract This study investigates the effect of public debt on growth, interest rates, and fiscal sustainability using a simple endogenous growth model with financial frictions and firm heterogeneity.",
+      "cosine": 0.937
+    },
+    {
+      "sentence": "revisits public debt sustainability in a persistent high-interest-rate environment, challenging the conventional reliance on the interest-growth differential (r-g) as a sufficient condition for fiscal stability.",
+      "source": "ref:miljkovi2026sustainable — SUSTAINABLE PUBLIC DEBT IN THE ERA OF HIGH\nINTEREST RATES: IS THE R–G PARADIGM S",
+      "match": "This paper revisits public debt sustainability in a persistent high-interest-rate environment, challenging the\nconventional reliance on the interest-growth differential r - g as a sufficient condition for fiscal stability.",
+      "cosine": 0.97
+    },
+    {
+      "sentence": "This study differs from the existing literature by focusing specifically on the relationship between growth, inflation, and public debt sustainability in emerging markets.",
+      "source": "own-paper:macroeconomics/public-debt-sustainability/2026-12-15_593aa6",
+      "match": "This study differs from the existing literature by focusing specifically on the relationship between growth, inflation, and public debt sustainability in emerging markets.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The study assembles an annual country panel for IND and 6 comparator economies (BRA, ZAF, IDN, MEX, TUR, CHN) covering 2000--2029.",
+      "source": "own-paper:macroeconomics/public-debt-sustainability/2026-12-15_593aa6",
+      "match": "The study assembles an annual country panel for IND and 6 comparator economies (BRA, ZAF, IDN, MEX, TUR, CHN) covering 2000--2029.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The outcome variable is general government gross debt (% of GDP).",
+      "source": "own-paper:macroeconomics/public-debt-sustainability/2026-12-15_593aa6",
+      "match": "The outcome variable is general government gross debt (% of GDP).",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "All series were retrieved programmatically from IMF DataMapper (WEO); Table lists each series, its unit, coverage and source.",
+      "source": "own-paper:macroeconomics/public-debt-sustainability/2026-12-15_593aa6",
+      "match": "All series were retrieved programmatically from IMF DataMapper (WEO); Table lists each series, its unit, coverage and source.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Raw downloads, the processed panel and the provenance log are archived with the paper for reproducibility.",
+      "source": "own-paper:agriculture/digital-access-agricultural-productivity-stunting/2026-12-11_556d3e",
+      "match": "Raw downloads, the processed panel and the provenance log are archived with the paper for reproducibility.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Long-run trends are estimated by ordinary least squares of each country's outcome on calendar year, with heteroskedasticity- and autocorrelation-consistent (HAC) standard errors.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-23_5b1868",
+      "match": "Long-run trends are estimated by ordinary least squares of each country's outcome on calendar year, with heteroskedasticity- and autocorrelation-consistent (HAC) standard errors.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Because levels of trending series are spuriously correlated, associations between variables are measured on annual growth rates, , or on first differences for percentage shares.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-23_5b1868",
+      "match": "Because levels of trending series are spuriously correlated, associations between variables are measured on annual growth rates, , or on first differences for percentage shares.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Associations between the outcome and its proximate drivers are estimated with a two-way fixed-effects model on 6479 country-year observations (2000--2029):\n\nwhere  and  are country and year effects, continuous drivers enter in logarithms (coefficients are elasticities) and percentage shares enter in levels.",
+      "source": "own-paper:macroeconomics/public-debt-sustainability/2026-12-15_593aa6",
+      "match": "Associations between the outcome and its proximate drivers are estimated with a two-way fixed-effects model on 6479 country-year observations (2000--2029):\n\nwhere  and  are country and year effects, continuous drivers enter in logarithms (coefficients are elasticities) and percentage shares enter in levels.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Standard errors are clustered by country; with few clusters, inference is treated as indicative.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-23_5b1868",
+      "match": "Standard errors are clustered by country; with few clusters, inference is treated as indicative.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Because no single specification is correct a priori, 7 explanatory models were compared: pooled OLS, country fixed effects, country fixed effects with country-specific trends, first-difference OLS, ridge regression, random forest and gradient boosting.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-23_5b1868",
+      "match": "Because no single specification is correct a priori, 7 explanatory models were compared: pooled OLS, country fixed effects, country fixed effects with country-specific trends, first-difference OLS, ridge regression, random forest and gradient boosting.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Each was evaluated with blocked time-series cross-validation (3 folds of 4 years: training on earlier years, testing on the following block) by the root-mean-square error of the log outcome, and driver importance was measured by permutation importance.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-23_5b1868",
+      "match": "Each was evaluated with blocked time-series cross-validation (3 folds of 4 years: training on earlier years, testing on the following block) by the root-mean-square error of the log outcome, and driver importance was measured by permutation importance.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The two-way fixed-effects model is retained for inference on elasticities.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-23_5b1868",
+      "match": "The two-way fixed-effects model is retained for inference on elasticities.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Eight methods were fitted to log values: a naive drift benchmark, a log-linear trend, Holt's linear exponential smoothing ETS(A,A,N), damped ETS(A,Ad,N), an automatically ordered ARIMA with drift (selected by AIC), the Theta method, and two machine-learning autoregressions on annual growth rates (ridge and gradient boosting), plus an equal-weight ensemble of the three best.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-23_5b1868",
+      "match": "Eight methods were fitted to log values: a naive drift benchmark, a log-linear trend, Holt's linear exponential smoothing ETS(A,A,N), damped ETS(A,Ad,N), an automatically ordered ARIMA with drift (selected by AIC), the Theta method, and two machine-learning autoregressions on annual growth rates (ridge and gradient boosting), plus an equal-weight ensemble of the three best.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Each was scored by rolling-origin cross-validation (expanding window, 6 origins, horizons 1--5 years) using mean absolute percentage error (MAPE), RMSE and the mean absolute scaled error (MASE).",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-23_5b1868",
+      "match": "Each was scored by rolling-origin cross-validation (expanding window, 6 origins, horizons 1--5 years) using mean absolute percentage error (MAPE), RMSE and the mean absolute scaled error (MASE).",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The model with the lowest MAPE produces the forecast; its 95\\% prediction intervals are model-based.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-12_28bb26",
+      "match": "The model with the lowest MAPE produces the forecast; its 95\\% prediction intervals are model-based.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The same competition selects the projection model for emissions intensity.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-23_5b1868",
+      "match": "The same competition selects the projection model for emissions intensity.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "It appears you have a dataset and some trend analysis for various countries.",
+      "source": "own-paper:macroeconomics/public-debt-sustainability/2026-12-17_cd5705",
+      "match": "It appears you have a dataset and trend analysis for various countries.",
+      "cosine": 1.0
+    }
+  ],
+  "verdict": "FAIL",
+  "thresholds": "PASS if overall < 15%, no single source >= 5%, and at most 2 near-identical sentences (common editorial screening levels; each journal sets its own)."
+}
