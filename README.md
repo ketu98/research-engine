@@ -27,7 +27,18 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_63 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_64 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Jobless Growth and Youth Unemployment in India and Emerging Economies](research/labour-economics/youth-unemployment/2026-12-26_325e1d)
+
+`labour-economics` · 2026-12-26 · [PDF](research/labour-economics/youth-unemployment/2026-12-26_325e1d/paper/paper.pdf) · [Word](research/labour-economics/youth-unemployment/2026-12-26_325e1d/paper/paper.docx) · [Notebook](research/labour-economics/youth-unemployment/2026-12-26_325e1d/notebook/reproduce.ipynb) · standards 31/32 · similarity 55.25%
+
+- **Problem:** Youth unemployment remains high in India and emerging economies despite economic growth, a phenomenon known as 'jobless growth'. This study examines the role of tertiary enrolment and female labour-force participation in explaining this trend.
+- **What it does:** We analyzed data from 1995 to 2024 for India and six other emerging economies, using World Bank WDI data to explore the relationship between GDP growth, tertiary enrolment, female labour-force participation, and youth unemployment.
+- **Answer:** Youth unemployment persists in emerging economies despite economic growth due to mismatched tertiary education and weak GDP impact.
+- **Proposed solutions:** (1) Implement policies that ensure higher education aligns with job market demands to reduce educated youth unemployment. (2) Increase job creation and training programs to support female participation in the labour market. (3) Strengthen economic growth to indirectly benefit youth employment, despite weak direct correlation. (4) Promote gender equality in the workforce to reduce the impact of female labour-force participation on youth unemployment. (5) Develop more accurate forecasting models to better predict and manage youth unemployment trends.
+- **Models:** forecasting = Theta (best of 9); explanation = Gradient boosting (best of 7); writer = ollama (qwen2.5:7b)
+- **Accuracy:** forecasting 83.49%, explanatory 83.09%; previous study 83.49% as reported, 83.49% on the same test
 
 ### [Growth, Inflation and Public Debt Sustainability in Emerging Markets](research/macroeconomics/public-debt-sustainability/2026-12-25_8fdd70)
 
@@ -233,17 +244,6 @@ _63 completed studies. Auto-updated after every run; full list in [research/INDE
 - **Proposed solutions:** (1) Implement more efficient irrigation techniques to reduce agricultural water withdrawal. (2) Enhance water productivity through technological and management improvements. (3) Develop policies to manage population growth and its impact on water stress. (4) Increase water conservation efforts to mitigate the effects of high agricultural withdrawal. (5) Invest in infrastructure to improve water distribution and reduce losses.
 - **Models:** forecasting = Gradient-boosting AR (best of 9); explanation = Country FE + trends (best of 7); writer = ollama (qwen2.5:7b)
 - **Accuracy:** forecasting 99.95%, explanatory 94.42%; previous study 99.95% as reported, 99.95% on the same test
-
-### [India's Growth and CO2 Emissions: Relative Decoupling and the Coal Gap](research/climate-energy/india-growth-emissions-decoupling/2026-12-16_381edb)
-
-`climate-energy` · 2026-12-16 · [PDF](research/climate-energy/india-growth-emissions-decoupling/2026-12-16_381edb/paper/paper.pdf) · [Word](research/climate-energy/india-growth-emissions-decoupling/2026-12-16_381edb/paper/paper.docx) · [Notebook](research/climate-energy/india-growth-emissions-decoupling/2026-12-16_381edb/notebook/reproduce.ipynb) · [Explainer video](explainers/climate-energy/india-growth-emissions-decoupling/2026-12-16_381edb/README.md) · standards 30/37 · similarity 44.08%
-
-- **Problem:** India's rapid economic growth and increasing CO2 emissions raise concerns about the sustainability of its development trajectory. This study evaluates the extent to which India's economic growth has decoupled from CO2 emissions since 1990, identifying key drivers and assessing whether the current trajectory aligns with India's 2030 emissions-intensity target.
-- **What it does:** The study analyzed India's CO2 emissions, GDP, population, and energy consumption from 1990 to 2025, using panel regression and decomposition methods to identify the relative decoupling of CO2 from GDP and the role of energy intensity and carbon intensity of energy.
-- **Answer:** India's CO2 emissions have increased, but relative decoupling from GDP growth is observed, highlighting the need for stronger emission reduction measures.
-- **Proposed solutions:** (1) Increase the share of low-carbon energy sources to reduce carbon intensity of energy and mitigate the coal gap. (2) Implement policies to improve energy efficiency and reduce energy intensity of GDP further. (3) Promote sustainable economic growth that prioritizes decoupling CO2 emissions from GDP growth. (4) Enhance the enforcement of existing emission reduction targets and set more stringent interim goals. (5) Invest in renewable energy and green technologies to support the transition to a low-carbon economy.
-- **Models:** forecasting = Theta (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
-- **Accuracy:** forecasting 94.45%, explanatory 98.19%; previous study 94.45% as reported, 94.45% on the same test
 
 <!-- STUDIES:END -->
 

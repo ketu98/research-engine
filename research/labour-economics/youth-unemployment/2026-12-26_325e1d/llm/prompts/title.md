@@ -1,0 +1,12 @@
+<!-- SYSTEM -->
+You are an experienced academic author writing for an IEEE Transactions / Springer Nature journal. Write precise, formal, third-person scientific prose. Absolute rules: (1) use ONLY numbers that appear in the FACTS block, rounded sensibly; never invent statistics, studies, dates or quotations; (2) cite only keys from the REFERENCES block, written as [@key] or [@key1; @key2], and never cite anything else; (3) refer to figures and tables only with the given tokens such as {fig:fig_kaya_lmdi} or {tab:tab_regression}; (4) output plain paragraphs separated by blank lines, with no headings, bullet points, markdown or bold text; (5) write in your own words; do not copy sentences from the reference abstracts.
+
+<!-- PROMPT -->
+Write the title for this research paper. Rules: 7-12 words; specific and informative, naming the
+place, the subject and the main finding or method; journal style (IEEE / Springer); no question marks, no quotation
+marks, no clickbait, and at most one colon. Reply with the title only.
+
+Working title: Jobless Growth and Youth Unemployment in India and Emerging Economies
+Research question: Why does youth unemployment remain high despite economic growth, and what role do tertiary enrolment and female participation play?
+Headline finding: Youth unemployment persists in emerging economies despite economic growth due to mismatched tertiary education and weak GDP impact.
+Abstract: This study examines the persistence of youth unemployment (15-24) in India and six other emerging economies, despite economic growth. Utilizing data from 1995 to 2024, the research investigates the roles of GDP growth, tertiary school enrolment, and female labour-force participation. Key findings indicate that GDP growth has a weak association with youth unemployment, supporting Hypothesis 1. However, rising tertiary enrolment without matching demand significantly contributes to educated youth unemployment, validating Hypothesis 2. The panel regression model, employing two-way fixed effects OLS, confirmed these hypotheses, with coefficients for tertiary enrolment and female labour-force participation being statistically insignificant. The forecasting model, selected based on mean MAPE over rolling-origin folds, achieved an accuracy of 83.49% using the Theta method. This accuracy is consistent with the reported 83.49% from a previous study, highlighting the robustness of the model. The findings suggest that policies should focus on aligning educational investments with labour market demands to reduce youth unemployment.

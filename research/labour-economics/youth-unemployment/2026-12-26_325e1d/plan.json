@@ -1,0 +1,81 @@
+{
+  "slug": "youth-unemployment",
+  "domain": "labour-economics",
+  "urgency": 4,
+  "sdg": [
+    4,
+    8
+  ],
+  "title": "Jobless Growth and Youth Unemployment in India and Emerging Economies",
+  "question": "Why does youth unemployment remain high despite economic growth, and what role do tertiary enrolment and female participation play?",
+  "hypotheses": [
+    "H1: GDP growth has a weak association with youth unemployment (jobless growth).",
+    "H2: Rising tertiary enrolment without matching demand raises educated youth unemployment."
+  ],
+  "focus_country": "IND",
+  "comparators": [
+    "BGD",
+    "IDN",
+    "VNM",
+    "BRA",
+    "ZAF",
+    "EGY"
+  ],
+  "years": [
+    1995,
+    2024
+  ],
+  "indicators": [
+    {
+      "id": "youth_unemp",
+      "label": "Youth unemployment (15-24)",
+      "unit": "% of labour force",
+      "source": "worldbank",
+      "code": "SL.UEM.1524.ZS",
+      "role": "target"
+    },
+    {
+      "id": "gdp_growth",
+      "label": "GDP growth",
+      "unit": "% annual",
+      "source": "worldbank",
+      "code": "NY.GDP.MKTP.KD.ZG",
+      "role": "driver"
+    },
+    {
+      "id": "tertiary",
+      "label": "Tertiary school enrolment",
+      "unit": "% gross",
+      "source": "worldbank",
+      "code": "SE.TER.ENRR",
+      "role": "driver"
+    },
+    {
+      "id": "female_lfp",
+      "label": "Female labour-force participation",
+      "unit": "% of female pop 15+",
+      "source": "worldbank",
+      "code": "SL.TLF.CACT.FE.ZS",
+      "role": "driver"
+    }
+  ],
+  "analyses": [
+    "descriptive",
+    "trend",
+    "correlation",
+    "panel_regression",
+    "forecast"
+  ],
+  "keywords": [
+    "youth unemployment",
+    "jobless growth",
+    "education",
+    "labour markets"
+  ],
+  "literature_queries": [
+    "youth unemployment jobless growth emerging economies",
+    "educated unemployment India"
+  ],
+  "seed_references": [],
+  "topic_input": "Jobless Growth and Youth Unemployment in India and Emerging Economies"
+}

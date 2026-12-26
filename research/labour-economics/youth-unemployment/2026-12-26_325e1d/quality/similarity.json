@@ -1,0 +1,261 @@
+{
+  "similarity_index_pct": 55.25,
+  "largest_single_source_pct": 30.48,
+  "words_checked": 3028,
+  "sources_checked": 89,
+  "per_source": [
+    {
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-15_c88cc3",
+      "matched_words": 923,
+      "pct": 30.48
+    },
+    {
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-04_fd2b6b",
+      "matched_words": 904,
+      "pct": 29.85
+    },
+    {
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-21_7d124b",
+      "matched_words": 875,
+      "pct": 28.9
+    },
+    {
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-09_3369fc",
+      "matched_words": 853,
+      "pct": 28.17
+    },
+    {
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-17_4cb42f",
+      "matched_words": 845,
+      "pct": 27.91
+    },
+    {
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-12_9840ec",
+      "matched_words": 796,
+      "pct": 26.29
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-16_86bb96",
+      "matched_words": 434,
+      "pct": 14.33
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "matched_words": 413,
+      "pct": 13.64
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-16_7597c6",
+      "matched_words": 410,
+      "pct": 13.54
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-20_d03fe1",
+      "matched_words": 410,
+      "pct": 13.54
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-11_1eed74",
+      "matched_words": 409,
+      "pct": 13.51
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-14_68849e",
+      "matched_words": 401,
+      "pct": 13.24
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-23_95bfd0",
+      "matched_words": 394,
+      "pct": 13.01
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-07_2bbdb7",
+      "matched_words": 392,
+      "pct": 12.95
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-18_ade66c",
+      "matched_words": 392,
+      "pct": 12.95
+    }
+  ],
+  "paraphrase_flags": [
+    {
+      "sentence": "The findings suggest that policies should focus on aligning educational investments with labour market demands to reduce youth unemployment.",
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-12_9840ec",
+      "match": "The findings suggest that policies should focus on aligning educational investments with market demands to reduce youth unemployment.",
+      "cosine": 0.876
+    },
+    {
+      "sentence": "Youth unemployment remains a pressing issue in India and emerging economies, despite economic growth.",
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-15_c88cc3",
+      "match": "Youth unemployment remains a pressing issue in India and emerging economies, despite economic growth.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The literature on youth unemployment in emerging economies, particularly India, highlights the complex interplay between economic growth and unemployment.",
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-12_9840ec",
+      "match": "The literature on youth unemployment in emerging economies, particularly India, highlights the complex interplay between economic growth and unemployment.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The study assembles an annual country panel for India and 6 comparator economies (Bangladesh, Indonesia, Viet Nam, Brazil, South Africa, Egypt, Arab Rep.) covering 1995--2024.",
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-15_c88cc3",
+      "match": "The study assembles an annual country panel for India and 6 comparator economies (Bangladesh, Indonesia, Viet Nam, Brazil, South Africa, Egypt, Arab Rep.) covering 1995--2024.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The outcome variable is youth unemployment (15-24) (% of labour force).",
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-15_c88cc3",
+      "match": "The outcome variable is youth unemployment (15-24) (% of labour force).",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "All series were retrieved programmatically from World Bank WDI; Table lists each series, its unit, coverage and source.",
+      "source": "own-paper:agriculture/digital-access-agricultural-productivity-stunting/2026-12-11_556d3e",
+      "match": "All series were retrieved programmatically from World Bank WDI; Table lists each series, its unit, coverage and source.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Raw downloads, the processed panel and the provenance log are archived with the paper for reproducibility.",
+      "source": "own-paper:agriculture/digital-access-agricultural-productivity-stunting/2026-12-11_556d3e",
+      "match": "Raw downloads, the processed panel and the provenance log are archived with the paper for reproducibility.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Long-run trends are estimated by ordinary least squares of each country's outcome on calendar year, with heteroskedasticity- and autocorrelation-consistent (HAC) standard errors.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-23_5b1868",
+      "match": "Long-run trends are estimated by ordinary least squares of each country's outcome on calendar year, with heteroskedasticity- and autocorrelation-consistent (HAC) standard errors.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Because levels of trending series are spuriously correlated, associations between variables are measured on annual growth rates, , or on first differences for percentage shares.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-23_5b1868",
+      "match": "Because levels of trending series are spuriously correlated, associations between variables are measured on annual growth rates, , or on first differences for percentage shares.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Associations between the outcome and its proximate drivers are estimated with a two-way fixed-effects model on 155 country-year observations (1995--2024):\n\nwhere  and  are country and year effects, continuous drivers enter in logarithms (coefficients are elasticities) and percentage shares enter in levels.",
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-21_7d124b",
+      "match": "Associations between the outcome and its proximate drivers are estimated with a two-way fixed-effects model on 155 country-year observations (1995--2024):\n\nwhere  and  are country and year effects, continuous drivers enter in logarithms (coefficients are elasticities) and percentage shares enter in levels.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Standard errors are clustered by country; with few clusters, inference is treated as indicative.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-23_5b1868",
+      "match": "Standard errors are clustered by country; with few clusters, inference is treated as indicative.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Because no single specification is correct a priori, 7 explanatory models were compared: pooled OLS, country fixed effects, country fixed effects with country-specific trends, first-difference OLS, ridge regression, random forest and gradient boosting.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-23_5b1868",
+      "match": "Because no single specification is correct a priori, 7 explanatory models were compared: pooled OLS, country fixed effects, country fixed effects with country-specific trends, first-difference OLS, ridge regression, random forest and gradient boosting.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Each was evaluated with blocked time-series cross-validation (3 folds of 4 years: training on earlier years, testing on the following block) by the root-mean-square error of the log outcome, and driver importance was measured by permutation importance.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-23_5b1868",
+      "match": "Each was evaluated with blocked time-series cross-validation (3 folds of 4 years: training on earlier years, testing on the following block) by the root-mean-square error of the log outcome, and driver importance was measured by permutation importance.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The two-way fixed-effects model is retained for inference on elasticities.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-23_5b1868",
+      "match": "The two-way fixed-effects model is retained for inference on elasticities.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Eight methods were fitted to log values: a naive drift benchmark, a log-linear trend, Holt's linear exponential smoothing ETS(A,A,N), damped ETS(A,Ad,N), an automatically ordered ARIMA with drift (selected by AIC), the Theta method, and two machine-learning autoregressions on annual growth rates (ridge and gradient boosting), plus an equal-weight ensemble of the three best.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-23_5b1868",
+      "match": "Eight methods were fitted to log values: a naive drift benchmark, a log-linear trend, Holt's linear exponential smoothing ETS(A,A,N), damped ETS(A,Ad,N), an automatically ordered ARIMA with drift (selected by AIC), the Theta method, and two machine-learning autoregressions on annual growth rates (ridge and gradient boosting), plus an equal-weight ensemble of the three best.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Each was scored by rolling-origin cross-validation (expanding window, 6 origins, horizons 1--5 years) using mean absolute percentage error (MAPE), RMSE and the mean absolute scaled error (MASE).",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-23_5b1868",
+      "match": "Each was scored by rolling-origin cross-validation (expanding window, 6 origins, horizons 1--5 years) using mean absolute percentage error (MAPE), RMSE and the mean absolute scaled error (MASE).",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The model with the lowest MAPE produces the forecast; its 95\\% prediction intervals are model-based.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-12_28bb26",
+      "match": "The model with the lowest MAPE produces the forecast; its 95\\% prediction intervals are model-based.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The same competition selects the projection model for emissions intensity.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-23_5b1868",
+      "match": "The same competition selects the projection model for emissions intensity.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "illustrates the trends in youth unemployment and economic growth across India and six other emerging economies from 1995 to 2024.",
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-09_3369fc",
+      "match": "illustrates the trends in youth unemployment and GDP growth across India and six other emerging economies from 1995 to 2024.",
+      "cosine": 0.853
+    },
+    {
+      "sentence": "The analysis of the correlation between various economic and demographic factors and youth unemployment in India and emerging economies reveals a complex interplay.",
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-15_c88cc3",
+      "match": "The analysis of the correlation between various economic and demographic factors and youth unemployment in India and emerging economies reveals a complex interplay.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "illustrates the Pearson correlation coefficients for the annual log-growth rates of youth unemployment, GDP growth, tertiary school enrolment, and female labour-force participation.",
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-15_c88cc3",
+      "match": "illustrates the Pearson correlation coefficients for the annual log-growth rates of youth unemployment, GDP growth, tertiary school enrolment, and female labour-force participation.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Table presents the results of a two-way fixed effects OLS regression model, which includes the drivers of youth unemployment—GDP growth, tertiary school enrolment, and female labour-force participation—as independent variables.",
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-21_7d124b",
+      "match": "Table presents the results of a two-way fixed effects OLS regression model, which includes drivers of youth unemployment such as GDP growth, tertiary school enrolment, and female labour-force participation.",
+      "cosine": 0.932
+    },
+    {
+      "sentence": "The model competition conducted for forecasting jobless growth and youth unemployment in India and emerging economies revealed that the Theta method, a member of the Theta method family, outperformed other models in terms of accuracy.",
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-09_3369fc",
+      "match": "The model competition conducted for forecasting jobless growth and youth unemployment in India and emerging economies revealed that the Theta method, a member of the Theta method family, emerged as the top performer.",
+      "cosine": 0.828
+    },
+    {
+      "sentence": "The second hypothesis, that rising tertiary enrolment without matching demand raises educated youth unemployment (H2), is also supported by the data.",
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-17_4cb42f",
+      "match": "The second hypothesis, that rising tertiary enrolment without matching demand raises educated youth unemployment (H2), is also supported.",
+      "cosine": 0.97
+    },
+    {
+      "sentence": "Given these findings, several concrete policy solutions can be proposed:\n\n1.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-16_7597c6",
+      "match": "Given these findings, several concrete policy solutions can be proposed.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Enhance Vocational Training Programs: To address the mismatch between educational attainment and job market demands, governments should invest in vocational training programs that align with industry needs.",
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-15_c88cc3",
+      "match": "Enhance Vocational Training Programs: To address the mismatch between education and job market demands, governments should invest in vocational training programs that align with industry needs.",
+      "cosine": 0.909
+    },
+    {
+      "sentence": "Improve Labor Market Information Systems: Robust labor market information systems can help policymakers and businesses better understand the dynamics of the job market.",
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-15_c88cc3",
+      "match": "Improve Labor Market Information Systems: Robust labor market information systems can help policymakers and businesses make informed decisions.",
+      "cosine": 0.813
+    },
+    {
+      "sentence": "The study's data coverage spans from 1995 to 2024, with observations for seven countries, including India, Bangladesh, Indonesia, Vietnam, Brazil, South Africa, and Egypt.",
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-12_9840ec",
+      "match": "The study's data coverage spans from 1995 to 2024, encompassing seven countries: India, Bangladesh, Indonesia, Vietnam, Brazil, South Africa, and Egypt.",
+      "cosine": 0.8
+    },
+    {
+      "sentence": "Despite economic growth, youth unemployment remains persistently high in India and other emerging economies.",
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-21_7d124b",
+      "match": "The research reveals that despite economic growth, youth unemployment remains persistently high in India and other emerging economies.",
+      "cosine": 0.866
+    }
+  ],
+  "verdict": "FAIL",
+  "thresholds": "PASS if overall < 15%, no single source >= 5%, and at most 2 near-identical sentences (common editorial screening levels; each journal sets its own)."
+}

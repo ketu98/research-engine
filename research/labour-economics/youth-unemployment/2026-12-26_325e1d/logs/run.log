@@ -1,0 +1,36 @@
+2026-12-26 08:12:35,918 INFO research_engine.llm: LLM provider 'gemini' not available
+2026-12-26 08:12:35,918 INFO research_engine.llm: LLM provider 'groq' not available
+2026-12-26 08:12:36,113 WARNING research_engine.llm: GitHub Models probe failed: GitHub Models returned non-JSON (text/plain): 'OK\r\n'
+2026-12-26 08:12:36,114 INFO research_engine.llm: LLM provider 'github' not available
+2026-12-26 08:12:36,114 INFO research_engine.llm: LLM provider: ollama (qwen2.5:7b) -> fallbacks template
+2026-12-26 08:12:36,114 INFO research_engine: Study: Jobless Growth and Youth Unemployment in India and Emerging Economies
+2026-12-26 08:12:36,119 INFO research_engine.sources: Fetched youth_unemp        210 rows from World Bank WDI
+2026-12-26 08:12:36,121 INFO research_engine.sources: Fetched gdp_growth         210 rows from World Bank WDI
+2026-12-26 08:12:36,124 INFO research_engine.sources: Fetched tertiary           155 rows from World Bank WDI
+2026-12-26 08:12:36,126 INFO research_engine.sources: Fetched female_lfp         210 rows from World Bank WDI
+2026-12-26 08:12:36,307 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-26 08:12:52,334 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-26 08:13:07,581 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-26 08:13:37,761 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-26 08:14:37,962 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'educated unemployment India' (HTTPError)
+2026-12-26 08:14:37,965 INFO research_engine: References: 25 (0 curated)
+2026-12-26 08:14:47,968 INFO research_engine: Figures: 4
+2026-12-26 09:33:02,882 WARNING research_engine: Removed 1 sentence(s) with unsupported numbers
+2026-12-26 09:36:06,377 INFO phonemizer: initializing backend espeak-1.52.0
+2026-12-26 09:36:13,085 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-26 09:36:16,282 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-26 09:36:27,851 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-26 09:36:41,923 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-26 09:36:47,639 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-26 09:36:52,110 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-26 09:36:57,385 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-26 09:37:00,011 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-26 09:37:05,945 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-26 09:37:22,219 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-26 09:37:27,450 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-26 09:37:32,905 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-26 09:37:35,152 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-26 09:37:38,597 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-26 09:38:00,141 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-26 09:38:21,946 WARNING research_engine: Explainer video failed (operands could not be broadcast together with shapes (6371199,) (6371200,) ); run `research explain research/labour-economics/youth-unemployment/2026-12-26_325e1d` to retry
+2026-12-26 09:38:22,002 INFO research_engine: Done: research/labour-economics/youth-unemployment/2026-12-26_325e1d
