@@ -1,0 +1,169 @@
+iso3,country,year,value,indicator
+BGD,Bangladesh,2023,2.17014575,health_expenditure
+BGD,Bangladesh,2022,2.21544909,health_expenditure
+BGD,Bangladesh,2021,2.26678729,health_expenditure
+BGD,Bangladesh,2020,2.18254924,health_expenditure
+BGD,Bangladesh,2019,2.12712646,health_expenditure
+BGD,Bangladesh,2018,2.31622243,health_expenditure
+BGD,Bangladesh,2017,2.36720181,health_expenditure
+BGD,Bangladesh,2016,2.38938212,health_expenditure
+BGD,Bangladesh,2015,2.27217698,health_expenditure
+BGD,Bangladesh,2014,2.27915168,health_expenditure
+BGD,Bangladesh,2013,2.29574466,health_expenditure
+BGD,Bangladesh,2012,2.3537879,health_expenditure
+BGD,Bangladesh,2011,2.36418128,health_expenditure
+BGD,Bangladesh,2010,2.28807664,health_expenditure
+BGD,Bangladesh,2009,2.18321705,health_expenditure
+BGD,Bangladesh,2008,2.11878848,health_expenditure
+BGD,Bangladesh,2007,2.17268491,health_expenditure
+BGD,Bangladesh,2006,2.10646582,health_expenditure
+BGD,Bangladesh,2005,2.05873919,health_expenditure
+BGD,Bangladesh,2004,1.99854314,health_expenditure
+BGD,Bangladesh,2003,1.96152198,health_expenditure
+BGD,Bangladesh,2002,1.93417108,health_expenditure
+BGD,Bangladesh,2001,1.77201855,health_expenditure
+BGD,Bangladesh,2000,1.80504513,health_expenditure
+BRA,Brazil,2023,9.73092747,health_expenditure
+BRA,Brazil,2022,9.38739491,health_expenditure
+BRA,Brazil,2021,9.63646507,health_expenditure
+BRA,Brazil,2020,9.62326527,health_expenditure
+BRA,Brazil,2019,9.61449146,health_expenditure
+BRA,Brazil,2018,9.46475029,health_expenditure
+BRA,Brazil,2017,9.47125053,health_expenditure
+BRA,Brazil,2016,9.16901684,health_expenditure
+BRA,Brazil,2015,8.90929985,health_expenditure
+BRA,Brazil,2014,8.39644146,health_expenditure
+BRA,Brazil,2013,7.9766016,health_expenditure
+BRA,Brazil,2012,7.73637724,health_expenditure
+BRA,Brazil,2011,7.78819132,health_expenditure
+BRA,Brazil,2010,7.94516611,health_expenditure
+BRA,Brazil,2009,8.39480495,health_expenditure
+BRA,Brazil,2008,8.01128483,health_expenditure
+BRA,Brazil,2007,8.20182991,health_expenditure
+BRA,Brazil,2006,8.24952507,health_expenditure
+BRA,Brazil,2005,8.03539562,health_expenditure
+BRA,Brazil,2004,8.12491989,health_expenditure
+BRA,Brazil,2003,8.18899441,health_expenditure
+BRA,Brazil,2002,8.69686985,health_expenditure
+BRA,Brazil,2001,8.54963303,health_expenditure
+BRA,Brazil,2000,8.33457184,health_expenditure
+CHN,China,2023,5.94388866,health_expenditure
+CHN,China,2022,5.88078785,health_expenditure
+CHN,China,2021,5.25590324,health_expenditure
+CHN,China,2020,5.50441837,health_expenditure
+CHN,China,2019,5.26516867,health_expenditure
+CHN,China,2018,5.06933308,health_expenditure
+CHN,China,2017,4.9695034,health_expenditure
+CHN,China,2016,4.88338089,health_expenditure
+CHN,China,2015,4.85367584,health_expenditure
+CHN,China,2014,4.69880247,health_expenditure
+CHN,China,2013,4.63882637,health_expenditure
+CHN,China,2012,4.49046612,health_expenditure
+CHN,China,2011,4.26719379,health_expenditure
+CHN,China,2010,4.15821123,health_expenditure
+CHN,China,2009,4.27631998,health_expenditure
+CHN,China,2008,3.83627748,health_expenditure
+CHN,China,2007,3.61737728,health_expenditure
+CHN,China,2006,3.88655019,health_expenditure
+CHN,China,2005,4.11230803,health_expenditure
+CHN,China,2004,4.22949076,health_expenditure
+CHN,China,2003,4.35460472,health_expenditure
+CHN,China,2002,4.32156181,health_expenditure
+CHN,China,2001,4.19752026,health_expenditure
+CHN,China,2000,4.4535861,health_expenditure
+IDN,Indonesia,2023,2.70239949,health_expenditure
+IDN,Indonesia,2022,2.69389749,health_expenditure
+IDN,Indonesia,2021,3.70634937,health_expenditure
+IDN,Indonesia,2020,3.42067289,health_expenditure
+IDN,Indonesia,2019,2.87862897,health_expenditure
+IDN,Indonesia,2018,2.86757827,health_expenditure
+IDN,Indonesia,2017,2.90417194,health_expenditure
+IDN,Indonesia,2016,3.02147198,health_expenditure
+IDN,Indonesia,2015,2.92428517,health_expenditure
+IDN,Indonesia,2014,2.96433568,health_expenditure
+IDN,Indonesia,2013,2.86934805,health_expenditure
+IDN,Indonesia,2012,2.91427088,health_expenditure
+IDN,Indonesia,2011,2.98942471,health_expenditure
+IDN,Indonesia,2010,2.7908783,health_expenditure
+IDN,Indonesia,2009,2.62324095,health_expenditure
+IDN,Indonesia,2008,2.54842305,health_expenditure
+IDN,Indonesia,2007,2.82385564,health_expenditure
+IDN,Indonesia,2006,2.61946416,health_expenditure
+IDN,Indonesia,2005,2.53189397,health_expenditure
+IDN,Indonesia,2004,2.12002277,health_expenditure
+IDN,Indonesia,2003,2.24837184,health_expenditure
+IDN,Indonesia,2002,1.98062706,health_expenditure
+IDN,Indonesia,2001,2.11850214,health_expenditure
+IDN,Indonesia,2000,1.85297656,health_expenditure
+IND,India,2023,3.33944035,health_expenditure
+IND,India,2022,3.39623499,health_expenditure
+IND,India,2021,3.34680939,health_expenditure
+IND,India,2020,3.34146094,health_expenditure
+IND,India,2019,2.95299792,health_expenditure
+IND,India,2018,2.8584938,health_expenditure
+IND,India,2017,2.93597651,health_expenditure
+IND,India,2016,3.50430417,health_expenditure
+IND,India,2015,3.59565973,health_expenditure
+IND,India,2014,3.61956549,health_expenditure
+IND,India,2013,3.74944186,health_expenditure
+IND,India,2012,3.32935286,health_expenditure
+IND,India,2011,3.24634218,health_expenditure
+IND,India,2010,3.33625913,health_expenditure
+IND,India,2009,3.54637694,health_expenditure
+IND,India,2008,3.58856082,health_expenditure
+IND,India,2007,3.58103991,health_expenditure
+IND,India,2006,3.66901541,health_expenditure
+IND,India,2005,3.85508275,health_expenditure
+IND,India,2004,4.02679491,health_expenditure
+IND,India,2003,4.07877731,health_expenditure
+IND,India,2002,4.31453371,health_expenditure
+IND,India,2001,4.33754253,health_expenditure
+IND,India,2000,4.10568476,health_expenditure
+THA,Thailand,2023,4.53787661,health_expenditure
+THA,Thailand,2022,5.35471153,health_expenditure
+THA,Thailand,2021,5.15399981,health_expenditure
+THA,Thailand,2020,4.35724688,health_expenditure
+THA,Thailand,2019,3.78911877,health_expenditure
+THA,Thailand,2018,3.87040329,health_expenditure
+THA,Thailand,2017,3.85276842,health_expenditure
+THA,Thailand,2016,3.93900609,health_expenditure
+THA,Thailand,2015,3.8522861,health_expenditure
+THA,Thailand,2014,3.68448091,health_expenditure
+THA,Thailand,2013,3.45313334,health_expenditure
+THA,Thailand,2012,3.5229404,health_expenditure
+THA,Thailand,2011,3.56825495,health_expenditure
+THA,Thailand,2010,3.39009809,health_expenditure
+THA,Thailand,2009,3.61939645,health_expenditure
+THA,Thailand,2008,3.45933938,health_expenditure
+THA,Thailand,2007,3.19277525,health_expenditure
+THA,Thailand,2006,3.09970832,health_expenditure
+THA,Thailand,2005,3.15972233,health_expenditure
+THA,Thailand,2004,3.13893151,health_expenditure
+THA,Thailand,2003,3.24312782,health_expenditure
+THA,Thailand,2002,3.334723,health_expenditure
+THA,Thailand,2001,3.02623773,health_expenditure
+THA,Thailand,2000,3.10125351,health_expenditure
+VNM,Viet Nam,2023,4.56109476,health_expenditure
+VNM,Viet Nam,2022,4.53809595,health_expenditure
+VNM,Viet Nam,2021,4.53792429,health_expenditure
+VNM,Viet Nam,2020,4.33219814,health_expenditure
+VNM,Viet Nam,2019,4.97407484,health_expenditure
+VNM,Viet Nam,2018,5.02678823,health_expenditure
+VNM,Viet Nam,2017,4.99014759,health_expenditure
+VNM,Viet Nam,2016,4.86994743,health_expenditure
+VNM,Viet Nam,2015,4.71140909,health_expenditure
+VNM,Viet Nam,2014,4.69078779,health_expenditure
+VNM,Viet Nam,2013,4.41233158,health_expenditure
+VNM,Viet Nam,2012,5.00178242,health_expenditure
+VNM,Viet Nam,2011,4.97468519,health_expenditure
+VNM,Viet Nam,2010,5.07146072,health_expenditure
+VNM,Viet Nam,2009,4.48502922,health_expenditure
+VNM,Viet Nam,2008,4.36028337,health_expenditure
+VNM,Viet Nam,2007,4.62917614,health_expenditure
+VNM,Viet Nam,2006,4.56979847,health_expenditure
+VNM,Viet Nam,2005,4.31821251,health_expenditure
+VNM,Viet Nam,2004,4.08791971,health_expenditure
+VNM,Viet Nam,2003,3.94229889,health_expenditure
+VNM,Viet Nam,2002,3.87075853,health_expenditure
+VNM,Viet Nam,2001,4.80107498,health_expenditure
+VNM,Viet Nam,2000,4.10752726,health_expenditure

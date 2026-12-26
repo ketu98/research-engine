@@ -5737,6 +5737,82 @@
     "_path": "public-health/renewable-energy-stunting-forest-cover/2026-12-24_1c8876"
   },
   {
+    "slug": "renewable-energy-urbanization-stunting",
+    "domain": "public-health",
+    "title": "Impact of Renewable Energy on Urbanization and Stunting in India and Similar Economies",
+    "created": "2026-12-26T18:29:46",
+    "status": "complete",
+    "topic_input": null,
+    "style": "ieee",
+    "llm_provider": "gemini,groq,ollama,github",
+    "updated": "2026-12-26T19:30:27",
+    "working_title": "Impact of Renewable Energy on Urbanization and Stunting in India and Similar Economies",
+    "pdf": true,
+    "llm": "ollama",
+    "llm_model": "qwen2.5:7b",
+    "llm_failed_calls": [],
+    "similarity_index": 33.65,
+    "similarity_verdict": "FAIL",
+    "compliance_score": "27/28",
+    "pages": 5,
+    "words": 2875,
+    "headline": {},
+    "accuracy": {
+      "definition": "Accuracy = 100% minus the mean absolute percentage error (MAPE) on held-out years in cross-validation",
+      "explanatory": {
+        "model": "Country FE + trends",
+        "model_id": "country_fe_with_trends",
+        "mape_pct": 2.072,
+        "accuracy_pct": 97.93
+      },
+      "explanatory_benchmark": {
+        "model": "Pooled OLS",
+        "accuracy_pct": 71.88
+      }
+    },
+    "notebook": "notebook/reproduce.ipynb",
+    "notebook_executed": true,
+    "summary": {
+      "problem_statement": "This study examines how the adoption of renewable energy impacts urbanization and stunting rates in India and similar economies, addressing the relevance of these issues in developing nations.",
+      "what_we_did": "We analyzed data from 2000 to 2023 on renewable energy consumption, urban population, stunting rates, GDP per capita, and health expenditure across India and six comparator countries using panel regression and machine learning models.",
+      "key_findings": [
+        "India and other countries saw a 0.33% increase in urban population per year for every 1% increase in renewable energy consumption.",
+        "There is a 0.128 correlation between renewable energy consumption and stunting rates, suggesting a slight negative relationship.",
+        "The accuracy of the best-performing model, Country FE + trends, was 97.93% in predicting urban population growth.",
+        "The recent 10-year slope for urban population in India was 0.3155% per year, indicating steady growth.",
+        "Bangladesh had the highest recent 10-year slope of 0.716% per year in urban population growth."
+      ],
+      "proposed_solutions": [
+        "Increase investment in renewable energy to support urbanization and improve health outcomes in India.",
+        "Implement policies that promote renewable energy consumption to reduce stunting rates among children under 5.",
+        "Develop targeted interventions based on the accuracy of predictive models to enhance urban planning and public health.",
+        "Monitor and adjust urban development strategies to ensure sustainable growth and address health disparities.",
+        "Invest in health infrastructure and services to support the growing urban population in line with renewable energy advancements."
+      ],
+      "one_line": "Renewable energy consumption correlates with urbanization and stunting rates, with India showing steady growth.",
+      "models": {
+        "writer_llm": "ollama",
+        "forecasting_selected": null,
+        "forecasting_candidates": [],
+        "explanatory_selected": "Country FE + trends",
+        "explanatory_candidates": [
+          "Country FE + trends",
+          "First-difference OLS",
+          "Gradient boosting",
+          "Country FE",
+          "Ridge (FE)",
+          "Random forest",
+          "Pooled OLS"
+        ],
+        "inference": "Two-way fixed effects (country-clustered SE)",
+        "decomposition": null,
+        "decoupling": null
+      }
+    },
+    "llm_label": "ollama (qwen2.5:7b)",
+    "_path": "public-health/renewable-energy-urbanization-stunting/2026-12-26_042f0e"
+  },
+  {
     "slug": "water-stress-agriculture",
     "domain": "water",
     "title": "Evolution of Water Stress in India: Role of Agricultural Withdrawal and Productivity Improvement",

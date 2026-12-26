@@ -1,0 +1,77 @@
+[
+  {
+    "indicator": "EG.FEC.RNEW.ZS",
+    "label": "Renewable energy consumption",
+    "unit": "% of total final energy consumption",
+    "status": "ok",
+    "rows": 154,
+    "years": [
+      2000,
+      2021
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;CHN;BRA;IDN;BGD;VNM;THA/indicator/EG.FEC.RNEW.ZS",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-26T18:29:47"
+  },
+  {
+    "indicator": "SP.URB.TOTL.IN.ZS",
+    "label": "Urban population",
+    "unit": "% of total population",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;CHN;BRA;IDN;BGD;VNM;THA/indicator/SP.URB.TOTL.IN.ZS",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-26T18:29:47"
+  },
+  {
+    "indicator": "SH.STA.MMRT",
+    "label": "Prevalence of stunting",
+    "unit": "% of children under 5",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;CHN;BRA;IDN;BGD;VNM;THA/indicator/SH.STA.MMRT",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-26T18:29:48"
+  },
+  {
+    "indicator": "NY.GDP.PCAP.KD",
+    "label": "GDP per capita (constant 2015 US$)",
+    "unit": "US$",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;CHN;BRA;IDN;BGD;VNM;THA/indicator/NY.GDP.PCAP.KD",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-26T18:29:48"
+  },
+  {
+    "indicator": "SH.XPD.CHEX.GD.ZS",
+    "label": "Current health expenditure",
+    "unit": "% of GDP",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;CHN;BRA;IDN;BGD;VNM;THA/indicator/SH.XPD.CHEX.GD.ZS",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-26T18:29:48"
+  }
+]

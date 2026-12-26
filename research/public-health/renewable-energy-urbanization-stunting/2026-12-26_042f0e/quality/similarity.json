@@ -1,0 +1,159 @@
+{
+  "similarity_index_pct": 33.65,
+  "largest_single_source_pct": 14.83,
+  "words_checked": 2966,
+  "sources_checked": 90,
+  "per_source": [
+    {
+      "source": "own-paper:public-health/renewable-energy-economic-growth-stunting/2026-12-08_8c95be",
+      "matched_words": 440,
+      "pct": 14.83
+    },
+    {
+      "source": "own-paper:economic-development/renewable-energy-economic-growth-urbanization-india/2026-12-10_41923c",
+      "matched_words": 392,
+      "pct": 13.22
+    },
+    {
+      "source": "own-paper:environment/digital-access-forest-cover-biodiversity/2026-12-15_4b538a",
+      "matched_words": 367,
+      "pct": 12.37
+    },
+    {
+      "source": "own-paper:public-health/renewable-energy-on-stunting-and-education/2026-12-10_7a4ac2",
+      "matched_words": 364,
+      "pct": 12.27
+    },
+    {
+      "source": "own-paper:public-health/renewable-energy-on-stunting-education/2026-12-10_2bfab0",
+      "matched_words": 347,
+      "pct": 11.7
+    },
+    {
+      "source": "own-paper:environment/digital-access-forest-cover-deforestation/2026-12-15_865666",
+      "matched_words": 338,
+      "pct": 11.4
+    },
+    {
+      "source": "own-paper:economic-development/renewable-energy-youth-unemployment/2026-12-14_f35b37",
+      "matched_words": 338,
+      "pct": 11.4
+    },
+    {
+      "source": "own-paper:public-health/renewable-energy-stunting-forest-cover/2026-12-24_1c8876",
+      "matched_words": 334,
+      "pct": 11.26
+    },
+    {
+      "source": "own-paper:environment/digital-access-forest-cover-change/2026-12-22_52abc6",
+      "matched_words": 331,
+      "pct": 11.16
+    },
+    {
+      "source": "own-paper:economic-development/digital-access-manufacturing-growth-poverty/2026-12-05_d00230",
+      "matched_words": 323,
+      "pct": 10.89
+    },
+    {
+      "source": "own-paper:agriculture/digital-access-agricultural-productivity-stunting/2026-12-11_556d3e",
+      "matched_words": 314,
+      "pct": 10.59
+    },
+    {
+      "source": "own-paper:public-health/renewable-energy-on-stunting-urbanization/2026-12-18_013556",
+      "matched_words": 313,
+      "pct": 10.55
+    },
+    {
+      "source": "own-paper:economic-development/digital-access-manufacturing-poverty/2026-12-05_a25b5d",
+      "matched_words": 309,
+      "pct": 10.42
+    },
+    {
+      "source": "own-paper:environment/digital-access-forest-cover/2026-12-22_b08d0f",
+      "matched_words": 308,
+      "pct": 10.38
+    },
+    {
+      "source": "own-paper:economic-development/digital-access-economic-growth-poverty/2026-12-05_1e56c0",
+      "matched_words": 302,
+      "pct": 10.18
+    }
+  ],
+  "paraphrase_flags": [
+    {
+      "sentence": "The study assembles an annual country panel for India and 6 comparator economies (China, Brazil, Indonesia, Bangladesh, Viet Nam, Thailand) covering 2000--2023.",
+      "source": "own-paper:public-health/renewable-energy-economic-growth-stunting/2026-12-08_8c95be",
+      "match": "The study assembles an annual country panel for India and 6 comparator economies (China, Brazil, Indonesia, Bangladesh, Viet Nam, Thailand) covering 2000--2023.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "All series were retrieved programmatically from World Bank WDI; Table lists each series, its unit, coverage and source.",
+      "source": "own-paper:agriculture/digital-access-agricultural-productivity-stunting/2026-12-11_556d3e",
+      "match": "All series were retrieved programmatically from World Bank WDI; Table lists each series, its unit, coverage and source.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Raw downloads, the processed panel and the provenance log are archived with the paper for reproducibility.",
+      "source": "own-paper:agriculture/digital-access-agricultural-productivity-stunting/2026-12-11_556d3e",
+      "match": "Raw downloads, the processed panel and the provenance log are archived with the paper for reproducibility.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Long-run trends are estimated by ordinary least squares of each country's outcome on calendar year, with heteroskedasticity- and autocorrelation-consistent (HAC) standard errors.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-23_5b1868",
+      "match": "Long-run trends are estimated by ordinary least squares of each country's outcome on calendar year, with heteroskedasticity- and autocorrelation-consistent (HAC) standard errors.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Because levels of trending series are spuriously correlated, associations between variables are measured on annual growth rates, , or on first differences for percentage shares.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-23_5b1868",
+      "match": "Because levels of trending series are spuriously correlated, associations between variables are measured on annual growth rates, , or on first differences for percentage shares.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Associations between the outcome and its proximate drivers are estimated with a two-way fixed-effects model on 154 country-year observations (2000--2021):\n\nwhere  and  are country and year effects, continuous drivers enter in logarithms (coefficients are elasticities) and percentage shares enter in levels.",
+      "source": "own-paper:public-health/renewable-energy-on-stunting-and-education/2026-12-10_7a4ac2",
+      "match": "Associations between the outcome and its proximate drivers are estimated with a two-way fixed-effects model on 154 country-year observations (2000--2021):\n\nwhere  and  are country and year effects, continuous drivers enter in logarithms (coefficients are elasticities) and percentage shares enter in levels.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Standard errors are clustered by country; with few clusters, inference is treated as indicative.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-23_5b1868",
+      "match": "Standard errors are clustered by country; with few clusters, inference is treated as indicative.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Because no single specification is correct a priori, 7 explanatory models were compared: pooled OLS, country fixed effects, country fixed effects with country-specific trends, first-difference OLS, ridge regression, random forest and gradient boosting.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-23_5b1868",
+      "match": "Because no single specification is correct a priori, 7 explanatory models were compared: pooled OLS, country fixed effects, country fixed effects with country-specific trends, first-difference OLS, ridge regression, random forest and gradient boosting.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Each was evaluated with blocked time-series cross-validation (3 folds of 4 years: training on earlier years, testing on the following block) by the root-mean-square error of the log outcome, and driver importance was measured by permutation importance.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-23_5b1868",
+      "match": "Each was evaluated with blocked time-series cross-validation (3 folds of 4 years: training on earlier years, testing on the following block) by the root-mean-square error of the log outcome, and driver importance was measured by permutation importance.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The two-way fixed-effects model is retained for inference on elasticities.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-23_5b1868",
+      "match": "The two-way fixed-effects model is retained for inference on elasticities.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The \"Country FE with Trends\" model also demonstrated the highest permutation importance for the driver \"renewable energy,\" indicating its critical role in the model's predictive power.",
+      "source": "own-paper:environment/digital-access-forest-cover-biodiversity/2026-12-15_4b538a",
+      "match": "The \"Country FE with Trends\" model also demonstrated the highest permutation importance for the driver \"it_cel_sets_p2,\" indicating its critical role in the model's predictive power.",
+      "cosine": 0.832
+    },
+    {
+      "sentence": "The study's data coverage spans from 2000 to 2023, encompassing seven countries including India, China, Brazil, Indonesia, Bangladesh, Thailand, and Vietnam.",
+      "source": "own-paper:economic-development/renewable-energy-economic-growth-poverty-india/2026-12-05_2cf02a",
+      "match": "The study's data coverage spans from 2000 to 2023, encompassing seven countries: India, China, Brazil, Indonesia, Bangladesh, Vietnam, and Thailand.",
+      "cosine": 0.83
+    }
+  ],
+  "verdict": "FAIL",
+  "thresholds": "PASS if overall < 15%, no single source >= 5%, and at most 2 near-identical sentences (common editorial screening levels; each journal sets its own)."
+}

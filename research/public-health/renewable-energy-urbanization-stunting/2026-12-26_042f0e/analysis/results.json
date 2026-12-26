@@ -1,0 +1,332 @@
+{
+  "focus_country": "IND",
+  "focus_name": "India",
+  "countries": {
+    "BGD": "Bangladesh",
+    "BRA": "Brazil",
+    "CHN": "China",
+    "IDN": "Indonesia",
+    "IND": "India",
+    "THA": "Thailand",
+    "VNM": "Viet Nam"
+  },
+  "target": "urban_population",
+  "indicators": {
+    "renewable_energy": {
+      "label": "Renewable energy consumption",
+      "unit": "% of total final energy consumption"
+    },
+    "urban_population": {
+      "label": "Urban population",
+      "unit": "% of total population"
+    },
+    "stunting": {
+      "label": "Prevalence of stunting",
+      "unit": "% of children under 5"
+    },
+    "gdp_per_capita": {
+      "label": "GDP per capita (constant 2015 US$)",
+      "unit": "US$"
+    },
+    "health_expenditure": {
+      "label": "Current health expenditure",
+      "unit": "% of GDP"
+    }
+  },
+  "coverage": {
+    "gdp_per_capita": {
+      "countries": 7,
+      "years": [
+        2000,
+        2023
+      ],
+      "obs": 168
+    },
+    "health_expenditure": {
+      "countries": 7,
+      "years": [
+        2000,
+        2023
+      ],
+      "obs": 168
+    },
+    "renewable_energy": {
+      "countries": 7,
+      "years": [
+        2000,
+        2021
+      ],
+      "obs": 154
+    },
+    "stunting": {
+      "countries": 7,
+      "years": [
+        2000,
+        2023
+      ],
+      "obs": 168
+    },
+    "urban_population": {
+      "countries": 7,
+      "years": [
+        2000,
+        2023
+      ],
+      "obs": 168
+    }
+  },
+  "trend": {
+    "BGD": {
+      "country": "Bangladesh",
+      "slope_per_year": 0.3841,
+      "ci95": [
+        0.3628,
+        0.4053
+      ],
+      "p_value": 0.0,
+      "r2": 0.993,
+      "recent10_slope": 0.3169,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "BRA": {
+      "country": "Brazil",
+      "slope_per_year": 0.2723,
+      "ci95": [
+        0.2586,
+        0.2861
+      ],
+      "p_value": 0.0,
+      "r2": 0.996,
+      "recent10_slope": 0.2397,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "CHN": {
+      "country": "China",
+      "slope_per_year": 1.3472,
+      "ci95": [
+        1.2891,
+        1.4054
+      ],
+      "p_value": 0.0,
+      "r2": 0.996,
+      "recent10_slope": 1.1133,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "IDN": {
+      "country": "Indonesia",
+      "slope_per_year": 0.6898,
+      "ci95": [
+        0.6612,
+        0.7185
+      ],
+      "p_value": 0.0,
+      "r2": 0.997,
+      "recent10_slope": 0.6197,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "IND": {
+      "country": "India",
+      "slope_per_year": 0.3307,
+      "ci95": [
+        0.3256,
+        0.3357
+      ],
+      "p_value": 0.0,
+      "r2": 0.999,
+      "recent10_slope": 0.3155,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "THA": {
+      "country": "Thailand",
+      "slope_per_year": 1.2223,
+      "ci95": [
+        1.1187,
+        1.3258
+      ],
+      "p_value": 0.0,
+      "r2": 0.973,
+      "recent10_slope": 1.8158,
+      "years": [
+        2000,
+        2023
+      ]
+    },
+    "VNM": {
+      "country": "Viet Nam",
+      "slope_per_year": 0.5597,
+      "ci95": [
+        0.5228,
+        0.5966
+      ],
+      "p_value": 0.0,
+      "r2": 0.99,
+      "recent10_slope": 0.716,
+      "years": [
+        2000,
+        2023
+      ]
+    }
+  },
+  "correlation": {
+    "method": "Pearson correlation of annual log-growth rates (first differences for % shares)",
+    "pooled": {
+      "renewable_energy": {
+        "renewable_energy": 1.0,
+        "urban_population": 0.102,
+        "stunting": 0.128
+      },
+      "urban_population": {
+        "renewable_energy": 0.102,
+        "urban_population": 1.0,
+        "stunting": 0.127
+      },
+      "stunting": {
+        "renewable_energy": 0.128,
+        "urban_population": 0.127,
+        "stunting": 1.0
+      }
+    },
+    "focus_with_target": {
+      "renewable_energy": -0.465,
+      "stunting": -0.071
+    },
+    "pooled_with_target": {
+      "renewable_energy": 0.102,
+      "stunting": 0.127
+    },
+    "spearman_pooled_with_target": {
+      "renewable_energy": -0.045,
+      "stunting": 0.194
+    },
+    "n_obs": 161
+  },
+  "panel_regression": {
+    "model": "two-way fixed effects OLS: log urban_population on drivers, country and year effects; standard errors clustered by country",
+    "dependent": "log urban_population",
+    "coefficients": [
+      {
+        "term": "Renewable energy consumption (pp)",
+        "id": "renewable_energy",
+        "coef": -0.0001,
+        "se": 0.0046,
+        "p_value": 0.9819,
+        "ci95": [
+          -0.0091,
+          0.0089
+        ]
+      }
+    ],
+    "n_obs": 154,
+    "n_countries": 7,
+    "years": [
+      2000,
+      2021
+    ],
+    "r2_within": 0.0,
+    "r2_overall": 0.9812,
+    "note": "Few clusters: treat p-values as indicative."
+  },
+  "regression_models": {
+    "leaderboard": [
+      {
+        "model": "country_fe_with_trends",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.0284,
+        "mape": 2.072,
+        "rank": 1
+      },
+      {
+        "model": "first_difference_ols",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.03,
+        "mape": 2.243,
+        "rank": 2
+      },
+      {
+        "model": "gradient_boosting",
+        "family": "machine learning",
+        "folds": 3,
+        "rmse_log": 0.1034,
+        "mape": 7.922,
+        "rank": 3
+      },
+      {
+        "model": "country_fixed_effects",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.1232,
+        "mape": 7.678,
+        "rank": 4
+      },
+      {
+        "model": "ridge_fe",
+        "family": "regularised linear",
+        "folds": 3,
+        "rmse_log": 0.1233,
+        "mape": 7.977,
+        "rank": 5
+      },
+      {
+        "model": "random_forest",
+        "family": "machine learning",
+        "folds": 3,
+        "rmse_log": 0.1395,
+        "mape": 11.139,
+        "rank": 6
+      },
+      {
+        "model": "pooled_ols",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.3824,
+        "mape": 28.116,
+        "rank": 7
+      }
+    ],
+    "best": "country_fe_with_trends",
+    "selection_metric": "RMSE of log outcome, blocked time-series CV",
+    "cv": {
+      "folds": 3,
+      "block_years": 4,
+      "scheme": "train on earlier years, test on next block"
+    },
+    "importance_model": "country_fe_with_trends",
+    "permutation_importance": [
+      {
+        "driver": "renewable_energy",
+        "importance": 0.0009
+      }
+    ]
+  },
+  "accuracy": {
+    "definition": "Accuracy = 100% minus the mean absolute percentage error (MAPE) on held-out years in cross-validation",
+    "explanatory": {
+      "model": "Country FE + trends",
+      "model_id": "country_fe_with_trends",
+      "mape_pct": 2.072,
+      "accuracy_pct": 97.93
+    },
+    "explanatory_benchmark": {
+      "model": "Pooled OLS",
+      "accuracy_pct": 71.88
+    }
+  },
+  "model_selection_file": "analysis/model_selection.json"
+}

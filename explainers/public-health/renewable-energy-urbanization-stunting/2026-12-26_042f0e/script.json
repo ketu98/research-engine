@@ -1,0 +1,287 @@
+{
+ "title": "Renewable Energy and Kids",
+ "paper_title": "Impact of Renewable Energy on Urbanization and Stunting in India and Similar Economies",
+ "domain": "public-health",
+ "country": "India",
+ "author": "Aniket Ghosh",
+ "framing_by_ai": true,
+ "findings": {
+  "target": "urban_population",
+  "label": "Urban population",
+  "label_l": "renewable energy",
+  "unit": "% of total population",
+  "country": "India",
+  "drivers": {
+   "items": [
+    {
+     "name": "Renewable energy consumption",
+     "clear": false,
+     "say": "For renewable energy consumption, the study found no clear link once each country's own differences were taken into account."
+    }
+   ],
+   "n_countries": 7
+  }
+ },
+ "scenes": [
+  {
+   "kind": "title",
+   "heading": "Renewable Energy and Kids",
+   "sub": "Does renewable energy affect kids and cities in India?",
+   "say": [
+    "Renewable Energy and Kids.",
+    "Here is the research, explained in plain language."
+   ],
+   "id": "s01"
+  },
+  {
+   "kind": "stats",
+   "kicker": "The problem",
+   "heading": "The problem",
+   "stats": [],
+   "say": [
+    "Cities grow, but some kids get sick.",
+    "We need to find ways to help both."
+   ],
+   "id": "s02"
+  },
+  {
+   "kind": "points",
+   "kicker": "Why it matters",
+   "heading": "Why should you care?",
+   "points": [
+    "more jobs",
+    "less sickness"
+   ],
+   "say": [
+    "Better cities mean more jobs and less sickness.",
+    "Fewer sick kids mean happier families."
+   ],
+   "reveal": [
+    1,
+    2
+   ],
+   "id": "s03"
+  },
+  {
+   "kind": "statement",
+   "kicker": "The research question",
+   "heading": "Does renewable energy affect kids and cities in India?",
+   "say": [
+    "In India, more renewable energy could help kids and cities grow better.",
+    "But does it really make a difference?"
+   ],
+   "id": "s04"
+  },
+  {
+   "kind": "flow",
+   "kicker": "How the study worked",
+   "heading": "What the study did",
+   "steps": [
+    {
+     "icon": "database",
+     "label": "24 years of official data",
+     "say": "It collected 24 years of official data from the World Bank."
+    },
+    {
+     "icon": "globe",
+     "label": "India + 6 countries",
+     "say": "It put India side by side with 6 other countries."
+    },
+    {
+     "icon": "chart-line",
+     "label": "Measured the trend",
+     "say": "It measured how fast things changed, and whether the change is real or just noise."
+    },
+    {
+     "icon": "search",
+     "label": "Tested what moves it",
+     "say": "It tested which factors move renewable energy up or down."
+    }
+   ],
+   "say": [
+    "Here is what the study actually did, step by step.",
+    "It collected 24 years of official data from the World Bank.",
+    "It put India side by side with 6 other countries.",
+    "It measured how fast things changed, and whether the change is real or just noise.",
+    "It tested which factors move renewable energy up or down."
+   ],
+   "id": "s05"
+  },
+  {
+   "kind": "points",
+   "kicker": "Key terms",
+   "heading": "What the numbers mean",
+   "points": [
+    "Renewable energy consumption",
+    "Urban population",
+    "Prevalence of stunting"
+   ],
+   "say": [
+    "First, a quick guide to what was measured.",
+    "Energy from nature, like sun and wind.",
+    "People living in big cities.",
+    "Kids not growing properly."
+   ],
+   "reveal": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "id": "s06"
+  },
+  {
+   "kind": "drivers",
+   "kicker": "Finding 3: what is linked to it",
+   "heading": "What moves renewable energy?",
+   "items": [
+    {
+     "name": "Renewable energy consumption",
+     "clear": false,
+     "say": "For renewable energy consumption, the study found no clear link once each country's own differences were taken into account."
+    }
+   ],
+   "say": [
+    "The study then tested what goes with renewable energy rising or falling.",
+    "It compared changes inside each country over time, so fixed differences between countries do not distort the picture.",
+    "For renewable energy consumption, the study found no clear link once each country's own differences were taken into account."
+   ],
+   "id": "s07"
+  },
+  {
+   "kind": "points",
+   "kicker": "What it means",
+   "heading": "So what does this tell us?",
+   "points": [
+    "no clear link",
+    "need a plan"
+   ],
+   "say": [
+    "Renewable energy doesn't clearly help cities or sick kids.",
+    "But we can still make a plan to help."
+   ],
+   "reveal": [
+    1,
+    2
+   ],
+   "id": "s08"
+  },
+  {
+   "kind": "solutions",
+   "kicker": "The solutions",
+   "heading": "How the study suggests fixing it",
+   "items": [
+    {
+     "short": "Invest in renewable energy",
+     "because": "No clear link to cities or sick kids",
+     "say": "More renewable energy can still help cities and kids."
+    },
+    {
+     "short": "Plan for cities",
+     "because": "Better health for growing cities",
+     "say": "Make sure cities have enough doctors and hospitals."
+    },
+    {
+     "short": "Support healthy growth",
+     "because": "Fewer sick kids in cities",
+     "say": "Build schools and clinics for growing cities."
+    }
+   ],
+   "say": [
+    "Based on these findings, the study proposes solutions.",
+    "No clear link to cities or sick kids. More renewable energy can still help cities and kids.",
+    "Better health for growing cities. Make sure cities have enough doctors and hospitals.",
+    "Fewer sick kids in cities. Build schools and clinics for growing cities."
+   ],
+   "id": "s09"
+  },
+  {
+   "kind": "points",
+   "kicker": "Keep in mind",
+   "heading": "The limits of this study",
+   "points": [
+    "Links, not proof of cause",
+    "Only 7 countries compared",
+    "Forecasts assume the past continues"
+   ],
+   "say": [
+    "A few honest limits.",
+    "The study finds patterns in the data; it does not prove what causes what.",
+    "It compares only 7 countries, so some results are uncertain.",
+    "And forecasts assume the past pattern continues, so new policies can change the outcome."
+   ],
+   "reveal": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "id": "s10"
+  },
+  {
+   "kind": "end",
+   "kicker": "The takeaway",
+   "heading": "Plan cities and support kids with renewable energy.",
+   "say": [
+    "Plan cities and support kids with renewable energy.",
+    "The full paper, with all the data and methods, is in this folder.",
+    "Research by Aniket Ghosh. Thanks for watching."
+   ],
+   "id": "s11"
+  }
+ ],
+ "series": {
+  "years": [
+   2000,
+   2001,
+   2002,
+   2003,
+   2004,
+   2005,
+   2006,
+   2007,
+   2008,
+   2009,
+   2010,
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023
+  ],
+  "values": [
+   27.6470407512523,
+   27.9028652096636,
+   28.1756878910456,
+   28.4660287698,
+   28.7726067228528,
+   29.0945497159107,
+   29.4309857146804,
+   29.7810426848684,
+   30.1438485921815,
+   30.5185314023263,
+   30.9042190810094,
+   31.2746502853309,
+   31.5898935604399,
+   31.9096789235237,
+   32.2288233408821,
+   32.5472990022299,
+   32.8650780972823,
+   33.1821328157539,
+   33.4984353473598,
+   33.8139578818147,
+   34.1286726088333,
+   34.4425517181304,
+   34.7555673994206,
+   35.0676918424186
+  ]
+ }
+}
