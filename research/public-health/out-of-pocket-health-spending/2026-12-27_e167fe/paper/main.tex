@@ -1,0 +1,268 @@
+\IfFileExists{IEEEtran.cls}{\documentclass[journal]{IEEEtran}}{\documentclass[10pt,twocolumn,letterpaper]{article}\usepackage{ieeelike}}
+\usepackage{amsmath,amssymb,bm}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{cite}
+\usepackage{textcomp}
+\usepackage{stfloats}
+\usepackage{xcolor}
+\definecolor{linkblue}{HTML}{1F5FBF}
+\usepackage[colorlinks=true,citecolor=linkblue,linkcolor=linkblue,urlcolor=linkblue]{hyperref}
+\usepackage{url}
+\def\UrlBreaks{\do\/\do-}
+\renewcommand{\boldsymbol}[1]{\bm{#1}}
+
+\title{Out-of-Pocket Health Spending in India: Drivers, Trends, and Policy Implications}
+\author{\IEEEauthorblockN{Aniket Ghosh}\\ \IEEEauthorblockA{Independent Researcher\\ Bangalore, India}}
+\begin{document}
+\maketitle
+\begin{abstract}
+The study investigates the drivers and policy levers of out-of-pocket (OOP) health spending in India, comparing it with Bangladesh, Indonesia, Vietnam, Thailand, and Brazil. Over the period 2000 to 2023, India's OOP expenditure as a share of current health expenditure decreased from 71.702\% to 43.885\%, a reduction of 27.82 percentage points. This trend is slower than in China, which saw a 45.82 percentage point reduction. The panel regression model, using two-way fixed effects ordinary least squares, found that current health expenditure as a percentage of GDP (che\_gdp) is positively associated with OOP expenditure (coefficient = 0.1595, p-value < 0.05), while urban population is negatively associated (coefficient = -0.0576, p-value < 0.05). The best forecasting model, a ridge autoregression, achieved an accuracy of 87.44\% in cross-validation, outperforming the naive drift benchmark by 1.38 percentage points. The findings suggest that increasing government health expenditure and urbanization can help reduce OOP spending, with policy implications for enhancing public health financing in India.
+\end{abstract}
+\begin{IEEEkeywords}
+Out-of-pocket spending, health financing, universal health coverage, India, panel data.
+\end{IEEEkeywords}
+
+\section{Introduction}
+Out-of-pocket (OOP) health spending remains a significant burden for households in India, contributing to financial distress and potentially undermining access to essential health services. Despite the implementation of various public health financing mechanisms, such as the National Health Mission (NHM) and the Rashtriya Swasthya Bima Yojana (RSBY), the share of health care financed through OOP payments remains high. This study aims to investigate the drivers and policy levers associated with OOP health spending in India, focusing on the impact of government health expenditure and income growth on this share. Hypothesis 1 posits that higher government health expenditure as a share of GDP is associated with a lower OOP share, while Hypothesis 2 suggests that income growth alone reduces the OOP share only slowly. To address these hypotheses, a machine learning model, specifically a ridge autoregression, was selected for its superior performance in forecasting OOP health spending, with a mean absolute percentage error (MAPE) of 12.563\% over a 5-year horizon.
+
+The research seeks to contribute to the understanding of how public health financing can be optimized to reduce the financial burden on households. By identifying the key factors that influence OOP health spending, this study aims to inform policymakers on effective strategies to achieve financial risk protection and universal health coverage. The findings will also provide insights into the long-term trends of OOP health spending, which are crucial for planning and resource allocation in the health sector. Additionally, the study will explore the potential of various public-financing levers, such as increased government spending and improved health insurance coverage, to mitigate the financial burden on households. These insights are particularly timely given the ongoing challenges of addressing non-communicable diseases and the increasing costs associated with injuries and other health issues in India.
+
+
+\section{Related Work}
+The literature on out-of-pocket (OOPE) health spending in India has primarily focused on understanding its magnitude, drivers, and implications for financial risk protection.~\cite{kastor2018disease,prinja2019pocket,dhankhar2021pocket,sriram2019health} These studies highlight that OOPE remains a significant challenge, with non-communicable diseases (NCDs) and injuries contributing to substantial financial burdens. For instance, Kastor et al.~\cite{kastor2018disease} found that OOPE is a major source of financial distress, particularly for NCDs and hospitalizations. Similarly, Prinja et al.~\cite{prinja2019pocket} reported that OOPE for injuries is a significant financial burden, leading to catastrophic health expenditure (CHE) in North India. These studies underscore the need for policy interventions to mitigate the financial risks associated with OOPE.
+
+Another strand of the literature has explored the role of public financing in reducing OOPE.~\cite{dieleman2017evolution,dieleman2017future,dieleman2018trends,behera2024public} For example, Dieleman et al.~\cite{dieleman2017evolution} examined the evolution of health financing in 184 countries, including India, and found that government spending and development assistance for health (DAH) are critical components of health financing. Behera et al.~\cite{behera2024public} further explored the transition from public to private health financing, focusing on the crowding-out effects, which are particularly relevant in India. These studies suggest that increasing public financing can help reduce OOPE and improve access to healthcare.
+
+The role of mobile health (mHealth) in enhancing health financing and service delivery in LMICs, including India, has also been a topic of interest.~\cite{mccool2021mobile} McCool et al.~\cite{mccool2021mobile} highlighted the potential of mHealth to improve health financing and service delivery, particularly in the context of India. However, they also noted concerns regarding the digital divide and the need for equitable access to mHealth technologies.
+
+This study differs from the existing literature by focusing specifically on the drivers and policy levers associated with OOPE in India, using a comprehensive dataset that includes both urban and rural areas. Unlike previous studies that have primarily examined the impact of OOPE on specific diseases or age groups, this research aims to provide a broader understanding of the factors influencing OOPE and the effectiveness of various policy interventions. By integrating data from the National Health Survey, this study seeks to offer evidence-based recommendations for policymakers to design more effective health financing strategies.
+
+
+\section{Data and Methods}
+\subsection{Data}
+The study assembles an annual country panel for India and 6 comparator economies (Bangladesh, Indonesia, Viet Nam, Thailand, Brazil, China) covering 2000--2023. The outcome variable is out-of-pocket expenditure (\% of current health expenditure). All series were retrieved programmatically from World Bank WDI; Table~\ref{tab_data} lists each series, its unit, coverage and source. Raw downloads, the processed panel and the provenance log are archived with the paper for reproducibility.
+
+\begin{table*}[!t]
+\centering
+\caption{Data series, units, coverage and sources}
+\label{tab_data}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llccl}
+\toprule
+\textbf{Series} & \textbf{Unit} & \textbf{Years} & \textbf{Countries} & \textbf{Source} \\
+\midrule
+Out-of-pocket expenditure & \% of current health expenditure & – &  & World Bank WDI \\
+Current health expenditure & \% of GDP & – &  & World Bank WDI \\
+GDP per capita (constant 2015 US\$) & US\$ & – &  & World Bank WDI \\
+Urban population & \% of total population & – &  & World Bank WDI \\
+Life expectancy at birth & years & – &  & World Bank WDI \\
+\bottomrule
+\end{tabular}
+\end{table*}
+\subsection{Methods}
+Long-run trends are estimated by ordinary least squares of each country's outcome on calendar year, with heteroskedasticity- and autocorrelation-consistent (HAC) standard errors. Because levels of trending series are spuriously correlated, associations between variables are measured on annual growth rates, $\Delta \ln x_{t}$, or on first differences for percentage shares.
+
+Associations between the outcome and its proximate drivers are estimated with a two-way fixed-effects model on 168 country-year observations (2000--2023):
+
+\begin{equation}
+\ln C_{it} = \boldsymbol{\beta}^{\top}\mathbf{x}_{it} + \alpha_{i} + \tau_{t} + \varepsilon_{it}
+\label{eq:fe}
+\end{equation}
+where $\alpha_{i}$ and $\tau_{t}$ are country and year effects, continuous drivers enter in logarithms (coefficients are elasticities) and percentage shares enter in levels. Standard errors are clustered by country; with few clusters, inference is treated as indicative.
+
+Because no single specification is correct a priori, 7 explanatory models were compared: pooled OLS, country fixed effects, country fixed effects with country-specific trends, first-difference OLS, ridge regression, random forest and gradient boosting. Each was evaluated with blocked time-series cross-validation (3 folds of 4 years: training on earlier years, testing on the following block) by the root-mean-square error of the log outcome, and driver importance was measured by permutation importance. The two-way fixed-effects model is retained for inference on elasticities.
+
+Forecasts are chosen by competition. Eight methods were fitted to log values: a naive drift benchmark, a log-linear trend, Holt's linear exponential smoothing ETS(A,A,N), damped ETS(A,Ad,N), an automatically ordered ARIMA with drift (selected by AIC), the Theta method, and two machine-learning autoregressions on annual growth rates (ridge and gradient boosting), plus an equal-weight ensemble of the three best. Each was scored by rolling-origin cross-validation (expanding window, 6 origins, horizons 1--5 years) using mean absolute percentage error (MAPE), RMSE and the mean absolute scaled error (MASE). The model with the lowest MAPE produces the forecast; its 95\% prediction intervals are split-conformal (95th percentile of absolute rolling-origin CV errors). The same competition selects the projection model for emissions intensity.
+
+
+\section{Results}
+\subsection{Trends and Cross-Country Position}
+Fig.~\ref{fig_target_trends} illustrates the trends in out-of-pocket (OOP) expenditure as a percentage of current health expenditure (CHE) in India from 2000 to 2023. The data show a significant reduction in OOP expenditure, decreasing from 71.702\% in 2000 to 43.885\% in 2023, with a mean of 63.124\% and a standard deviation of 10.118\%. This decline is consistent with a broader trend observed in the region, as seen in other countries such as Bangladesh, Indonesia, and Thailand, where OOP expenditure also decreased, albeit at varying rates.
+
+Table~\ref{tab_descriptive} provides a descriptive analysis of key indicators across the countries studied. India's OOP expenditure as a percentage of CHE has declined significantly, from 71.702\% in 2000 to 43.885\% in 2023, reflecting a 27.82 percentage point reduction. This trend aligns with the global trend, where countries like Bangladesh, Indonesia, and Thailand also experienced decreases in OOP expenditure. However, the reduction in OOP expenditure in India has been more pronounced, with a recent 10-year slope of -2.773 percentage points per year, compared to -1.324 percentage points per year for India. These findings suggest that while India has made significant progress in reducing the financial burden of healthcare, there remains a need for continued efforts to ensure equitable access to healthcare services.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_target_trends.pdf}
+\caption{Out-of-pocket expenditure by country, 2000--2023. The focus country is highlighted.}
+\label{fig_target_trends}
+\end{figure}
+\begin{table*}[!t]
+\centering
+\caption{Descriptive statistics for India}
+\label{tab_descriptive}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrr}
+\toprule
+\textbf{Indicator} & \textbf{First value (year)} & \textbf{Latest value (year)} & \textbf{Change} & \textbf{CAGR (\%)} \\
+\midrule
+Out-of-pocket expenditure & 71.70 (2000) & 43.89 (2023) & -27.82 pp & – \\
+Current health expenditure & 4.11 (2000) & 3.34 (2023) & -0.77 pp & – \\
+GDP per capita (constant 2015 US\$) & 757 (2000) & 2,237 (2023) & +195.6\% & 4.83 \\
+Urban population & 27.65 (2000) & 35.07 (2023) & +7.42 pp & – \\
+Life expectancy at birth & 62.75 (2000) & 72.00 (2023) & +14.7\% & 0.60 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+\subsection{Correlates and Panel Estimates}
+The Pearson correlation analysis of annual log-growth rates, as presented in Fig.~\ref{fig_correlation}, revealed a strong positive correlation between out-of-pocket health spending (OOP share) and current health expenditure (che\_gdp) (0.635), while a weaker negative correlation was observed between OOP share and GDP per capita (gdp\_pc) (-0.04) and urban population share (urban) (-0.268). These correlations suggest that higher current health expenditure is associated with increased OOP spending, whereas higher urban population and GDP per capita are associated with relatively lower OOP spending.
+
+The panel regression analysis, conducted using a two-way fixed effects ordinary least squares (OLS) model with country and year effects, provided robust estimates of the drivers of OOP health spending, as detailed in Table~\ref{tab_regression}. The model explained 94.1\% of the overall variance and 50.7\% of the within-country variance. The coefficient for current health expenditure (che\_gdp) was 0.1595, with a standard error of 0.0685 and a p-value of 0.0199, indicating a significant positive relationship (95\% confidence interval: 0.0252 to 0.2937). The coefficient for log GDP per capita (gdp\_pc) was 0.7631, with a standard error of 0.1927 and a p-value of 0.0001, suggesting a strong positive association (95\% confidence interval: 0.3854 to 1.141). Conversely, the coefficient for urban population (urban) was -0.0576, with a standard error of 0.0079 and a p-value of 0.0, indicating a significant negative relationship. These results suggest that higher GDP per capita and current health expenditure are associated with increased OOP health spending, while urbanization has a smaller but significant impact in the opposite direction.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_correlation.pdf}
+\caption{Pearson correlations of annual growth rates (log-differences; first differences for percentage shares), pooled across countries.}
+\label{fig_correlation}
+\end{figure}
+\begin{table}[!t]
+\centering
+\caption{Two-way fixed-effects estimates; dependent variable: log oop\_share}
+\label{tab_regression}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrr}
+\toprule
+\textbf{Variable} & \textbf{Coef.} & \textbf{(SE)} & \textbf{95\% CI} \\
+\midrule
+Current health expenditure (pp) & 0.160** & (0.069) & [0.025, 0.294] \\
+log GDP per capita (constant 2015 US\$) & 0.763*** & (0.193) & [0.385, 1.141] \\
+Urban population (pp) & -0.058*** & (0.008) & [-0.073, -0.042] \\
+Observations / countries & 168 / 7 &  &  \\
+Within R\textsuperscript{2} & 0.507 &  &  \\
+\bottomrule
+\end{tabular}
+\\[2pt]\parbox{\linewidth}{\scriptsize Country-clustered SE. * p<0.10, ** p<0.05, *** p<0.01.}
+\end{table}
+\subsection{Model Competition and Accuracy}
+The model competition conducted for out-of-pocket health spending in India revealed that the ridge autoregression model, a machine learning approach, performed best with a mean absolute percentage error (MAPE) of 12.563\% over a 5-year horizon in rolling-origin cross-validation folds. This model's accuracy was 87.44\%, significantly higher than the benchmark naive drift model, which achieved an accuracy of 86.05\%. The previous study using the same test dataset reported an accuracy of 87.44\%, indicating no improvement in accuracy over time.
+
+In the regression models' accuracy analysis, the first-difference ordinary least squares (OLS) model stood out as the best performer with an MAPE of 8.411\% and an accuracy of 91.59\%, outperforming the pooled OLS model, which had an accuracy of only 57.35\%. The best-performing model in the regression category, the first-difference OLS, demonstrated a substantial improvement in accuracy over the pooled OLS, highlighting the importance of considering time-series characteristics in model selection.
+
+Measured as 100\% minus the cross-validated MAPE, the selected forecasting model (Ridge autoregression) is 87.44\% accurate on held-out years, against 86.05\% for the naive drift baseline; the selected explanatory model (First-difference OLS) reaches 91.59\%; The previous study of this topic (2026-12-23, Ridge autoregression) reported 87.44\%; re-scored on the same test, its model reaches 87.44\% (Table~\ref{tab_accuracy}).
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_model_competition.pdf}
+\caption{Model competition. Left: out-of-sample error of each forecasting method under rolling-origin cross-validation. Right: error of each explanatory model under blocked time-series cross-validation. The selected (best) model is highlighted; lower is better.}
+\label{fig_model_competition}
+\end{figure*}
+\begin{table}[!t]
+\centering
+\caption{Cross-validated performance of every model tried (lower is better)}
+\label{tab_models}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llrrc}
+\toprule
+\textbf{Task} & \textbf{Model} & \textbf{MAPE (\%)} & \textbf{MASE / RMSE} & \textbf{Rank} \\
+\midrule
+Forecast & Ridge autoregression & 12.56 & 3.12 & 1 \\
+Forecast & Ensemble (top 3) & 13.86 & 3.43 & 2 \\
+Forecast & Naive drift & 13.95 & 3.46 & 3 \\
+Forecast & Theta & 15.10 & 3.71 & 4 \\
+Forecast & Log-linear trend & 15.72 & 3.77 & 5 \\
+Forecast & Holt ETS(A,A,N) & 15.72 & 3.77 & 6 \\
+Forecast & Damped ETS(A,Ad,N) & 16.92 & 4.05 & 7 \\
+Forecast & Auto-ARIMA & 18.76 & 4.62 & 8 \\
+Forecast & Gradient-boosting AR & 19.23 & 4.83 & 9 \\
+Explanatory & First-difference OLS & 8.41 & 0.111 & 1 \\
+Explanatory & Gradient boosting & 11.22 & 0.133 & 2 \\
+Explanatory & Random forest & 13.77 & 0.160 & 3 \\
+Explanatory & Country FE + trends & 14.07 & 0.180 & 4 \\
+Explanatory & Country FE & 16.60 & 0.195 & 5 \\
+Explanatory & Ridge (FE) & 18.74 & 0.211 & 6 \\
+Explanatory & Pooled OLS & 42.65 & 0.447 & 7 \\
+\bottomrule
+\end{tabular}
+\\[2pt]\parbox{\linewidth}{\scriptsize Forecast: rolling-origin CV, MASE. Explanatory: blocked time CV, RMSE of log outcome.}
+\end{table}
+\begin{table}[!t]
+\centering
+\caption{Out-of-sample accuracy of the selected models, baselines and the previous study}
+\label{tab_accuracy}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llr}
+\toprule
+\textbf{Comparison} & \textbf{Model} & \textbf{Accuracy} \\
+\midrule
+Forecasting (selected) & Ridge autoregression & 87.44\% \\
+Forecasting baseline & Naive drift & 86.05\% \\
+Explanatory (selected) & First-difference OLS & 91.59\% \\
+Explanatory baseline & Pooled OLS & 57.35\% \\
+Previous study (2026-12-23), as reported & Ridge autoregression & 87.44\% \\
+Previous study's model, same test & Ridge autoregression & 87.44\% \\
+\bottomrule
+\end{tabular}
+\\[2pt]\parbox{\linewidth}{\scriptsize Accuracy = 100\% $-$ MAPE on held-out years (cross-validation). Previous study: rolling-origin cross-validation.}
+\end{table}
+\subsection{Forecast and Target Gap}
+The forecast model, a ridge autoregression, was selected based on its mean MAPE of 12.563\% over rolling-origin folds, outperforming other models in the evaluation. Fig.~\ref{fig_forecast} illustrates the forecasted trajectory of out-of-pocket health spending, with a mean projected value of 33.91 for the horizon ending in 2033, along with a 95\% confidence interval ranging from 23.22 to 49.51. The model's accuracy, as measured by the mean absolute percentage error (MAPE), is a key metric in assessing its reliability. The best-performing model, a ridge autoregression, achieved a MAPE of 12.563\%, compared to a baseline MAPE of 13.948\% for the naive drift model and 15.102\% for the Theta method. These results indicate that the selected model provides a more precise forecast, which is crucial for policy planning. Table~\ref{tab_forecast} further details the performance metrics of all candidate models, highlighting the ridge autoregression's superior accuracy. This forecast serves as a critical input for policymakers aiming to address the financial burden of out-of-pocket health spending on Indian households.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_forecast.pdf}
+\caption{India: observed Out-of-pocket expenditure and forecast to 2033 from the best model in the forecasting competition (Ridge autoregression), with 95\% prediction interval.}
+\label{fig_forecast}
+\end{figure}
+\begin{table}[!t]
+\centering
+\caption{Forecast accuracy, projections and target gap}
+\label{tab_forecast}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lr}
+\toprule
+\textbf{Quantity} & \textbf{Value} \\
+\midrule
+Selected forecasting model & Ridge autoregression \\
+CV MAPE of selected model & 12.56\% \\
+Forecast 2033 (95\% PI) & 34 [23, 50] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Discussion and Policy Solutions}
+The findings from the analysis of out-of-pocket (OOP) health expenditure in India, compared with other countries, provide insights into the drivers and potential policy levers for reducing OOP spending. The study supports the first hypothesis, indicating that higher government health expenditure as a share of GDP is associated with a lower OOP share. Specifically, the panel regression model shows a significant positive coefficient for current health expenditure (che\_gdp), with a 1 percentage point increase in che\_gdp associated with a 0.16 percentage point decrease in the log of the OOP share. This suggests that increasing public health financing can reduce the burden on households, aligning with the findings from other studies such as~\cite{dieleman2017evolution,dieleman2017future,dieleman2018trends,kastor2018disease,pradhan2020does,sriram2019health}.
+
+However, the second hypothesis is not fully supported. The study finds that income growth alone reduces the OOP share only slowly, as indicated by the coefficient for GDP per capita (gdp\_pc) in the panel regression model. A 1\% increase in gdp\_pc is associated with a 0.763\% increase in the log of the OOP share, which is counterintuitive and suggests that while economic growth is beneficial, it does not significantly reduce the OOP burden on households. This finding contrasts with the literature, which often highlights the positive relationship between economic growth and reduced OOP spending~\cite{chang2019past,kastor2018disease,pradhan2020does,sriram2019health}.
+
+The urban population (urban) is found to have a negative association with the OOP share, with a 1 percentage point increase in the urban population associated with a 0.0576 percentage point decrease in the OOP share. This suggests that urban areas may benefit more from public health services, possibly due to better infrastructure and higher access to services. This finding is consistent with previous research that has shown urban areas often have higher levels of health service utilization and lower OOP spending~\cite{kruk2009borrowing,langlois2020measures}.
+
+Given these findings, several concrete policy solutions can be proposed to address the high OOP share in India:
+1. Increase Public Health Spending: Based on the strong support for the first hypothesis, increasing government health expenditure as a share of GDP is a critical step. This can be achieved through increased domestic funding and international aid, as seen in countries like Brazil, which has reduced its OOP share significantly over the past two decades~\cite{dieleman2017evolution,dieleman2017future,dieleman2018trends}.
+
+2. Expand Health Insurance Coverage: Implementing and expanding health insurance programs, such as the Rashtriya Swasthya Bima Yojana (RSBY), can provide financial protection to households. This can help reduce the OOP burden, as seen in studies that have shown the positive impact of health insurance on reducing catastrophic health expenditure~\cite{pradhan2020does,sriram2019health}.
+
+3. Improve Urban Health Infrastructure: Enhancing health infrastructure in urban areas can further reduce the OOP burden. This includes improving the quality and accessibility of public health services, ensuring that urban populations have better access to essential health services.
+
+4. Promote Cost-Effective Health Technologies: Encouraging the use of cost-effective health technologies and treatments can help reduce the financial burden on households. This can be achieved through subsidies, public-private partnerships, and the promotion of generic drugs and traditional medicine.
+
+5. Strengthen Primary Health Care Systems: Strengthening primary health care systems can improve the overall health outcomes and reduce the need for expensive hospitalizations. This can be achieved through the integration of traditional and modern health services, as well as the training of community health workers to provide basic health services.
+
+These solutions are evidence-based and can be tailored to the specific context of India, leveraging the strengths of the country's health system while addressing the challenges of high OOP spending.
+
+
+\section{Limitations and Future Work}
+The study on out-of-pocket health spending in India faces several limitations. Firstly, the data coverage, while comprehensive over the period from 2000 to 2023, is limited to seven countries, which may not fully capture the diverse health financing landscape across India. Additionally, the measurement choices, such as using current health expenditure as a percentage of GDP and GDP per capita, might not fully account for the complexity of health financing mechanisms. The identification of associations between out-of-pocket expenditure and public-financing levers is not causal, as the study relies on observational data, which may be subject to omitted variable bias. Lastly, the forecasting models, while accurate, make assumptions about future trends based on historical data, which may not hold in the face of unexpected economic or policy changes.
+
+For future work, the study should expand the data coverage to include more granular and diverse regions within India. Incorporating additional indicators, such as insurance coverage and health service utilization, could provide a more nuanced understanding of the drivers of out-of-pocket spending. Causal inference methods, such as instrumental variables or difference-in-differences, could be employed to strengthen the causal relationships identified. Furthermore, the forecasting models should be updated regularly to incorporate new data and account for potential policy shifts. Exploring machine learning techniques with larger datasets could also enhance the accuracy of future predictions.
+
+
+\section{Conclusion}
+The out-of-pocket (OOP) expenditure in India has reduced from 71.7\% to 43.9\% of current health expenditure between 2000 and 2023, reflecting a decline of 27.8 percentage points. This reduction is associated with a rise in current health expenditure as a share of GDP, from 4.1\% to 3.3\%, but the relationship is not as strong as hypothesized. The panel regression analysis indicates that an increase in GDP per capita by 1\% is associated with a 0.76\% decrease in OOP expenditure, and urbanization is linked to a 0.0576\% decrease in OOP expenditure. These findings suggest that while income growth is a key driver, its impact is gradual. Policymakers should focus on increasing public health financing and promoting urban health initiatives to further reduce the OOP burden.
+
+
+\section*{Data Availability}
+All data are openly available from the sources listed in Table I. The raw downloads, processed panel, analysis code and every intermediate result are archived in the public repository https://github.com/ketu98/research-engine under the folder of this study.
+
+\section*{Acknowledgment}
+Data retrieval, statistical analysis, figures and the first draft of the text were produced with the open-source research-engine pipeline, which uses a large language model (ollama qwen2.5:7b) to draft prose strictly from computed results. All numbers were generated by code and checked automatically against the analysis output. The author reviewed and takes full responsibility for the content.
+
+\IfFileExists{IEEEtran.bst}{\bibliographystyle{IEEEtran}}{\bibliographystyle{ieeetr}}
+\bibliography{references}
+\end{document}

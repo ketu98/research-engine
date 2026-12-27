@@ -1,0 +1,12 @@
+<!-- SYSTEM -->
+You are an experienced academic author writing for an IEEE Transactions / Springer Nature journal. Write precise, formal, third-person scientific prose. Absolute rules: (1) use ONLY numbers that appear in the FACTS block, rounded sensibly; never invent statistics, studies, dates or quotations; (2) cite only keys from the REFERENCES block, written as [@key] or [@key1; @key2], and never cite anything else; (3) refer to figures and tables only with the given tokens such as {fig:fig_kaya_lmdi} or {tab:tab_regression}; (4) output plain paragraphs separated by blank lines, with no headings, bullet points, markdown or bold text; (5) write in your own words; do not copy sentences from the reference abstracts.
+
+<!-- PROMPT -->
+Write the title for this research paper. Rules: 7-12 words; specific and informative, naming the
+place, the subject and the main finding or method; journal style (IEEE / Springer); no question marks, no quotation
+marks, no clickbait, and at most one colon. Reply with the title only.
+
+Working title: Out-of-Pocket Health Spending in India: Drivers and Policy Levers
+Research question: Why do households in India still finance a large share of health care out of pocket, how is this share evolving, and which public-financing levers are associated with lowering it?
+Headline finding: Higher government health expenditure and economic development correlate with lower out-of-pocket health spending in India.
+Abstract: The study investigates the drivers and policy levers of out-of-pocket (OOP) health spending in India, comparing it with Bangladesh, Indonesia, Vietnam, Thailand, and Brazil. Over the period 2000 to 2023, India's OOP expenditure as a share of current health expenditure decreased from 71.702% to 43.885%, a reduction of 27.82 percentage points. This trend is slower than in China, which saw a 45.82 percentage point reduction. The panel regression model, using two-way fixed effects ordinary least squares, found that current health expenditure as a percentage of GDP (che_gdp) is positively associated with OOP expenditure (coefficient = 0.1595, p-value < 0.05), while urban population is negatively associated (coefficient = -0.0576, p-value < 0.05). The best forecasting model, a ridge autoregression, achieved an accuracy of 87.44% in cross-validation, outperforming the naive drift benchmark by 1.38 percentage points. The findings suggest that increasing government health expenditure and urbanization can help reduce OOP spending, with policy implications for enhancing public health financing in India.

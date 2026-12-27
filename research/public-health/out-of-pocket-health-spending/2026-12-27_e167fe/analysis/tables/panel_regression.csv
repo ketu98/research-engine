@@ -1,0 +1,4 @@
+term,id,coef,se,p_value,ci95
+Current health expenditure (pp),che_gdp,0.1595,0.0685,0.0199,"[0.0252, 0.2937]"
+log GDP per capita (constant 2015 US$),gdp_pc,0.7631,0.1927,0.0001,"[0.3854, 1.1408]"
+Urban population (pp),urban,-0.0576,0.0079,0.0,"[-0.073, -0.0422]"

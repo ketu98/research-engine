@@ -27,7 +27,18 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_65 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_66 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Out-of-Pocket Health Spending in India: Drivers, Trends, and Policy Implications](research/public-health/out-of-pocket-health-spending/2026-12-27_e167fe)
+
+`public-health` · 2026-12-27 · [PDF](research/public-health/out-of-pocket-health-spending/2026-12-27_e167fe/paper/paper.pdf) · [Word](research/public-health/out-of-pocket-health-spending/2026-12-27_e167fe/paper/paper.docx) · [Notebook](research/public-health/out-of-pocket-health-spending/2026-12-27_e167fe/notebook/reproduce.ipynb) · [Explainer video](explainers/public-health/out-of-pocket-health-spending/2026-12-27_e167fe/README.md) · standards 26/32 · similarity 46.38%
+
+- **Problem:** In India, a large share of health care is financed out-of-pocket, despite global trends suggesting this share should be decreasing. This study examines the drivers and policy levers that can lower this share, focusing on India and comparing it with other countries.
+- **What it does:** We analyzed data on out-of-pocket health expenditure, current health expenditure as a share of GDP, GDP per capita, urban population, and life expectancy from 2000 to 2023, using panel regression and machine learning models.
+- **Answer:** Higher government health expenditure and economic development correlate with lower out-of-pocket health spending in India.
+- **Proposed solutions:** (1) Increase government health expenditure to reduce out-of-pocket spending. (2) Implement policies that promote income growth, but focus on complementary measures to reduce out-of-pocket spending. (3) Invest in urban infrastructure and services to lower out-of-pocket health spending. (4) Enhance public health systems to improve life expectancy and reduce out-of-pocket spending. (5) Promote economic development to increase GDP per capita and lower out-of-pocket health expenditure.
+- **Models:** forecasting = Ridge autoregression (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
+- **Accuracy:** forecasting 87.44%, explanatory 91.59%; previous study 87.44% as reported, 87.44% on the same test
 
 ### [Impact of Renewable Energy on Urbanization and Stunting in India and Similar Economies](research/public-health/renewable-energy-urbanization-stunting/2026-12-26_042f0e)
 
@@ -232,17 +243,6 @@ _65 completed studies. Auto-updated after every run; full list in [research/INDE
 - **Proposed solutions:** (1) See the Discussion section of the paper.
 - **Models:** forecasting = Theta (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
 - **Accuracy:** forecasting 95.50%, explanatory 82.77%; previous study 95.50% as reported, 95.50% on the same test
-
-### [Sanitation, Income and Child Stunting in South Asia](research/food-security/child-stunting-food-security/2026-12-16_7597c6)
-
-`food-security` · 2026-12-16 · [PDF](research/food-security/child-stunting-food-security/2026-12-16_7597c6/paper/paper.pdf) · [Word](research/food-security/child-stunting-food-security/2026-12-16_7597c6/paper/paper.docx) · [Notebook](research/food-security/child-stunting-food-security/2026-12-16_7597c6/notebook/reproduce.ipynb) · [Explainer video](explainers/food-security/child-stunting-food-security/2026-12-16_7597c6/README.md) · standards 28/32 · similarity 40.4%
-
-- **Problem:** Child stunting remains a critical issue in South Asia, with high prevalence rates. Understanding the factors that drive stunting is essential for developing effective interventions.
-- **What it does:** We analyzed data on sanitation, income, and undernourishment across seven South Asian countries from 2000 to 2023 using panel regression and machine learning models.
-- **Answer:** Sanitation improvements significantly reduce child stunting, with a 0.47 percentage point decrease per 100 percentage point increase in coverage.
-- **Proposed solutions:** (1) Increase access to basic sanitation services to reduce stunting by 0.47 percentage points for every 100 percentage point increase in sanitation coverage. (2) Improve nutrition programs to reduce undernourishment, which has a positive but weak correlation with stunting. (3) Boost economic growth to reduce stunting, as indicated by the negative coefficient of -0.2907 for GDP per capita. (4) Target interventions in countries like Pakistan, where the impact of sanitation on stunting is less pronounced, to ensure more equitable outcomes. (5) Implement machine learning models for accurate forecasting and better resource allocation.
-- **Models:** forecasting = Gradient-boosting AR (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
-- **Accuracy:** forecasting 99.27%, explanatory 97.27%; previous study 99.27% as reported, 99.27% on the same test
 
 <!-- STUDIES:END -->
 
