@@ -1,0 +1,252 @@
+iso3,country,year,value,indicator
+BRA,Brazil,1990,95.505,lowcarbon_elec
+BRA,Brazil,1991,95.242,lowcarbon_elec
+BRA,Brazil,1992,95.148,lowcarbon_elec
+BRA,Brazil,1993,95.432,lowcarbon_elec
+BRA,Brazil,1994,95.427,lowcarbon_elec
+BRA,Brazil,1995,95.071,lowcarbon_elec
+BRA,Brazil,1996,94.394,lowcarbon_elec
+BRA,Brazil,1997,94.007,lowcarbon_elec
+BRA,Brazil,1998,93.938,lowcarbon_elec
+BRA,Brazil,1999,91.225,lowcarbon_elec
+BRA,Brazil,2000,91.225,lowcarbon_elec
+BRA,Brazil,2001,88.635,lowcarbon_elec
+BRA,Brazil,2002,89.743,lowcarbon_elec
+BRA,Brazil,2003,90.831,lowcarbon_elec
+BRA,Brazil,2004,89.032,lowcarbon_elec
+BRA,Brazil,2005,89.573,lowcarbon_elec
+BRA,Brazil,2006,90.032,lowcarbon_elec
+BRA,Brazil,2007,91.001,lowcarbon_elec
+BRA,Brazil,2008,87.331,lowcarbon_elec
+BRA,Brazil,2009,91.827,lowcarbon_elec
+BRA,Brazil,2010,87.617,lowcarbon_elec
+BRA,Brazil,2011,90.138,lowcarbon_elec
+BRA,Brazil,2012,85.466,lowcarbon_elec
+BRA,Brazil,2013,79.532,lowcarbon_elec
+BRA,Brazil,2014,75.883,lowcarbon_elec
+BRA,Brazil,2015,76.742,lowcarbon_elec
+BRA,Brazil,2016,83.208,lowcarbon_elec
+BRA,Brazil,2017,81.918,lowcarbon_elec
+BRA,Brazil,2018,84.963,lowcarbon_elec
+BRA,Brazil,2019,83.933,lowcarbon_elec
+BRA,Brazil,2020,85.401,lowcarbon_elec
+BRA,Brazil,2021,79.612,lowcarbon_elec
+BRA,Brazil,2022,89.853,lowcarbon_elec
+BRA,Brazil,2023,91.042,lowcarbon_elec
+BRA,Brazil,2024,89.449,lowcarbon_elec
+BRA,Brazil,2025,88.716,lowcarbon_elec
+CHN,China,1990,20.414,lowcarbon_elec
+CHN,China,1991,18.414,lowcarbon_elec
+CHN,China,1992,17.367,lowcarbon_elec
+CHN,China,1993,18.948,lowcarbon_elec
+CHN,China,1994,19.728,lowcarbon_elec
+CHN,China,1995,20.56,lowcarbon_elec
+CHN,China,1996,18.861,lowcarbon_elec
+CHN,China,1997,18.786,lowcarbon_elec
+CHN,China,1998,18.495,lowcarbon_elec
+CHN,China,1999,17.311,lowcarbon_elec
+CHN,China,2000,17.874,lowcarbon_elec
+CHN,China,2001,20.138,lowcarbon_elec
+CHN,China,2002,19.138,lowcarbon_elec
+CHN,China,2003,17.305,lowcarbon_elec
+CHN,China,2004,18.513,lowcarbon_elec
+CHN,China,2005,18.296,lowcarbon_elec
+CHN,China,2006,17.502,lowcarbon_elec
+CHN,China,2007,17.152,lowcarbon_elec
+CHN,China,2008,20.982,lowcarbon_elec
+CHN,China,2009,19.771,lowcarbon_elec
+CHN,China,2010,20.468,lowcarbon_elec
+CHN,China,2011,18.663,lowcarbon_elec
+CHN,China,2012,22.012,lowcarbon_elec
+CHN,China,2013,22.182,lowcarbon_elec
+CHN,China,2014,24.548,lowcarbon_elec
+CHN,China,2015,26.916,lowcarbon_elec
+CHN,China,2016,28.305,lowcarbon_elec
+CHN,China,2017,28.998,lowcarbon_elec
+CHN,China,2018,29.729,lowcarbon_elec
+CHN,China,2019,31.497,lowcarbon_elec
+CHN,China,2020,32.796,lowcarbon_elec
+CHN,China,2021,33.469,lowcarbon_elec
+CHN,China,2022,34.903,lowcarbon_elec
+CHN,China,2023,35.203,lowcarbon_elec
+CHN,China,2024,38.165,lowcarbon_elec
+CHN,China,2025,41.651,lowcarbon_elec
+DEU,Germany,1990,31.64,lowcarbon_elec
+DEU,Germany,1991,30.635,lowcarbon_elec
+DEU,Germany,1992,33.447,lowcarbon_elec
+DEU,Germany,1993,33.377,lowcarbon_elec
+DEU,Germany,1994,33.419,lowcarbon_elec
+DEU,Germany,1995,33.73,lowcarbon_elec
+DEU,Germany,1996,34.031,lowcarbon_elec
+DEU,Germany,1997,35.394,lowcarbon_elec
+DEU,Germany,1998,33.958,lowcarbon_elec
+DEU,Germany,1999,36.177,lowcarbon_elec
+DEU,Germany,2000,36.035,lowcarbon_elec
+DEU,Germany,2001,36.132,lowcarbon_elec
+DEU,Germany,2002,35.859,lowcarbon_elec
+DEU,Germany,2003,35.169,lowcarbon_elec
+DEU,Germany,2004,36.916,lowcarbon_elec
+DEU,Germany,2005,36.926,lowcarbon_elec
+DEU,Germany,2006,38.056,lowcarbon_elec
+DEU,Germany,2007,36.44,lowcarbon_elec
+DEU,Germany,2008,38.41,lowcarbon_elec
+DEU,Germany,2009,39.29,lowcarbon_elec
+DEU,Germany,2010,39.405,lowcarbon_elec
+DEU,Germany,2011,38.413,lowcarbon_elec
+DEU,Germany,2012,39.183,lowcarbon_elec
+DEU,Germany,2013,39.581,lowcarbon_elec
+DEU,Germany,2014,41.868,lowcarbon_elec
+DEU,Germany,2015,43.796,lowcarbon_elec
+DEU,Germany,2016,42.674,lowcarbon_elec
+DEU,Germany,2017,45.309,lowcarbon_elec
+DEU,Germany,2018,47.278,lowcarbon_elec
+DEU,Germany,2019,52.699,lowcarbon_elec
+DEU,Germany,2020,55.734,lowcarbon_elec
+DEU,Germany,2021,52.11,lowcarbon_elec
+DEU,Germany,2022,50.496,lowcarbon_elec
+DEU,Germany,2023,56.11,lowcarbon_elec
+DEU,Germany,2024,58.642,lowcarbon_elec
+DEU,Germany,2025,59.092,lowcarbon_elec
+IND,India,1990,25.319,lowcarbon_elec
+IND,India,1991,24.821,lowcarbon_elec
+IND,India,1992,22.741,lowcarbon_elec
+IND,India,1993,21.345,lowcarbon_elec
+IND,India,1994,22.097,lowcarbon_elec
+IND,India,1995,19.805,lowcarbon_elec
+IND,India,1996,17.847,lowcarbon_elec
+IND,India,1997,17.533,lowcarbon_elec
+IND,India,1998,19.28,lowcarbon_elec
+IND,India,1999,17.925,lowcarbon_elec
+IND,India,2000,16.808,lowcarbon_elec
+IND,India,2001,16.223,lowcarbon_elec
+IND,India,2002,15.112,lowcarbon_elec
+IND,India,2003,14.538,lowcarbon_elec
+IND,India,2004,18.682,lowcarbon_elec
+IND,India,2005,17.771,lowcarbon_elec
+IND,India,2006,19.504,lowcarbon_elec
+IND,India,2007,20.041,lowcarbon_elec
+IND,India,2008,18.607,lowcarbon_elec
+IND,India,2009,17.08,lowcarbon_elec
+IND,India,2010,17.579,lowcarbon_elec
+IND,India,2011,19.777,lowcarbon_elec
+IND,India,2012,17.913,lowcarbon_elec
+IND,India,2013,18.953,lowcarbon_elec
+IND,India,2014,18.527,lowcarbon_elec
+IND,India,2015,17.548,lowcarbon_elec
+IND,India,2016,17.155,lowcarbon_elec
+IND,India,2017,18.01,lowcarbon_elec
+IND,India,2018,18.778,lowcarbon_elec
+IND,India,2019,20.437,lowcarbon_elec
+IND,India,2020,21.86,lowcarbon_elec
+IND,India,2021,21.407,lowcarbon_elec
+IND,India,2022,22.75,lowcarbon_elec
+IND,India,2023,21.799,lowcarbon_elec
+IND,India,2024,22.494,lowcarbon_elec
+IND,India,2025,26.653,lowcarbon_elec
+IDN,Indonesia,1990,23.01,lowcarbon_elec
+IDN,Indonesia,1991,22.205,lowcarbon_elec
+IDN,Indonesia,1992,26.639,lowcarbon_elec
+IDN,Indonesia,1993,25.142,lowcarbon_elec
+IDN,Indonesia,1994,20.873,lowcarbon_elec
+IDN,Indonesia,1995,19.412,lowcarbon_elec
+IDN,Indonesia,1996,18.97,lowcarbon_elec
+IDN,Indonesia,1997,12.157,lowcarbon_elec
+IDN,Indonesia,1998,17.798,lowcarbon_elec
+IDN,Indonesia,1999,17.054,lowcarbon_elec
+IDN,Indonesia,2000,19.992,lowcarbon_elec
+IDN,Indonesia,2001,20.902,lowcarbon_elec
+IDN,Indonesia,2002,18.577,lowcarbon_elec
+IDN,Indonesia,2003,16.884,lowcarbon_elec
+IDN,Indonesia,2004,16.806,lowcarbon_elec
+IDN,Indonesia,2005,17.052,lowcarbon_elec
+IDN,Indonesia,2006,15.348,lowcarbon_elec
+IDN,Indonesia,2007,16.368,lowcarbon_elec
+IDN,Indonesia,2008,16.895,lowcarbon_elec
+IDN,Indonesia,2009,16.449,lowcarbon_elec
+IDN,Indonesia,2010,19.503,lowcarbon_elec
+IDN,Indonesia,2011,15.875,lowcarbon_elec
+IDN,Indonesia,2012,14.888,lowcarbon_elec
+IDN,Indonesia,2013,15.765,lowcarbon_elec
+IDN,Indonesia,2014,14.486,lowcarbon_elec
+IDN,Indonesia,2015,13.795,lowcarbon_elec
+IDN,Indonesia,2016,15.368,lowcarbon_elec
+IDN,Indonesia,2017,16.247,lowcarbon_elec
+IDN,Indonesia,2018,17.048,lowcarbon_elec
+IDN,Indonesia,2019,16.26,lowcarbon_elec
+IDN,Indonesia,2020,18.124,lowcarbon_elec
+IDN,Indonesia,2021,18.167,lowcarbon_elec
+IDN,Indonesia,2022,19.611,lowcarbon_elec
+IDN,Indonesia,2023,18.597,lowcarbon_elec
+IDN,Indonesia,2024,18.09,lowcarbon_elec
+GBR,United Kingdom,1990,22.355,lowcarbon_elec
+GBR,United Kingdom,1991,23.47,lowcarbon_elec
+GBR,United Kingdom,1992,25.891,lowcarbon_elec
+GBR,United Kingdom,1993,29.423,lowcarbon_elec
+GBR,United Kingdom,1994,29.171,lowcarbon_elec
+GBR,United Kingdom,1995,28.344,lowcarbon_elec
+GBR,United Kingdom,1996,28.603,lowcarbon_elec
+GBR,United Kingdom,1997,30.037,lowcarbon_elec
+GBR,United Kingdom,1998,29.814,lowcarbon_elec
+GBR,United Kingdom,1999,28.453,lowcarbon_elec
+GBR,United Kingdom,2000,25.187,lowcarbon_elec
+GBR,United Kingdom,2001,25.893,lowcarbon_elec
+GBR,United Kingdom,2002,25.558,lowcarbon_elec
+GBR,United Kingdom,2003,24.957,lowcarbon_elec
+GBR,United Kingdom,2004,23.898,lowcarbon_elec
+GBR,United Kingdom,2005,24.74,lowcarbon_elec
+GBR,United Kingdom,2006,23.548,lowcarbon_elec
+GBR,United Kingdom,2007,20.844,lowcarbon_elec
+GBR,United Kingdom,2008,19.136,lowcarbon_elec
+GBR,United Kingdom,2009,25.04,lowcarbon_elec
+GBR,United Kingdom,2010,23.117,lowcarbon_elec
+GBR,United Kingdom,2011,28.312,lowcarbon_elec
+GBR,United Kingdom,2012,30.684,lowcarbon_elec
+GBR,United Kingdom,2013,34.56,lowcarbon_elec
+GBR,United Kingdom,2014,37.938,lowcarbon_elec
+GBR,United Kingdom,2015,45.357,lowcarbon_elec
+GBR,United Kingdom,2016,45.622,lowcarbon_elec
+GBR,United Kingdom,2017,50.035,lowcarbon_elec
+GBR,United Kingdom,2018,52.493,lowcarbon_elec
+GBR,United Kingdom,2019,53.767,lowcarbon_elec
+GBR,United Kingdom,2020,59.256,lowcarbon_elec
+GBR,United Kingdom,2021,54.755,lowcarbon_elec
+GBR,United Kingdom,2022,56.214,lowcarbon_elec
+GBR,United Kingdom,2023,60.257,lowcarbon_elec
+GBR,United Kingdom,2024,64.932,lowcarbon_elec
+GBR,United Kingdom,2025,64.418,lowcarbon_elec
+USA,United States,1990,29.7,lowcarbon_elec
+USA,United States,1991,30.456,lowcarbon_elec
+USA,United States,1992,29.561,lowcarbon_elec
+USA,United States,1993,29.139,lowcarbon_elec
+USA,United States,1994,29.025,lowcarbon_elec
+USA,United States,1995,30.472,lowcarbon_elec
+USA,United States,1996,30.748,lowcarbon_elec
+USA,United States,1997,29.259,lowcarbon_elec
+USA,United States,1998,28.54,lowcarbon_elec
+USA,United States,1999,29.337,lowcarbon_elec
+USA,United States,2000,29.058,lowcarbon_elec
+USA,United States,2001,28.139,lowcarbon_elec
+USA,United States,2002,29.041,lowcarbon_elec
+USA,United States,2003,28.765,lowcarbon_elec
+USA,United States,2004,28.686,lowcarbon_elec
+USA,United States,2005,28.13,lowcarbon_elec
+USA,United States,2006,28.871,lowcarbon_elec
+USA,United States,2007,27.865,lowcarbon_elec
+USA,United States,2008,28.809,lowcarbon_elec
+USA,United States,2009,30.824,lowcarbon_elec
+USA,United States,2010,29.934,lowcarbon_elec
+USA,United States,2011,31.792,lowcarbon_elec
+USA,United States,2012,31.224,lowcarbon_elec
+USA,United States,2013,32.286,lowcarbon_elec
+USA,United States,2014,32.812,lowcarbon_elec
+USA,United States,2015,33.146,lowcarbon_elec
+USA,United States,2016,34.999,lowcarbon_elec
+USA,United States,2017,37.316,lowcarbon_elec
+USA,United States,2018,36.659,lowcarbon_elec
+USA,United States,2019,37.759,lowcarbon_elec
+USA,United States,2020,39.852,lowcarbon_elec
+USA,United States,2021,39.513,lowcarbon_elec
+USA,United States,2022,40.348,lowcarbon_elec
+USA,United States,2023,40.894,lowcarbon_elec
+USA,United States,2024,41.869,lowcarbon_elec
+USA,United States,2025,43.002,lowcarbon_elec

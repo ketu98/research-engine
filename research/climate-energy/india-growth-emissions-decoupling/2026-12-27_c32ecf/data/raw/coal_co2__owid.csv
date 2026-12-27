@@ -1,0 +1,253 @@
+iso3,country,year,value,indicator
+BRA,Brazil,1990,35.77,coal_co2
+BRA,Brazil,1991,41.035,coal_co2
+BRA,Brazil,1992,39.8,coal_co2
+BRA,Brazil,1993,40.929,coal_co2
+BRA,Brazil,1994,42.137,coal_co2
+BRA,Brazil,1995,44.145,coal_co2
+BRA,Brazil,1996,45.037,coal_co2
+BRA,Brazil,1997,45.398,coal_co2
+BRA,Brazil,1998,44.038,coal_co2
+BRA,Brazil,1999,45.11,coal_co2
+BRA,Brazil,2000,48.629,coal_co2
+BRA,Brazil,2001,47.799,coal_co2
+BRA,Brazil,2002,47.138,coal_co2
+BRA,Brazil,2003,50.182,coal_co2
+BRA,Brazil,2004,52.081,coal_co2
+BRA,Brazil,2005,49.259,coal_co2
+BRA,Brazil,2006,49.086,coal_co2
+BRA,Brazil,2007,53.087,coal_co2
+BRA,Brazil,2008,53.447,coal_co2
+BRA,Brazil,2009,42.018,coal_co2
+BRA,Brazil,2010,54.667,coal_co2
+BRA,Brazil,2011,60.145,coal_co2
+BRA,Brazil,2012,59.204,coal_co2
+BRA,Brazil,2013,63.745,coal_co2
+BRA,Brazil,2014,67.287,coal_co2
+BRA,Brazil,2015,67.545,coal_co2
+BRA,Brazil,2016,62.014,coal_co2
+BRA,Brazil,2017,65.405,coal_co2
+BRA,Brazil,2018,63.966,coal_co2
+BRA,Brazil,2019,60.126,coal_co2
+BRA,Brazil,2020,54.359,coal_co2
+BRA,Brazil,2021,66.005,coal_co2
+BRA,Brazil,2022,54.517,coal_co2
+BRA,Brazil,2023,53.444,coal_co2
+BRA,Brazil,2024,56.213,coal_co2
+BRA,Brazil,2025,55.048,coal_co2
+CHN,China,1990,1976.805,coal_co2
+CHN,China,1991,2049.726,coal_co2
+CHN,China,1992,2114.615,coal_co2
+CHN,China,1993,2228.68,coal_co2
+CHN,China,1994,2380.739,coal_co2
+CHN,China,1995,2569.696,coal_co2
+CHN,China,1996,2660.288,coal_co2
+CHN,China,1997,2609.783,coal_co2
+CHN,China,1998,2444.896,coal_co2
+CHN,China,1999,2580.988,coal_co2
+CHN,China,2000,2601.594,coal_co2
+CHN,China,2001,2637.882,coal_co2
+CHN,China,2002,3018.604,coal_co2
+CHN,China,2003,3601.892,coal_co2
+CHN,China,2004,3835.193,coal_co2
+CHN,China,2005,4424.24,coal_co2
+CHN,China,2006,4905.253,coal_co2
+CHN,China,2007,5289.79,coal_co2
+CHN,China,2008,5729.368,coal_co2
+CHN,China,2009,6028.874,coal_co2
+CHN,China,2010,6569.148,coal_co2
+CHN,China,2011,7309.637,coal_co2
+CHN,China,2012,7464.979,coal_co2
+CHN,China,2013,7493.418,coal_co2
+CHN,China,2014,7425.229,coal_co2
+CHN,China,2015,7266.352,coal_co2
+CHN,China,2016,7071.889,coal_co2
+CHN,China,2017,7163.662,coal_co2
+CHN,China,2018,7316.7,coal_co2
+CHN,China,2019,7351.46,coal_co2
+CHN,China,2020,7520.371,coal_co2
+CHN,China,2021,7863.065,coal_co2
+CHN,China,2022,8299.19,coal_co2
+CHN,China,2023,8750.723,coal_co2
+CHN,China,2024,8843.026,coal_co2
+CHN,China,2025,8843.185,coal_co2
+DEU,Germany,1990,569.117,coal_co2
+DEU,Germany,1991,504.043,coal_co2
+DEU,Germany,1992,454.311,coal_co2
+DEU,Germany,1993,430.776,coal_co2
+DEU,Germany,1994,418.185,coal_co2
+DEU,Germany,1995,406.046,coal_co2
+DEU,Germany,1996,400.613,coal_co2
+DEU,Germany,1997,386.864,coal_co2
+DEU,Germany,1998,377.48,coal_co2
+DEU,Germany,1999,360.052,coal_co2
+DEU,Germany,2000,373.461,coal_co2
+DEU,Germany,2001,376.52,coal_co2
+DEU,Germany,2002,375.786,coal_co2
+DEU,Germany,2003,378.305,coal_co2
+DEU,Germany,2004,374.908,coal_co2
+DEU,Germany,2005,361.975,coal_co2
+DEU,Germany,2006,367.653,coal_co2
+DEU,Germany,2007,376.715,coal_co2
+DEU,Germany,2008,353.581,coal_co2
+DEU,Germany,2009,316.28,coal_co2
+DEU,Germany,2010,341.311,coal_co2
+DEU,Germany,2011,339.624,coal_co2
+DEU,Germany,2012,350.039,coal_co2
+DEU,Germany,2013,357.254,coal_co2
+DEU,Germany,2014,344.722,coal_co2
+DEU,Germany,2015,341.117,coal_co2
+DEU,Germany,2016,329.436,coal_co2
+DEU,Germany,2017,312.692,coal_co2
+DEU,Germany,2018,296.871,coal_co2
+DEU,Germany,2019,240.114,coal_co2
+DEU,Germany,2020,198.53,coal_co2
+DEU,Germany,2021,232.139,coal_co2
+DEU,Germany,2022,239.428,coal_co2
+DEU,Germany,2023,185.287,coal_co2
+DEU,Germany,2024,168.027,coal_co2
+DEU,Germany,2025,160.174,coal_co2
+IND,India,1990,366.505,coal_co2
+IND,India,1991,393.067,coal_co2
+IND,India,1992,411.389,coal_co2
+IND,India,1993,433.086,coal_co2
+IND,India,1994,455.698,coal_co2
+IND,India,1995,471.74,coal_co2
+IND,India,1996,504.477,coal_co2
+IND,India,1997,527.682,coal_co2
+IND,India,1998,524.135,coal_co2
+IND,India,1999,560.466,coal_co2
+IND,India,2000,572.902,coal_co2
+IND,India,2001,582.107,coal_co2
+IND,India,2002,598.537,coal_co2
+IND,India,2003,625.832,coal_co2
+IND,India,2004,669.991,coal_co2
+IND,India,2005,721.497,coal_co2
+IND,India,2006,773.55,coal_co2
+IND,India,2007,842.534,coal_co2
+IND,India,2008,910.751,coal_co2
+IND,India,2009,983.947,coal_co2
+IND,India,2010,1015.983,coal_co2
+IND,India,2011,1074.385,coal_co2
+IND,India,2012,1206.452,coal_co2
+IND,India,2013,1278.278,coal_co2
+IND,India,2014,1407.057,coal_co2
+IND,India,2015,1449.587,coal_co2
+IND,India,2016,1499.401,coal_co2
+IND,India,2017,1551.256,coal_co2
+IND,India,2018,1668.318,coal_co2
+IND,India,2019,1661.94,coal_co2
+IND,India,2020,1561.799,coal_co2
+IND,India,2021,1767.297,coal_co2
+IND,India,2022,1855.854,coal_co2
+IND,India,2023,2032.048,coal_co2
+IND,India,2024,2107.843,coal_co2
+IND,India,2025,2132.609,coal_co2
+IDN,Indonesia,1990,6.947,coal_co2
+IDN,Indonesia,1991,13.52,coal_co2
+IDN,Indonesia,1992,12.509,coal_co2
+IDN,Indonesia,1993,21.306,coal_co2
+IDN,Indonesia,1994,26.648,coal_co2
+IDN,Indonesia,1995,25.179,coal_co2
+IDN,Indonesia,1996,27.561,coal_co2
+IDN,Indonesia,1997,29.389,coal_co2
+IDN,Indonesia,1998,32.074,coal_co2
+IDN,Indonesia,1999,37.163,coal_co2
+IDN,Indonesia,2000,50.906,coal_co2
+IDN,Indonesia,2001,64.629,coal_co2
+IDN,Indonesia,2002,66.665,coal_co2
+IDN,Indonesia,2003,89.49,coal_co2
+IDN,Indonesia,2004,82.216,coal_co2
+IDN,Indonesia,2005,94.222,coal_co2
+IDN,Indonesia,2006,111.641,coal_co2
+IDN,Indonesia,2007,140.066,coal_co2
+IDN,Indonesia,2008,121.845,coal_co2
+IDN,Indonesia,2009,128.274,coal_co2
+IDN,Indonesia,2010,152.667,coal_co2
+IDN,Indonesia,2011,181.281,coal_co2
+IDN,Indonesia,2012,187.171,coal_co2
+IDN,Indonesia,2013,164.219,coal_co2
+IDN,Indonesia,2014,173.584,coal_co2
+IDN,Indonesia,2015,197.815,coal_co2
+IDN,Indonesia,2016,206.328,coal_co2
+IDN,Indonesia,2017,221.093,coal_co2
+IDN,Indonesia,2018,262.222,coal_co2
+IDN,Indonesia,2019,315.4,coal_co2
+IDN,Indonesia,2020,300.518,coal_co2
+IDN,Indonesia,2021,303.154,coal_co2
+IDN,Indonesia,2022,404.573,coal_co2
+IDN,Indonesia,2023,399.051,coal_co2
+IDN,Indonesia,2024,436.048,coal_co2
+IDN,Indonesia,2025,462.812,coal_co2
+GBR,United Kingdom,1990,252.69,coal_co2
+GBR,United Kingdom,1991,253.623,coal_co2
+GBR,United Kingdom,1992,237.747,coal_co2
+GBR,United Kingdom,1993,207.686,coal_co2
+GBR,United Kingdom,1994,195.376,coal_co2
+GBR,United Kingdom,1995,181.699,coal_co2
+GBR,United Kingdom,1996,173.072,coal_co2
+GBR,United Kingdom,1997,154.729,coal_co2
+GBR,United Kingdom,1998,154.088,coal_co2
+GBR,United Kingdom,1999,138.313,coal_co2
+GBR,United Kingdom,2000,144.443,coal_co2
+GBR,United Kingdom,2001,153.534,coal_co2
+GBR,United Kingdom,2002,141.691,coal_co2
+GBR,United Kingdom,2003,153.103,coal_co2
+GBR,United Kingdom,2004,147.662,coal_co2
+GBR,United Kingdom,2005,148.033,coal_co2
+GBR,United Kingdom,2006,160.844,coal_co2
+GBR,United Kingdom,2007,150.844,coal_co2
+GBR,United Kingdom,2008,139.219,coal_co2
+GBR,United Kingdom,2009,113.823,coal_co2
+GBR,United Kingdom,2010,118.03,coal_co2
+GBR,United Kingdom,2011,117.15,coal_co2
+GBR,United Kingdom,2012,148.005,coal_co2
+GBR,United Kingdom,2013,142.457,coal_co2
+GBR,United Kingdom,2014,115.434,coal_co2
+GBR,United Kingdom,2015,91.548,coal_co2
+GBR,United Kingdom,2016,47.825,coal_co2
+GBR,United Kingdom,2017,39.129,coal_co2
+GBR,United Kingdom,2018,33.28,coal_co2
+GBR,United Kingdom,2019,24.513,coal_co2
+GBR,United Kingdom,2020,22.809,coal_co2
+GBR,United Kingdom,2021,23.794,coal_co2
+GBR,United Kingdom,2022,19.988,coal_co2
+GBR,United Kingdom,2023,17.902,coal_co2
+GBR,United Kingdom,2024,10.662,coal_co2
+GBR,United Kingdom,2025,5.279,coal_co2
+USA,United States,1990,1781.494,coal_co2
+USA,United States,1991,1763.756,coal_co2
+USA,United States,1992,1781.531,coal_co2
+USA,United States,1993,1846.092,coal_co2
+USA,United States,1994,1855.024,coal_co2
+USA,United States,1995,1874.53,coal_co2
+USA,United States,1996,1950.051,coal_co2
+USA,United States,1997,1989.935,coal_co2
+USA,United States,1998,2015.928,coal_co2
+USA,United States,1999,2012.156,coal_co2
+USA,United States,2000,2118.071,coal_co2
+USA,United States,2001,2053.257,coal_co2
+USA,United States,2002,2055.98,coal_co2
+USA,United States,2003,2095.737,coal_co2
+USA,United States,2004,2113.271,coal_co2
+USA,United States,2005,2137.492,coal_co2
+USA,United States,2006,2102.237,coal_co2
+USA,United States,2007,2128.343,coal_co2
+USA,United States,2008,2096.743,coal_co2
+USA,United States,2009,1841.994,coal_co2
+USA,United States,2010,1945.185,coal_co2
+USA,United States,2011,1838.566,coal_co2
+USA,United States,2012,1624.791,coal_co2
+USA,United States,2013,1684.371,coal_co2
+USA,United States,2014,1683.554,coal_co2
+USA,United States,2015,1449.559,coal_co2
+USA,United States,2016,1323.25,coal_co2
+USA,United States,2017,1280.983,coal_co2
+USA,United States,2018,1228.619,coal_co2
+USA,United States,2019,1048.406,coal_co2
+USA,United States,2020,857.692,coal_co2
+USA,United States,2021,983.891,coal_co2
+USA,United States,2022,920.97,coal_co2
+USA,United States,2023,762.626,coal_co2
+USA,United States,2024,737.147,coal_co2
+USA,United States,2025,756.769,coal_co2

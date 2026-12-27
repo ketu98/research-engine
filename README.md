@@ -27,7 +27,18 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_66 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_67 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [India's Growth and CO2 Emissions: Relative Decoupling and the Coal Gap](research/climate-energy/india-growth-emissions-decoupling/2026-12-27_c32ecf)
+
+`climate-energy` · 2026-12-27 · [PDF](research/climate-energy/india-growth-emissions-decoupling/2026-12-27_c32ecf/paper/paper.pdf) · [Word](research/climate-energy/india-growth-emissions-decoupling/2026-12-27_c32ecf/paper/paper.docx) · [Notebook](research/climate-energy/india-growth-emissions-decoupling/2026-12-27_c32ecf/notebook/reproduce.ipynb) · [Explainer video](explainers/climate-energy/india-growth-emissions-decoupling/2026-12-27_c32ecf/README.md) · standards 32/37 · similarity 51.74%
+
+- **Problem:** India's economic growth has been accompanied by rising CO2 emissions, posing a challenge to achieving sustainable development goals. This study examines how India's CO2 emissions have decoupled from its GDP growth since 1990, identifying key drivers and their impact on emissions intensity.
+- **What it does:** The research analyzed India's CO2 emissions, GDP, population, energy consumption, and other indicators from 1990 to 2025, using panel regression and decomposition methods to understand the drivers of emissions changes.
+- **Answer:** India's CO2 emissions have risen with GDP growth, but relative decoupling suggests potential for more sustainable development.
+- **Proposed solutions:** (1) Increase the share of renewables in the energy mix to reduce carbon intensity. (2) Enhance energy efficiency to further reduce energy intensity of GDP. (3) Implement stricter regulations on coal use and promote cleaner alternatives. (4) Boost investment in low-carbon technologies and infrastructure to support sustainable growth. (5) Strengthen policies to ensure that economic growth is more aligned with environmental goals.
+- **Models:** forecasting = Theta (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
+- **Accuracy:** forecasting 94.45%, explanatory 98.19%; previous study 94.75% as reported, 93.92% on the same test
 
 ### [Out-of-Pocket Health Spending in India: Drivers, Trends, and Policy Implications](research/public-health/out-of-pocket-health-spending/2026-12-27_e167fe)
 
@@ -232,17 +243,6 @@ _66 completed studies. Auto-updated after every run; full list in [research/INDE
 - **Proposed solutions:** (1) Implement policies that link educational programs to job creation to reduce educated youth unemployment. (2) Increase female labour-force participation to leverage the potential of female workers. (3) Focus on economic growth strategies that directly impact youth employment. (4) Develop targeted interventions to address the specific challenges faced by emerging economies. (5) Enhance predictive models to better forecast and mitigate youth unemployment trends.
 - **Models:** forecasting = Theta (best of 9); explanation = Gradient boosting (best of 7); writer = ollama (qwen2.5:7b)
 - **Accuracy:** forecasting 83.49%, explanatory 83.25%; previous study 83.49% as reported, 83.49% on the same test
-
-### [Growth, Inflation, and Debt Sustainability in Emerging Markets: Evidence from IND](research/macroeconomics/public-debt-sustainability/2026-12-17_cd5705)
-
-`macroeconomics` · 2026-12-17 · [PDF](research/macroeconomics/public-debt-sustainability/2026-12-17_cd5705/paper/paper.pdf) · [Word](research/macroeconomics/public-debt-sustainability/2026-12-17_cd5705/paper/paper.docx) · [Notebook](research/macroeconomics/public-debt-sustainability/2026-12-17_cd5705/notebook/reproduce.ipynb) · [Explainer video](explainers/macroeconomics/public-debt-sustainability/2026-12-17_cd5705/README.md) · standards 24/32 · similarity 39.52%
-
-- **Problem:** Is the general government debt ratio on a sustainable path given growth and inflation dynamics?
-- **What it does:** Open data were analysed with trend, decomposition, regression and forecasting models selected by cross-validation.
-- **Answer:** General government gross debt in IND changed by +3.50 percentage points between 2000 and 2029.
-- **Proposed solutions:** (1) See the Discussion section of the paper.
-- **Models:** forecasting = Theta (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
-- **Accuracy:** forecasting 95.50%, explanatory 82.77%; previous study 95.50% as reported, 95.50% on the same test
 
 <!-- STUDIES:END -->
 

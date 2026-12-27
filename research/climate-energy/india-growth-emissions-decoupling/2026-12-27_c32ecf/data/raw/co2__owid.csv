@@ -1,0 +1,253 @@
+iso3,country,year,value,indicator
+BRA,Brazil,1990,218.658,co2
+BRA,Brazil,1991,229.394,co2
+BRA,Brazil,1992,233.601,co2
+BRA,Brazil,1993,244.306,co2
+BRA,Brazil,1994,254.002,co2
+BRA,Brazil,1995,268.678,co2
+BRA,Brazil,1996,289.311,co2
+BRA,Brazil,1997,306.949,co2
+BRA,Brazil,1998,317.359,co2
+BRA,Brazil,1999,327.256,co2
+BRA,Brazil,2000,340.183,co2
+BRA,Brazil,2001,346.166,co2
+BRA,Brazil,2002,347.765,co2
+BRA,Brazil,2003,344.645,co2
+BRA,Brazil,2004,361.434,co2
+BRA,Brazil,2005,364.371,co2
+BRA,Brazil,2006,368.871,co2
+BRA,Brazil,2007,390.573,co2
+BRA,Brazil,2008,412.638,co2
+BRA,Brazil,2009,389.775,co2
+BRA,Brazil,2010,440.269,co2
+BRA,Brazil,2011,461.911,co2
+BRA,Brazil,2012,497.468,co2
+BRA,Brazil,2013,531.569,co2
+BRA,Brazil,2014,556.526,co2
+BRA,Brazil,2015,528.174,co2
+BRA,Brazil,2016,491.745,co2
+BRA,Brazil,2017,497.152,co2
+BRA,Brazil,2018,476.437,co2
+BRA,Brazil,2019,476.73,co2
+BRA,Brazil,2020,445.645,co2
+BRA,Brazil,2021,496.151,co2
+BRA,Brazil,2022,480.648,co2
+BRA,Brazil,2023,485.673,co2
+BRA,Brazil,2024,490.744,co2
+BRA,Brazil,2025,496.686,co2
+CHN,China,1990,2488.302,co2
+CHN,China,1991,2624.119,co2
+CHN,China,1992,2736.215,co2
+CHN,China,1993,2919.553,co2
+CHN,China,1994,3101.516,co2
+CHN,China,1995,3360.281,co2
+CHN,China,1996,3511.16,co2
+CHN,China,1997,3526.731,co2
+CHN,China,1998,3370.692,co2
+CHN,China,1999,3563.502,co2
+CHN,China,2000,3658.905,co2
+CHN,China,2001,3739.207,co2
+CHN,China,2002,4119.252,co2
+CHN,China,2003,4858.958,co2
+CHN,China,2004,5243.091,co2
+CHN,China,2005,5914.04,co2
+CHN,China,2006,6522.649,co2
+CHN,China,2007,7015.722,co2
+CHN,China,2008,7534.874,co2
+CHN,China,2009,7930.966,co2
+CHN,China,2010,8686.878,co2
+CHN,China,2011,9601.6,co2
+CHN,China,2012,9848.734,co2
+CHN,China,2013,10019.536,co2
+CHN,China,2014,10050.2,co2
+CHN,China,2015,9941.315,co2
+CHN,China,2016,9836.63,co2
+CHN,China,2017,10096.861,co2
+CHN,China,2018,10436.858,co2
+CHN,China,2019,10674.799,co2
+CHN,China,2020,10872.561,co2
+CHN,China,2021,11304.717,co2
+CHN,China,2022,11695.013,co2
+CHN,China,2023,12303.093,co2
+CHN,China,2024,12401.106,co2
+CHN,China,2025,12417.493,co2
+DEU,Germany,1990,1054.796,co2
+DEU,Germany,1991,1016.93,co2
+DEU,Germany,1992,969.465,co2
+DEU,Germany,1993,959.385,co2
+DEU,Germany,1994,943.227,co2
+DEU,Germany,1995,939.933,co2
+DEU,Germany,1996,959.689,co2
+DEU,Germany,1997,931.507,co2
+DEU,Germany,1998,923.498,co2
+DEU,Germany,1999,895.441,co2
+DEU,Germany,2000,898.974,co2
+DEU,Germany,2001,915.254,co2
+DEU,Germany,2002,898.833,co2
+DEU,Germany,2003,899.538,co2
+DEU,Germany,2004,883.451,co2
+DEU,Germany,2005,866.91,co2
+DEU,Germany,2006,884.925,co2
+DEU,Germany,2007,845.672,co2
+DEU,Germany,2008,851.006,co2
+DEU,Germany,2009,789.245,co2
+DEU,Germany,2010,829.787,co2
+DEU,Germany,2011,805.771,co2
+DEU,Germany,2012,814.787,co2
+DEU,Germany,2013,834.504,co2
+DEU,Germany,2014,794.688,co2
+DEU,Germany,2015,798.771,co2
+DEU,Germany,2016,800.432,co2
+DEU,Germany,2017,788.561,co2
+DEU,Germany,2018,758.195,co2
+DEU,Germany,2019,709.773,co2
+DEU,Germany,2020,646.683,co2
+DEU,Germany,2021,679.946,co2
+DEU,Germany,2022,670.017,co2
+DEU,Germany,2023,591.373,co2
+DEU,Germany,2024,573.925,co2
+DEU,Germany,2025,573.466,co2
+IND,India,1990,584.082,co2
+IND,India,1991,621.429,co2
+IND,India,1992,661.692,co2
+IND,India,1993,683.138,co2
+IND,India,1994,719.629,co2
+IND,India,1995,766.627,co2
+IND,India,1996,829.892,co2
+IND,India,1997,864.863,co2
+IND,India,1998,883.59,co2
+IND,India,1999,942.445,co2
+IND,India,2000,959.812,co2
+IND,India,2001,969.666,co2
+IND,India,2002,992.897,co2
+IND,India,2003,1023.973,co2
+IND,India,2004,1085.419,co2
+IND,India,2005,1181.595,co2
+IND,India,2006,1293.976,co2
+IND,India,2007,1394.152,co2
+IND,India,2008,1491.02,co2
+IND,India,2009,1614.03,co2
+IND,India,2010,1679.223,co2
+IND,India,2011,1765.92,co2
+IND,India,2012,1926.721,co2
+IND,India,2013,1996.681,co2
+IND,India,2014,2147.307,co2
+IND,India,2015,2230.039,co2
+IND,India,2016,2349.954,co2
+IND,India,2017,2424.845,co2
+IND,India,2018,2592.668,co2
+IND,India,2019,2607.452,co2
+IND,India,2020,2418.975,co2
+IND,India,2021,2670.357,co2
+IND,India,2022,2821.41,co2
+IND,India,2023,3049.351,co2
+IND,India,2024,3175.552,co2
+IND,India,2025,3203.406,co2
+IDN,Indonesia,1990,157.38,co2
+IDN,Indonesia,1991,176.7,co2
+IDN,Indonesia,1992,201.137,co2
+IDN,Indonesia,1993,216.865,co2
+IDN,Indonesia,1994,221.116,co2
+IDN,Indonesia,1995,224.058,co2
+IDN,Indonesia,1996,255.289,co2
+IDN,Indonesia,1997,281.396,co2
+IDN,Indonesia,1998,246.162,co2
+IDN,Indonesia,1999,293.17,co2
+IDN,Indonesia,2000,282.751,co2
+IDN,Indonesia,2001,321.204,co2
+IDN,Indonesia,2002,311.462,co2
+IDN,Indonesia,2003,342.201,co2
+IDN,Indonesia,2004,346.824,co2
+IDN,Indonesia,2005,352.689,co2
+IDN,Indonesia,2006,352.444,co2
+IDN,Indonesia,2007,394.055,co2
+IDN,Indonesia,2008,371.891,co2
+IDN,Indonesia,2009,405.546,co2
+IDN,Indonesia,2010,449.388,co2
+IDN,Indonesia,2011,504.028,co2
+IDN,Indonesia,2012,517.838,co2
+IDN,Indonesia,2013,491.324,co2
+IDN,Indonesia,2014,495.748,co2
+IDN,Indonesia,2015,548.794,co2
+IDN,Indonesia,2016,545.154,co2
+IDN,Indonesia,2017,569.165,co2
+IDN,Indonesia,2018,606.005,co2
+IDN,Indonesia,2019,665.649,co2
+IDN,Indonesia,2020,622.965,co2
+IDN,Indonesia,2021,632.346,co2
+IDN,Indonesia,2022,751.755,co2
+IDN,Indonesia,2023,742.861,co2
+IDN,Indonesia,2024,791.918,co2
+IDN,Indonesia,2025,821.803,co2
+GBR,United Kingdom,1990,601.945,co2
+GBR,United Kingdom,1991,609.413,co2
+GBR,United Kingdom,1992,593.846,co2
+GBR,United Kingdom,1993,579.613,co2
+GBR,United Kingdom,1994,574.017,co2
+GBR,United Kingdom,1995,566.159,co2
+GBR,United Kingdom,1996,586.761,co2
+GBR,United Kingdom,1997,562.708,co2
+GBR,United Kingdom,1998,568.544,co2
+GBR,United Kingdom,1999,561.65,co2
+GBR,United Kingdom,2000,569.034,co2
+GBR,United Kingdom,2001,577.971,co2
+GBR,United Kingdom,2002,560.273,co2
+GBR,United Kingdom,2003,571.619,co2
+GBR,United Kingdom,2004,573.43,co2
+GBR,United Kingdom,2005,570.338,co2
+GBR,United Kingdom,2006,567.846,co2
+GBR,United Kingdom,2007,559.566,co2
+GBR,United Kingdom,2008,544.932,co2
+GBR,United Kingdom,2009,494.108,co2
+GBR,United Kingdom,2010,511.905,co2
+GBR,United Kingdom,2011,469.713,co2
+GBR,United Kingdom,2012,487.477,co2
+GBR,United Kingdom,2013,477.611,co2
+GBR,United Kingdom,2014,438.807,co2
+GBR,United Kingdom,2015,422.461,co2
+GBR,United Kingdom,2016,399.43,co2
+GBR,United Kingdom,2017,387.367,co2
+GBR,United Kingdom,2018,379.73,co2
+GBR,United Kingdom,2019,364.753,co2
+GBR,United Kingdom,2020,326.263,co2
+GBR,United Kingdom,2021,342.666,co2
+GBR,United Kingdom,2022,310.4,co2
+GBR,United Kingdom,2023,307.371,co2
+GBR,United Kingdom,2024,317.547,co2
+GBR,United Kingdom,2025,319.884,co2
+USA,United States,1990,5129.972,co2
+USA,United States,1991,5074.085,co2
+USA,United States,1992,5181.701,co2
+USA,United States,1993,5282.018,co2
+USA,United States,1994,5366.491,co2
+USA,United States,1995,5431.004,co2
+USA,United States,1996,5602.594,co2
+USA,United States,1997,5675.566,co2
+USA,United States,1998,5741.104,co2
+USA,United States,1999,5803.999,co2
+USA,United States,2000,6019.104,co2
+USA,United States,2001,5901.095,co2
+USA,United States,2002,5943.366,co2
+USA,United States,2003,6002.166,co2
+USA,United States,2004,6109.582,co2
+USA,United States,2005,6125.21,co2
+USA,United States,2006,6045.407,co2
+USA,United States,2007,6117.17,co2
+USA,United States,2008,5917.08,co2
+USA,United States,2009,5484.916,co2
+USA,United States,2010,5664.485,co2
+USA,United States,2011,5533.933,co2
+USA,United States,2012,5327.134,co2
+USA,United States,2013,5466.695,co2
+USA,United States,2014,5530.072,co2
+USA,United States,2015,5366.323,co2
+USA,United States,2016,5248.498,co2
+USA,United States,2017,5193.973,co2
+USA,United States,2018,5358.224,co2
+USA,United States,2019,5237.876,co2
+USA,United States,2020,4693.881,co2
+USA,United States,2021,5018.117,co2
+USA,United States,2022,5065.986,co2
+USA,United States,2023,4924.078,co2
+USA,United States,2024,4911.72,co2
+USA,United States,2025,5035.562,co2

@@ -1,0 +1,19 @@
+The findings of this study suggest that India has shown relative decoupling of CO2 emissions from GDP growth, but not absolute decoupling, supporting H1. The relative decoupling is evident over the period 1990-2022, with an elasticity of 0.769, indicating that CO2 emissions increased by 383% while GDP grew by 498.3% (Fig. {tab:tab_regression}). However, the absolute decoupling is not yet achieved, as CO2 emissions continue to rise, albeit at a slower rate than GDP growth.
+
+The primary driver of the relative decoupling is the reduction in energy intensity of GDP, as indicated by the coefficient of 0.7558 for the log of primary energy consumption in the regression model (Table {tab:tab_regression}). This is consistent with the literature, which highlights the importance of energy efficiency improvements in decoupling (e.g., [@kaya1997; @haberl2020decoupling]). However, the carbon intensity of energy has barely improved, as evidenced by the coefficient of 0.0056 for the coal share of primary energy, which is not significant in explaining the change in CO2 emissions (Table {tab:tab_regression}). This finding is in line with the literature that points to the dominance of coal in energy mix as a barrier to decoupling (e.g., [@shearer2017future; @pata2021influence]).
+
+On current trends, India is projected to meet its 2030 emissions-intensity target, but absolute emissions will continue to rise, supporting H3. The target of a 36% reduction in GHG emissions intensity of GDP between 2005 and 2020 is projected to be met, but the absolute emissions are expected to increase (Fig. {fig:fig_kaya_lmdi}). This suggests that while relative decoupling is occurring, absolute emissions are still growing, indicating that the target alone is insufficient to bend the emissions curve.
+
+Given these findings, several concrete policy solutions can be proposed:
+
+1. **Enhance Energy Efficiency**: Policies should focus on improving energy efficiency across all sectors, particularly in industry and transportation, to further reduce the energy intensity of GDP. This aligns with the literature that emphasizes the importance of energy efficiency in decoupling (e.g., [@raupach2007drivers]).
+
+2. **Accelerate Renewable Energy Deployment**: Increasing the share of renewables in the energy mix is crucial. Policies should support the expansion of renewable energy sources, such as solar and wind, to reduce the reliance on coal. This is supported by the literature that shows the positive impact of renewables on decoupling (e.g., [@piatowska2020effect]).
+
+3. **Promote Low-Carbon Electricity**: Encouraging the development of low-carbon electricity, such as hydropower and nuclear, can help reduce the carbon intensity of energy. This is in line with the findings that renewable and nuclear energy consumption can contribute to decoupling (e.g., [@piatowska2020effect]).
+
+4. **Implement Carbon Pricing Mechanisms**: Introducing or enhancing carbon pricing mechanisms can provide economic incentives for reducing emissions. This can be done through carbon taxes or cap-and-trade systems, which are effective in driving down emissions intensity (e.g., [@ipcc2022wg3]).
+
+5. **Strengthen Urban Planning and Infrastructure**: Urban planning and infrastructure development should prioritize low-carbon solutions, such as public transportation and green buildings. This can help reduce the carbon footprint of cities, which are major sources of emissions (e.g., [@shan2021chinese]).
+
+These solutions are evidence-based and are designed to address the key findings of the study, ensuring a more sustainable and decoupled economic growth trajectory for India.

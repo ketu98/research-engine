@@ -2,7 +2,11 @@
 
 Plain-language video explainers of every study in [research/](../research), for readers with no technical background. Each folder has the video (with captions), subtitles, the script and the paper.
 
-_64 explainers. Auto-updated after every run._
+_65 explainers. Auto-updated after every run._
+
+### [India's CO2 and Growth](climate-energy/india-growth-emissions-decoupling/2026-12-27_c32ecf/README.md)
+
+`climate-energy` · 2026-12-27 · [Watch](climate-energy/india-growth-emissions-decoupling/2026-12-27_c32ecf/explainer.mp4) · [Vertical](climate-energy/india-growth-emissions-decoupling/2026-12-27_c32ecf/explainer_vertical.mp4) · [Captions](climate-energy/india-growth-emissions-decoupling/2026-12-27_c32ecf/captions.srt) · [Script](climate-energy/india-growth-emissions-decoupling/2026-12-27_c32ecf/script.md) · [Paper](climate-energy/india-growth-emissions-decoupling/2026-12-27_c32ecf/paper.pdf)
 
 ### [Health Costs in India](public-health/out-of-pocket-health-spending/2026-12-27_e167fe/README.md)
 
