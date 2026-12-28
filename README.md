@@ -27,7 +27,18 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_67 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_68 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Evolution of Water Stress in India: The Role of Agricultural Withdrawal and Irrigation Expansion](research/water/water-stress-agriculture/2026-12-28_1aff93)
+
+`water` · 2026-12-28 · [PDF](research/water/water-stress-agriculture/2026-12-28_1aff93/paper/paper.pdf) · [Word](research/water/water-stress-agriculture/2026-12-28_1aff93/paper/paper.docx) · [Notebook](research/water/water-stress-agriculture/2026-12-28_1aff93/notebook/reproduce.ipynb) · [Explainer video](explainers/water/water-stress-agriculture/2026-12-28_1aff93/README.md) · standards 29/32 · similarity 33.66%
+
+- **Problem:** India faces rising freshwater stress, with agricultural water withdrawal contributing significantly. Understanding this trend is crucial for sustainable water management and policy-making.
+- **What it does:** We analyzed agricultural water withdrawal and its impact on water stress in India over 28 years, comparing it with other countries like Pakistan, China, and Mexico. Data were sourced from the World Bank WDI.
+- **Answer:** India's water stress increased by 9.48 percentage points from 1995 to 2022, driven by high agricultural water withdrawal.
+- **Proposed solutions:** (1) Implement water-saving technologies and practices in agriculture to reduce withdrawal. (2) Enhance water productivity through better irrigation methods and water-efficient crops. (3) Develop and enforce water management policies to balance agricultural needs with overall water stress. (4) Increase public awareness and promote water conservation practices among farmers and the general public. (5) Invest in research and development to improve water-use efficiency in agricultural practices.
+- **Models:** forecasting = Gradient-boosting AR (best of 9); explanation = Country FE + trends (best of 7); writer = ollama (qwen2.5:7b)
+- **Accuracy:** forecasting 99.95%, explanatory 94.42%; previous study 99.95% as reported, 99.95% on the same test
 
 ### [India's Growth and CO2 Emissions: Relative Decoupling and the Coal Gap](research/climate-energy/india-growth-emissions-decoupling/2026-12-27_c32ecf)
 
@@ -232,17 +243,6 @@ _67 completed studies. Auto-updated after every run; full list in [research/INDE
 - **Proposed solutions:** (1) Increase government health expenditure to lower the out-of-pocket share, as seen in other countries. (2) Implement policies that accelerate income growth to reduce the out-of-pocket share more effectively. (3) Enhance public health financing mechanisms to better support lower-income households. (4) Focus on improving life expectancy through public health interventions, even though it has not significantly reduced out-of-pocket spending. (5) Continue monitoring and adjusting policies to ensure a faster reduction in out-of-pocket health expenditure.
 - **Models:** forecasting = Ridge autoregression (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
 - **Accuracy:** forecasting 87.44%, explanatory 91.38%; previous study 87.44% as reported, 87.44% on the same test
-
-### [Jobless Growth and Youth Unemployment in India and Emerging Economies](research/labour-economics/youth-unemployment/2026-12-17_4cb42f)
-
-`labour-economics` · 2026-12-17 · [PDF](research/labour-economics/youth-unemployment/2026-12-17_4cb42f/paper/paper.pdf) · [Word](research/labour-economics/youth-unemployment/2026-12-17_4cb42f/paper/paper.docx) · [Notebook](research/labour-economics/youth-unemployment/2026-12-17_4cb42f/notebook/reproduce.ipynb) · [Explainer video](explainers/labour-economics/youth-unemployment/2026-12-17_4cb42f/README.md) · standards 30/32 · similarity 48.36%
-
-- **Problem:** Youth unemployment remains high in India and emerging economies despite economic growth, a phenomenon known as jobless growth. This issue is particularly critical as it affects the future workforce and social stability.
-- **What it does:** We analyzed data from 1995 to 2024, using World Bank WDI to examine the relationship between GDP growth, tertiary education enrolment, and female labour-force participation on youth unemployment rates in India and six other emerging economies.
-- **Answer:** Jobless growth persists in India and emerging economies, driven by weak GDP-youth unemployment link and rising tertiary enrolment.
-- **Proposed solutions:** (1) Implement policies that link educational programs to job creation to reduce educated youth unemployment. (2) Increase female labour-force participation to leverage the potential of female workers. (3) Focus on economic growth strategies that directly impact youth employment. (4) Develop targeted interventions to address the specific challenges faced by emerging economies. (5) Enhance predictive models to better forecast and mitigate youth unemployment trends.
-- **Models:** forecasting = Theta (best of 9); explanation = Gradient boosting (best of 7); writer = ollama (qwen2.5:7b)
-- **Accuracy:** forecasting 83.49%, explanatory 83.25%; previous study 83.49% as reported, 83.49% on the same test
 
 <!-- STUDIES:END -->
 

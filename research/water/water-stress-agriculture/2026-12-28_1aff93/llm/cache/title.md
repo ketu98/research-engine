@@ -1,0 +1,1 @@
+Evolution of Water Stress in India: The Role of Agricultural Withdrawal and Irrigation Expansion [1]

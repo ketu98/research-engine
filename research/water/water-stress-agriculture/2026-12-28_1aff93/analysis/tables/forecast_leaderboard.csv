@@ -1,0 +1,10 @@
+model,family,folds,mape,rmse,mase,rank
+gradient_boosting_autoregression,machine learning,6,0.046,0.034,0.052,1
+damped_ets_AAdN,exponential smoothing,6,0.173,0.119,0.198,2
+ensemble_top3,"ensemble (gradient_boosting_autoregression, damped_ets_AAdN, theta)",6,0.422,0.307,0.482,3
+theta,Theta method,6,1.054,0.775,1.204,4
+ridge_autoregression,machine learning,6,1.78,1.31,2.034,5
+auto_arima,ARIMA,6,2.418,1.781,2.764,6
+naive_drift,benchmark,6,2.42,1.782,2.765,7
+holt_ets_AAN,exponential smoothing,6,2.973,2.095,3.398,8
+log_linear_trend,regression,6,5.082,3.449,5.808,9

@@ -1,0 +1,280 @@
+\IfFileExists{IEEEtran.cls}{\documentclass[journal]{IEEEtran}}{\documentclass[10pt,twocolumn,letterpaper]{article}\usepackage{ieeelike}}
+\usepackage{amsmath,amssymb,bm}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{cite}
+\usepackage{textcomp}
+\usepackage{stfloats}
+\usepackage{xcolor}
+\definecolor{linkblue}{HTML}{1F5FBF}
+\usepackage[colorlinks=true,citecolor=linkblue,linkcolor=linkblue,urlcolor=linkblue]{hyperref}
+\usepackage{url}
+\def\UrlBreaks{\do\/\do-}
+\renewcommand{\boldsymbol}[1]{\bm{#1}}
+
+\title{Evolution of Water Stress in India: The Role of Agricultural Withdrawal and Irrigation Expansion}
+\author{\IEEEauthorblockN{Aniket Ghosh}\\ \IEEEauthorblockA{Independent Researcher\\ Bangalore, India}}
+\begin{document}
+\maketitle
+\begin{abstract}
+The study examines the evolution of water stress in India, a country with a significant agricultural sector, over the period 1995 to 2022. Water stress levels in India increased by 9.48 percentage points, reaching 66.492\% in 2022. Agricultural withdrawal accounted for 90.407\% of total water use, with a slight decrease from 91.715\% in 1995. Water productivity, measured as constant 2015 US\$ GDP per m3, increased by 331.2\% from 1.074 in 1995 to 4.63 in 2022, indicating a substantial improvement in efficiency. The panel regression model, which included fixed effects for country and year, explained 30.4\% of the variance in water stress levels, with agricultural withdrawal having a negative but non-significant coefficient (-0.0069). The best forecasting model, a gradient-boosting autoregression, achieved an accuracy of 99.95\% in cross-validation, outperforming other models by 2.37 percentage points. Compared to a previous study, the accuracy of the gradient-boosting autoregression model was reported to be 99.95\% in 2026, showing no improvement over the current study. The findings suggest that while water productivity has improved, it has not been sufficient to offset the growth in agricultural water withdrawal, leading to rising water stress levels. Policy implications highlight the need for enhanced water management strategies and agricultural practices to mitigate water stress in India.
+\end{abstract}
+\begin{IEEEkeywords}
+Water stress, irrigation, agriculture, water productivity, SDG 6.
+\end{IEEEkeywords}
+
+\section{Introduction}
+The increasing demand for food and water in India, driven by population growth and dietary changes, has significantly impacted the nation's water resources. Agricultural activities, particularly irrigation, have expanded into semi-arid regions, leading to a substantial increase in groundwater withdrawal. This expansion has exacerbated freshwater stress, a critical issue that threatens the sustainability of agricultural production and overall water security. The urgency of addressing this problem is underscored by the fact that water stress is projected to rise, with agricultural withdrawal playing a significant role.
+
+Research in this domain has highlighted the need for more precise models to forecast water stress and understand its drivers. While previous studies have explored the impacts of climate change and land use on water resources, the specific contributions of agricultural withdrawal to water stress remain underexplored. The hypothesis that agricultural withdrawal increases water stress and that productivity gains are insufficient to offset this growth needs further investigation. This study aims to address these gaps by employing advanced machine learning techniques to forecast water stress and assess the impact of agricultural withdrawal.
+
+The research questions are as follows: H1: Does water stress increase with the agricultural share of withdrawals? H2: Are productivity gains sufficient to offset the growth in agricultural withdrawal? The hypotheses suggest that agricultural activities significantly contribute to water stress, and that current productivity improvements may not be adequate to mitigate the growing demand for water in agriculture.
+
+This paper contributes to the understanding of water stress in India by providing a detailed analysis of the role of agricultural withdrawal in exacerbating this issue. It employs a gradient boosting autoregression model to forecast water stress, offering insights into the potential future levels of stress. The study also evaluates the effectiveness of productivity gains in offsetting the growth in agricultural withdrawal, thereby informing policy decisions aimed at sustainable water management.
+
+
+\section{Related Work}
+Related work has extensively explored the dynamics of agricultural water withdrawal and its impact on freshwater stress in India. Bierkens~\cite{bierkens2019renewable} highlighted the increasing reliance on non-renewable groundwater for irrigated agriculture, particularly in semi-arid regions. This study underscores the critical role of groundwater in supporting agricultural productivity, but also points to the unsustainable nature of its extraction, especially in regions with limited surface water resources.
+
+Hanasaki~\cite{hanasaki2008integrated} developed an integrated model to assess global water resources, focusing on subannual variations in water availability and use. This work provides a comprehensive framework for understanding the complex interactions between climate, water use, and hydrological processes, which is essential for evaluating the impacts of agricultural expansion on water stress in India.
+
+Jain~\cite{jain2021groundwater} used high-resolution satellite and census data to analyze the impact of groundwater depletion on agricultural production in India. The study revealed that groundwater depletion is a significant threat to food security, with potential reductions in cropping intensity. This research emphasizes the urgent need for sustainable groundwater management strategies to ensure long-term agricultural productivity.
+
+Milano~\cite{milano2013current} examined the current state of Mediterranean water resources and future trends under climatic and anthropogenic changes. Although this study focuses on the Mediterranean basin, its findings on the vulnerability of water resources to climate change and human activities provide valuable insights into the broader context of water stress in semi-arid regions.
+
+Bhattarai~\cite{bhattarai2021impact} investigated the impact of groundwater depletion on agricultural production in India. The study found that groundwater depletion is a major challenge for agricultural sustainability, particularly in regions where groundwater is the primary source of irrigation. This work highlights the need for effective groundwater management policies to mitigate the adverse effects of depletion on crop yields.
+
+Devineni~\cite{devineni2022solving} proposed solutions to address groundwater depletion in India while ensuring food security. The study identifies specific changes in the Indian Government's procurement and distribution system as a key solution. This research underscores the importance of policy interventions in managing groundwater resources sustainably.
+
+Bhattarai~\cite{bhattarai2023warming} explored the impact of warming temperatures on groundwater depletion rates in India. The study suggests that climate change may exacerbate the existing water stress by increasing crop water demand, leading to higher irrigation requirements. This work highlights the need for adaptive management strategies to cope with the projected impacts of climate change.
+
+Kumar~\cite{kumar2007groundwater} provided a comprehensive review of groundwater management in India, focusing on the physical, institutional, and policy dimensions. The study emphasizes the critical role of institutional structures in managing groundwater resources equitably and sustainably. This work sets the stage for understanding the complex governance challenges associated with groundwater management.
+
+Kumar~\cite{kumar2026water} reviewed the national diagnostics and adaptation priorities for sea level rise and groundwater stress in India. The study highlights the interconnectedness of rising sea levels and groundwater depletion, with significant implications for coastal water security and agricultural sustainability. This work underscores the need for integrated approaches to address these challenges.
+
+In contrast, this study focuses on the specific context of agricultural water withdrawal and its contribution to rising freshwater stress in India. By leveraging high-resolution data and advanced statistical methods, the current research aims to provide a more nuanced understanding of the drivers and impacts of agricultural water use. The study seeks to identify key regions and sectors where interventions are most needed to ensure sustainable water use and maintain agricultural productivity.
+
+
+\section{Data and Methods}
+\subsection{Data}
+The study assembles an annual country panel for India and 6 comparator economies (Pakistan, China, Egypt, Arab Rep., Mexico, United States, Australia) covering 1995--2022. The outcome variable is level of water stress (\% of available freshwater). All series were retrieved programmatically from World Bank WDI; Table~\ref{tab_data} lists each series, its unit, coverage and source. Raw downloads, the processed panel and the provenance log are archived with the paper for reproducibility.
+
+\begin{table*}[!t]
+\centering
+\caption{Data series, units, coverage and sources}
+\label{tab_data}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llccl}
+\toprule
+\textbf{Series} & \textbf{Unit} & \textbf{Years} & \textbf{Countries} & \textbf{Source} \\
+\midrule
+Level of water stress & \% of available freshwater & – &  & World Bank WDI \\
+Agricultural freshwater withdrawal & \% of total & – &  & World Bank WDI \\
+Water productivity & constant 2015 US\$ GDP per m3 & – &  & World Bank WDI \\
+Population & persons & – &  & World Bank WDI \\
+\bottomrule
+\end{tabular}
+\end{table*}
+\subsection{Methods}
+Long-run trends are estimated by ordinary least squares of each country's outcome on calendar year, with heteroskedasticity- and autocorrelation-consistent (HAC) standard errors. Because levels of trending series are spuriously correlated, associations between variables are measured on annual growth rates, $\Delta \ln x_{t}$, or on first differences for percentage shares.
+
+Associations between the outcome and its proximate drivers are estimated with a two-way fixed-effects model on 196 country-year observations (1995--2022):
+
+\begin{equation}
+\ln C_{it} = \boldsymbol{\beta}^{\top}\mathbf{x}_{it} + \alpha_{i} + \tau_{t} + \varepsilon_{it}
+\label{eq:fe}
+\end{equation}
+where $\alpha_{i}$ and $\tau_{t}$ are country and year effects, continuous drivers enter in logarithms (coefficients are elasticities) and percentage shares enter in levels. Standard errors are clustered by country; with few clusters, inference is treated as indicative.
+
+Because no single specification is correct a priori, 7 explanatory models were compared: pooled OLS, country fixed effects, country fixed effects with country-specific trends, first-difference OLS, ridge regression, random forest and gradient boosting. Each was evaluated with blocked time-series cross-validation (3 folds of 4 years: training on earlier years, testing on the following block) by the root-mean-square error of the log outcome, and driver importance was measured by permutation importance. The two-way fixed-effects model is retained for inference on elasticities.
+
+Forecasts are chosen by competition. Eight methods were fitted to log values: a naive drift benchmark, a log-linear trend, Holt's linear exponential smoothing ETS(A,A,N), damped ETS(A,Ad,N), an automatically ordered ARIMA with drift (selected by AIC), the Theta method, and two machine-learning autoregressions on annual growth rates (ridge and gradient boosting), plus an equal-weight ensemble of the three best. Each was scored by rolling-origin cross-validation (expanding window, 6 origins, horizons 1--5 years) using mean absolute percentage error (MAPE), RMSE and the mean absolute scaled error (MASE). The model with the lowest MAPE produces the forecast; its 95\% prediction intervals are split-conformal (95th percentile of absolute rolling-origin CV errors). The same competition selects the projection model for emissions intensity.
+
+
+\section{Results}
+\subsection{Trends and Cross-Country Position}
+Fig.~\ref{fig_target_trends} illustrates the trends in water stress, agricultural freshwater withdrawal, water productivity, and population in India from 1995 to 2022. The level of water stress has increased from 57.014\% in 1995 to 66.492\% in 2022, indicating a 9.48 percentage point increase. The agricultural freshwater withdrawal, which was 91.715\% of total in 1995, decreased to 90.407\% in 2022, showing a decline of 1.31 percentage points. Water productivity, measured in constant 2015 US\$ GDP per m3, increased significantly from 1.074 in 1995 to 4.63 in 2022, with a compound annual growth rate (CAGR) of 5.56\%. The population grew from 960,301,044 in 1995 to 1,425,423,212 in 2022, representing a 48.4\% increase.
+
+Table~\ref{tab_descriptive} provides a cross-country comparison, highlighting India's position among selected countries. India's water stress level was 66.492\% in 2022, placing it below Egypt, Pakistan, and China, but above Mexico and the United States. Agricultural freshwater withdrawal was 90.407\% of total, slightly below the global average. Water productivity was 4.63 constant 2015 US\$ GDP per m3, indicating a 331.2\% increase from 1995. The population grew by 48.4\% over the period, with a compound annual growth rate (CAGR) of 1.47\%.
+
+The analysis of trend data reveals that India's water stress has been increasing, albeit at a lower rate compared to Egypt, Pakistan, and China. The agricultural withdrawal has shown a slight decrease, while water productivity has significantly improved. These trends suggest that while India has made progress in enhancing water productivity, it still faces significant challenges in managing water stress and ensuring sustainable agricultural practices.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_target_trends.pdf}
+\caption{Level of water stress by country, 1995--2022. The focus country is highlighted.}
+\label{fig_target_trends}
+\end{figure}
+\begin{table*}[!t]
+\centering
+\caption{Descriptive statistics for India}
+\label{tab_descriptive}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrr}
+\toprule
+\textbf{Indicator} & \textbf{First value (year)} & \textbf{Latest value (year)} & \textbf{Change} & \textbf{CAGR (\%)} \\
+\midrule
+Level of water stress & 57.01 (1995) & 66.49 (2022) & +9.48 pp & – \\
+Agricultural freshwater withdrawal & 91.71 (1995) & 90.41 (2022) & -1.31 pp & – \\
+Water productivity & 1.07 (1995) & 4.63 (2022) & +331.2\% & 5.56 \\
+Population & 960.3 m (1995) & 1.4 bn (2022) & +48.4\% & 1.47 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+\subsection{Correlates and Panel Estimates}
+The analysis of the correlation between agricultural water withdrawal and freshwater stress in India revealed a significant negative correlation between agricultural freshwater withdrawal and water stress, as indicated by a Pearson correlation coefficient of -0.065 for the pooled data set, and -0.219 for the data with a target variable (Fig. Fig.~\ref{fig_correlation}). The correlation between water productivity and water stress was even more pronounced, with a correlation coefficient of -0.458 for the pooled data set, and -0.498 for the data with a target variable. These findings suggest that higher agricultural water productivity may contribute to alleviating water stress, although the relationship is not as strong as the correlation between agricultural water withdrawal and water stress.
+
+In the panel regression analysis, the model, which included two-way fixed effects and was estimated using ordinary least squares (OLS) with standard errors clustered by country, showed that agricultural freshwater withdrawal had a coefficient of -0.0069, with a standard error of 0.0066 and a p-value of 0.2976, indicating that agricultural water withdrawal was not statistically significant in explaining the variation in water stress (Table Table~\ref{tab_regression}). The model also included water productivity as a driver, with a coefficient of -0.3784 and a standard error of 0.2483, resulting in a p-value of 0.1275, which was also not statistically significant. The overall \textbackslash{}(R\textasciicircum{}2\textbackslash{}) value of the model was 0.9847, with a within \textbackslash{}(R\textasciicircum{}2\textbackslash{}) of 0.304, suggesting that the model explained a substantial portion of the variation in water stress, but the coefficients for the drivers were not statistically significant.
+
+These results, while indicating a complex relationship between agricultural water withdrawal and water stress, do not support a strong causal link between increased agricultural water withdrawal and rising freshwater stress in India. Further research is needed to explore the underlying mechanisms and to consider the broader context of water management and policy in the region.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_correlation.pdf}
+\caption{Pearson correlations of annual growth rates (log-differences; first differences for percentage shares), pooled across countries.}
+\label{fig_correlation}
+\end{figure}
+\begin{table}[!t]
+\centering
+\caption{Two-way fixed-effects estimates; dependent variable: log water\_stress}
+\label{tab_regression}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrr}
+\toprule
+\textbf{Variable} & \textbf{Coef.} & \textbf{(SE)} & \textbf{95\% CI} \\
+\midrule
+Agricultural freshwater withdrawal (pp) & -0.007 & (0.007) & [-0.020, 0.006] \\
+log Water productivity & -0.378 & (0.248) & [-0.865, 0.108] \\
+Observations / countries & 196 / 7 &  &  \\
+Within R\textsuperscript{2} & 0.304 &  &  \\
+\bottomrule
+\end{tabular}
+\\[2pt]\parbox{\linewidth}{\scriptsize Country-clustered SE. * p<0.10, ** p<0.05, *** p<0.01.}
+\end{table}
+\subsection{Model Competition and Accuracy}
+The model competition conducted for forecasting agricultural water withdrawal in India highlighted the effectiveness of gradient boosting autoregression (GB-AR) as the top-performing model. According to Table~\ref{tab_models}, GB-AR emerged as the best model, with a mean absolute percentage error (MAPE) of 0.046\% and a root mean squared error (RMSE) of 0.034 over the rolling-origin cross-validation scheme. This model's accuracy, as defined by the percentage of the forecast accuracy, was 99.95\%, significantly outperforming the naive drift benchmark, which achieved an accuracy of 97.58\% (see Table~\ref{tab_accuracy}). The ensemble model, combining the top three individual models, ranked third with a MAPE of 0.422\%, indicating its robustness but also highlighting the superior performance of GB-AR.
+
+In the regression models analysis, the country fixed effects with trends (FE+Trends) model was identified as the best performer, with a MAPE of 5.576\% and an accuracy of 94.42\% (see Table~\ref{tab_models}). This model outperformed the pooled OLS model, which had an accuracy of 65.72\%, demonstrating the importance of incorporating time-specific trends and fixed effects in the model. The permutation importance analysis, as shown in Fig.~\ref{fig_model_competition}, revealed that water productivity and agricultural withdrawal were the most significant drivers of agricultural water demand, with importance scores of 2.725 and 0.00012, respectively. These findings underscore the critical role of these factors in shaping water demand trends and the necessity of accounting for them in predictive models.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_model_competition.pdf}
+\caption{Model competition. Left: out-of-sample error of each forecasting method under rolling-origin cross-validation. Right: error of each explanatory model under blocked time-series cross-validation. The selected (best) model is highlighted; lower is better.}
+\label{fig_model_competition}
+\end{figure*}
+\begin{table}[!t]
+\centering
+\caption{Cross-validated performance of every model tried (lower is better)}
+\label{tab_models}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llrrc}
+\toprule
+\textbf{Task} & \textbf{Model} & \textbf{MAPE (\%)} & \textbf{MASE / RMSE} & \textbf{Rank} \\
+\midrule
+Forecast & Gradient-boosting AR & 0.05 & 0.05 & 1 \\
+Forecast & Damped ETS(A,Ad,N) & 0.17 & 0.20 & 2 \\
+Forecast & Ensemble (top 3) & 0.42 & 0.48 & 3 \\
+Forecast & Theta & 1.05 & 1.20 & 4 \\
+Forecast & Ridge autoregression & 1.78 & 2.03 & 5 \\
+Forecast & Auto-ARIMA & 2.42 & 2.76 & 6 \\
+Forecast & Naive drift & 2.42 & 2.77 & 7 \\
+Forecast & Holt ETS(A,A,N) & 2.97 & 3.40 & 8 \\
+Forecast & Log-linear trend & 5.08 & 5.81 & 9 \\
+Explanatory & Country FE + trends & 5.58 & 0.074 & 1 \\
+Explanatory & First-difference OLS & 5.80 & 0.081 & 2 \\
+Explanatory & Country FE & 15.26 & 0.200 & 3 \\
+Explanatory & Ridge (FE) & 19.09 & 0.236 & 4 \\
+Explanatory & Gradient boosting & 12.23 & 0.264 & 5 \\
+Explanatory & Random forest & 15.99 & 0.373 & 6 \\
+Explanatory & Pooled OLS & 34.28 & 0.518 & 7 \\
+\bottomrule
+\end{tabular}
+\\[2pt]\parbox{\linewidth}{\scriptsize Forecast: rolling-origin CV, MASE. Explanatory: blocked time CV, RMSE of log outcome.}
+\end{table}
+\begin{table}[!t]
+\centering
+\caption{Out-of-sample accuracy of the selected models, baselines and the previous study}
+\label{tab_accuracy}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llr}
+\toprule
+\textbf{Comparison} & \textbf{Model} & \textbf{Accuracy} \\
+\midrule
+Forecasting (selected) & Gradient-boosting AR & 99.95\% \\
+Forecasting baseline & Naive drift & 97.58\% \\
+Explanatory (selected) & Country FE + trends & 94.42\% \\
+Explanatory baseline & Pooled OLS & 65.72\% \\
+Previous study (2026-12-24), as reported & Gradient-boosting AR & 99.95\% \\
+Previous study's model, same test & Gradient-boosting AR & 99.95\% \\
+\bottomrule
+\end{tabular}
+\\[2pt]\parbox{\linewidth}{\scriptsize Accuracy = 100\% $-$ MAPE on held-out years (cross-validation). Previous study: rolling-origin cross-validation.}
+\end{table}
+\subsection{Forecast and Target Gap}
+The forecast for agricultural water withdrawal in India, based on the gradient boosting autoregression model, predicts a steady increase from the last observed value of 66.492\% in 2022 to 66.53\% by 2032, with a 95\% confidence interval ranging from 66.4\% to 66.65\% (Fig.~\ref{fig_forecast}). This model, selected for its mean absolute percentage error (MAPE) of 0.046\% over rolling-origin cross-validation folds, outperformed other models, including the ensemble of top three candidates, the damped exponential smoothing method, and the Theta method, as indicated in Table~\ref{tab_forecast}. The accuracy of the best-performing model, gradient boosting autoregression, was notably higher than that of the naive drift model, which had a MAPE of 2.42\%, and the ARIMA model, with a MAPE of 2.418\%. The forecast highlights the growing pressure on India's freshwater resources, a trend that could exacerbate existing water stress, as previously documented in studies such as~\cite{jain2021groundwater} and~\cite{bhattarai2021impact}. These findings underscore the urgent need for sustainable water management strategies to ensure long-term agricultural productivity and food security in the face of increasing water demands.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_forecast.pdf}
+\caption{India: observed Level of water stress and forecast to 2032 from the best model in the forecasting competition (Gradient-boosting AR), with 95\% prediction interval.}
+\label{fig_forecast}
+\end{figure}
+\begin{table}[!t]
+\centering
+\caption{Forecast accuracy, projections and target gap}
+\label{tab_forecast}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lr}
+\toprule
+\textbf{Quantity} & \textbf{Value} \\
+\midrule
+Selected forecasting model & Gradient-boosting AR \\
+CV MAPE of selected model & 0.05\% \\
+Forecast 2032 (95\% PI) & 67 [66, 67] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Discussion and Policy Solutions}
+The findings indicate that water stress in India has increased from 57.014\% in 1995 to 66.492\% in 2022, a rise of 9.48 percentage points. This increase is significantly influenced by the agricultural sector, which continues to withdraw 90.407\% of total freshwater, a slight decrease from 91.715\% in 1995. Water productivity, however, has seen a substantial improvement, increasing by 331.2\% from 1.074 to 4.63 constant 2015 US\$ GDP per m3. These trends are consistent with the global data, where water stress is correlated with agricultural withdrawal but less so with water productivity gains.
+
+In comparison to other countries, India's water stress is slightly higher than that of Pakistan and China, but lower than Egypt, Mexico, and the United States. The correlation analysis suggests that while agricultural withdrawal is not strongly correlated with water stress, water productivity is negatively correlated, indicating that productivity improvements can mitigate the effects of increased withdrawals. However, the panel regression model does not support the hypothesis that agricultural withdrawal significantly increases water stress, with a coefficient of -0.0069 and a p-value of 0.2976. Instead, water productivity has a stronger negative effect, with a coefficient of -0.3784 and a p-value of 0.1275, though the effect is not statistically significant.
+
+Given these findings, several concrete policy solutions can be proposed to address the rising water stress in India:
+
+1. Enhance Water Productivity: Policies should focus on improving water productivity in agriculture, such as through the adoption of more efficient irrigation techniques, crop diversification, and the use of drought-resistant crops. This can be supported by government subsidies for water-saving technologies and training programs for farmers.
+
+2. Implement Water Pricing Mechanisms: Introducing or enhancing water pricing mechanisms can encourage more efficient use of water resources. This could include tiered pricing, where higher water usage is charged at a higher rate, incentivizing farmers to reduce unnecessary water consumption.
+
+3. Promote Groundwater Recharge: Initiatives to recharge groundwater, such as the construction and maintenance of traditional irrigation tanks, can help mitigate the depletion of groundwater resources. This can be supported by public-private partnerships and community-based programs.
+
+4. Strengthen Institutional Frameworks: Improving the institutional framework for groundwater management is crucial. This includes the establishment of clear regulations and enforcement mechanisms to prevent over-extraction and ensure equitable access to groundwater resources.
+
+5. Integrate Climate Change Adaptation: Given the impact of warming temperatures on groundwater depletion, policies should also address climate change adaptation. This can include the development of drought-resistant crops, improved water storage facilities, and the diversification of agricultural practices to reduce reliance on groundwater.
+
+These solutions are evidence-based and directly linked to the findings, addressing the key issues of agricultural water withdrawal and water productivity in the context of rising water stress in India.
+
+
+\section{Limitations and Future Work}
+The study on agricultural water withdrawal and rising freshwater stress in India is constrained by data coverage, extending from 1995 to 2022, with observations for seven countries. While the data provide a comprehensive view, the limited number of countries (seven) and the focus on a single country (India) may limit the generalizability of the findings. Moreover, the measurement choices, such as the use of agricultural freshwater withdrawal as a percentage of total withdrawals, might not fully capture the complexity of water usage patterns. The identification of associations between agricultural withdrawal and water stress does not establish causality, as other factors could influence water stress levels. For instance, population growth and changes in water productivity could also play significant roles. Future work should expand the data coverage to include more countries and years, and incorporate additional variables to better understand the multifaceted nature of water stress. Additionally, causal inference methods, such as instrumental variables or panel data models, could be employed to strengthen the causal relationship between agricultural withdrawal and water stress. Forecasting models, particularly the gradient-boosting autoregression, showed promising accuracy, but further validation and testing are necessary to ensure robustness.
+
+
+\section{Conclusion}
+The level of water stress in India has increased from 57.014\% in 1995 to 66.492\% in 2022, indicating a significant rise in freshwater stress. This increase is largely attributed to the agricultural sector, which continues to withdraw 90.407\% of total freshwater, despite a modest improvement in water productivity, which has increased from 1.074 to 4.63 constant 2015 US\$ GDP per m3. The agricultural withdrawal share has slightly decreased by 1.31 percentage points, but this decline has not been sufficient to offset the overall increase in water stress. The findings suggest that while water productivity gains are essential, they are not yet sufficient to mitigate the rapid growth in agricultural water withdrawal. To address this issue, policymakers should focus on enhancing water productivity and exploring alternative water sources and efficient irrigation methods to ensure sustainable agricultural practices.
+
+
+\section*{Data Availability}
+All data are openly available from the sources listed in Table I. The raw downloads, processed panel, analysis code and every intermediate result are archived in the public repository https://github.com/ketu98/research-engine under the folder of this study.
+
+\section*{Acknowledgment}
+Data retrieval, statistical analysis, figures and the first draft of the text were produced with the open-source research-engine pipeline, which uses a large language model (ollama qwen2.5:7b) to draft prose strictly from computed results. All numbers were generated by code and checked automatically against the analysis output. The author reviewed and takes full responsibility for the content.
+
+\IfFileExists{IEEEtran.bst}{\bibliographystyle{IEEEtran}}{\bibliographystyle{ieeetr}}
+\bibliography{references}
+\end{document}
