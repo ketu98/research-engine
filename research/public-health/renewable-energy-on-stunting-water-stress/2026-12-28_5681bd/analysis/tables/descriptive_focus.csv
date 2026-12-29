@@ -1,0 +1,7 @@
+indicator,label,unit,first_year,first_value,last_year,last_value,change_pct,change_pp,cagr_pct,mean,sd,n
+sh_sta_stnt_me_zs,"Prevalence of stunting, height for age",% of children under 5,2000,362.0,2023,80.0,,-282.0,,194.0,89.1228,24
+sh_xpd_chex_gd_zs,Current health expenditure,% of GDP,2000,4.1057,2023,3.3394,,-0.77,,3.569,0.4022,24
+eg_fec_rnew_zs,Renewable energy consumption,% of total final energy consumption,2000,46.9,2021,34.9,,-12.0,,38.5045,5.2891,22
+er_h2o_fwst_zs,Level of water stress,% of available freshwater resources,2000,62.6822,2022,66.4921,,3.81,,65.8851,1.0782,23
+er_h2o_fwag_zs,"Annual freshwater withdrawals, agriculture",% of total freshwater withdrawal,2000,91.481,2022,90.4074,,-1.07,,90.6471,0.3507,23
+ag_lnd_irig_ag_zs,Agricultural irrigated land,% of total agricultural land,2001,32.2073,2023,44.4148,,12.21,,36.7206,3.974,23

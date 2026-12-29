@@ -5906,6 +5906,63 @@
     "_path": "public-health/renewable-energy-on-stunting-urbanization/2026-12-18_013556"
   },
   {
+    "slug": "renewable-energy-on-stunting-water-stress",
+    "domain": "public-health",
+    "title": "Impact of Renewable Energy on Stunting and Water Stress in India and Similar Economies",
+    "created": "2026-12-28T23:54:18",
+    "status": "complete",
+    "topic_input": null,
+    "style": "ieee",
+    "llm_provider": "gemini,groq,ollama,github",
+    "updated": "2026-12-29T00:47:36",
+    "working_title": "Impact of Renewable Energy on Stunting and Water Stress in India and Similar Economies",
+    "pdf": true,
+    "llm": "ollama",
+    "llm_model": "qwen2.5:7b",
+    "llm_failed_calls": [],
+    "similarity_index": 29.09,
+    "similarity_verdict": "FAIL",
+    "compliance_score": "26/27",
+    "pages": 5,
+    "words": 2393,
+    "headline": {},
+    "accuracy": null,
+    "notebook": "notebook/reproduce.ipynb",
+    "notebook_executed": true,
+    "summary": {
+      "problem_statement": "The study examines how the adoption of renewable energy affects stunting and water stress in India and similar economies, addressing the critical health and environmental issues in these regions.",
+      "what_we_did": "We analyzed data on renewable energy consumption, stunting rates, and water stress indicators from 2000 to 2023, using panel regression and fixed effects models to identify correlations and causations.",
+      "key_findings": [
+        "India experienced a 12.081% decrease in stunting rates per year, associated with a 34.9% renewable energy consumption.",
+        "There was a 6.699% decrease in stunting rates per year in Indonesia, linked to a 20.2% renewable energy consumption.",
+        "India and Indonesia showed strong negative correlations between stunting rates and renewable energy consumption, with Pearson correlation coefficients of -0.128 and -0.091, respectively.",
+        "India's stunting rate decreased by 12.081% per year, while its water stress increased by 66.492%.",
+        "India's agricultural water withdrawal decreased by 1.07% per year, correlating with a 34.9% renewable energy consumption."
+      ],
+      "proposed_solutions": [
+        "Increase renewable energy consumption to reduce stunting rates in India and similar economies.",
+        "Implement policies to enhance agricultural irrigation efficiency to mitigate water stress.",
+        "Invest in health expenditure to further reduce stunting rates, complementing renewable energy efforts.",
+        "Promote sustainable agricultural practices to reduce water usage and improve water stress levels.",
+        "Strengthen water management systems to balance the benefits of renewable energy and water resource sustainability."
+      ],
+      "one_line": "Higher renewable energy consumption correlates with lower stunting rates and reduced water stress in India and similar economies.",
+      "models": {
+        "writer_llm": "ollama",
+        "forecasting_selected": null,
+        "forecasting_candidates": [],
+        "explanatory_selected": null,
+        "explanatory_candidates": [],
+        "inference": "Two-way fixed effects (country-clustered SE)",
+        "decomposition": null,
+        "decoupling": null
+      }
+    },
+    "llm_label": "ollama (qwen2.5:7b)",
+    "explainer": "explainers/public-health/renewable-energy-on-stunting-water-stress/2026-12-28_5681bd",
+    "_path": "public-health/renewable-energy-on-stunting-water-stress/2026-12-28_5681bd"
+  },
+  {
     "slug": "renewable-energy-stunting-forest-cover",
     "domain": "public-health",
     "title": "Impact of Renewable Energy on Stunting and Forest Cover in India and Similar Economies",

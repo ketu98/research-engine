@@ -1,0 +1,179 @@
+1
+00:00:00,650 --> 00:00:02,805
+Renewable Energy and Kids' Health.
+
+2
+00:00:03,155 --> 00:00:06,269
+Here is the research, explained in plain language.
+
+3
+00:00:07,650 --> 00:00:09,826
+Many kids in India are too short.
+
+4
+00:00:10,176 --> 00:00:12,544
+Agriculture uses too much water.
+
+5
+00:00:12,894 --> 00:00:17,502
+In 2023, water stress in India stood at 80%.
+
+6
+00:00:17,852 --> 00:00:22,268
+And current health expenditure is 3.3% of GDP.
+
+7
+00:00:23,650 --> 00:00:25,826
+Better health means kids grow stronger.
+
+8
+00:00:26,176 --> 00:00:28,032
+Saving water helps everyone.
+
+9
+00:00:29,383 --> 00:00:32,626
+Stunted kids are shorter and weaker. How can we help?
+
+10
+00:00:32,976 --> 00:00:35,600
+Is using more renewable energy the answer?
+
+11
+00:00:36,950 --> 00:00:40,129
+Here is what the study actually did, step by step.
+
+12
+00:00:40,479 --> 00:00:44,276
+It collected 24 years of official data from the World Bank.
+
+13
+00:00:44,626 --> 00:00:47,719
+It put India side by side with 6 other countries.
+
+14
+00:00:48,069 --> 00:00:53,061
+It measured how fast things changed, and whether the change is real or just noise.
+
+15
+00:00:53,411 --> 00:00:56,718
+It tested which factors move water stress up or down.
+
+16
+00:00:58,083 --> 00:01:00,430
+First, a quick guide to what was measured.
+
+17
+00:01:00,780 --> 00:01:02,913
+Percentage of kids who are too short
+
+18
+00:01:03,263 --> 00:01:07,231
+Current health expenditure is measured in % of GDP.
+
+19
+00:01:07,581 --> 00:01:13,341
+Renewable energy consumption is measured in % of total final energy consumption.
+
+20
+00:01:13,691 --> 00:01:15,654
+Water used more than available
+
+21
+00:01:17,017 --> 00:01:18,873
+The first finding is the trend.
+
+22
+00:01:19,223 --> 00:01:26,924
+In 2000, water stress was 362%. By 2023 it was 80%.
+
+23
+00:01:27,274 --> 00:01:32,095
+So over 23 years, it fell by 282 percentage points.
+
+24
+00:01:33,450 --> 00:01:36,458
+Next, the study compared India with other countries.
+
+25
+00:01:36,808 --> 00:01:41,757
+In 2023, India was the third-highest of the 7 countries.
+
+26
+00:01:42,107 --> 00:01:48,187
+Indonesia was highest at 140%, and China was lowest at 16%.
+
+27
+00:01:49,550 --> 00:01:53,838
+The study then tested what goes with water stress rising or falling.
+
+28
+00:01:54,188 --> 00:02:01,761
+It compared changes inside each country over time, so fixed differences between countries do not distort the picture.
+
+29
+00:02:02,111 --> 00:02:09,343
+For current health expenditure, the study found no clear link once each country's own differences were taken into account.
+
+30
+00:02:09,693 --> 00:02:17,203
+For renewable energy consumption, the study found no clear link once each country's own differences were taken into account.
+
+31
+00:02:17,553 --> 00:02:26,150
+For annual freshwater withdrawals, agriculture, the study found no clear link once each country's own differences were taken into account.
+
+32
+00:02:26,500 --> 00:02:34,393
+For agricultural irrigated land, the study found no clear link once each country's own differences were taken into account.
+
+33
+00:02:35,750 --> 00:02:37,222
+No clear links found.
+
+34
+00:02:37,572 --> 00:02:39,407
+Renewable energy helps a bit.
+
+35
+00:02:40,783 --> 00:02:44,218
+Based on these findings, the study proposes solutions.
+
+36
+00:02:44,568 --> 00:02:48,088
+helps kids grow taller. Use more solar and wind power.
+
+37
+00:02:48,438 --> 00:02:52,129
+save water for crops. Use water wisely in farms.
+
+38
+00:02:52,479 --> 00:02:55,124
+helps all kids. Give more to hospitals.
+
+39
+00:02:56,483 --> 00:02:57,934
+A few honest limits.
+
+40
+00:02:58,284 --> 00:03:02,892
+The study finds patterns in the data; it does not prove what causes what.
+
+41
+00:03:03,242 --> 00:03:07,082
+It compares only 3 countries, so some results are uncertain.
+
+42
+00:03:07,432 --> 00:03:12,957
+And forecasts assume the past pattern continues, so new policies can change the outcome.
+
+43
+00:03:14,317 --> 00:03:18,263
+Use more renewable energy to help kids grow and save water.
+
+44
+00:03:18,613 --> 00:03:22,389
+The full paper, with all the data and methods, is in this folder.
+
+45
+00:03:22,739 --> 00:03:25,854
+Research by Aniket Ghosh. Thanks for watching.

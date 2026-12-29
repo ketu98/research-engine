@@ -1,0 +1,1 @@
+Impact of Renewable Energy on Stunting and Water Stress in India and Similar Economies: A Panel Regression Analysis [1]

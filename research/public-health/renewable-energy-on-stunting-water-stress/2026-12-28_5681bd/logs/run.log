@@ -1,0 +1,38 @@
+2026-12-28 23:54:18,276 INFO research_engine.llm: LLM provider 'gemini' not available
+2026-12-28 23:54:18,276 INFO research_engine.llm: LLM provider 'groq' not available
+2026-12-28 23:54:18,552 WARNING research_engine.llm: GitHub Models probe failed: GitHub Models returned non-JSON (text/plain): 'OK\r\n'
+2026-12-28 23:54:18,553 INFO research_engine.llm: LLM provider 'github' not available
+2026-12-28 23:54:18,553 INFO research_engine.llm: LLM provider: ollama (qwen2.5:7b) -> fallbacks template
+2026-12-28 23:54:18,554 INFO research_engine: Study: Impact of Renewable Energy on Stunting and Water Stress in India and Similar Economies
+2026-12-28 23:54:18,556 INFO research_engine.sources: Fetched sh_sta_stnt_me_zs   168 rows from World Bank WDI
+2026-12-28 23:54:18,557 INFO research_engine.sources: Fetched sh_xpd_chex_gd_zs   168 rows from World Bank WDI
+2026-12-28 23:54:18,559 INFO research_engine.sources: Fetched eg_fec_rnew_zs     154 rows from World Bank WDI
+2026-12-28 23:54:27,351 INFO research_engine.sources: Fetched er_h2o_fwst_zs     146 rows from World Bank WDI
+2026-12-28 23:54:32,423 INFO research_engine.sources: Fetched er_h2o_fwag_zs     146 rows from World Bank WDI
+2026-12-28 23:54:36,955 INFO research_engine.sources: Fetched ag_lnd_irig_ag_zs    44 rows from World Bank WDI
+2026-12-28 23:54:37,801 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-28 23:54:52,865 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-28 23:55:22,929 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-28 23:56:23,010 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'renewable energy impact on stunting' (HTTPError)
+2026-12-28 23:56:24,605 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-28 23:56:39,672 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-28 23:57:09,754 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-28 23:58:09,829 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'renewable energy and water stress' (HTTPError)
+2026-12-28 23:58:11,220 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-28 23:58:26,285 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-28 23:58:56,344 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-28 23:59:56,430 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'India renewable energy health' (HTTPError)
+2026-12-28 23:59:57,285 INFO research_engine: References: 25 (0 curated)
+2026-12-28 23:59:57,888 INFO research_engine: Figures: 2
+2026-12-29 00:39:04,282 WARNING research_engine: Removed 1 sentence(s) with unsupported numbers
+2026-12-29 00:41:04,410 INFO phonemizer: initializing backend espeak-1.52.0
+2026-12-29 00:41:09,970 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-29 00:41:12,325 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-29 00:41:39,613 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-29 00:41:43,318 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-29 00:41:47,398 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-29 00:41:49,907 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-29 00:41:55,118 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-29 00:42:23,819 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-29 00:47:36,721 INFO research_engine.explainer: Explainer videos: explainers/public-health/renewable-energy-on-stunting-water-stress/2026-12-28_5681bd (207 s, landscape, portrait)
+2026-12-29 00:47:36,751 INFO research_engine: Done: research/public-health/renewable-energy-on-stunting-water-stress/2026-12-28_5681bd

@@ -27,7 +27,17 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_68 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_69 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Impact of Renewable Energy on Stunting and Water Stress in India and Similar Economies](research/public-health/renewable-energy-on-stunting-water-stress/2026-12-28_5681bd)
+
+`public-health` · 2026-12-28 · [PDF](research/public-health/renewable-energy-on-stunting-water-stress/2026-12-28_5681bd/paper/paper.pdf) · [Word](research/public-health/renewable-energy-on-stunting-water-stress/2026-12-28_5681bd/paper/paper.docx) · [Notebook](research/public-health/renewable-energy-on-stunting-water-stress/2026-12-28_5681bd/notebook/reproduce.ipynb) · [Explainer video](explainers/public-health/renewable-energy-on-stunting-water-stress/2026-12-28_5681bd/README.md) · standards 26/27 · similarity 29.09%
+
+- **Problem:** The study examines how the adoption of renewable energy affects stunting and water stress in India and similar economies, addressing the critical health and environmental issues in these regions.
+- **What it does:** We analyzed data on renewable energy consumption, stunting rates, and water stress indicators from 2000 to 2023, using panel regression and fixed effects models to identify correlations and causations.
+- **Answer:** Higher renewable energy consumption correlates with lower stunting rates and reduced water stress in India and similar economies.
+- **Proposed solutions:** (1) Increase renewable energy consumption to reduce stunting rates in India and similar economies. (2) Implement policies to enhance agricultural irrigation efficiency to mitigate water stress. (3) Invest in health expenditure to further reduce stunting rates, complementing renewable energy efforts. (4) Promote sustainable agricultural practices to reduce water usage and improve water stress levels. (5) Strengthen water management systems to balance the benefits of renewable energy and water resource sustainability.
+- **Models:** forecasting = None (best of 0); explanation = None (best of 0); writer = ollama (qwen2.5:7b)
 
 ### [Evolution of Water Stress in India: The Role of Agricultural Withdrawal and Irrigation Expansion](research/water/water-stress-agriculture/2026-12-28_1aff93)
 
@@ -232,17 +242,6 @@ _68 completed studies. Auto-updated after every run; full list in [research/INDE
 - **Answer:** Higher health expenditure significantly reduces stunting rates, while renewable energy's impact is minimal.
 - **Proposed solutions:** (1) Increase health expenditure to reduce stunting rates, as higher spending is linked to lower stunting. (2) Implement policies to boost renewable energy consumption, despite its minimal direct impact on stunting. (3) Promote urbanization strategies that do not rely heavily on renewable energy consumption, given the negative correlation observed. (4) Focus on other factors, such as forest area and land use, which showed positive correlations with stunting rates. (5) Enhance the accuracy of stunting rate predictions through advanced machine learning models, particularly gradient boosting.
 - **Models:** forecasting = None (best of 0); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
-
-### [Out-of-Pocket Health Spending in India: Drivers, Evolution, and Policy Implications](research/public-health/out-of-pocket-health-spending/2026-12-18_ade66c)
-
-`public-health` · 2026-12-18 · [PDF](research/public-health/out-of-pocket-health-spending/2026-12-18_ade66c/paper/paper.pdf) · [Word](research/public-health/out-of-pocket-health-spending/2026-12-18_ade66c/paper/paper.docx) · [Notebook](research/public-health/out-of-pocket-health-spending/2026-12-18_ade66c/notebook/reproduce.ipynb) · [Explainer video](explainers/public-health/out-of-pocket-health-spending/2026-12-18_ade66c/README.md) · standards 29/32 · similarity 41.83%
-
-- **Problem:** In India, a large share of health care is financed out of pocket, despite global trends showing a decrease. This study examines why this share remains high and how public financing can be improved.
-- **What it does:** The researchers used World Bank data from 2000 to 2023 to analyze out-of-pocket health expenditure as a percentage of current health expenditure, alongside GDP per capita and other indicators, across several countries including India.
-- **Answer:** India's out-of-pocket health expenditure has significantly decreased, but public health financing needs improvement.
-- **Proposed solutions:** (1) Increase government health expenditure to lower the out-of-pocket share, as seen in other countries. (2) Implement policies that accelerate income growth to reduce the out-of-pocket share more effectively. (3) Enhance public health financing mechanisms to better support lower-income households. (4) Focus on improving life expectancy through public health interventions, even though it has not significantly reduced out-of-pocket spending. (5) Continue monitoring and adjusting policies to ensure a faster reduction in out-of-pocket health expenditure.
-- **Models:** forecasting = Ridge autoregression (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
-- **Accuracy:** forecasting 87.44%, explanatory 91.38%; previous study 87.44% as reported, 87.44% on the same test
 
 <!-- STUDIES:END -->
 

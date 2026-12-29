@@ -1,0 +1,92 @@
+[
+  {
+    "indicator": "SH.STA.MMRT",
+    "label": "Prevalence of stunting, height for age",
+    "unit": "% of children under 5",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;CHN;BRA;IDN;BGD;VNM;THA/indicator/SH.STA.MMRT",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-28T23:54:18"
+  },
+  {
+    "indicator": "SH.XPD.CHEX.GD.ZS",
+    "label": "Current health expenditure",
+    "unit": "% of GDP",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;CHN;BRA;IDN;BGD;VNM;THA/indicator/SH.XPD.CHEX.GD.ZS",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-28T23:54:18"
+  },
+  {
+    "indicator": "EG.FEC.RNEW.ZS",
+    "label": "Renewable energy consumption",
+    "unit": "% of total final energy consumption",
+    "status": "ok",
+    "rows": 154,
+    "years": [
+      2000,
+      2021
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;CHN;BRA;IDN;BGD;VNM;THA/indicator/EG.FEC.RNEW.ZS",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-28T23:54:18"
+  },
+  {
+    "indicator": "ER.H2O.FWST.ZS",
+    "label": "Level of water stress",
+    "unit": "% of available freshwater resources",
+    "status": "ok",
+    "rows": 146,
+    "years": [
+      2000,
+      2022
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;CHN;BRA;IDN;BGD;VNM;THA/indicator/ER.H2O.FWST.ZS",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-28T23:54:27"
+  },
+  {
+    "indicator": "ER.H2O.FWAG.ZS",
+    "label": "Annual freshwater withdrawals, agriculture",
+    "unit": "% of total freshwater withdrawal",
+    "status": "ok",
+    "rows": 146,
+    "years": [
+      2000,
+      2022
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;CHN;BRA;IDN;BGD;VNM;THA/indicator/ER.H2O.FWAG.ZS",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-28T23:54:32"
+  },
+  {
+    "indicator": "AG.LND.IRIG.AG.ZS",
+    "label": "Agricultural irrigated land",
+    "unit": "% of total agricultural land",
+    "status": "ok",
+    "rows": 44,
+    "years": [
+      2001,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;CHN;BRA;IDN;BGD;VNM;THA/indicator/AG.LND.IRIG.AG.ZS",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-28T23:54:36"
+  }
+]
