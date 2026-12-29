@@ -1,0 +1,37 @@
+2026-12-29 08:41:39,472 INFO research_engine.llm: LLM provider 'gemini' not available
+2026-12-29 08:41:39,472 INFO research_engine.llm: LLM provider 'groq' not available
+2026-12-29 08:41:39,691 WARNING research_engine.llm: GitHub Models probe failed: GitHub Models returned non-JSON (text/plain): 'OK\r\n'
+2026-12-29 08:41:39,692 INFO research_engine.llm: LLM provider 'github' not available
+2026-12-29 08:41:39,692 INFO research_engine.llm: LLM provider: ollama (qwen2.5:7b) -> fallbacks template
+2026-12-29 08:41:39,692 INFO research_engine: Study: Sanitation, Income and Child Stunting in South Asia
+2026-12-29 08:41:53,029 INFO research_engine.sources: Fetched stunting           168 rows from World Bank WDI
+2026-12-29 08:41:53,030 INFO research_engine.sources: Fetched undernourish       161 rows from World Bank WDI
+2026-12-29 08:41:53,032 INFO research_engine.sources: Fetched sanitation         168 rows from World Bank WDI
+2026-12-29 08:41:53,033 INFO research_engine.sources: Fetched gdp_pc             168 rows from World Bank WDI
+2026-12-29 08:41:53,172 INFO research_engine.sources: Retrying https://api.openalex.org/works in 15s (HTTPError)
+2026-12-29 08:42:08,269 INFO research_engine.sources: Retrying https://api.openalex.org/works in 30s (HTTPError)
+2026-12-29 08:42:38,363 INFO research_engine.sources: Retrying https://api.openalex.org/works in 60s (HTTPError)
+2026-12-29 08:43:38,448 WARNING research_engine.sources.literature: openalex unavailable for 'child stunting sanitation income cross-country' (HTTPError)
+2026-12-29 08:43:38,541 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-29 08:43:53,620 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-29 08:44:23,724 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-29 08:45:23,835 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'child stunting sanitation income cross-country' (HTTPError)
+2026-12-29 08:45:25,553 INFO research_engine: References: 25 (0 curated)
+2026-12-29 08:45:29,844 INFO research_engine: Figures: 4
+2026-12-29 09:23:18,427 WARNING research_engine: Removed 4 sentence(s) with unsupported numbers
+2026-12-29 09:24:55,795 INFO phonemizer: initializing backend espeak-1.52.0
+2026-12-29 09:24:58,837 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-29 09:25:00,144 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-29 09:25:12,512 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-29 09:25:14,206 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-29 09:25:16,063 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-29 09:25:17,184 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-29 09:25:19,877 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-29 09:25:27,229 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-29 09:25:29,439 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-29 09:25:31,941 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-29 09:25:32,860 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-29 09:25:34,545 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-29 09:25:40,098 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-29 09:30:25,033 INFO research_engine.explainer: Explainer videos: explainers/food-security/child-stunting-food-security/2026-12-29_3ada5f (242 s, landscape, portrait)
+2026-12-29 09:30:25,086 INFO research_engine: Done: research/food-security/child-stunting-food-security/2026-12-29_3ada5f

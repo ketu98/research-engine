@@ -27,7 +27,18 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_69 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_70 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Sanitation, Income and Child Stunting in South Asia](research/food-security/child-stunting-food-security/2026-12-29_3ada5f)
+
+`food-security` · 2026-12-29 · [PDF](research/food-security/child-stunting-food-security/2026-12-29_3ada5f/paper/paper.pdf) · [Word](research/food-security/child-stunting-food-security/2026-12-29_3ada5f/paper/paper.docx) · [Notebook](research/food-security/child-stunting-food-security/2026-12-29_3ada5f/notebook/reproduce.ipynb) · [Explainer video](explainers/food-security/child-stunting-food-security/2026-12-29_3ada5f/README.md) · standards 29/32 · similarity 47.77%
+
+- **Problem:** Child stunting, a critical health issue in South Asia, affects millions of children. This study investigates the factors driving stunting across countries and over time, focusing on sanitation, income, and undernourishment.
+- **What it does:** We analyzed data from 2000 to 2023 on stunting, undernourishment, sanitation, and GDP per capita for seven South Asian countries, using statistical and machine learning models.
+- **Answer:** Sanitation improvements significantly reduce child stunting more than economic growth or undernourishment reduction.
+- **Proposed solutions:** (1) Increase access to basic sanitation services to reduce stunting, as it has the strongest negative correlation with stunting. (2) Implement policies to improve undernourishment, which has a positive but weaker correlation with stunting. (3) Promote economic growth, although its impact on stunting is less significant. (4) Target countries with higher stunting rates for more intensive interventions. (5) Monitor progress using machine learning models to forecast future trends in stunting.
+- **Models:** forecasting = Gradient-boosting AR (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
+- **Accuracy:** forecasting 99.27%, explanatory 97.27%; previous study 99.27% as reported, 99.27% on the same test
 
 ### [Impact of Renewable Energy on Stunting and Water Stress in India and Similar Economies](research/public-health/renewable-energy-on-stunting-water-stress/2026-12-28_5681bd)
 
@@ -232,16 +243,6 @@ _69 completed studies. Auto-updated after every run; full list in [research/INDE
 - **Proposed solutions:** (1) Increase the share of low-carbon energy sources to reduce carbon intensity of energy. (2) Implement policies to improve energy efficiency and reduce energy intensity of GDP. (3) Promote sustainable urban planning and transportation to reduce overall energy demand. (4) Enhance the use of renewable energy sources to meet the 2030 and 2035 targets. (5) Strengthen international cooperation and technology transfer to support the transition to a low-carbon economy.
 - **Models:** forecasting = Theta (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
 - **Accuracy:** forecasting 94.45%, explanatory 98.19%; previous study 94.45% as reported, 94.45% on the same test
-
-### [Impact of Renewable Energy on Stunting and Urbanization in India and Similar Economies](research/public-health/renewable-energy-on-stunting-urbanization/2026-12-18_013556)
-
-`public-health` · 2026-12-18 · [PDF](research/public-health/renewable-energy-on-stunting-urbanization/2026-12-18_013556/paper/paper.pdf) · [Word](research/public-health/renewable-energy-on-stunting-urbanization/2026-12-18_013556/paper/paper.docx) · [Notebook](research/public-health/renewable-energy-on-stunting-urbanization/2026-12-18_013556/notebook/reproduce.ipynb) · [Explainer video](explainers/public-health/renewable-energy-on-stunting-urbanization/2026-12-18_013556/README.md) · standards 26/29 · similarity 36.2%
-
-- **Problem:** The study examines the impact of renewable energy consumption on stunting and urbanization in India and similar economies, addressing the critical health and development issues in these regions.
-- **What it does:** The research utilized World Bank WDI data from 2000 to 2023, employing panel regression and machine learning models to analyze the relationship between renewable energy consumption and stunting rates, as well as urbanization trends.
-- **Answer:** Higher health expenditure significantly reduces stunting rates, while renewable energy's impact is minimal.
-- **Proposed solutions:** (1) Increase health expenditure to reduce stunting rates, as higher spending is linked to lower stunting. (2) Implement policies to boost renewable energy consumption, despite its minimal direct impact on stunting. (3) Promote urbanization strategies that do not rely heavily on renewable energy consumption, given the negative correlation observed. (4) Focus on other factors, such as forest area and land use, which showed positive correlations with stunting rates. (5) Enhance the accuracy of stunting rate predictions through advanced machine learning models, particularly gradient boosting.
-- **Models:** forecasting = None (best of 0); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
 
 <!-- STUDIES:END -->
 

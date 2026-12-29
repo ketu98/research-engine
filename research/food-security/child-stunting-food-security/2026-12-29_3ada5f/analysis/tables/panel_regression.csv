@@ -1,0 +1,4 @@
+term,id,coef,se,p_value,ci95
+Prevalence of undernourishment (pp),undernourish,0.0029,0.0058,0.6207,"[-0.0085, 0.0143]"
+Basic sanitation services (pp),sanitation,-0.0047,0.0031,0.1279,"[-0.0108, 0.0014]"
+log GDP per capita (constant 2015 US$),gdp_pc,-0.29,0.2483,0.2429,"[-0.7766, 0.1967]"

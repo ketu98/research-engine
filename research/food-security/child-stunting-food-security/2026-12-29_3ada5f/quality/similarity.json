@@ -1,0 +1,249 @@
+{
+  "similarity_index_pct": 47.77,
+  "largest_single_source_pct": 23.61,
+  "words_checked": 3316,
+  "sources_checked": 95,
+  "per_source": [
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-25_7be830",
+      "matched_words": 783,
+      "pct": 23.61
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-16_7597c6",
+      "matched_words": 761,
+      "pct": 22.95
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-11_1eed74",
+      "matched_words": 722,
+      "pct": 21.77
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-14_68849e",
+      "matched_words": 692,
+      "pct": 20.87
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-20_d03fe1",
+      "matched_words": 645,
+      "pct": 19.45
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-07_2bbdb7",
+      "matched_words": 583,
+      "pct": 17.58
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "matched_words": 526,
+      "pct": 15.86
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-27_e167fe",
+      "matched_words": 466,
+      "pct": 14.05
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-16_86bb96",
+      "matched_words": 461,
+      "pct": 13.9
+    },
+    {
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-12_9840ec",
+      "matched_words": 441,
+      "pct": 13.3
+    },
+    {
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-21_7d124b",
+      "matched_words": 440,
+      "pct": 13.27
+    },
+    {
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-09_3369fc",
+      "matched_words": 438,
+      "pct": 13.21
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-02_d2b935",
+      "matched_words": 426,
+      "pct": 12.85
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-12_556969",
+      "matched_words": 422,
+      "pct": 12.73
+    },
+    {
+      "source": "own-paper:macroeconomics/public-debt-sustainability/2026-12-17_cd5705",
+      "matched_words": 421,
+      "pct": 12.7
+    }
+  ],
+  "paraphrase_flags": [
+    {
+      "sentence": "Sanitation, Income and Child Stunting in South Asia\n\nThis study investigates the factors explaining variations in child stunting across South Asian countries, focusing on India, Bangladesh, Pakistan, Nepal, Indonesia, Nigeria, and Ethiopia.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-20_d03fe1",
+      "match": "Sanitation, Income and Child Stunting in South Asia\n\nThis study investigates the factors explaining differences in child stunting across South Asian countries, focusing on India, Bangladesh, Pakistan, Nepal, Indonesia, Nigeria, and Ethiopia.",
+      "cosine": 0.904
+    },
+    {
+      "sentence": "The findings suggest that improving sanitation access could be a more effective strategy than increasing income to reduce child stunting.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "match": "These results suggest that improving sanitation access could be a more effective strategy than increasing income to reduce stunting.",
+      "cosine": 0.848
+    },
+    {
+      "sentence": "The hypotheses are: H1: Sanitation access explains stunting beyond income; H2: Undernourishment declines faster than stunting.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-14_68849e",
+      "match": "Specifically, we hypothesize that {H1} sanitation access explains stunting beyond income and {H2} undernourishment declines faster than stunting.",
+      "cosine": 0.848
+    },
+    {
+      "sentence": "focused on rural indigenous communities in Jharkhand and Odisha, identifying handwashing, sanitation, and family planning practices as the strongest underlying determinants of stunting.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-25_7be830",
+      "match": "focused on rural indigenous communities in Jharkhand and Odisha, identifying handwashing, sanitation, and family planning practices as the strongest underlying determinants of child stunting.",
+      "cosine": 0.959
+    },
+    {
+      "sentence": "evaluated changes in the determinants of stunting among children under two years and assessed their contribution to socioeconomic disparity in child nutritional status across India.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-11_1eed74",
+      "match": "evaluated changes in the determinants of stunting among children under 2 years and assessed their contribution to socioeconomic disparity in child nutritional status across India.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "investigated the prevalence, determinants, and patterns of stunting among Scheduled Tribe children aged 6-10 years in Reasi district, Jammu & Kashmir.",
+      "source": "ref:katoch2025prevalence — Prevalence of Stunting Among Scheduled Tribe Children Aged 6–10 Years in Reasi D",
+      "match": "Prevalence of Stunting Among Scheduled Tribe Children Aged 6–10 Years in Reasi District of Jammu & Kashmir, India.",
+      "cosine": 0.816
+    },
+    {
+      "sentence": "The study assembles an annual country panel for India and 6 comparator economies (Bangladesh, Pakistan, Nepal, Indonesia, Nigeria, Ethiopia) covering 2000--2023.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-25_7be830",
+      "match": "The study assembles an annual country panel for India and 6 comparator economies (Bangladesh, Pakistan, Nepal, Indonesia, Nigeria, Ethiopia) covering 2000--2023.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The outcome variable is stunting prevalence (under-5, modeled estimate) (%).",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-25_7be830",
+      "match": "The outcome variable is stunting prevalence (under-5, modeled estimate) (%).",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "All series were retrieved programmatically from World Bank WDI; Table lists each series, its unit, coverage and source.",
+      "source": "own-paper:agriculture/digital-access-agricultural-productivity-stunting/2026-12-11_556d3e",
+      "match": "All series were retrieved programmatically from World Bank WDI; Table lists each series, its unit, coverage and source.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Raw downloads, the processed panel and the provenance log are archived with the paper for reproducibility.",
+      "source": "own-paper:agriculture/digital-access-agricultural-productivity-stunting/2026-12-11_556d3e",
+      "match": "Raw downloads, the processed panel and the provenance log are archived with the paper for reproducibility.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Long-run trends are estimated by ordinary least squares of each country's outcome on calendar year, with heteroskedasticity- and autocorrelation-consistent (HAC) standard errors.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-23_5b1868",
+      "match": "Long-run trends are estimated by ordinary least squares of each country's outcome on calendar year, with heteroskedasticity- and autocorrelation-consistent (HAC) standard errors.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Because levels of trending series are spuriously correlated, associations between variables are measured on annual growth rates, , or on first differences for percentage shares.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-23_5b1868",
+      "match": "Because levels of trending series are spuriously correlated, associations between variables are measured on annual growth rates, , or on first differences for percentage shares.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Associations between the outcome and its proximate drivers are estimated with a two-way fixed-effects model on 161 country-year observations (2001--2023):\n\nwhere  and  are country and year effects, continuous drivers enter in logarithms (coefficients are elasticities) and percentage shares enter in levels.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-25_7be830",
+      "match": "Associations between the outcome and its proximate drivers are estimated with a two-way fixed-effects model on 161 country-year observations (2001--2023):\n\nwhere  and  are country and year effects, continuous drivers enter in logarithms (coefficients are elasticities) and percentage shares enter in levels.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Standard errors are clustered by country; with few clusters, inference is treated as indicative.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-23_5b1868",
+      "match": "Standard errors are clustered by country; with few clusters, inference is treated as indicative.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Because no single specification is correct a priori, 7 explanatory models were compared: pooled OLS, country fixed effects, country fixed effects with country-specific trends, first-difference OLS, ridge regression, random forest and gradient boosting.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-23_5b1868",
+      "match": "Because no single specification is correct a priori, 7 explanatory models were compared: pooled OLS, country fixed effects, country fixed effects with country-specific trends, first-difference OLS, ridge regression, random forest and gradient boosting.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Each was evaluated with blocked time-series cross-validation (3 folds of 4 years: training on earlier years, testing on the following block) by the root-mean-square error of the log outcome, and driver importance was measured by permutation importance.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-23_5b1868",
+      "match": "Each was evaluated with blocked time-series cross-validation (3 folds of 4 years: training on earlier years, testing on the following block) by the root-mean-square error of the log outcome, and driver importance was measured by permutation importance.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The two-way fixed-effects model is retained for inference on elasticities.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-23_5b1868",
+      "match": "The two-way fixed-effects model is retained for inference on elasticities.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Eight methods were fitted to log values: a naive drift benchmark, a log-linear trend, Holt's linear exponential smoothing ETS(A,A,N), damped ETS(A,Ad,N), an automatically ordered ARIMA with drift (selected by AIC), the Theta method, and two machine-learning autoregressions on annual growth rates (ridge and gradient boosting), plus an equal-weight ensemble of the three best.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-23_5b1868",
+      "match": "Eight methods were fitted to log values: a naive drift benchmark, a log-linear trend, Holt's linear exponential smoothing ETS(A,A,N), damped ETS(A,Ad,N), an automatically ordered ARIMA with drift (selected by AIC), the Theta method, and two machine-learning autoregressions on annual growth rates (ridge and gradient boosting), plus an equal-weight ensemble of the three best.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Each was scored by rolling-origin cross-validation (expanding window, 6 origins, horizons 1--5 years) using mean absolute percentage error (MAPE), RMSE and the mean absolute scaled error (MASE).",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-23_5b1868",
+      "match": "Each was scored by rolling-origin cross-validation (expanding window, 6 origins, horizons 1--5 years) using mean absolute percentage error (MAPE), RMSE and the mean absolute scaled error (MASE).",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The model with the lowest MAPE produces the forecast; its 95\\% prediction intervals are split-conformal (95th percentile of absolute rolling-origin CV errors).",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-25_7be830",
+      "match": "The model with the lowest MAPE produces the forecast; its 95\\% prediction intervals are split-conformal (95th percentile of absolute rolling-origin CV errors).",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The same competition selects the projection model for emissions intensity.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-23_5b1868",
+      "match": "The same competition selects the projection model for emissions intensity.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The prevalence of stunting among under-5 children has significantly decreased from 50.0% in 2000 to 32.8% in 2023, with a mean of 41.77% and a standard deviation of 6.02%.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-16_7597c6",
+      "match": "The prevalence of stunting has significantly decreased from 50.0% in 2000 to 32.8% in 2023, with a mean of 41.77% and a standard deviation of 6.02%.",
+      "cosine": 0.908
+    },
+    {
+      "sentence": "This model's accuracy was 97.27%, significantly higher than the pooled OLS model, which had an accuracy of 82.07%.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-11_1eed74",
+      "match": "This model's accuracy was significantly higher than the pooled OLS model, which had an accuracy of 82.07%.",
+      "cosine": 0.817
+    },
+    {
+      "sentence": "Measured as 100% minus the cross-validated MAPE, the selected forecasting model (Gradient-boosting AR) is 99.27% accurate on held-out years, against 97.58% for the naive drift baseline; the selected explanatory model (First-difference OLS) reaches 97.27%; The previous study of this topic (2026-12-25, Gradient-boosting AR) reported 99.27%; re-scored on the same test, its model reaches 99.27% (Table).",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-25_7be830",
+      "match": "Measured as 100% minus the cross-validated MAPE, the selected forecasting model (Gradient-boosting AR) is 99.27% accurate on held-out years, against 97.58% for the naive drift baseline; the selected explanatory model (First-difference OLS) reaches 97.27%; The previous study of this topic (2026-12-20, Gradient-boosting AR) reported 99.27%; re-scored on the same test, its model reaches 99.27% (Table).",
+      "cosine": 0.961
+    },
+    {
+      "sentence": "Hypothesis H1, which posited that sanitation access explains stunting beyond income, is supported by the data.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-25_7be830",
+      "match": "Hypothesis H1, which posited that sanitation access explains stunting beyond income, was supported.",
+      "cosine": 0.959
+    },
+    {
+      "sentence": "Hypothesis H2, which suggested that undernourishment declines faster than stunting, is not supported by the data.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-25_7be830",
+      "match": "Hypothesis H2, which suggested that undernourishment declines faster than stunting, was not supported.",
+      "cosine": 0.957
+    },
+    {
+      "sentence": "In India, for instance, the stunting prevalence has decreased from 50.0% in 2000 to 32.8% in 2023, a decline of 17.2 percentage points.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-14_68849e",
+      "match": "In India, for instance, stunting prevalence has decreased from 50.0% in 2000 to 32.8% in 2023, a reduction of 17.2 percentage points.",
+      "cosine": 0.841
+    }
+  ],
+  "verdict": "FAIL",
+  "thresholds": "PASS if overall < 15%, no single source >= 5%, and at most 2 near-identical sentences (common editorial screening levels; each journal sets its own)."
+}
