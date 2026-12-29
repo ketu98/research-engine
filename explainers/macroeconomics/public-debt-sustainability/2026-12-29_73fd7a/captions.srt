@@ -1,0 +1,195 @@
+1
+00:00:00,650 --> 00:00:02,293
+Debt and Growth in India.
+
+2
+00:00:02,643 --> 00:00:05,757
+Here is the research, explained in plain language.
+
+3
+00:00:07,117 --> 00:00:08,653
+India’s debt is growing,
+
+4
+00:00:09,003 --> 00:00:11,157
+but its economy isn’t keeping up
+
+5
+00:00:11,507 --> 00:00:17,502
+In 2029, government debt in IND stood at 78.4%.
+
+6
+00:00:17,852 --> 00:00:21,159
+And real GDP growth is 6.9%.
+
+7
+00:00:22,517 --> 00:00:24,629
+Affects future taxes and jobs
+
+8
+00:00:24,979 --> 00:00:26,685
+Can slow down new projects
+
+9
+00:00:28,050 --> 00:00:31,549
+India’s government debt is rising. Will it keep growing?
+
+10
+00:00:31,899 --> 00:00:34,352
+Will India’s economy handle this debt?
+
+11
+00:00:35,717 --> 00:00:38,895
+Here is what the study actually did, step by step.
+
+12
+00:00:39,245 --> 00:00:42,851
+It collected 30 years of official data from the IMF.
+
+13
+00:00:43,201 --> 00:00:46,614
+It put IND side by side with 6 other countries.
+
+14
+00:00:46,964 --> 00:00:51,956
+It measured how fast things changed, and whether the change is real or just noise.
+
+15
+00:00:52,306 --> 00:00:55,613
+It tested which factors move government debt up or down.
+
+16
+00:00:55,963 --> 00:01:01,296
+And it made 9 forecasting models compete, then used the most accurate one to look ahead.
+
+17
+00:01:02,650 --> 00:01:04,997
+First, a quick guide to what was measured.
+
+18
+00:01:05,347 --> 00:01:07,523
+Money India owes, like a big loan
+
+19
+00:01:07,873 --> 00:01:10,838
+Real GDP growth is measured in %.
+
+20
+00:01:11,188 --> 00:01:15,113
+Inflation, average consumer prices is measured in %.
+
+21
+00:01:16,483 --> 00:01:18,339
+The first finding is the trend.
+
+22
+00:01:18,689 --> 00:01:27,372
+In 2000, government debt was 74.9%. By 2029 it was 78.4%.
+
+23
+00:01:27,722 --> 00:01:32,266
+So over 29 years, it rose by 3.5 percentage points.
+
+24
+00:01:33,617 --> 00:01:36,881
+Next, the study compared IND with other countries.
+
+25
+00:01:37,231 --> 00:01:44,463
+In 2019.0, IND was the 54th-highest of the 229 countries.
+
+26
+00:01:44,813 --> 00:01:50,807
+ERI was highest at 260%, and YEM was lowest at nan%.
+
+27
+00:01:52,183 --> 00:01:56,642
+The study then tested what goes with government debt rising or falling.
+
+28
+00:01:56,992 --> 00:02:04,565
+It compared changes inside each country over time, so fixed differences between countries do not distort the picture.
+
+29
+00:02:04,915 --> 00:02:10,355
+When real GDP growth rose within a country, government debt tended to go down.
+
+30
+00:02:10,705 --> 00:02:17,319
+When inflation, average consumer prices rose within a country, government debt tended to go down.
+
+31
+00:02:18,683 --> 00:02:20,731
+Finally, the study looked ahead.
+
+32
+00:02:21,081 --> 00:02:31,833
+Its best model expects about 79.2% by 2039, about the same as the 78.4% of 2029.
+
+33
+00:02:32,183 --> 00:02:37,389
+The likely range is between 60.7% and 103%.
+
+34
+00:02:38,750 --> 00:02:43,955
+How reliable is that forecast? The study made 9 forecasting methods compete.
+
+35
+00:02:44,305 --> 00:02:48,316
+Each had to predict years it had not seen, like a practice exam.
+
+36
+00:02:48,666 --> 00:02:55,322
+The winner, the Theta method, a classic trend model, was off by about 4.5% on average.
+
+37
+00:02:55,672 --> 00:03:00,045
+Simply extending the past trend was off by about 6.1%.
+
+38
+00:03:01,417 --> 00:03:03,891
+Debt goes up but growth and inflation help
+
+39
+00:03:04,241 --> 00:03:06,247
+Forecast shows it might keep rising
+
+40
+00:03:07,617 --> 00:03:11,051
+Based on these findings, the study proposes solutions.
+
+41
+00:03:11,401 --> 00:03:15,049
+They affect debt. Keep an eye on how the economy is doing
+
+42
+00:03:15,399 --> 00:03:19,666
+Future debt is uncertain. Be ready for changes in debt levels
+
+43
+00:03:21,017 --> 00:03:22,467
+A few honest limits.
+
+44
+00:03:22,817 --> 00:03:27,425
+The study finds patterns in the data; it does not prove what causes what.
+
+45
+00:03:27,775 --> 00:03:32,682
+It compares only 224 countries, so some results are uncertain.
+
+46
+00:03:33,032 --> 00:03:38,557
+And forecasts assume the past pattern continues, so new policies can change the outcome.
+
+47
+00:03:39,917 --> 00:03:43,053
+India’s debt might keep growing, so watch it closely.
+
+48
+00:03:43,403 --> 00:03:47,179
+The full paper, with all the data and methods, is in this folder.
+
+49
+00:03:47,529 --> 00:03:50,643
+Research by Aniket Ghosh. Thanks for watching.

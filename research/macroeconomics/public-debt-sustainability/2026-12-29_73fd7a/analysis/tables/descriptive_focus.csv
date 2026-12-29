@@ -1,0 +1,4 @@
+indicator,label,unit,first_year,first_value,last_year,last_value,change_pct,change_pp,cagr_pct,mean,sd,n
+debt,General government gross debt,% of GDP,2000,74.9,2029,78.4,,3.5,,77.5933,6.9028,30
+growth,Real GDP growth,%,2000,3.8,2029,6.9,,3.1,,6.3667,2.7951,30
+inflation,"Inflation, average consumer prices",%,2000,3.8,2029,4.0,,0.2,,5.6467,2.2302,30

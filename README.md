@@ -27,7 +27,18 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_70 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_71 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Growth, Inflation and Public Debt Sustainability in Emerging Markets](research/macroeconomics/public-debt-sustainability/2026-12-29_73fd7a)
+
+`macroeconomics` · 2026-12-29 · [PDF](research/macroeconomics/public-debt-sustainability/2026-12-29_73fd7a/paper/paper.pdf) · [Word](research/macroeconomics/public-debt-sustainability/2026-12-29_73fd7a/paper/paper.docx) · [Notebook](research/macroeconomics/public-debt-sustainability/2026-12-29_73fd7a/notebook/reproduce.ipynb) · [Explainer video](explainers/macroeconomics/public-debt-sustainability/2026-12-29_73fd7a/README.md) · standards 24/32 · similarity 39.01%
+
+- **Problem:** Is the general government debt ratio on a sustainable path given growth and inflation dynamics?
+- **What it does:** Open data were analysed with trend, decomposition, regression and forecasting models selected by cross-validation.
+- **Answer:** General government gross debt in IND changed by +3.50 percentage points between 2000 and 2029.
+- **Proposed solutions:** (1) See the Discussion section of the paper.
+- **Models:** forecasting = Theta (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
+- **Accuracy:** forecasting 95.50%, explanatory 82.77%; previous study 95.50% as reported, 95.50% on the same test
 
 ### [Sanitation, Income and Child Stunting in South Asia](research/food-security/child-stunting-food-security/2026-12-29_3ada5f)
 
@@ -232,17 +243,6 @@ _70 completed studies. Auto-updated after every run; full list in [research/INDE
 - **Proposed solutions:** (1) Implement water-saving technologies in agriculture to reduce withdrawal rates. (2) Enhance water productivity through better irrigation practices and crop selection. (3) Develop alternative water sources and improve water management systems. (4) Promote water-efficient policies and regulations to curb excessive water use. (5) Invest in research and development to improve water use efficiency in agriculture.
 - **Models:** forecasting = Gradient-boosting AR (best of 9); explanation = Country FE + trends (best of 7); writer = ollama (qwen2.5:7b)
 - **Accuracy:** forecasting 99.95%, explanatory 94.42%; previous study 99.95% as reported, 99.95% on the same test
-
-### [India's Economic Growth and Fossil CO2 Emissions: Relative Decoupling and the Coal Gap](research/climate-energy/india-growth-emissions-decoupling/2026-12-19_34b854)
-
-`climate-energy` · 2026-12-19 · [PDF](research/climate-energy/india-growth-emissions-decoupling/2026-12-19_34b854/paper/paper.pdf) · [Word](research/climate-energy/india-growth-emissions-decoupling/2026-12-19_34b854/paper/paper.docx) · [Notebook](research/climate-energy/india-growth-emissions-decoupling/2026-12-19_34b854/notebook/reproduce.ipynb) · [Explainer video](explainers/climate-energy/india-growth-emissions-decoupling/2026-12-19_34b854/README.md) · standards 32/37 · similarity 40.81%
-
-- **Problem:** India's economic growth has been accompanied by rising CO2 emissions, challenging the goal of decoupling economic growth from environmental impact. This study examines the extent of decoupling and the drivers behind India's CO2 emissions trajectory, using data from 1990 to 2025.
-- **What it does:** The study analyzed India's CO2 emissions, GDP, population, energy consumption, and other factors, employing econometric models and decomposition techniques to understand the drivers of emissions changes. It also forecasted future emissions trends.
-- **Answer:** India's CO2 emissions have increased by 448.5% since 1990, despite a 76.99% increase in GDP, highlighting the need for stronger mitigation measures.
-- **Proposed solutions:** (1) Increase the share of low-carbon energy sources to reduce carbon intensity of energy. (2) Implement policies to improve energy efficiency and reduce energy intensity of GDP. (3) Promote sustainable urban planning and transportation to reduce overall energy demand. (4) Enhance the use of renewable energy sources to meet the 2030 and 2035 targets. (5) Strengthen international cooperation and technology transfer to support the transition to a low-carbon economy.
-- **Models:** forecasting = Theta (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
-- **Accuracy:** forecasting 94.45%, explanatory 98.19%; previous study 94.45% as reported, 94.45% on the same test
 
 <!-- STUDIES:END -->
 

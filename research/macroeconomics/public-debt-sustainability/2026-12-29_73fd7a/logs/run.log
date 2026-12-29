@@ -1,0 +1,37 @@
+2026-12-29 21:08:57,412 INFO research_engine.llm: LLM provider 'gemini' not available
+2026-12-29 21:08:57,412 INFO research_engine.llm: LLM provider 'groq' not available
+2026-12-29 21:08:57,575 WARNING research_engine.llm: GitHub Models probe failed: GitHub Models returned non-JSON (text/plain): 'OK\r\n'
+2026-12-29 21:08:57,577 INFO research_engine.llm: LLM provider 'github' not available
+2026-12-29 21:08:57,577 INFO research_engine.llm: LLM provider: ollama (qwen2.5:7b) -> fallbacks template
+2026-12-29 21:08:57,577 INFO research_engine: Study: Growth, Inflation and Public Debt Sustainability in Emerging Markets
+2026-12-29 21:08:57,588 INFO research_engine.sources: Fetched debt              6586 rows from IMF DataMapper (WEO)
+2026-12-29 21:08:57,600 INFO research_engine.sources: Fetched growth            6764 rows from IMF DataMapper (WEO)
+2026-12-29 21:08:57,611 INFO research_engine.sources: Fetched inflation         6707 rows from IMF DataMapper (WEO)
+2026-12-29 21:08:57,617 INFO research_engine: References: 25 (0 curated)
+2026-12-29 21:42:38,364 INFO research_engine: Figures: 4
+2026-12-29 23:08:27,699 ERROR traitlets: Timeout waiting for execute reply (900s).
+2026-12-29 23:08:28,717 WARNING research_engine.notebook: Notebook execution failed (saved unexecuted): A cell timed out while it was being executed, after 900 seconds.
+The message was: Cell execution timed out.
+Here is a preview of the cell contents:
+-------------------
+scratch = RUN / 'notebook' / '_rerun'
+for sub in ['analysis/tables', 'figures', 'data/processed']:
+    (scratch / sub).mkdir(parents
+2026-12-29 23:10:07,332 INFO phonemizer: initializing backend espeak-1.52.0
+2026-12-29 23:10:10,157 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-29 23:10:11,879 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-29 23:10:16,964 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-29 23:10:27,113 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-29 23:10:29,473 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-29 23:10:31,724 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-29 23:10:33,666 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-29 23:10:36,612 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-29 23:10:42,655 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-29 23:10:45,537 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-29 23:10:48,451 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-29 23:10:49,617 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-29 23:10:51,430 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-29 23:10:58,016 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-29 23:10:59,314 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-29 23:15:57,848 INFO research_engine.explainer: Explainer videos: explainers/macroeconomics/public-debt-sustainability/2026-12-29_73fd7a (231 s, landscape, portrait)
+2026-12-29 23:15:57,883 INFO research_engine: Done: research/macroeconomics/public-debt-sustainability/2026-12-29_73fd7a
