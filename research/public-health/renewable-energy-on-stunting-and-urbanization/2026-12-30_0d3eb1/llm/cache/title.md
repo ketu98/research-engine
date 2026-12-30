@@ -1,0 +1,1 @@
+Impact of Renewable Energy on Stunting and Urbanization in India and Similar Economies: An Analysis Using Fixed Effects Models

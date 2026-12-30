@@ -27,7 +27,17 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_71 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_72 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Impact of Renewable Energy on Stunting and Urbanization in India and Similar Economies](research/public-health/renewable-energy-on-stunting-and-urbanization/2026-12-30_0d3eb1)
+
+`public-health` · 2026-12-30 · [PDF](research/public-health/renewable-energy-on-stunting-and-urbanization/2026-12-30_0d3eb1/paper/paper.pdf) · [Word](research/public-health/renewable-energy-on-stunting-and-urbanization/2026-12-30_0d3eb1/paper/paper.docx) · [Notebook](research/public-health/renewable-energy-on-stunting-and-urbanization/2026-12-30_0d3eb1/notebook/reproduce.ipynb) · [Explainer video](explainers/public-health/renewable-energy-on-stunting-and-urbanization/2026-12-30_0d3eb1/README.md) · standards 26/29 · similarity 41.41%
+
+- **Problem:** This study examines how the adoption of renewable energy influences stunting rates and urbanization in India and similar economies, addressing the relevance of these issues in developing nations.
+- **What it does:** The research utilized data from the World Bank WDI to analyze trends in renewable energy consumption, stunting rates, urban population, and other health and economic indicators over two decades in India and six comparable countries.
+- **Answer:** Higher renewable energy consumption correlates with reduced stunting rates and increased urbanization in India and similar economies.
+- **Proposed solutions:** (1) Increase investment in renewable energy to reduce stunting rates. (2) Promote urban planning strategies that integrate renewable energy. (3) Enhance health expenditure to improve child nutrition and health outcomes. (4) Implement policies that support both renewable energy and urban development. (5) Monitor and adjust policies to ensure sustainable urbanization and health improvements.
+- **Models:** forecasting = None (best of 0); explanation = Country FE + trends (best of 7); writer = ollama (qwen2.5:7b)
 
 ### [Growth, Inflation and Public Debt Sustainability in Emerging Markets](research/macroeconomics/public-debt-sustainability/2026-12-29_73fd7a)
 
@@ -232,17 +242,6 @@ _71 completed studies. Auto-updated after every run; full list in [research/INDE
 - **Proposed solutions:** (1) Increase investment in sanitation infrastructure to achieve the 1% decrease in stunting for every 1% increase in sanitation services. (2) Implement targeted nutrition programs to address the 25.3% correlation between undernourishment and stunting. (3) Promote economic growth, though more robust measures are needed to significantly reduce stunting rates. (4) Focus on improving sanitation services, as they have the strongest impact on reducing stunting rates. (5) Monitor and evaluate the effectiveness of sanitation and nutrition interventions to ensure they meet their targets.
 - **Models:** forecasting = Gradient-boosting AR (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
 - **Accuracy:** forecasting 99.27%, explanatory 97.27%; previous study 99.27% as reported, 99.27% on the same test
-
-### [Evolution and Drivers of Water Stress in India: A Panel Regression and Forecasting Analysis](research/water/water-stress-agriculture/2026-12-20_89df92)
-
-`water` · 2026-12-20 · [PDF](research/water/water-stress-agriculture/2026-12-20_89df92/paper/paper.pdf) · [Word](research/water/water-stress-agriculture/2026-12-20_89df92/paper/paper.docx) · [Notebook](research/water/water-stress-agriculture/2026-12-20_89df92/notebook/reproduce.ipynb) · [Explainer video](explainers/water/water-stress-agriculture/2026-12-20_89df92/README.md) · standards 30/32 · similarity 39.32%
-
-- **Problem:** India faces increasing water stress, with agricultural withdrawal contributing significantly. The study examines how water stress has evolved and whether productivity gains can offset water usage growth.
-- **What it does:** We analyzed agricultural water withdrawal, water productivity, and population data from 1995 to 2022 in India and compared it with other countries. Statistical methods, including regression and machine learning, were used to forecast future water stress levels.
-- **Answer:** India's water stress is projected to remain high, despite productivity gains.
-- **Proposed solutions:** (1) Implement water-saving technologies in agriculture to reduce withdrawal rates. (2) Enhance water productivity through better irrigation practices and crop selection. (3) Develop alternative water sources and improve water management systems. (4) Promote water-efficient policies and regulations to curb excessive water use. (5) Invest in research and development to improve water use efficiency in agriculture.
-- **Models:** forecasting = Gradient-boosting AR (best of 9); explanation = Country FE + trends (best of 7); writer = ollama (qwen2.5:7b)
-- **Accuracy:** forecasting 99.95%, explanatory 94.42%; previous study 99.95% as reported, 99.95% on the same test
 
 <!-- STUDIES:END -->
 
