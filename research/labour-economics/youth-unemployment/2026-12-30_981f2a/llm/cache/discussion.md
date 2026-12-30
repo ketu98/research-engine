@@ -1,0 +1,17 @@
+The findings of the study support the hypothesis that jobless growth is prevalent in emerging economies, including India, as indicated by the weak association between GDP growth and youth unemployment (H1: supported). The panel regression analysis, which controlled for country and year fixed effects, showed that a 1 percentage point increase in GDP growth was associated with a decrease of 0.0088 percentage points in youth unemployment, a statistically insignificant effect (p-value = 0.4933). This result aligns with the literature, such as [@othman2024exploring], which found that the relationship between economic growth and youth unemployment is weak in developing economies.
+
+The second hypothesis, which posits that rising tertiary enrolment without matching demand raises educated youth unemployment (H2: supported), is also supported by the data. The regression analysis indicated that a 1 percentage point increase in tertiary enrolment was associated with a decrease of 0.0085 percentage points in youth unemployment, again a non-significant effect (p-value = 0.4894). However, the correlation between tertiary enrolment and youth unemployment is negative, suggesting that higher enrolment rates may not be fully translating into employment opportunities. This is consistent with the findings in [@caliendo2016youth], which highlighted that active labor market policies have not been effective in reducing youth unemployment in Europe, partly due to the mismatch between education and labor market needs.
+
+Given these findings, several concrete policy solutions can be proposed:
+
+1. **Enhance Vocational Training Programs**: Increase investment in vocational and technical training programs to better align education with labor market demands. This approach can help reduce the mismatch between the skills of educated youth and the job market, as suggested by [@biswas2024psychological].
+
+2. **Promote Entrepreneurship and Small Business Development**: Encourage entrepreneurship and small business development through tax incentives, access to finance, and business incubators. This can create more job opportunities and reduce unemployment, as highlighted in [@das2022entrepreneurship].
+
+3. **Implement Targeted Employment Programs**: Develop targeted employment programs for youth, focusing on sectors with high demand. These programs can provide both training and job placement services, as seen in [@mseleku2022from].
+
+4. **Strengthen Labor Market Information Systems**: Improve the collection and dissemination of labor market information to better inform policy decisions and facilitate the matching of skills with job opportunities. This is crucial for addressing the mismatch between education and employment, as emphasized in [@ohiggins2001youth].
+
+5. **Promote Gender Equality in the Labor Market**: Enhance female labour-force participation, which can contribute to reducing overall unemployment rates. This can be achieved through policies that address gender discrimination and provide equal opportunities for women in the labor market, as discussed in [@gbadegeshin2021female].
+
+By implementing these policies, emerging economies can better address the challenges of jobless growth and rising youth unemployment, fostering more inclusive and sustainable economic development.

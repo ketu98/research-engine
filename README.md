@@ -27,7 +27,18 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_72 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_73 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Jobless Growth and Youth Unemployment in India and Emerging Economies](research/labour-economics/youth-unemployment/2026-12-30_981f2a)
+
+`labour-economics` · 2026-12-30 · [PDF](research/labour-economics/youth-unemployment/2026-12-30_981f2a/paper/paper.pdf) · [Word](research/labour-economics/youth-unemployment/2026-12-30_981f2a/paper/paper.docx) · [Notebook](research/labour-economics/youth-unemployment/2026-12-30_981f2a/notebook/reproduce.ipynb) · standards 27/32 · similarity 49.18%
+
+- **Problem:** Youth unemployment remains high in India and emerging economies despite economic growth, a phenomenon known as jobless growth. This study examines the role of tertiary enrolment and female labour-force participation in this issue.
+- **What it does:** We analyzed data from 1995 to 2024 on youth unemployment (15-24), GDP growth, tertiary enrolment, and female labour-force participation across India and six other emerging economies, using panel regression and forecasting models.
+- **Answer:** Youth unemployment persists despite economic growth due to weak associations with GDP and mismatched tertiary education.
+- **Proposed solutions:** (1) Increase job creation in sectors that absorb educated youth, reducing the mismatch between tertiary education and job market demands. (2) Implement policies to enhance the employability of educated youth, such as vocational training and apprenticeships. (3) Promote gender equality in the labour market to fully utilize the potential of female workers. (4) Strengthen the alignment between educational curricula and industry needs to better prepare students for the job market. (5) Develop targeted interventions to address the specific challenges of jobless growth in emerging economies.
+- **Models:** forecasting = Theta (best of 9); explanation = Gradient boosting (best of 7); writer = ollama (qwen2.5:7b)
+- **Accuracy:** forecasting 83.49%, explanatory 83.09%; previous study 83.49% as reported, 83.49% on the same test
 
 ### [Impact of Renewable Energy on Stunting and Urbanization in India and Similar Economies](research/public-health/renewable-energy-on-stunting-and-urbanization/2026-12-30_0d3eb1)
 
@@ -231,17 +242,6 @@ _72 completed studies. Auto-updated after every run; full list in [research/INDE
 - **Proposed solutions:** (1) See the Discussion section of the paper.
 - **Models:** forecasting = Theta (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
 - **Accuracy:** forecasting 95.50%, explanatory 82.77%; previous study 95.50% as reported, 95.50% on the same test
-
-### [Sanitation, Income and Child Stunting in South Asia](research/food-security/child-stunting-food-security/2026-12-20_d03fe1)
-
-`food-security` · 2026-12-20 · [PDF](research/food-security/child-stunting-food-security/2026-12-20_d03fe1/paper/paper.pdf) · [Word](research/food-security/child-stunting-food-security/2026-12-20_d03fe1/paper/paper.docx) · [Notebook](research/food-security/child-stunting-food-security/2026-12-20_d03fe1/notebook/reproduce.ipynb) · [Explainer video](explainers/food-security/child-stunting-food-security/2026-12-20_d03fe1/README.md) · standards 25/32 · similarity 45.63%
-
-- **Problem:** Child stunting remains a significant public health issue in South Asia, particularly in countries like India, where over 30% of under-5 children are stunted. This study investigates the factors driving stunting, focusing on sanitation access, income, and undernourishment.
-- **What it does:** We analyzed data from 2000 to 2023 for seven South Asian countries, including India, using a panel regression model to understand the impact of sanitation, income, and undernourishment on stunting prevalence.
-- **Answer:** Improving sanitation access is the most effective strategy to reduce child stunting in South Asia.
-- **Proposed solutions:** (1) Increase investment in sanitation infrastructure to achieve the 1% decrease in stunting for every 1% increase in sanitation services. (2) Implement targeted nutrition programs to address the 25.3% correlation between undernourishment and stunting. (3) Promote economic growth, though more robust measures are needed to significantly reduce stunting rates. (4) Focus on improving sanitation services, as they have the strongest impact on reducing stunting rates. (5) Monitor and evaluate the effectiveness of sanitation and nutrition interventions to ensure they meet their targets.
-- **Models:** forecasting = Gradient-boosting AR (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
-- **Accuracy:** forecasting 99.27%, explanatory 97.27%; previous study 99.27% as reported, 99.27% on the same test
 
 <!-- STUDIES:END -->
 

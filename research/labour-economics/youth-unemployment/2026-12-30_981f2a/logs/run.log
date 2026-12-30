@@ -1,0 +1,30 @@
+2026-12-30 20:31:16,218 INFO research_engine.llm: LLM provider 'gemini' not available
+2026-12-30 20:31:16,218 INFO research_engine.llm: LLM provider 'groq' not available
+2026-12-30 20:31:16,391 WARNING research_engine.llm: GitHub Models probe failed: GitHub Models returned non-JSON (text/plain): 'OK\r\n'
+2026-12-30 20:31:16,391 INFO research_engine.llm: LLM provider 'github' not available
+2026-12-30 20:31:16,391 INFO research_engine.llm: LLM provider: ollama (qwen2.5:7b) -> fallbacks template
+2026-12-30 20:31:16,391 INFO research_engine: Study: Jobless Growth and Youth Unemployment in India and Emerging Economies
+2026-12-30 20:31:34,890 INFO research_engine.sources: Fetched youth_unemp        210 rows from World Bank WDI
+2026-12-30 20:31:49,449 INFO research_engine.sources: Fetched gdp_growth         210 rows from World Bank WDI
+2026-12-30 20:31:54,905 INFO research_engine.sources: Fetched tertiary           155 rows from World Bank WDI
+2026-12-30 20:32:07,008 INFO research_engine.sources: Fetched female_lfp         210 rows from World Bank WDI
+2026-12-30 20:32:10,205 INFO research_engine: References: 25 (0 curated)
+2026-12-30 20:32:14,828 INFO research_engine: Figures: 4
+2026-12-30 21:05:57,918 INFO phonemizer: initializing backend espeak-1.52.0
+2026-12-30 21:06:02,452 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-30 21:06:04,440 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-30 21:06:09,141 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-30 21:06:14,204 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-30 21:06:17,576 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-30 21:06:19,529 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-30 21:06:21,295 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-30 21:06:22,370 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-30 21:06:24,837 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-30 21:06:31,678 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-30 21:06:33,966 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-30 21:06:36,250 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-30 21:06:37,200 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-30 21:06:38,703 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-30 21:06:46,100 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-30 21:06:56,206 WARNING research_engine: Explainer video failed (operands could not be broadcast together with shapes (6383199,) (6383200,) ); run `research explain research/labour-economics/youth-unemployment/2026-12-30_981f2a` to retry
+2026-12-30 21:06:56,262 INFO research_engine: Done: research/labour-economics/youth-unemployment/2026-12-30_981f2a
