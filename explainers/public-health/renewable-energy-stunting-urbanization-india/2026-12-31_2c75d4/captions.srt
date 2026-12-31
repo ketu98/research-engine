@@ -1,0 +1,175 @@
+1
+00:00:00,650 --> 00:00:02,506
+Renewable Energy and Stunting.
+
+2
+00:00:02,856 --> 00:00:05,971
+Here is the research, explained in plain language.
+
+3
+00:00:07,350 --> 00:00:09,761
+Many kids are still too short for their age.
+
+4
+00:00:10,111 --> 00:00:12,521
+Cities are growing, but not fast enough.
+
+5
+00:00:12,871 --> 00:00:17,501
+In 2023, stunting rates in India stood at 80%.
+
+6
+00:00:17,851 --> 00:00:22,267
+And current health expenditure is 3.3% of GDP.
+
+7
+00:00:23,617 --> 00:00:25,238
+Better for kids and cities
+
+8
+00:00:25,588 --> 00:00:27,721
+Healthier kids mean happier families
+
+9
+00:00:29,083 --> 00:00:31,665
+Fewer kids are stunted in India, but why?
+
+10
+00:00:32,015 --> 00:00:34,361
+Is it the new energy or something else?
+
+11
+00:00:35,717 --> 00:00:38,895
+Here is what the study actually did, step by step.
+
+12
+00:00:39,245 --> 00:00:43,043
+It collected 24 years of official data from the World Bank.
+
+13
+00:00:43,393 --> 00:00:46,486
+It put India side by side with 6 other countries.
+
+14
+00:00:46,836 --> 00:00:51,828
+It measured how fast things changed, and whether the change is real or just noise.
+
+15
+00:00:52,178 --> 00:00:55,506
+It tested which factors move stunting rates up or down.
+
+16
+00:00:56,883 --> 00:00:59,230
+First, a quick guide to what was measured.
+
+17
+00:00:59,580 --> 00:01:02,481
+Percentage of kids under 5 who are too short
+
+18
+00:01:02,831 --> 00:01:06,799
+Current health expenditure is measured in % of GDP.
+
+19
+00:01:07,149 --> 00:01:12,909
+Renewable energy consumption is measured in % of total final energy consumption.
+
+20
+00:01:13,259 --> 00:01:15,435
+Percentage of people living in cities
+
+21
+00:01:16,817 --> 00:01:18,673
+The first finding is the trend.
+
+22
+00:01:19,023 --> 00:01:26,703
+In 2000, stunting rates was 362%. By 2023 it was 80%.
+
+23
+00:01:27,053 --> 00:01:31,874
+So over 23 years, it fell by 282 percentage points.
+
+24
+00:01:33,250 --> 00:01:36,258
+Next, the study compared India with other countries.
+
+25
+00:01:36,608 --> 00:01:41,557
+In 2023, India was the third-highest of the 7 countries.
+
+26
+00:01:41,907 --> 00:01:47,987
+Indonesia was highest at 140%, and China was lowest at 16%.
+
+27
+00:01:49,350 --> 00:01:53,659
+The study then tested what goes with stunting rates rising or falling.
+
+28
+00:01:54,009 --> 00:02:01,583
+It compared changes inside each country over time, so fixed differences between countries do not distort the picture.
+
+29
+00:02:01,933 --> 00:02:07,031
+When current health expenditure rose within a country, stunting rates tended to go up.
+
+30
+00:02:07,381 --> 00:02:14,891
+For renewable energy consumption, the study found no clear link once each country's own differences were taken into account.
+
+31
+00:02:15,241 --> 00:02:22,195
+For urban population, the study found no clear link once each country's own differences were taken into account.
+
+32
+00:02:23,550 --> 00:02:25,811
+Health spending helps more than energy
+
+33
+00:02:26,161 --> 00:02:28,508
+Cities and stunting aren’t clearly linked
+
+34
+00:02:29,883 --> 00:02:33,318
+Based on these findings, the study proposes solutions.
+
+35
+00:02:33,668 --> 00:02:38,084
+health spending helps stunting. Increase health spending to help more kids.
+
+36
+00:02:38,434 --> 00:02:43,639
+energy not clearly linked. Promote renewable energy, but more research needed.
+
+37
+00:02:43,989 --> 00:02:48,683
+urbanization linked to stunting. Support cities to help kids grow better.
+
+38
+00:02:50,050 --> 00:02:51,501
+A few honest limits.
+
+39
+00:02:51,851 --> 00:02:56,459
+The study finds patterns in the data; it does not prove what causes what.
+
+40
+00:02:56,809 --> 00:03:00,798
+It compares only 7 countries, so some results are uncertain.
+
+41
+00:03:01,148 --> 00:03:06,673
+And forecasts assume the past pattern continues, so new policies can change the outcome.
+
+42
+00:03:08,050 --> 00:03:11,122
+Focus on health spending to reduce stunting rates.
+
+43
+00:03:11,472 --> 00:03:15,248
+The full paper, with all the data and methods, is in this folder.
+
+44
+00:03:15,598 --> 00:03:18,713
+Research by Aniket Ghosh. Thanks for watching.

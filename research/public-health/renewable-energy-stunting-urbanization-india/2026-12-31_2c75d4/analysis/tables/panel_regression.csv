@@ -1,0 +1,4 @@
+term,id,coef,se,p_value,ci95
+Current health expenditure (pp),sh_xpd_chex_gd_zs,0.1885,0.0846,0.0259,"[0.0227, 0.3543]"
+Renewable energy consumption (pp),eg_fec_rnew_zs,0.0112,0.0095,0.2363,"[-0.0073, 0.0297]"
+Urban population (pp),sl_urb_totl_in_zs,-0.0164,0.0219,0.453,"[-0.0593, 0.0265]"

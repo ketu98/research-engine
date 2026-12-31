@@ -1,0 +1,189 @@
+{
+  "similarity_index_pct": 42.94,
+  "largest_single_source_pct": 20.25,
+  "words_checked": 2988,
+  "sources_checked": 99,
+  "per_source": [
+    {
+      "source": "own-paper:public-health/renewable-energy-on-stunting-and-urbanization/2026-12-30_0d3eb1",
+      "matched_words": 605,
+      "pct": 20.25
+    },
+    {
+      "source": "own-paper:public-health/renewable-energy-on-stunting-urbanization/2026-12-18_013556",
+      "matched_words": 528,
+      "pct": 17.67
+    },
+    {
+      "source": "own-paper:public-health/renewable-energy-on-stunting-and-education/2026-12-10_7a4ac2",
+      "matched_words": 513,
+      "pct": 17.17
+    },
+    {
+      "source": "own-paper:public-health/renewable-energy-urbanization-stunting/2026-12-26_042f0e",
+      "matched_words": 433,
+      "pct": 14.49
+    },
+    {
+      "source": "own-paper:public-health/renewable-energy-on-stunting-education/2026-12-10_2bfab0",
+      "matched_words": 432,
+      "pct": 14.46
+    },
+    {
+      "source": "own-paper:public-health/renewable-energy-stunting-forest-cover/2026-12-24_1c8876",
+      "matched_words": 422,
+      "pct": 14.12
+    },
+    {
+      "source": "own-paper:economic-development/renewable-energy-economic-growth-urbanization-india/2026-12-10_41923c",
+      "matched_words": 381,
+      "pct": 12.75
+    },
+    {
+      "source": "own-paper:economic-development/renewable-energy-youth-unemployment/2026-12-14_f35b37",
+      "matched_words": 376,
+      "pct": 12.58
+    },
+    {
+      "source": "own-paper:public-health/renewable-energy-economic-growth-stunting/2026-12-08_8c95be",
+      "matched_words": 374,
+      "pct": 12.52
+    },
+    {
+      "source": "own-paper:economic-development/digital-access-manufacturing-poverty/2026-12-05_a25b5d",
+      "matched_words": 363,
+      "pct": 12.15
+    },
+    {
+      "source": "own-paper:public-health/digital-access-impact-stunting-education/2026-12-13_b869fc",
+      "matched_words": 355,
+      "pct": 11.88
+    },
+    {
+      "source": "own-paper:economic-development/digital-access-manufacturing-growth-poverty/2026-12-05_d00230",
+      "matched_words": 351,
+      "pct": 11.75
+    },
+    {
+      "source": "own-paper:public-health/digital-access-on-stunting-and-cereal-yield/2026-12-14_2e75a1",
+      "matched_words": 349,
+      "pct": 11.68
+    },
+    {
+      "source": "own-paper:public-health/renewable-energy-on-stunting-water-stress/2026-12-28_5681bd",
+      "matched_words": 344,
+      "pct": 11.51
+    },
+    {
+      "source": "own-paper:environment/digital-access-forest-cover-change/2026-12-22_52abc6",
+      "matched_words": 341,
+      "pct": 11.41
+    }
+  ],
+  "paraphrase_flags": [
+    {
+      "sentence": "Impact of Renewable Energy on Stunting and Urbanization in India and Similar Economies\n\nThe study investigates the impact of renewable energy on stunting and urbanization in India and similar economies, including Bangladesh, Indonesia, Vietnam, Thailand, Brazil, and China, using data from 2000 to 2023.",
+      "source": "own-paper:public-health/renewable-energy-on-stunting-and-urbanization/2026-12-30_0d3eb1",
+      "match": "Impact of Renewable Energy on Stunting and Urbanization in India and Similar Economies\n\nThe study investigates the impact of renewable energy on stunting and urbanization in India and similar economies, including Bangladesh, Indonesia, Vietnam, Thailand, Brazil, and China.",
+      "cosine": 0.939
+    },
+    {
+      "sentence": "examined the relationship between public health expenditures, logistics performance indices, renewable energy, and ecological sustainability in Southeast Asian nations, using secondary data from the World Bank.",
+      "source": "own-paper:public-health/renewable-energy-on-stunting-and-urbanization/2026-12-30_0d3eb1",
+      "match": "examined the relationship between public health expenditures, logistics performance indices, renewable energy, and ecological sustainability in Southeast Asian nations.",
+      "cosine": 0.871
+    },
+    {
+      "sentence": "explored the impact of urbanization, industrialization, electrification, and renewable energy on the environment in BRICS countries, employing a novel CS-ARDL model.",
+      "source": "own-paper:public-health/renewable-energy-urbanization-stunting/2026-12-26_042f0e",
+      "match": "explores the impact of urbanization, industrialization, and renewable energy on the environment in BRICS countries, employing a novel CS-ARDL model.",
+      "cosine": 0.825
+    },
+    {
+      "sentence": "The study assembles an annual country panel for India and 6 comparator economies (Bangladesh, Indonesia, Viet Nam, Thailand, Brazil, China) covering 2000--2023.",
+      "source": "own-paper:agriculture/digital-access-agricultural-productivity-stunting/2026-12-11_556d3e",
+      "match": "The study assembles an annual country panel for India and 6 comparator economies (Bangladesh, Indonesia, Viet Nam, Thailand, Brazil, China) covering 2000--2023.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The outcome variable is prevalence of stunting, height for age (% of children under 5).",
+      "source": "own-paper:public-health/renewable-energy-stunting-forest-cover/2026-12-24_1c8876",
+      "match": "The outcome variable is prevalence of stunting, height for age (% of children under 5).",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "All series were retrieved programmatically from World Bank WDI; Table lists each series, its unit, coverage and source.",
+      "source": "own-paper:agriculture/digital-access-agricultural-productivity-stunting/2026-12-11_556d3e",
+      "match": "All series were retrieved programmatically from World Bank WDI; Table lists each series, its unit, coverage and source.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Raw downloads, the processed panel and the provenance log are archived with the paper for reproducibility.",
+      "source": "own-paper:agriculture/digital-access-agricultural-productivity-stunting/2026-12-11_556d3e",
+      "match": "Raw downloads, the processed panel and the provenance log are archived with the paper for reproducibility.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Long-run trends are estimated by ordinary least squares of each country's outcome on calendar year, with heteroskedasticity- and autocorrelation-consistent (HAC) standard errors.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-23_5b1868",
+      "match": "Long-run trends are estimated by ordinary least squares of each country's outcome on calendar year, with heteroskedasticity- and autocorrelation-consistent (HAC) standard errors.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Because levels of trending series are spuriously correlated, associations between variables are measured on annual growth rates, , or on first differences for percentage shares.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-23_5b1868",
+      "match": "Because levels of trending series are spuriously correlated, associations between variables are measured on annual growth rates, , or on first differences for percentage shares.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Associations between the outcome and its proximate drivers are estimated with a two-way fixed-effects model on 154 country-year observations (2000--2021):\n\nwhere  and  are country and year effects, continuous drivers enter in logarithms (coefficients are elasticities) and percentage shares enter in levels.",
+      "source": "own-paper:public-health/renewable-energy-on-stunting-and-education/2026-12-10_7a4ac2",
+      "match": "Associations between the outcome and its proximate drivers are estimated with a two-way fixed-effects model on 154 country-year observations (2000--2021):\n\nwhere  and  are country and year effects, continuous drivers enter in logarithms (coefficients are elasticities) and percentage shares enter in levels.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Standard errors are clustered by country; with few clusters, inference is treated as indicative.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-23_5b1868",
+      "match": "Standard errors are clustered by country; with few clusters, inference is treated as indicative.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Because no single specification is correct a priori, 7 explanatory models were compared: pooled OLS, country fixed effects, country fixed effects with country-specific trends, first-difference OLS, ridge regression, random forest and gradient boosting.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-23_5b1868",
+      "match": "Because no single specification is correct a priori, 7 explanatory models were compared: pooled OLS, country fixed effects, country fixed effects with country-specific trends, first-difference OLS, ridge regression, random forest and gradient boosting.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Each was evaluated with blocked time-series cross-validation (3 folds of 4 years: training on earlier years, testing on the following block) by the root-mean-square error of the log outcome, and driver importance was measured by permutation importance.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-23_5b1868",
+      "match": "Each was evaluated with blocked time-series cross-validation (3 folds of 4 years: training on earlier years, testing on the following block) by the root-mean-square error of the log outcome, and driver importance was measured by permutation importance.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The two-way fixed-effects model is retained for inference on elasticities.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-23_5b1868",
+      "match": "The two-way fixed-effects model is retained for inference on elasticities.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The Table table provides a detailed overview of the descriptive statistics for the indicators of interest.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-14_68849e",
+      "match": "Table provides a detailed overview of the descriptive statistics for the indicators of interest.",
+      "cosine": 0.948
+    },
+    {
+      "sentence": "For instance, the current health expenditure as a percentage of GDP has decreased from 4.106% in 2000 to 3.339% in 2023, a decline of 0.77 percentage points.",
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-06_ceb300",
+      "match": "The CHE as a percentage of GDP has decreased from 4.106% in 2000 to 3.339% in 2023, a decline of 0.77 percentage points.",
+      "cosine": 0.845
+    },
+    {
+      "sentence": "Similarly, renewable energy consumption as a percentage of total final energy consumption has dropped from 46.9% in 2000 to 34.9% in 2021, a reduction of 12.0 percentage points.",
+      "source": "own-paper:public-health/renewable-energy-on-stunting-and-urbanization/2026-12-30_0d3eb1",
+      "match": "The renewable energy consumption, as a percentage of total final energy consumption, decreased from 46.9% in 2000 to 34.9% in 2021, a reduction of 12 percentage points.",
+      "cosine": 0.824
+    }
+  ],
+  "verdict": "FAIL",
+  "thresholds": "PASS if overall < 15%, no single source >= 5%, and at most 2 near-identical sentences (common editorial screening levels; each journal sets its own)."
+}

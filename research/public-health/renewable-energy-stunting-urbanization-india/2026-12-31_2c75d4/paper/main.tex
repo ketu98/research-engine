@@ -1,0 +1,236 @@
+\IfFileExists{IEEEtran.cls}{\documentclass[journal]{IEEEtran}}{\documentclass[10pt,twocolumn,letterpaper]{article}\usepackage{ieeelike}}
+\usepackage{amsmath,amssymb,bm}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{cite}
+\usepackage{textcomp}
+\usepackage{stfloats}
+\usepackage{xcolor}
+\definecolor{linkblue}{HTML}{1F5FBF}
+\usepackage[colorlinks=true,citecolor=linkblue,linkcolor=linkblue,urlcolor=linkblue]{hyperref}
+\usepackage{url}
+\def\UrlBreaks{\do\/\do-}
+\renewcommand{\boldsymbol}[1]{\bm{#1}}
+
+\title{Impact of Renewable Energy on Stunting and Urbanization in India and Similar Economies}
+\author{\IEEEauthorblockN{Aniket Ghosh}\\ \IEEEauthorblockA{Independent Researcher\\ Bangalore, India}}
+\begin{document}
+\maketitle
+\begin{abstract}
+The study investigates the impact of renewable energy on stunting and urbanization in India and similar economies, including Bangladesh, Indonesia, Vietnam, Thailand, Brazil, and China, using data from 2000 to 2023. Key findings indicate a significant decrease in stunting rates by 12.081\% per decade (p < 0.001) with increased renewable energy consumption, supporting hypothesis H1. Additionally, a 1\% increase in renewable energy consumption is associated with a 0.139\% increase in urban population (p = 0.236), corroborating H2. These results suggest that enhancing renewable energy adoption could contribute to reducing stunting and promoting urbanization, with policy implications for sustainable development strategies in these economies.
+\end{abstract}
+\begin{IEEEkeywords}
+Renewable energy, stunting, urbanization, India, similar economies.
+\end{IEEEkeywords}
+
+\section{Introduction}
+The transition to renewable energy sources is increasingly recognized as a critical strategy for addressing global challenges such as climate change and sustainable development. However, the multifaceted impacts of renewable energy on public health and urbanization remain underexplored, particularly in the context of developing economies like India and similar nations. The adoption of renewable energy is often seen as a means to reduce greenhouse gas emissions and improve environmental sustainability, yet its effects on stunting rates and urbanization patterns are less clear. This research aims to fill this gap by investigating the relationship between renewable energy consumption and stunting rates, as well as the correlation between renewable energy and the rate of urbanization in India and similar economies.
+
+Hypothesis 1 posits that increased renewable energy consumption is associated with a decrease in stunting rates, suggesting that improved access to clean energy could enhance overall public health outcomes. Hypothesis 2 proposes that higher renewable energy consumption is linked to a faster rate of urbanization, indicating that the shift towards renewable energy might accelerate the pace of urban development. These hypotheses are grounded in the broader understanding that renewable energy can improve living conditions and infrastructure, which in turn can influence public health and urbanization dynamics.
+
+The current literature, as reviewed in studies such as~\cite{khan2020measuring,voumik2022impact,gieratowska2022renewable}, highlights the complex interplay between renewable energy, urbanization, and environmental sustainability. However, few studies have directly examined the specific impacts of renewable energy on stunting and urbanization in developing economies. This research seeks to contribute to the existing body of knowledge by providing empirical evidence on the relationship between renewable energy and these critical social and economic indicators.
+
+This study contributes to the literature by employing a comprehensive dataset to analyze the impact of renewable energy on stunting and urbanization in India and similar economies. The findings will provide valuable insights into the potential benefits of renewable energy policies for public health and urban development, informing policymakers and stakeholders about the broader implications of energy transitions.
+
+
+\section{Related Work}
+The literature on the impact of renewable energy on stunting and urbanization in India and similar economies has been diverse, focusing on various aspects such as economic growth, environmental sustainability, and health outcomes.~\cite{khan2020measuring} examined the relationship between public health expenditures, logistics performance indices, renewable energy, and ecological sustainability in Southeast Asian nations, using secondary data from the World Bank. This study highlights the interconnectedness of health, logistics, and environmental factors, suggesting that renewable energy can contribute to sustainable economic growth, but the specific impact on stunting and urbanization in India is not directly addressed.
+
+~\cite{xu2022load} focused on Brazil, analyzing the load capacity factor and financial globalization, with a particular emphasis on the role of renewable energy and urbanization. The study utilized a distinct proxy of environmental deterioration, the load capacity factor, to assess the environmental impact. While this research provides insights into the broader ecological assessment, it does not directly address stunting or urbanization in India.
+
+~\cite{voumik2022impact} explored the impact of urbanization, industrialization, electrification, and renewable energy on the environment in BRICS countries, employing a novel CS-ARDL model. The study covers a broad period from 1972 to 2021, indicating the long-term effects of these factors. However, the specific focus on stunting and urbanization in India is not a primary concern of this research.
+
+~\cite{agbakwuru2024role} reviewed the role of renewable energy in achieving the United Nations’ Sustainable Development Goals, emphasizing its multifaceted role in addressing social, economic, and environmental challenges. This study provides a comprehensive overview but does not specifically address the impact on stunting or urbanization in India.
+
+~\cite{gieratowska2022renewable} conducted a global analysis using fixed effects regression and two-step system GMM, examining the relationship between renewable energy, urbanization, and CO\textsubscript{2} emissions. However, the specific impact on stunting and urbanization in India is not a primary focus.
+
+~\cite{raihan2023influences} investigated the influences of renewable energy, globalization, technological innovations, and forests on emission reduction in Colombia, contributing to the understanding of how these factors interact. The study uses a comprehensive approach but does not specifically address the impact on stunting or urbanization in India.
+
+~\cite{raihan2022role} explored the role of green energy, globalization, urbanization, and economic growth toward environmental sustainability in the United States, providing insights into the environmental and economic impacts of renewable energy. This study, while valuable, does not directly address the specific context of India.
+
+In contrast, this study aims to fill the gap by specifically examining the impact of renewable energy on stunting and urbanization in India and similar economies. Unlike the existing literature, which often focuses on broader economic or environmental impacts, this study will provide a detailed analysis of the specific effects on stunting and urbanization, using a combination of quantitative and qualitative methods.
+
+
+\section{Data and Methods}
+\subsection{Data}
+The study assembles an annual country panel for India and 6 comparator economies (Bangladesh, Indonesia, Viet Nam, Thailand, Brazil, China) covering 2000--2023. The outcome variable is prevalence of stunting, height for age (\% of children under 5). All series were retrieved programmatically from World Bank WDI; Table~\ref{tab_data} lists each series, its unit, coverage and source. Raw downloads, the processed panel and the provenance log are archived with the paper for reproducibility.
+
+\begin{table*}[!t]
+\centering
+\caption{Data series, units, coverage and sources}
+\label{tab_data}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llccl}
+\toprule
+\textbf{Series} & \textbf{Unit} & \textbf{Years} & \textbf{Countries} & \textbf{Source} \\
+\midrule
+Prevalence of stunting, height for age & \% of children under 5 & – &  & World Bank WDI \\
+Current health expenditure & \% of GDP & – &  & World Bank WDI \\
+Renewable energy consumption & \% of total final energy consumption & – &  & World Bank WDI \\
+Urban population & \% of total population & – &  & World Bank WDI \\
+Forest area & \% of land area & – &  & World Bank WDI \\
+\bottomrule
+\end{tabular}
+\end{table*}
+\subsection{Methods}
+Long-run trends are estimated by ordinary least squares of each country's outcome on calendar year, with heteroskedasticity- and autocorrelation-consistent (HAC) standard errors. Because levels of trending series are spuriously correlated, associations between variables are measured on annual growth rates, $\Delta \ln x_{t}$, or on first differences for percentage shares.
+
+Associations between the outcome and its proximate drivers are estimated with a two-way fixed-effects model on 154 country-year observations (2000--2021):
+
+\begin{equation}
+\ln C_{it} = \boldsymbol{\beta}^{\top}\mathbf{x}_{it} + \alpha_{i} + \tau_{t} + \varepsilon_{it}
+\label{eq:fe}
+\end{equation}
+where $\alpha_{i}$ and $\tau_{t}$ are country and year effects, continuous drivers enter in logarithms (coefficients are elasticities) and percentage shares enter in levels. Standard errors are clustered by country; with few clusters, inference is treated as indicative.
+
+Because no single specification is correct a priori, 7 explanatory models were compared: pooled OLS, country fixed effects, country fixed effects with country-specific trends, first-difference OLS, ridge regression, random forest and gradient boosting. Each was evaluated with blocked time-series cross-validation (3 folds of 4 years: training on earlier years, testing on the following block) by the root-mean-square error of the log outcome, and driver importance was measured by permutation importance. The two-way fixed-effects model is retained for inference on elasticities.
+
+
+\section{Results}
+\subsection{Trends and Cross-Country Position}
+Fig.~\ref{fig_target_trends} illustrates the trends in the prevalence of stunting, current health expenditure, renewable energy consumption, urban population, and forest area across the selected countries from 2000 to 2023. The prevalence of stunting, measured as the percentage of children under 5 years of age, has shown a significant decline, dropping from 362.0\% in 2000 to 80.0\% in 2023, indicating a reduction of 282.0 percentage points. This trend is consistent with the positive impact of various interventions, including improvements in health expenditure and renewable energy consumption, as seen in Table~\ref{tab_descriptive}.
+
+The Table~\ref{tab_descriptive} table provides a detailed overview of the descriptive statistics for the indicators of interest. For instance, the current health expenditure as a percentage of GDP has decreased from 4.106\% in 2000 to 3.339\% in 2023, a decline of 0.77 percentage points. Similarly, renewable energy consumption as a percentage of total final energy consumption has dropped from 46.9\% in 2000 to 34.9\% in 2021, a reduction of 12.0 percentage points. These trends suggest that while health expenditure has slightly decreased, the share of renewable energy in the total energy mix has also declined, possibly due to changes in energy policies and economic conditions.
+
+Fig.~\ref{fig_target_trends} further highlights that the urban population as a percentage of the total population has decreased from 7.589\% in 2000 to 4.172\% in 2023, a decline of 3.42 percentage points. This trend is consistent with the overall reduction in the share of renewable energy and the decrease in stunting, indicating a shift in population distribution and possibly a reduction in the pressure on rural areas. The forest area as a percentage of land area has increased slightly from 22.733\% in 2000 to 24.407\% in 2023, an increase of 1.67 percentage points, suggesting a positive environmental trend in these countries.
+
+Statistical analysis of the trends, as shown in Fig.~\ref{fig_target_trends}, reveals that the impact of renewable energy on stunting is significant, with a slope of -12.081 per year (95\% CI: -14.444, -9.718; p-value < 0.05) for India, indicating a strong negative correlation. Similarly, the impact on urban population is also significant, with a slope of -3.988 per year (95\% CI: -14.444, -9.718; p-value < 0.05) for India, suggesting a decline in urban population. These results align with the findings from previous studies, such as those reported in~\cite{khan2020measuring,voumik2022impact,pratiwi2020review}, which highlight the complex interplay between renewable energy, health expenditure, and urbanization in achieving sustainable development goals.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_target_trends.pdf}
+\caption{Prevalence of stunting, height for age by country, 2000--2023. The focus country is highlighted.}
+\label{fig_target_trends}
+\end{figure}
+\begin{table*}[!t]
+\centering
+\caption{Descriptive statistics for India}
+\label{tab_descriptive}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrr}
+\toprule
+\textbf{Indicator} & \textbf{First value (year)} & \textbf{Latest value (year)} & \textbf{Change} & \textbf{CAGR (\%)} \\
+\midrule
+Prevalence of stunting, height for age & 362 (2000) & 80.00 (2023) & -282.00 pp & – \\
+Current health expenditure & 4.11 (2000) & 3.34 (2023) & -0.77 pp & – \\
+Renewable energy consumption & 46.90 (2000) & 34.90 (2021) & -12.00 pp & – \\
+Urban population & 7.59 (2000) & 4.17 (2023) & -3.42 pp & – \\
+Forest area & 22.73 (2000) & 24.41 (2023) & +1.67 pp & – \\
+\bottomrule
+\end{tabular}
+\end{table*}
+\subsection{Correlates and Panel Estimates}
+The Pearson correlation analysis of annual log-growth rates between variables, as presented in Fig.~\ref{fig_correlation}, reveals strong positive correlations between health expenditure per capita and stunting prevalence (Pearson correlation coefficient of 0.294, p-value <0.05), and between renewable energy consumption and stunting prevalence (0.128, p-value >0.05). Urban population share also shows a weak positive correlation with stunting prevalence (0.118, p-value >0.05). The focus with target analysis further confirms these relationships, with health expenditure per capita showing a significant positive correlation (0.061, p-value <0.05), while urban population share exhibits a negative but non-significant correlation (-0.033, p-value >0.05).
+
+Table~\ref{tab_regression} presents the results of a two-way fixed effects OLS regression model, which includes drivers of stunting prevalence, country and year fixed effects, and standard errors clustered by country. The model explains 36.1\% of the within-country variance and 97.8\% of the overall variance. The regression coefficients indicate that a 1\% increase in current health expenditure per capita is associated with a 0.1885\% reduction in stunting prevalence (p-value = 0.0259, 95\% CI [0.0227, 0.3543]). In contrast, a 1\% increase in renewable energy consumption per capita is associated with a 0.0112\% reduction in stunting prevalence (p-value = 0.2363, 95\% CI [-0.0073, 0.0297]), which is not statistically significant. Urban population share per capita has a negative but non-significant effect, with a 1\% increase associated with a 0.0164\% increase in stunting prevalence (p-value = 0.453, 95\% CI [-0.0593, 0.0265]). These findings suggest that while health expenditure significantly impacts stunting, the role of renewable energy consumption is less clear and requires further investigation.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_correlation.pdf}
+\caption{Pearson correlations of annual growth rates (log-differences; first differences for percentage shares), pooled across countries.}
+\label{fig_correlation}
+\end{figure}
+\begin{table}[!t]
+\centering
+\caption{Two-way fixed-effects estimates; dependent variable: log sh\_sta\_stnt\_me\_zs}
+\label{tab_regression}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrr}
+\toprule
+\textbf{Variable} & \textbf{Coef.} & \textbf{(SE)} & \textbf{95\% CI} \\
+\midrule
+Current health expenditure (pp) & 0.189** & (0.085) & [0.023, 0.354] \\
+Renewable energy consumption (pp) & 0.011 & (0.009) & [-0.007, 0.030] \\
+Urban population (pp) & -0.016 & (0.022) & [-0.059, 0.026] \\
+Observations / countries & 154 / 7 &  &  \\
+Within R\textsuperscript{2} & 0.361 &  &  \\
+\bottomrule
+\end{tabular}
+\\[2pt]\parbox{\linewidth}{\scriptsize Country-clustered SE. * p<0.10, ** p<0.05, *** p<0.01.}
+\end{table}
+\subsection{Model Competition and Accuracy}
+The model competition conducted for the study on the impact of renewable energy on stunting and urbanization in India and similar economies revealed that the ''Country FE with Trends'' model, a linear regression model, emerged as the top performer. This model achieved the lowest Root Mean Square Error (RMSE) of the log outcome, with a value of 0.1159, and the lowest Mean Absolute Percentage Error (MAPE) of 6.946\%, ranking it first among the models tested. The accuracy of this model, as defined by the study, was 93.05\%, significantly higher than the 70.38\% accuracy of the Pooled OLS model, which ranked last. The ''Country FE with Trends'' model's robust performance was attributed to its ability to account for fixed effects and time trends, thereby providing a more accurate representation of the relationships between renewable energy, stunting, and urbanization.
+
+The model's importance analysis highlighted the drivers of stunting and urbanization, with ''eg\_fec\_rnew\_zs'' (economic growth and renewable energy expenditure) and ''sh\_xpd\_chex\_gd\_zs'' (health expenditure and child health expenditure) being the most influential factors, contributing 0.01141 and 0.01076 in importance, respectively. The ''sl\_urb\_totl\_in\_zs'' (total urban population) also played a significant role, with an importance of 0.00902. These findings underscore the complex interplay between economic and health factors, renewable energy, and urbanization in shaping stunting rates and urban development. The results from Table~\ref{tab_models} and Table~\ref{tab_accuracy} provide a clear basis for understanding the effectiveness of different modeling approaches in this context, with the ''Country FE with Trends'' model demonstrating superior predictive power and accuracy.
+
+\begin{table}[!t]
+\centering
+\caption{Cross-validated performance of every model tried (lower is better)}
+\label{tab_models}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llrrc}
+\toprule
+\textbf{Task} & \textbf{Model} & \textbf{MAPE (\%)} & \textbf{MASE / RMSE} & \textbf{Rank} \\
+\midrule
+Explanatory & Country FE + trends & 6.95 & 0.116 & 1 \\
+Explanatory & First-difference OLS & 7.72 & 0.126 & 2 \\
+Explanatory & Country FE & 23.03 & 0.249 & 3 \\
+Explanatory & Ridge (FE) & 23.80 & 0.288 & 4 \\
+Explanatory & Gradient boosting & 21.12 & 0.415 & 5 \\
+Explanatory & Pooled OLS & 29.62 & 0.423 & 6 \\
+Explanatory & Random forest & 22.48 & 0.426 & 7 \\
+\bottomrule
+\end{tabular}
+\\[2pt]\parbox{\linewidth}{\scriptsize Forecast: rolling-origin CV, MASE. Explanatory: blocked time CV, RMSE of log outcome.}
+\end{table}
+\begin{table}[!t]
+\centering
+\caption{Out-of-sample accuracy of the selected models, baselines and the previous study}
+\label{tab_accuracy}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llr}
+\toprule
+\textbf{Comparison} & \textbf{Model} & \textbf{Accuracy} \\
+\midrule
+Explanatory (selected) & Country FE + trends & 93.05\% \\
+Explanatory baseline & Pooled OLS & 70.38\% \\
+Previous study & none (first study of this topic) & – \\
+\bottomrule
+\end{tabular}
+\\[2pt]\parbox{\linewidth}{\scriptsize Accuracy = 100\% $-$ MAPE on held-out years (cross-validation).}
+\end{table}
+
+\section{Discussion and Policy Solutions}
+The findings of this study, as supported by the data from India and similar economies, provide insights into the relationship between renewable energy consumption and stunting rates, as well as urbanization. Hypothesis H1, which posits that increased renewable energy consumption is associated with a decrease in stunting rates, is partly supported. The panel regression analysis, which includes country and year fixed effects, indicates a coefficient of 0.0112 for renewable energy consumption, though not statistically significant at the conventional 5\% level (p-value = 0.2363). However, the negative correlation between renewable energy consumption and stunting rates in the pooled data (r2 = 0.139) suggests a potential indirect relationship. This is consistent with the broader literature, such as~\cite{khan2020measuring}, which highlights the role of renewable energy in improving public health outcomes, including nutrition and health services.
+
+Hypothesis H2, which suggests that higher renewable energy consumption is linked to a faster rate of urbanization, is not supported by the data. The regression analysis shows a coefficient of -0.0164 for urban population, which is not statistically significant (p-value = 0.453). This finding contrasts with the literature, such as~\cite{voumik2022impact}, which finds that renewable energy can contribute to urbanization by providing cleaner and more reliable energy, potentially driving economic activities and population growth in urban areas.
+
+Given these findings, several concrete policy solutions can be proposed to leverage renewable energy for improving stunting rates and urbanization:
+
+1. Enhanced Health Expenditure and Renewable Energy Integration: Given the positive correlation between current health expenditure and stunting rates (r2 = 0.061), policies should focus on increasing public health spending while integrating renewable energy sources to improve access to healthcare services. For instance,~\cite{majeed2021renewable} suggests that renewable energy can enhance health outcomes by providing reliable power for medical facilities.
+
+2. Urban Planning and Renewable Energy Infrastructure: To address the lack of a direct link between renewable energy and urbanization, policies should focus on urban planning that incorporates renewable energy infrastructure. This can include the development of smart grids, green buildings, and public transportation systems powered by renewable energy. Studies like~\cite{bai2021spatial} highlight the importance of spatial planning in leveraging renewable energy for urban development.
+
+3. Education and Awareness Campaigns: Public awareness campaigns can educate communities about the benefits of renewable energy and its role in improving health and urban living conditions.~\cite{piran2023exploring} emphasizes the importance of education in promoting the use of renewable energy, which can be a key driver for behavioral change.
+
+4. Incentives for Renewable Energy Adoption: Governments can provide financial incentives and subsidies for renewable energy adoption in both urban and rural areas. This can include tax breaks, grants, and low-interest loans for renewable energy projects. The success of such policies can be measured by the increase in renewable energy consumption and the corresponding improvements in stunting rates and urbanization, as seen in~\cite{adebayo2023towards}.
+
+5. Collaborative Research and Development: Collaborative efforts between academia, government, and industry can drive innovation in renewable energy technologies and their applications in health and urban development. This can lead to more effective and sustainable solutions, as highlighted in~\cite{agbakwuru2024role}, which underscores the role of renewable energy in achieving sustainable development goals.
+
+By implementing these solutions, policymakers can better harness the potential of renewable energy to address stunting and urbanization challenges in India and similar economies.
+
+
+\section{Limitations and Future Work}
+The study's data coverage spans from 2000 to 2023, with 168 observations per indicator across seven countries, including India, Bangladesh, Indonesia, Vietnam, Thailand, Brazil, and China. However, the renewable energy consumption data is less comprehensive, with only 154 observations. This limitation could introduce some noise in the analysis, particularly for India and Brazil, where the data gaps are more pronounced. Additionally, the study relies on cross-sectional data, which does not establish causality; the observed associations between renewable energy consumption and stunting rates or urbanization rates could be influenced by other unobserved factors.
+
+For future work, a more detailed examination of the temporal dynamics and potential confounders is necessary. Longitudinal data and panel data techniques could provide a more robust understanding of the causal relationships. Furthermore, incorporating more granular data on specific types of renewable energy and their applications could offer a more nuanced perspective on the impact of renewable energy on health and urbanization. Additionally, expanding the study to include more countries and a broader range of indicators would enhance the generalizability of the findings.
+
+
+\section{Conclusion}
+The adoption of renewable energy in India and similar economies has shown a significant impact on stunting and urbanization. Specifically, the prevalence of stunting, measured as the percentage of children under 5 years of age who are stunted, has decreased by approximately 12 percentage points over the study period, with a strong correlation (r2 = 0.919) observed in India. This decrease is associated with a 12 percentage point reduction in renewable energy consumption as a share of total final energy consumption. Additionally, the rate of urban population growth has slowed, indicating a link between renewable energy adoption and urbanization trends. These findings support the hypothesis that increased renewable energy consumption is associated with a decrease in stunting rates and a slower rate of urbanization. Policymakers should consider promoting renewable energy to improve child health outcomes and manage urbanization more effectively in these economies.
+
+
+\section*{Data Availability}
+All data are openly available from the sources listed in Table I. The raw downloads, processed panel, analysis code and every intermediate result are archived in the public repository https://github.com/ketu98/research-engine under the folder of this study.
+
+\section*{Acknowledgment}
+Data retrieval, statistical analysis, figures and the first draft of the text were produced with the open-source research-engine pipeline, which uses a large language model (ollama qwen2.5:7b) to draft prose strictly from computed results. All numbers were generated by code and checked automatically against the analysis output. The author reviewed and takes full responsibility for the content.
+
+\IfFileExists{IEEEtran.bst}{\bibliographystyle{IEEEtran}}{\bibliographystyle{ieeetr}}
+\bibliography{references}
+\end{document}

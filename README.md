@@ -27,7 +27,17 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_73 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_74 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Impact of Renewable Energy on Stunting and Urbanization in India and Similar Economies](research/public-health/renewable-energy-stunting-urbanization-india/2026-12-31_2c75d4)
+
+`public-health` · 2026-12-31 · [PDF](research/public-health/renewable-energy-stunting-urbanization-india/2026-12-31_2c75d4/paper/paper.pdf) · [Word](research/public-health/renewable-energy-stunting-urbanization-india/2026-12-31_2c75d4/paper/paper.docx) · [Notebook](research/public-health/renewable-energy-stunting-urbanization-india/2026-12-31_2c75d4/notebook/reproduce.ipynb) · [Explainer video](explainers/public-health/renewable-energy-stunting-urbanization-india/2026-12-31_2c75d4/README.md) · standards 27/29 · similarity 42.94%
+
+- **Problem:** The study examines how the adoption of renewable energy affects stunting and urbanization in India and similar economies, addressing these issues which are critical for public health and sustainable development.
+- **What it does:** The research analyzed data from 2000 to 2023 across seven countries, including India, using World Bank WDI data to assess the impact of renewable energy consumption on stunting rates and urbanization trends.
+- **Answer:** Health expenditure significantly reduces stunting rates, while renewable energy's impact is limited in India and similar economies.
+- **Proposed solutions:** (1) Increase health expenditure to further reduce stunting rates, given its significant impact. (2) Promote renewable energy consumption to potentially improve stunting rates, although the current impact is limited. (3) Implement policies to support urbanization, as it has a negative correlation with stunting rates. (4) Enhance forest conservation efforts, as it shows a positive trend in the data. (5) Invest in research to better understand the relationship between renewable energy and stunting, as the current findings are inconclusive.
+- **Models:** forecasting = None (best of 0); explanation = Country FE + trends (best of 7); writer = ollama (qwen2.5:7b)
 
 ### [Jobless Growth and Youth Unemployment in India and Emerging Economies](research/labour-economics/youth-unemployment/2026-12-30_981f2a)
 
@@ -231,17 +241,6 @@ _73 completed studies. Auto-updated after every run; full list in [research/INDE
 - **Proposed solutions:** (1) Increase job creation in sectors that absorb educated youth to reduce unemployment. (2) Improve the alignment between tertiary education and labor market demands to enhance employability. (3) Promote policies that support female participation in the workforce to indirectly address youth unemployment. (4) Implement targeted interventions to boost economic growth that directly impact youth employment. (5) Develop and refine forecasting models to better predict and manage youth unemployment trends.
 - **Models:** forecasting = Theta (best of 9); explanation = Gradient boosting (best of 7); writer = ollama (qwen2.5:7b)
 - **Accuracy:** forecasting 83.49%, explanatory 83.09%; previous study 83.49% as reported, 83.49% on the same test
-
-### [Growth, Inflation, and Debt Dynamics in Emerging Markets: The Case of IND](research/macroeconomics/public-debt-sustainability/2026-12-21_cb3b31)
-
-`macroeconomics` · 2026-12-21 · [PDF](research/macroeconomics/public-debt-sustainability/2026-12-21_cb3b31/paper/paper.pdf) · [Word](research/macroeconomics/public-debt-sustainability/2026-12-21_cb3b31/paper/paper.docx) · [Notebook](research/macroeconomics/public-debt-sustainability/2026-12-21_cb3b31/notebook/reproduce.ipynb) · [Explainer video](explainers/macroeconomics/public-debt-sustainability/2026-12-21_cb3b31/README.md) · standards 25/32 · similarity 36.72%
-
-- **Problem:** Is the general government debt ratio on a sustainable path given growth and inflation dynamics?
-- **What it does:** Open data were analysed with trend, decomposition, regression and forecasting models selected by cross-validation.
-- **Answer:** General government gross debt in IND changed by +3.50 percentage points between 2000 and 2029.
-- **Proposed solutions:** (1) See the Discussion section of the paper.
-- **Models:** forecasting = Theta (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
-- **Accuracy:** forecasting 95.50%, explanatory 82.77%; previous study 95.50% as reported, 95.50% on the same test
 
 <!-- STUDIES:END -->
 

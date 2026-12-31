@@ -1,0 +1,37 @@
+2026-12-31 08:15:19,213 INFO research_engine.llm: LLM provider 'gemini' not available
+2026-12-31 08:15:19,213 INFO research_engine.llm: LLM provider 'groq' not available
+2026-12-31 08:15:19,529 WARNING research_engine.llm: GitHub Models probe failed: GitHub Models returned non-JSON (text/plain): 'OK\r\n'
+2026-12-31 08:15:19,530 INFO research_engine.llm: LLM provider 'github' not available
+2026-12-31 08:15:19,531 INFO research_engine.llm: LLM provider: ollama (qwen2.5:7b) -> fallbacks template
+2026-12-31 08:15:19,531 INFO research_engine: Study: Impact of Renewable Energy on Stunting and Urbanization in India and Similar Economies
+2026-12-31 08:15:19,535 INFO research_engine.sources: Fetched sh_sta_stnt_me_zs   168 rows from World Bank WDI
+2026-12-31 08:15:19,537 INFO research_engine.sources: Fetched sh_xpd_chex_gd_zs   168 rows from World Bank WDI
+2026-12-31 08:15:19,539 INFO research_engine.sources: Fetched eg_fec_rnew_zs     154 rows from World Bank WDI
+2026-12-31 08:15:20,640 INFO research_engine.sources: Fetched sl_urb_totl_in_zs   168 rows from World Bank WDI
+2026-12-31 08:15:20,642 INFO research_engine.sources: Fetched ag_lnd_frst_zs     168 rows from World Bank WDI
+2026-12-31 08:15:20,752 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-31 08:15:35,831 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-31 08:16:05,948 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-31 08:17:06,032 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'renewable energy stunting impact' (HTTPError)
+2026-12-31 08:17:07,300 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-31 08:17:22,374 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-31 08:17:52,440 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-31 08:18:52,520 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'renewable energy urbanization correlation' (HTTPError)
+2026-12-31 08:18:53,939 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 15s (HTTPError)
+2026-12-31 08:19:09,051 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 30s (HTTPError)
+2026-12-31 08:19:39,119 INFO research_engine.sources: Retrying https://api.semanticscholar.org/graph/v1/paper/search in 60s (HTTPError)
+2026-12-31 08:20:39,333 WARNING research_engine.sources.literature: semantic_scholar unavailable for 'renewable energy health outcomes' (HTTPError)
+2026-12-31 08:20:39,744 INFO research_engine: References: 25 (0 curated)
+2026-12-31 08:20:42,633 INFO research_engine: Figures: 2
+2026-12-31 09:36:07,747 WARNING research_engine: Removed 2 sentence(s) with unsupported numbers
+2026-12-31 09:38:42,332 INFO phonemizer: initializing backend espeak-1.52.0
+2026-12-31 09:38:48,319 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-31 09:38:50,820 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-31 09:39:20,587 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-31 09:39:24,446 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-31 09:39:28,632 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-31 09:39:31,225 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-31 09:39:36,800 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-31 09:40:03,743 WARNING phonemizer: words count mismatch on 100.0% of the lines (1/1)
+2026-12-31 09:46:00,358 INFO research_engine.explainer: Explainer videos: explainers/public-health/renewable-energy-stunting-urbanization-india/2026-12-31_2c75d4 (199 s, landscape, portrait)
+2026-12-31 09:46:00,416 INFO research_engine: Done: research/public-health/renewable-energy-stunting-urbanization-india/2026-12-31_2c75d4
