@@ -1,0 +1,169 @@
+iso3,country,year,value,indicator
+BGD,Bangladesh,2023,2.17014575,che_gdp
+BGD,Bangladesh,2022,2.21544909,che_gdp
+BGD,Bangladesh,2021,2.26678729,che_gdp
+BGD,Bangladesh,2020,2.18254924,che_gdp
+BGD,Bangladesh,2019,2.12712646,che_gdp
+BGD,Bangladesh,2018,2.31622243,che_gdp
+BGD,Bangladesh,2017,2.36720181,che_gdp
+BGD,Bangladesh,2016,2.38938212,che_gdp
+BGD,Bangladesh,2015,2.27217698,che_gdp
+BGD,Bangladesh,2014,2.27915168,che_gdp
+BGD,Bangladesh,2013,2.29574466,che_gdp
+BGD,Bangladesh,2012,2.3537879,che_gdp
+BGD,Bangladesh,2011,2.36418128,che_gdp
+BGD,Bangladesh,2010,2.28807664,che_gdp
+BGD,Bangladesh,2009,2.18321705,che_gdp
+BGD,Bangladesh,2008,2.11878848,che_gdp
+BGD,Bangladesh,2007,2.17268491,che_gdp
+BGD,Bangladesh,2006,2.10646582,che_gdp
+BGD,Bangladesh,2005,2.05873919,che_gdp
+BGD,Bangladesh,2004,1.99854314,che_gdp
+BGD,Bangladesh,2003,1.96152198,che_gdp
+BGD,Bangladesh,2002,1.93417108,che_gdp
+BGD,Bangladesh,2001,1.77201855,che_gdp
+BGD,Bangladesh,2000,1.80504513,che_gdp
+BRA,Brazil,2023,9.73092747,che_gdp
+BRA,Brazil,2022,9.38739491,che_gdp
+BRA,Brazil,2021,9.63646507,che_gdp
+BRA,Brazil,2020,9.62326527,che_gdp
+BRA,Brazil,2019,9.61449146,che_gdp
+BRA,Brazil,2018,9.46475029,che_gdp
+BRA,Brazil,2017,9.47125053,che_gdp
+BRA,Brazil,2016,9.16901684,che_gdp
+BRA,Brazil,2015,8.90929985,che_gdp
+BRA,Brazil,2014,8.39644146,che_gdp
+BRA,Brazil,2013,7.9766016,che_gdp
+BRA,Brazil,2012,7.73637724,che_gdp
+BRA,Brazil,2011,7.78819132,che_gdp
+BRA,Brazil,2010,7.94516611,che_gdp
+BRA,Brazil,2009,8.39480495,che_gdp
+BRA,Brazil,2008,8.01128483,che_gdp
+BRA,Brazil,2007,8.20182991,che_gdp
+BRA,Brazil,2006,8.24952507,che_gdp
+BRA,Brazil,2005,8.03539562,che_gdp
+BRA,Brazil,2004,8.12491989,che_gdp
+BRA,Brazil,2003,8.18899441,che_gdp
+BRA,Brazil,2002,8.69686985,che_gdp
+BRA,Brazil,2001,8.54963303,che_gdp
+BRA,Brazil,2000,8.33457184,che_gdp
+CHN,China,2023,5.94388866,che_gdp
+CHN,China,2022,5.88078785,che_gdp
+CHN,China,2021,5.25590324,che_gdp
+CHN,China,2020,5.50441837,che_gdp
+CHN,China,2019,5.26516867,che_gdp
+CHN,China,2018,5.06933308,che_gdp
+CHN,China,2017,4.9695034,che_gdp
+CHN,China,2016,4.88338089,che_gdp
+CHN,China,2015,4.85367584,che_gdp
+CHN,China,2014,4.69880247,che_gdp
+CHN,China,2013,4.63882637,che_gdp
+CHN,China,2012,4.49046612,che_gdp
+CHN,China,2011,4.26719379,che_gdp
+CHN,China,2010,4.15821123,che_gdp
+CHN,China,2009,4.27631998,che_gdp
+CHN,China,2008,3.83627748,che_gdp
+CHN,China,2007,3.61737728,che_gdp
+CHN,China,2006,3.88655019,che_gdp
+CHN,China,2005,4.11230803,che_gdp
+CHN,China,2004,4.22949076,che_gdp
+CHN,China,2003,4.35460472,che_gdp
+CHN,China,2002,4.32156181,che_gdp
+CHN,China,2001,4.19752026,che_gdp
+CHN,China,2000,4.4535861,che_gdp
+IDN,Indonesia,2023,2.70239949,che_gdp
+IDN,Indonesia,2022,2.69389749,che_gdp
+IDN,Indonesia,2021,3.70634937,che_gdp
+IDN,Indonesia,2020,3.42067289,che_gdp
+IDN,Indonesia,2019,2.87862897,che_gdp
+IDN,Indonesia,2018,2.86757827,che_gdp
+IDN,Indonesia,2017,2.90417194,che_gdp
+IDN,Indonesia,2016,3.02147198,che_gdp
+IDN,Indonesia,2015,2.92428517,che_gdp
+IDN,Indonesia,2014,2.96433568,che_gdp
+IDN,Indonesia,2013,2.86934805,che_gdp
+IDN,Indonesia,2012,2.91427088,che_gdp
+IDN,Indonesia,2011,2.98942471,che_gdp
+IDN,Indonesia,2010,2.7908783,che_gdp
+IDN,Indonesia,2009,2.62324095,che_gdp
+IDN,Indonesia,2008,2.54842305,che_gdp
+IDN,Indonesia,2007,2.82385564,che_gdp
+IDN,Indonesia,2006,2.61946416,che_gdp
+IDN,Indonesia,2005,2.53189397,che_gdp
+IDN,Indonesia,2004,2.12002277,che_gdp
+IDN,Indonesia,2003,2.24837184,che_gdp
+IDN,Indonesia,2002,1.98062706,che_gdp
+IDN,Indonesia,2001,2.11850214,che_gdp
+IDN,Indonesia,2000,1.85297656,che_gdp
+IND,India,2023,3.33944035,che_gdp
+IND,India,2022,3.39623499,che_gdp
+IND,India,2021,3.34680939,che_gdp
+IND,India,2020,3.34146094,che_gdp
+IND,India,2019,2.95299792,che_gdp
+IND,India,2018,2.8584938,che_gdp
+IND,India,2017,2.93597651,che_gdp
+IND,India,2016,3.50430417,che_gdp
+IND,India,2015,3.59565973,che_gdp
+IND,India,2014,3.61956549,che_gdp
+IND,India,2013,3.74944186,che_gdp
+IND,India,2012,3.32935286,che_gdp
+IND,India,2011,3.24634218,che_gdp
+IND,India,2010,3.33625913,che_gdp
+IND,India,2009,3.54637694,che_gdp
+IND,India,2008,3.58856082,che_gdp
+IND,India,2007,3.58103991,che_gdp
+IND,India,2006,3.66901541,che_gdp
+IND,India,2005,3.85508275,che_gdp
+IND,India,2004,4.02679491,che_gdp
+IND,India,2003,4.07877731,che_gdp
+IND,India,2002,4.31453371,che_gdp
+IND,India,2001,4.33754253,che_gdp
+IND,India,2000,4.10568476,che_gdp
+THA,Thailand,2023,4.53787661,che_gdp
+THA,Thailand,2022,5.35471153,che_gdp
+THA,Thailand,2021,5.15399981,che_gdp
+THA,Thailand,2020,4.35724688,che_gdp
+THA,Thailand,2019,3.78911877,che_gdp
+THA,Thailand,2018,3.87040329,che_gdp
+THA,Thailand,2017,3.85276842,che_gdp
+THA,Thailand,2016,3.93900609,che_gdp
+THA,Thailand,2015,3.8522861,che_gdp
+THA,Thailand,2014,3.68448091,che_gdp
+THA,Thailand,2013,3.45313334,che_gdp
+THA,Thailand,2012,3.5229404,che_gdp
+THA,Thailand,2011,3.56825495,che_gdp
+THA,Thailand,2010,3.39009809,che_gdp
+THA,Thailand,2009,3.61939645,che_gdp
+THA,Thailand,2008,3.45933938,che_gdp
+THA,Thailand,2007,3.19277525,che_gdp
+THA,Thailand,2006,3.09970832,che_gdp
+THA,Thailand,2005,3.15972233,che_gdp
+THA,Thailand,2004,3.13893151,che_gdp
+THA,Thailand,2003,3.24312782,che_gdp
+THA,Thailand,2002,3.334723,che_gdp
+THA,Thailand,2001,3.02623773,che_gdp
+THA,Thailand,2000,3.10125351,che_gdp
+VNM,Viet Nam,2023,4.56109476,che_gdp
+VNM,Viet Nam,2022,4.53809595,che_gdp
+VNM,Viet Nam,2021,4.53792429,che_gdp
+VNM,Viet Nam,2020,4.33219814,che_gdp
+VNM,Viet Nam,2019,4.97407484,che_gdp
+VNM,Viet Nam,2018,5.02678823,che_gdp
+VNM,Viet Nam,2017,4.99014759,che_gdp
+VNM,Viet Nam,2016,4.86994743,che_gdp
+VNM,Viet Nam,2015,4.71140909,che_gdp
+VNM,Viet Nam,2014,4.69078779,che_gdp
+VNM,Viet Nam,2013,4.41233158,che_gdp
+VNM,Viet Nam,2012,5.00178242,che_gdp
+VNM,Viet Nam,2011,4.97468519,che_gdp
+VNM,Viet Nam,2010,5.07146072,che_gdp
+VNM,Viet Nam,2009,4.48502922,che_gdp
+VNM,Viet Nam,2008,4.36028337,che_gdp
+VNM,Viet Nam,2007,4.62917614,che_gdp
+VNM,Viet Nam,2006,4.56979847,che_gdp
+VNM,Viet Nam,2005,4.31821251,che_gdp
+VNM,Viet Nam,2004,4.08791971,che_gdp
+VNM,Viet Nam,2003,3.94229889,che_gdp
+VNM,Viet Nam,2002,3.87075853,che_gdp
+VNM,Viet Nam,2001,4.80107498,che_gdp
+VNM,Viet Nam,2000,4.10752726,che_gdp

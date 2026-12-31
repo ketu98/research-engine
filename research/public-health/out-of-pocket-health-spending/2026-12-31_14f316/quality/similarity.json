@@ -1,0 +1,231 @@
+{
+  "similarity_index_pct": 44.62,
+  "largest_single_source_pct": 25.86,
+  "words_checked": 3445,
+  "sources_checked": 100,
+  "per_source": [
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-27_e167fe",
+      "matched_words": 891,
+      "pct": 25.86
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-23_95bfd0",
+      "matched_words": 842,
+      "pct": 24.44
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-18_ade66c",
+      "matched_words": 815,
+      "pct": 23.66
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-02_d2b935",
+      "matched_words": 781,
+      "pct": 22.67
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-06_ceb300",
+      "matched_words": 775,
+      "pct": 22.5
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-12_556969",
+      "matched_words": 771,
+      "pct": 22.38
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-09_737427",
+      "matched_words": 757,
+      "pct": 21.97
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-16_86bb96",
+      "matched_words": 742,
+      "pct": 21.54
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-16_7597c6",
+      "matched_words": 469,
+      "pct": 13.61
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-29_3ada5f",
+      "matched_words": 469,
+      "pct": 13.61
+    },
+    {
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-09_3369fc",
+      "matched_words": 469,
+      "pct": 13.61
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-14_68849e",
+      "matched_words": 463,
+      "pct": 13.44
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-25_7be830",
+      "matched_words": 454,
+      "pct": 13.18
+    },
+    {
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-21_7d124b",
+      "matched_words": 446,
+      "pct": 12.95
+    },
+    {
+      "source": "own-paper:labour-economics/youth-unemployment/2026-12-12_9840ec",
+      "matched_words": 432,
+      "pct": 12.54
+    }
+  ],
+  "paraphrase_flags": [
+    {
+      "sentence": "Out-of-Pocket Health Spending in India: Drivers and Policy Implications\n\nThis study investigates the drivers of out-of-pocket (OOP) health spending in India, comparing it with six other countries: Bangladesh, Indonesia, Vietnam, Thailand, Brazil, and China.",
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-23_95bfd0",
+      "match": "Out-of-Pocket Health Spending in India: Drivers, Evolution, and Policy Implications\n\nThis study investigates the drivers of out-of-pocket (OOP) health spending in India, comparing it with six other countries: Bangladesh, Indonesia, Vietnam, Thailand, Brazil, and China.",
+      "cosine": 0.934
+    },
+    {
+      "sentence": "Over the period 2000 to 2023, India's OOP share of current health expenditure decreased from 71.702% to 43.885%, a reduction of 27.82 percentage points.",
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-27_e167fe",
+      "match": "Over the period 2000 to 2023, India's OOP expenditure as a share of current health expenditure decreased from 71.702% to 43.885%, a reduction of 27.82 percentage points.",
+      "cosine": 0.957
+    },
+    {
+      "sentence": "The findings suggest that increasing government health expenditure and promoting urbanization could be effective policy levers to further reduce OOP spending in India.",
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-12_556969",
+      "match": "The findings imply that increasing government health expenditure and promoting urbanization could be effective policy levers to reduce OOP health spending in India.",
+      "cosine": 0.824
+    },
+    {
+      "sentence": "The study assembles an annual country panel for India and 6 comparator economies (Bangladesh, Indonesia, Viet Nam, Thailand, Brazil, China) covering 2000--2023.",
+      "source": "own-paper:agriculture/digital-access-agricultural-productivity-stunting/2026-12-11_556d3e",
+      "match": "The study assembles an annual country panel for India and 6 comparator economies (Bangladesh, Indonesia, Viet Nam, Thailand, Brazil, China) covering 2000--2023.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The outcome variable is out-of-pocket expenditure (% of current health expenditure).",
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-02_d2b935",
+      "match": "The outcome variable is out-of-pocket expenditure (% of current health expenditure).",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "All series were retrieved programmatically from World Bank WDI; Table lists each series, its unit, coverage and source.",
+      "source": "own-paper:agriculture/digital-access-agricultural-productivity-stunting/2026-12-11_556d3e",
+      "match": "All series were retrieved programmatically from World Bank WDI; Table lists each series, its unit, coverage and source.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Raw downloads, the processed panel and the provenance log are archived with the paper for reproducibility.",
+      "source": "own-paper:agriculture/digital-access-agricultural-productivity-stunting/2026-12-11_556d3e",
+      "match": "Raw downloads, the processed panel and the provenance log are archived with the paper for reproducibility.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Long-run trends are estimated by ordinary least squares of each country's outcome on calendar year, with heteroskedasticity- and autocorrelation-consistent (HAC) standard errors.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-23_5b1868",
+      "match": "Long-run trends are estimated by ordinary least squares of each country's outcome on calendar year, with heteroskedasticity- and autocorrelation-consistent (HAC) standard errors.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Because levels of trending series are spuriously correlated, associations between variables are measured on annual growth rates, , or on first differences for percentage shares.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-23_5b1868",
+      "match": "Because levels of trending series are spuriously correlated, associations between variables are measured on annual growth rates, , or on first differences for percentage shares.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Associations between the outcome and its proximate drivers are estimated with a two-way fixed-effects model on 168 country-year observations (2000--2023):\n\nwhere  and  are country and year effects, continuous drivers enter in logarithms (coefficients are elasticities) and percentage shares enter in levels.",
+      "source": "own-paper:agriculture/digital-access-agricultural-productivity-stunting/2026-12-11_556d3e",
+      "match": "Associations between the outcome and its proximate drivers are estimated with a two-way fixed-effects model on 168 country-year observations (2000--2023):\n\nwhere  and  are country and year effects, continuous drivers enter in logarithms (coefficients are elasticities) and percentage shares enter in levels.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Standard errors are clustered by country; with few clusters, inference is treated as indicative.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-23_5b1868",
+      "match": "Standard errors are clustered by country; with few clusters, inference is treated as indicative.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Because no single specification is correct a priori, 7 explanatory models were compared: pooled OLS, country fixed effects, country fixed effects with country-specific trends, first-difference OLS, ridge regression, random forest and gradient boosting.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-23_5b1868",
+      "match": "Because no single specification is correct a priori, 7 explanatory models were compared: pooled OLS, country fixed effects, country fixed effects with country-specific trends, first-difference OLS, ridge regression, random forest and gradient boosting.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Each was evaluated with blocked time-series cross-validation (3 folds of 4 years: training on earlier years, testing on the following block) by the root-mean-square error of the log outcome, and driver importance was measured by permutation importance.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-23_5b1868",
+      "match": "Each was evaluated with blocked time-series cross-validation (3 folds of 4 years: training on earlier years, testing on the following block) by the root-mean-square error of the log outcome, and driver importance was measured by permutation importance.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The two-way fixed-effects model is retained for inference on elasticities.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-23_5b1868",
+      "match": "The two-way fixed-effects model is retained for inference on elasticities.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Eight methods were fitted to log values: a naive drift benchmark, a log-linear trend, Holt's linear exponential smoothing ETS(A,A,N), damped ETS(A,Ad,N), an automatically ordered ARIMA with drift (selected by AIC), the Theta method, and two machine-learning autoregressions on annual growth rates (ridge and gradient boosting), plus an equal-weight ensemble of the three best.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-23_5b1868",
+      "match": "Eight methods were fitted to log values: a naive drift benchmark, a log-linear trend, Holt's linear exponential smoothing ETS(A,A,N), damped ETS(A,Ad,N), an automatically ordered ARIMA with drift (selected by AIC), the Theta method, and two machine-learning autoregressions on annual growth rates (ridge and gradient boosting), plus an equal-weight ensemble of the three best.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Each was scored by rolling-origin cross-validation (expanding window, 6 origins, horizons 1--5 years) using mean absolute percentage error (MAPE), RMSE and the mean absolute scaled error (MASE).",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-23_5b1868",
+      "match": "Each was scored by rolling-origin cross-validation (expanding window, 6 origins, horizons 1--5 years) using mean absolute percentage error (MAPE), RMSE and the mean absolute scaled error (MASE).",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The model with the lowest MAPE produces the forecast; its 95\\% prediction intervals are split-conformal (95th percentile of absolute rolling-origin CV errors).",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-25_7be830",
+      "match": "The model with the lowest MAPE produces the forecast; its 95\\% prediction intervals are split-conformal (95th percentile of absolute rolling-origin CV errors).",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The same competition selects the projection model for emissions intensity.",
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-23_5b1868",
+      "match": "The same competition selects the projection model for emissions intensity.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The OOPE share has significantly decreased from 71.702% in 2000 to 43.885% in 2023, representing a reduction of 27.82 percentage points.",
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-23_95bfd0",
+      "match": "The OOP share has significantly decreased from 71.702% in 2000 to 43.885% in 2023, representing a reduction of 27.82 percentage points.",
+      "cosine": 0.941
+    },
+    {
+      "sentence": "Measured as 100% minus the cross-validated MAPE, the selected forecasting model (Ridge autoregression) is 87.44% accurate on held-out years, against 86.05% for the naive drift baseline; the selected explanatory model (First-difference OLS) reaches 91.59%; The previous study of this topic (2026-12-27, Ridge autoregression) reported 87.44%; re-scored on the same test, its model reaches 87.44% (Table).",
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-27_e167fe",
+      "match": "Measured as 100% minus the cross-validated MAPE, the selected forecasting model (Ridge autoregression) is 87.44% accurate on held-out years, against 86.05% for the naive drift baseline; the selected explanatory model (First-difference OLS) reaches 91.59%; The previous study of this topic (2026-12-23, Ridge autoregression) reported 87.44%; re-scored on the same test, its model reaches 87.44% (Table).",
+      "cosine": 0.958
+    },
+    {
+      "sentence": "Additionally, the measurement of out-of-pocket expenditure as a percentage of current health expenditure might not fully reflect the financial burden on households, as it does not account for the quality or type of services received.",
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-09_737427",
+      "match": "Additionally, the measurement of out-of-pocket expenditure as a percentage of current health expenditure might not fully reflect the financial burden on households, as it does not account for the quality or type of services received.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Future research should employ more rigorous causal inference methods, such as instrumental variables or difference-in-differences, to strengthen the causal claims.",
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-23_95bfd0",
+      "match": "Future research should employ more rigorous causal inference methods, such as instrumental variables or difference-in-differences, to strengthen the causal claims.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The out-of-pocket (OOP) expenditure as a share of current health expenditure in India has decreased from 71.702% in 2000 to 43.885% in 2023, a reduction of 27.82 percentage points.",
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-16_86bb96",
+      "match": "The out-of-pocket share of health expenditure in India decreased from 71.702% in 2000 to 43.885% in 2023, a reduction of 27.82 percentage points.",
+      "cosine": 0.856
+    },
+    {
+      "sentence": "The analysis indicates that higher government health expenditure as a share of GDP is associated with a lower OOP share, supporting hypothesis H1.",
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-09_737427",
+      "match": "The analysis indicates that higher government health expenditure as a share of GDP is indeed associated with a lower OOP share, supporting Hypothesis H1.",
+      "cosine": 1.0
+    }
+  ],
+  "verdict": "FAIL",
+  "thresholds": "PASS if overall < 15%, no single source >= 5%, and at most 2 near-identical sentences (common editorial screening levels; each journal sets its own)."
+}

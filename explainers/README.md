@@ -2,7 +2,11 @@
 
 Plain-language video explainers of every study in [research/](../research), for readers with no technical background. Each folder has the video (with captions), subtitles, the script and the paper.
 
-_71 explainers. Auto-updated after every run._
+_72 explainers. Auto-updated after every run._
+
+### [Health Costs in India](public-health/out-of-pocket-health-spending/2026-12-31_14f316/README.md)
+
+`public-health` · 2026-12-31 · [Watch](public-health/out-of-pocket-health-spending/2026-12-31_14f316/explainer.mp4) · [Vertical](public-health/out-of-pocket-health-spending/2026-12-31_14f316/explainer_vertical.mp4) · [Captions](public-health/out-of-pocket-health-spending/2026-12-31_14f316/captions.srt) · [Script](public-health/out-of-pocket-health-spending/2026-12-31_14f316/script.md) · [Paper](public-health/out-of-pocket-health-spending/2026-12-31_14f316/paper.pdf)
 
 ### [Renewable Energy and Stunting](public-health/renewable-energy-stunting-urbanization-india/2026-12-31_2c75d4/README.md)
 
