@@ -27,7 +27,18 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_76 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_77 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Evolution of Water Stress in India: Role of Agricultural Withdrawal and Productivity Gains](research/water/water-stress-agriculture/2027-01-01_63e11a)
+
+`water` · 2027-01-01 · [PDF](research/water/water-stress-agriculture/2027-01-01_63e11a/paper/paper.pdf) · [Word](research/water/water-stress-agriculture/2027-01-01_63e11a/paper/paper.docx) · [Notebook](research/water/water-stress-agriculture/2027-01-01_63e11a/notebook/reproduce.ipynb) · [Explainer video](explainers/water/water-stress-agriculture/2027-01-01_63e11a/README.md) · standards 29/32 · similarity 40.92%
+
+- **Problem:** India is experiencing rising freshwater stress, with agricultural water withdrawal contributing significantly. This study examines how agricultural water use impacts water stress levels and productivity gains in India and other countries.
+- **What it does:** We analyzed data on water stress, agricultural water withdrawal, water productivity, and population from 1995 to 2022 using panel regression and machine learning models.
+- **Answer:** India's water stress has increased by 9.48 percentage points, driven by agricultural water withdrawal and insufficient productivity gains.
+- **Proposed solutions:** (1) Implement water-saving irrigation techniques to reduce agricultural water withdrawal. (2) Enhance water productivity through technological and management innovations. (3) Develop policies to balance agricultural water use and environmental sustainability. (4) Increase water conservation efforts to mitigate the impact of rising water stress. (5) Promote water reuse and recycling in agricultural practices.
+- **Models:** forecasting = Gradient-boosting AR (best of 9); explanation = Country FE + trends (best of 7); writer = ollama (qwen2.5:7b)
+- **Accuracy:** forecasting 99.95%, explanatory 94.42%; previous study 99.95% as reported, 99.95% on the same test
 
 ### [India's Economic Growth and CO2 Emissions: Relative Decoupling and the Coal Gap](research/climate-energy/india-growth-emissions-decoupling/2027-01-01_681451)
 
@@ -232,16 +243,6 @@ _76 completed studies. Auto-updated after every run; full list in [research/INDE
 - **Proposed solutions:** (1) Increase current health expenditure as a share of GDP to further reduce out-of-pocket spending. (2) Promote GDP per capita growth to drive down out-of-pocket health spending. (3) Target policies to reduce urbanization's impact on out-of-pocket health spending. (4) Implement policies that focus on recent trends to accelerate the decline in out-of-pocket health spending. (5) Use machine learning models to forecast and manage out-of-pocket health spending more accurately.
 - **Models:** forecasting = Ridge autoregression (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
 - **Accuracy:** forecasting 87.44%, explanatory 91.59%; previous study 87.44% as reported, 87.44% on the same test
-
-### [Impact of Digital Access on Forest Cover Change in India and Similar Economies](research/environment/digital-access-forest-cover-change/2026-12-22_52abc6)
-
-`environment` · 2026-12-22 · [PDF](research/environment/digital-access-forest-cover-change/2026-12-22_52abc6/paper/paper.pdf) · [Word](research/environment/digital-access-forest-cover-change/2026-12-22_52abc6/paper/paper.docx) · [Notebook](research/environment/digital-access-forest-cover-change/2026-12-22_52abc6/notebook/reproduce.ipynb) · [Explainer video](explainers/environment/digital-access-forest-cover-change/2026-12-22_52abc6/README.md) · standards 27/28 · similarity 35.41%
-
-- **Problem:** The study examines how digital access, particularly internet and mobile subscriptions, influences forest cover change in India and similar economies, addressing the relevance of digital infrastructure in environmental sustainability.
-- **What it does:** We analyzed data from 2000 to 2023 on forest area, digital access, and renewable energy consumption across India and six other countries, employing statistical methods such as panel regression and machine learning models.
-- **Answer:** Higher internet usage and renewable energy consumption correlate with reduced forest cover change.
-- **Proposed solutions:** (1) Enhance digital infrastructure to promote sustainable practices and awareness. (2) Implement policies that incentivize renewable energy adoption to reduce deforestation. (3) Target regions with high internet usage for conservation efforts to maximize impact. (4) Develop tailored strategies for countries with significant forest cover changes, such as Brazil and India. (5) Promote renewable energy consumption to mitigate environmental degradation.
-- **Models:** forecasting = None (best of 0); explanation = Country FE + trends (best of 7); writer = ollama (qwen2.5:7b)
 
 <!-- STUDIES:END -->
 

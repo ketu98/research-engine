@@ -1,0 +1,147 @@
+{
+  "similarity_index_pct": 40.92,
+  "largest_single_source_pct": 15.54,
+  "words_checked": 1679,
+  "sources_checked": 102,
+  "per_source": [
+    {
+      "source": "own-paper:water/water-stress-agriculture/2026-12-03_f431b1",
+      "matched_words": 261,
+      "pct": 15.54
+    },
+    {
+      "source": "own-paper:water/water-stress-agriculture/2026-12-16_542d29",
+      "matched_words": 226,
+      "pct": 13.46
+    },
+    {
+      "source": "own-paper:water/water-stress-agriculture/2026-12-06_2b1e79",
+      "matched_words": 212,
+      "pct": 12.63
+    },
+    {
+      "source": "own-paper:water/water-stress-agriculture/2026-12-24_2980aa",
+      "matched_words": 189,
+      "pct": 11.26
+    },
+    {
+      "source": "own-paper:water/water-stress-agriculture/2026-12-28_1aff93",
+      "matched_words": 185,
+      "pct": 11.02
+    },
+    {
+      "source": "own-paper:water/water-stress-agriculture/2026-12-13_1322c1",
+      "matched_words": 171,
+      "pct": 10.18
+    },
+    {
+      "source": "own-paper:water/water-stress-agriculture/2026-12-11_2c360f",
+      "matched_words": 133,
+      "pct": 7.92
+    },
+    {
+      "source": "own-paper:water/water-stress-agriculture/2026-12-20_89df92",
+      "matched_words": 67,
+      "pct": 3.99
+    },
+    {
+      "source": "own-paper:climate-energy/india-growth-emissions-decoupling/2026-12-23_5b1868",
+      "matched_words": 54,
+      "pct": 3.22
+    },
+    {
+      "source": "own-paper:environment/digital-access-forest-cover-biodiversity/2026-12-15_4b538a",
+      "matched_words": 53,
+      "pct": 3.16
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-20_d03fe1",
+      "matched_words": 50,
+      "pct": 2.98
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-25_7be830",
+      "matched_words": 48,
+      "pct": 2.86
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-12_556969",
+      "matched_words": 47,
+      "pct": 2.8
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "matched_words": 46,
+      "pct": 2.74
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-16_7597c6",
+      "matched_words": 46,
+      "pct": 2.74
+    }
+  ],
+  "paraphrase_flags": [
+    {
+      "sentence": "Table provides a descriptive analysis of the data across multiple countries, including India.",
+      "source": "own-paper:water/water-stress-agriculture/2026-12-13_1322c1",
+      "match": "Table provides a descriptive analysis of the data across multiple countries.",
+      "cosine": 0.911
+    },
+    {
+      "sentence": "In 2022, India had a water stress level of 66.492%, placing it among countries with moderate to high water stress levels.",
+      "source": "own-paper:water/water-stress-agriculture/2026-12-11_2c360f",
+      "match": "India's water stress level in 2022 was 66.492%, placing it among countries with moderate to high water stress.",
+      "cosine": 0.837
+    },
+    {
+      "sentence": "The panel regression analysis, as detailed in Table, further supports these findings.",
+      "source": "own-paper:economic-development/renewable-energy-economic-growth-urbanization-india/2026-12-10_41923c",
+      "match": "The panel regression analysis, as detailed in Table, further supports these findings.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Hypothesis H1, which posits that water stress rises with the agricultural share of withdrawals, is supported by the data.",
+      "source": "own-paper:water/water-stress-agriculture/2026-12-03_f431b1",
+      "match": "Hypothesis H1, which posits that water stress rises with the agricultural share of withdrawals, is supported by the data.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Hypothesis H2, which suggests that water productivity gains are too slow to offset withdrawal growth, is also supported.",
+      "source": "own-paper:water/water-stress-agriculture/2026-12-03_f431b1",
+      "match": "Hypothesis H2, which suggests that water productivity gains are too slow to offset withdrawal growth, is also supported.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Based on these findings, several concrete policy solutions can be proposed:\n\n1.",
+      "source": "own-paper:environment/digital-access-forest-cover-biodiversity/2026-12-15_4b538a",
+      "match": "Based on the findings, several concrete policy solutions can be proposed:\n\n1.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The study's data coverage spans from 1995 to 2022, encompassing seven countries, including India, with a focus on agricultural water withdrawal and its impact on water stress.",
+      "source": "own-paper:water/water-stress-agriculture/2026-12-06_2b1e79",
+      "match": "The study's data coverage spans from 1995 to 2022, encompassing 7 countries, including India, but with a focus on India's agricultural water withdrawal and its impact on water stress.",
+      "cosine": 0.831
+    },
+    {
+      "sentence": "Additionally, the measurement choices, such as using agricultural freshwater withdrawal as a percentage of total withdrawals, may not fully capture the complexity of water usage patterns.",
+      "source": "own-paper:water/water-stress-agriculture/2026-12-28_1aff93",
+      "match": "Moreover, the measurement choices, such as the use of agricultural freshwater withdrawal as a percentage of total withdrawals, might not fully capture the complexity of water usage patterns.",
+      "cosine": 0.847
+    },
+    {
+      "sentence": "The identification of associations between agricultural withdrawal and water stress does not establish causality, as other factors could influence water stress levels.",
+      "source": "own-paper:water/water-stress-agriculture/2026-12-28_1aff93",
+      "match": "The identification of associations between agricultural withdrawal and water stress does not establish causality, as other factors could influence water stress levels.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The level of water stress in India has increased from 57.014% in 1995 to 66.492% in 2022, a rise of 9.48 percentage points.",
+      "source": "own-paper:water/water-stress-agriculture/2026-12-24_2980aa",
+      "match": "The level of water stress in India increased from 57.014% in 1995 to 66.492% in 2022, a rise of 9.48 percentage points.",
+      "cosine": 1.0
+    }
+  ],
+  "verdict": "FAIL",
+  "thresholds": "PASS if overall < 15%, no single source >= 5%, and at most 2 near-identical sentences (common editorial screening levels; each journal sets its own)."
+}

@@ -119,6 +119,7 @@ Every study produced by research-engine, grouped by domain. Regenerated after ea
 
 | Date | Title | Status | Similarity | Standards | Files |
 |---|---|---|---|---|---|
+| 2027-01-01 | Evolution of Water Stress in India: Role of Agricultural Withdrawal and Productivity Gains | complete | 40.9% | 29/32 | [PDF](water/water-stress-agriculture/2027-01-01_63e11a/paper/paper.pdf) · [Word](water/water-stress-agriculture/2027-01-01_63e11a/paper/paper.docx) · [folder](water/water-stress-agriculture/2027-01-01_63e11a) |
 | 2026-12-28 | Evolution of Water Stress in India: The Role of Agricultural Withdrawal and Irrigation Expansion | complete | 33.7% | 29/32 | [PDF](water/water-stress-agriculture/2026-12-28_1aff93/paper/paper.pdf) · [Word](water/water-stress-agriculture/2026-12-28_1aff93/paper/paper.docx) · [folder](water/water-stress-agriculture/2026-12-28_1aff93) |
 | 2026-12-24 | Evolution of Water Stress in India: Drivers and Productivity Gains, 1995-2022 | complete | 35.2% | 30/32 | [PDF](water/water-stress-agriculture/2026-12-24_2980aa/paper/paper.pdf) · [Word](water/water-stress-agriculture/2026-12-24_2980aa/paper/paper.docx) · [folder](water/water-stress-agriculture/2026-12-24_2980aa) |
 | 2026-12-20 | Evolution and Drivers of Water Stress in India: A Panel Regression and Forecasting Analysis | complete | 39.3% | 30/32 | [PDF](water/water-stress-agriculture/2026-12-20_89df92/paper/paper.pdf) · [Word](water/water-stress-agriculture/2026-12-20_89df92/paper/paper.docx) · [folder](water/water-stress-agriculture/2026-12-20_89df92) |
