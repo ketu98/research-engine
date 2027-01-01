@@ -27,7 +27,18 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_75 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_76 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [India's Economic Growth and CO2 Emissions: Relative Decoupling and the Coal Gap](research/climate-energy/india-growth-emissions-decoupling/2027-01-01_681451)
+
+`climate-energy` · 2027-01-01 · [PDF](research/climate-energy/india-growth-emissions-decoupling/2027-01-01_681451/paper/paper.pdf) · [Word](research/climate-energy/india-growth-emissions-decoupling/2027-01-01_681451/paper/paper.docx) · [Notebook](research/climate-energy/india-growth-emissions-decoupling/2027-01-01_681451/notebook/reproduce.ipynb) · [Explainer video](explainers/climate-energy/india-growth-emissions-decoupling/2027-01-01_681451/README.md) · standards 34/37 · similarity 48.01%
+
+- **Problem:** India's economic growth has been accompanied by significant increases in CO2 emissions, raising concerns about the sustainability of its development trajectory. This study examines the extent to which India's economic growth has decoupled from CO2 emissions since 1990 and identifies key drivers of this trend.
+- **What it does:** The study analyzed India's CO2 emissions, GDP, population, and energy consumption from 1990 to 2025, using panel regression and decomposition methods to understand the drivers of CO2 emissions intensity. It also forecasted future emissions trends and compared them with India's official emissions intensity targets.
+- **Answer:** India's CO2 emissions have increased by 448.5% since 1990, despite weak relative decoupling from GDP growth.
+- **Proposed solutions:** (1) Increase the share of low-carbon energy sources to reduce the carbon intensity of energy. (2) Implement policies to further improve energy efficiency and reduce energy intensity. (3) Accelerate the transition to renewable energy to decrease reliance on coal. (4) Enhance carbon capture and storage technologies to mitigate the impact of continued coal use. (5) Strengthen regulatory frameworks to enforce emissions standards and incentivize green technologies.
+- **Models:** forecasting = Theta (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
+- **Accuracy:** forecasting 94.45%, explanatory 98.19%; previous study 94.45% as reported, 94.45% on the same test
 
 ### [Out-of-Pocket Health Spending in India: Drivers and Policy Implications](research/public-health/out-of-pocket-health-spending/2026-12-31_14f316)
 
@@ -230,16 +241,6 @@ _75 completed studies. Auto-updated after every run; full list in [research/INDE
 - **What it does:** We analyzed data from 2000 to 2023 on forest area, digital access, and renewable energy consumption across India and six other countries, employing statistical methods such as panel regression and machine learning models.
 - **Answer:** Higher internet usage and renewable energy consumption correlate with reduced forest cover change.
 - **Proposed solutions:** (1) Enhance digital infrastructure to promote sustainable practices and awareness. (2) Implement policies that incentivize renewable energy adoption to reduce deforestation. (3) Target regions with high internet usage for conservation efforts to maximize impact. (4) Develop tailored strategies for countries with significant forest cover changes, such as Brazil and India. (5) Promote renewable energy consumption to mitigate environmental degradation.
-- **Models:** forecasting = None (best of 0); explanation = Country FE + trends (best of 7); writer = ollama (qwen2.5:7b)
-
-### [Impact of Digital Access on Forest Cover Change in India and Similar Economies](research/environment/digital-access-forest-cover/2026-12-22_b08d0f)
-
-`environment` · 2026-12-22 · [PDF](research/environment/digital-access-forest-cover/2026-12-22_b08d0f/paper/paper.pdf) · [Word](research/environment/digital-access-forest-cover/2026-12-22_b08d0f/paper/paper.docx) · [Notebook](research/environment/digital-access-forest-cover/2026-12-22_b08d0f/notebook/reproduce.ipynb) · [Explainer video](explainers/environment/digital-access-forest-cover/2026-12-22_b08d0f/README.md) · standards 27/29 · similarity 30.2%
-
-- **Problem:** The study examines how digital access, particularly Internet and mobile subscriptions, influences forest cover change in India and similar economies, addressing the relevance of digital infrastructure in environmental sustainability.
-- **What it does:** The researchers analyzed forest area data alongside indicators of digital access and economic growth from 2000 to 2023, using panel regression and machine learning models to assess the impact of digital access on forest cover change.
-- **Answer:** Higher digital access correlates with increased forest cover in India and similar economies.
-- **Proposed solutions:** (1) Increase digital access to promote better environmental awareness and conservation practices. (2) Implement policies that leverage digital tools for sustainable forest management and monitoring. (3) Enhance economic incentives for sustainable practices to counteract potential negative impacts of economic growth. (4) Develop targeted interventions to address the specific challenges of forest cover change in India and similar economies. (5) Utilize machine learning models to predict and mitigate negative impacts on forest cover.
 - **Models:** forecasting = None (best of 0); explanation = Country FE + trends (best of 7); writer = ollama (qwen2.5:7b)
 
 <!-- STUDIES:END -->

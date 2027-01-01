@@ -1,0 +1,530 @@
+[
+  {
+    "key": "friedlingstein2023gcb",
+    "seed": true,
+    "bib": {
+      "key": "friedlingstein2023gcb",
+      "type": "article",
+      "author": "Friedlingstein, Pierre and O'Sullivan, Michael and Jones, Matthew W. and others",
+      "title": "Global Carbon Budget 2023",
+      "journal": "Earth System Science Data",
+      "volume": "15",
+      "pages": "5301--5369",
+      "year": "2023",
+      "doi": "10.5194/essd-15-5301-2023"
+    },
+    "title": "Global Carbon Budget 2023",
+    "abstract": "",
+    "year": "2023",
+    "authors": [
+      "Friedlingstein, Pierre",
+      "O'Sullivan, Michael",
+      "Jones, Matthew W.",
+      "others"
+    ],
+    "via": "curated"
+  },
+  {
+    "key": "owid2024co2",
+    "seed": true,
+    "bib": {
+      "key": "owid2024co2",
+      "type": "misc",
+      "author": "Ritchie, Hannah and Rosado, Pablo and Roser, Max",
+      "title": "CO2 and Greenhouse Gas Emissions",
+      "howpublished": "Our World in Data",
+      "url": "https://ourworldindata.org/co2-and-greenhouse-gas-emissions",
+      "year": "2023"
+    },
+    "title": "CO2 and Greenhouse Gas Emissions",
+    "abstract": "",
+    "year": "2023",
+    "authors": [
+      "Ritchie, Hannah",
+      "Rosado, Pablo",
+      "Roser, Max"
+    ],
+    "via": "curated"
+  },
+  {
+    "key": "ei2025review",
+    "seed": true,
+    "bib": {
+      "key": "ei2025review",
+      "type": "misc",
+      "author": "{Energy Institute}",
+      "title": "Statistical Review of World Energy",
+      "howpublished": "Energy Institute, London",
+      "url": "https://www.energyinst.org/statistical-review",
+      "year": "2025"
+    },
+    "title": "Statistical Review of World Energy",
+    "abstract": "",
+    "year": "2025",
+    "authors": [
+      "{Energy Institute}"
+    ],
+    "via": "curated"
+  },
+  {
+    "key": "kaya1997",
+    "seed": true,
+    "bib": {
+      "key": "kaya1997",
+      "type": "book",
+      "author": "Kaya, Yoichi and Yokobori, Keiichi",
+      "title": "Environment, Energy, and Economy: Strategies for Sustainability",
+      "publisher": "United Nations University Press",
+      "address": "Tokyo",
+      "year": "1997"
+    },
+    "title": "Environment, Energy, and Economy: Strategies for Sustainability",
+    "abstract": "",
+    "year": "1997",
+    "authors": [
+      "Kaya, Yoichi",
+      "Yokobori, Keiichi"
+    ],
+    "via": "curated"
+  },
+  {
+    "key": "ang2005lmdi",
+    "seed": true,
+    "bib": {
+      "key": "ang2005lmdi",
+      "type": "article",
+      "author": "Ang, B. W.",
+      "title": "The LMDI approach to decomposition analysis: a practical guide",
+      "journal": "Energy Policy",
+      "volume": "33",
+      "number": "7",
+      "pages": "867--871",
+      "year": "2005",
+      "doi": "10.1016/j.enpol.2003.10.010"
+    },
+    "title": "The LMDI approach to decomposition analysis: a practical guide",
+    "abstract": "",
+    "year": "2005",
+    "authors": [
+      "Ang, B. W."
+    ],
+    "via": "curated"
+  },
+  {
+    "key": "tapio2005",
+    "seed": true,
+    "bib": {
+      "key": "tapio2005",
+      "type": "article",
+      "author": "Tapio, Petri",
+      "title": "Towards a theory of decoupling: degrees of decoupling in the EU and the case of road traffic in Finland between 1970 and 2001",
+      "journal": "Transport Policy",
+      "volume": "12",
+      "number": "2",
+      "pages": "137--151",
+      "year": "2005",
+      "doi": "10.1016/j.tranpol.2005.01.001"
+    },
+    "title": "Towards a theory of decoupling: degrees of decoupling in the EU and the case of road traffic in Finland between 1970 and 2001",
+    "abstract": "",
+    "year": "2005",
+    "authors": [
+      "Tapio, Petri"
+    ],
+    "via": "curated"
+  },
+  {
+    "key": "haberl2020decoupling",
+    "seed": true,
+    "bib": {
+      "key": "haberl2020decoupling",
+      "type": "article",
+      "author": "Haberl, Helmut and Wiedenhofer, Dominik and Vir{\\'a}g, Doris and others",
+      "title": "A systematic review of the evidence on decoupling of GDP, resource use and GHG emissions, part II: synthesizing the insights",
+      "journal": "Environmental Research Letters",
+      "volume": "15",
+      "number": "6",
+      "pages": "065003",
+      "year": "2020",
+      "doi": "10.1088/1748-9326/ab842a"
+    },
+    "title": "A systematic review of the evidence on decoupling of GDP, resource use and GHG emissions, part II: synthesizing the insights",
+    "abstract": "",
+    "year": "2020",
+    "authors": [
+      "Haberl, Helmut",
+      "Wiedenhofer, Dominik",
+      "Vir{\\'a}g, Doris",
+      "others"
+    ],
+    "via": "curated"
+  },
+  {
+    "key": "hubacek2021decoupling",
+    "seed": true,
+    "bib": {
+      "key": "hubacek2021decoupling",
+      "type": "article",
+      "author": "Hubacek, Klaus and Chen, Xiangjie and Feng, Kuishuang and Wiedmann, Thomas and Shan, Yuli",
+      "title": "Evidence of decoupling consumption-based CO2 emissions from economic growth",
+      "journal": "Advances in Applied Energy",
+      "volume": "4",
+      "pages": "100074",
+      "year": "2021",
+      "doi": "10.1016/j.adapen.2021.100074"
+    },
+    "title": "Evidence of decoupling consumption-based CO2 emissions from economic growth",
+    "abstract": "",
+    "year": "2021",
+    "authors": [
+      "Hubacek, Klaus",
+      "Chen, Xiangjie",
+      "Feng, Kuishuang",
+      "Wiedmann, Thomas",
+      "Shan, Yuli"
+    ],
+    "via": "curated"
+  },
+  {
+    "key": "raupach2007drivers",
+    "seed": true,
+    "bib": {
+      "key": "raupach2007drivers",
+      "type": "article",
+      "author": "Raupach, Michael R. and Marland, Gregg and Ciais, Philippe and others",
+      "title": "Global and regional drivers of accelerating CO2 emissions",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "volume": "104",
+      "number": "24",
+      "pages": "10288--10293",
+      "year": "2007",
+      "doi": "10.1073/pnas.0700609104"
+    },
+    "title": "Global and regional drivers of accelerating CO2 emissions",
+    "abstract": "",
+    "year": "2007",
+    "authors": [
+      "Raupach, Michael R.",
+      "Marland, Gregg",
+      "Ciais, Philippe",
+      "others"
+    ],
+    "via": "curated"
+  },
+  {
+    "key": "lequere2019drivers",
+    "seed": true,
+    "bib": {
+      "key": "lequere2019drivers",
+      "type": "article",
+      "author": "Le Qu{\\'e}r{\\'e}, Corinne and Korsbakken, Jan Ivar and Wilson, Charlie and others",
+      "title": "Drivers of declining CO2 emissions in 18 developed economies",
+      "journal": "Nature Climate Change",
+      "volume": "9",
+      "pages": "213--217",
+      "year": "2019",
+      "doi": "10.1038/s41558-019-0419-7"
+    },
+    "title": "Drivers of declining CO2 emissions in 18 developed economies",
+    "abstract": "",
+    "year": "2019",
+    "authors": [
+      "Le Qu{\\'e}r{\\'e}, Corinne",
+      "Korsbakken, Jan Ivar",
+      "Wilson, Charlie",
+      "others"
+    ],
+    "via": "curated"
+  },
+  {
+    "key": "peters2017indicators",
+    "seed": true,
+    "bib": {
+      "key": "peters2017indicators",
+      "type": "article",
+      "author": "Peters, Glen P. and Andrew, Robbie M. and Canadell, Josep G. and others",
+      "title": "Key indicators to track current progress and future ambition of the Paris Agreement",
+      "journal": "Nature Climate Change",
+      "volume": "7",
+      "pages": "118--122",
+      "year": "2017",
+      "doi": "10.1038/nclimate3202"
+    },
+    "title": "Key indicators to track current progress and future ambition of the Paris Agreement",
+    "abstract": "",
+    "year": "2017",
+    "authors": [
+      "Peters, Glen P.",
+      "Andrew, Robbie M.",
+      "Canadell, Josep G.",
+      "others"
+    ],
+    "via": "curated"
+  },
+  {
+    "key": "ipcc2022wg3",
+    "seed": true,
+    "bib": {
+      "key": "ipcc2022wg3",
+      "type": "book",
+      "author": "{IPCC}",
+      "title": "Climate Change 2022: Mitigation of Climate Change. Contribution of Working Group III to the Sixth Assessment Report of the Intergovernmental Panel on Climate Change",
+      "publisher": "Cambridge University Press",
+      "address": "Cambridge, UK",
+      "year": "2022",
+      "doi": "10.1017/9781009157926"
+    },
+    "title": "Climate Change 2022: Mitigation of Climate Change. Contribution of Working Group III to the Sixth Assessment Report of the Intergovernmental Panel on Climate Change",
+    "abstract": "",
+    "year": "2022",
+    "authors": [
+      "{IPCC}"
+    ],
+    "via": "curated"
+  },
+  {
+    "key": "indiandc2022",
+    "seed": true,
+    "bib": {
+      "key": "indiandc2022",
+      "type": "misc",
+      "author": "{Government of India}",
+      "title": "India's Updated First Nationally Determined Contribution Under Paris Agreement (2021--2030)",
+      "howpublished": "Submission to the UNFCCC",
+      "year": "2022",
+      "url": "https://unfccc.int/documents/611410"
+    },
+    "title": "India's Updated First Nationally Determined Contribution Under Paris Agreement (2021--2030)",
+    "abstract": "",
+    "year": "2022",
+    "authors": [
+      "{Government of India}"
+    ],
+    "via": "curated"
+  },
+  {
+    "key": "indiandc2026",
+    "seed": true,
+    "bib": {
+      "key": "indiandc2026",
+      "type": "misc",
+      "author": "{Government of India}",
+      "title": "India's Nationally Determined Contribution (2031--2035)",
+      "howpublished": "Submission to the UNFCCC",
+      "year": "2026",
+      "url": "https://unfccc.int/sites/default/files/2026-04/INDIA%20NDC%202031-35.pdf"
+    },
+    "title": "India's Nationally Determined Contribution (2031--2035)",
+    "abstract": "",
+    "year": "2026",
+    "authors": [
+      "{Government of India}"
+    ],
+    "via": "curated"
+  },
+  {
+    "key": "indiabur4",
+    "seed": true,
+    "bib": {
+      "key": "indiabur4",
+      "type": "misc",
+      "author": "{Ministry of Environment, Forest and Climate Change, Government of India}",
+      "title": "India: Fourth Biennial Update Report to the United Nations Framework Convention on Climate Change",
+      "howpublished": "UNFCCC",
+      "year": "2024",
+      "url": "https://unfccc.int/documents/645149"
+    },
+    "title": "India: Fourth Biennial Update Report to the United Nations Framework Convention on Climate Change",
+    "abstract": "",
+    "year": "2024",
+    "authors": [
+      "{Ministry of Environment, Forest",
+      "Climate Change, Government of India}"
+    ],
+    "via": "curated"
+  },
+  {
+    "key": "hyndman2021fpp3",
+    "seed": true,
+    "bib": {
+      "key": "hyndman2021fpp3",
+      "type": "book",
+      "author": "Hyndman, Rob J. and Athanasopoulos, George",
+      "title": "Forecasting: Principles and Practice",
+      "edition": "3rd",
+      "publisher": "OTexts",
+      "address": "Melbourne, Australia",
+      "url": "https://otexts.com/fpp3/",
+      "year": "2021"
+    },
+    "title": "Forecasting: Principles and Practice",
+    "abstract": "",
+    "year": "2021",
+    "authors": [
+      "Hyndman, Rob J.",
+      "Athanasopoulos, George"
+    ],
+    "via": "curated"
+  },
+  {
+    "key": "maddison2023",
+    "seed": true,
+    "bib": {
+      "key": "maddison2023",
+      "type": "misc",
+      "author": "{Groningen Growth and Development Centre}",
+      "title": "Maddison Project Database 2023",
+      "howpublished": "University of Groningen",
+      "url": "https://www.rug.nl/ggdc/historicaldevelopment/maddison/releases/maddison-project-database-2023",
+      "year": "2023"
+    },
+    "title": "Maddison Project Database 2023",
+    "abstract": "",
+    "year": "2023",
+    "authors": [
+      "{Groningen Growth",
+      "Development Centre}"
+    ],
+    "via": "curated"
+  },
+  {
+    "title": "Regional Economic Impacts of the Just Energy Transition: Lessons for Coal Regions",
+    "authors": [
+      "Imke Rhoden",
+      "Jae-Hyuck Lee"
+    ],
+    "year": 2026,
+    "venue": "arXiv preprint",
+    "doi": "",
+    "url": "http://arxiv.org/abs/2607.09589v1",
+    "abstract": "The coal phase-out's regional economic impact is a key challenge of the energy transition, as employment and fiscal dependence in coal regions face structural adjustment without automatic market solutions. Analyzing European Union NUTS 2 regions from 2000-2022 with fixed effects and clustered errors, coal regions show a consistent 1.1 percentage points unemployment premium and grow faster in gross domestic product per capita at 0.2 percentage points annually, indicating a hollowing-out process where population exit raises per-capita output while employment conditions worsen. Spatial analysis shows strong geographic clustering, supporting coordinated local and sectoral targeted transition policies. South Korea's rapid phase-out, with Chungnam as a major coal-power region, underscores the need for proactive national support to enable concrete regional action before plants shut down.",
+    "cited_by": 0,
+    "type": "misc",
+    "via": "arXiv",
+    "key": "rhoden2026regional"
+  },
+  {
+    "title": "Analysis of energy, CO2 emissions and economy of the technological migration for clean cooking in Ecuador",
+    "authors": [
+      "J. Martinez",
+      "Jaime Marti-Herrero",
+      "S. Villacis",
+      "A. J. Riofrio",
+      "D. Vaca"
+    ],
+    "year": 2025,
+    "venue": "arXiv preprint",
+    "doi": "",
+    "url": "http://arxiv.org/abs/2502.07788v1",
+    "abstract": "The objective of this study is to analyze the CO2 emissions and economic impacts of the implementation of the National Efficient Cooking Program (NECP) in Ecuador, which aims to migrate the population from Liquefied Petroleum Gas (LPG)-based stoves to electric induction stoves. This program is rooted in the current effort to change Ecuador's energy balance, with hydroelectric power expected to generate 83.61% of national electricity by 2022, ending the need for subsidized LPG. For this analysis, the 2014 baseline situation has been compared with two future scenarios for 2022: a business-as-usual scenario and an NECP-success scenario. This study demonstrates the viability of migration from imported fossil fuels to locally-produced renewable energy as the basis for an efficient cooking facility. The new policies scenario would save US$ 1.162 billion in annual government expenditure on cooking subsidies, and reducing CO2 emissions associated to energy for cooking in 1.8 tCO2/y.",
+    "cited_by": 0,
+    "type": "misc",
+    "via": "arXiv",
+    "key": "martinez2025analysis"
+  },
+  {
+    "title": "The Effects of Trade Openness on CO2 Emission in Vietnam",
+    "authors": [
+      "Le Thi Thanh Mai",
+      "Hoang-Anh Le",
+      "Kim Taegi"
+    ],
+    "year": 2025,
+    "venue": "arXiv preprint",
+    "doi": "",
+    "url": "http://arxiv.org/abs/2504.17260v1",
+    "abstract": "This paper investigates the relationship between trade openness and CO2 emissions in Vietnam using the data from 1986 to 2014. We examine the consistency of the environmental Kuznets curve hypothesis (EKC) and the pollution heaven hypothesis (PHH) in Vietnam case. In 1986 Vietnam government began to launch free-market economic reforms. Since then, Vietnam economy experienced the breakthrough innovation in trade openness. On the other hand, Vietnam witness a growing level of CO2 emission. The annual growth rate of CO2 emission during the period is 7.26%, and that of trade volume is 16.11%. The empirical results show that the relationship between CO2 emissions and income per capita is an inverted U-shaped, consistent with to EKC hypothesis. We also find that the pollution heaven hypothesis is supported in that energy use and international trade contribute to air pollution, but becoming a full member of WTO brings positive effect to Vietnamese environment.",
+    "cited_by": 0,
+    "type": "misc",
+    "via": "arXiv",
+    "key": "mai2025effects"
+  },
+  {
+    "title": "CO2: Efficient Distributed Training with Full Communication-Computation Overlap",
+    "authors": [
+      "Weigao Sun",
+      "Zhen Qin",
+      "Weixuan Sun",
+      "Shidi Li",
+      "Dong Li",
+      "Xuyang Shen"
+    ],
+    "year": 2024,
+    "venue": "arXiv preprint",
+    "doi": "",
+    "url": "http://arxiv.org/abs/2401.16265v1",
+    "abstract": "The fundamental success of large language models hinges upon the efficacious implementation of large-scale distributed training techniques. Nevertheless, building a vast, high-performance cluster featuring high-speed communication interconnectivity is prohibitively costly, and accessible only to prominent entities. In this work, we aim to lower this barrier and democratize large-scale training with limited bandwidth clusters. We propose a new approach called CO2 that introduces local-updating and asynchronous communication to the distributed data-parallel training, thereby facilitating the full overlap of COmunication with COmputation. CO2 is able to attain a high scalability even on extensive multi-node clusters constrained by very limited communication bandwidth. We further propose the staleness gap penalty and outer momentum clipping techniques together with CO2 to bolster its convergence and training stability. Besides, CO2 exhibits seamless integration with well-established ZeRO-series optimizers which mitigate memory consumption of model states with large model training. We also provide a mathematical proof of convergence, accompanied by the establishment of a stringent upper bound. Furthermore, we validate our findings through an extensive set of practical experiments encompassing a wide range of tasks in the fields of computer vision and natural language processing. These experiments serve to demonstrate the capabilities of CO2 in terms of convergence, generalization, and scalability when deployed across configurations comprising up to 128 A100 GPUs. The outcomes emphasize the outstanding capacity of CO2 to hugely improve scalability, no matter on clusters with 800Gbps RDMA or 80Gbps TCP/IP inter-node connections.",
+    "cited_by": 0,
+    "type": "misc",
+    "via": "arXiv",
+    "key": "sun2024efficient"
+  },
+  {
+    "title": "The role of coal plant retrofitting strategies in developing India's net-zero power system: a data-driven sub-national analysis",
+    "authors": [
+      "Yifu Ding",
+      "Dharik Mallapragada",
+      "Robert James Stoner"
+    ],
+    "year": 2024,
+    "venue": "arXiv preprint",
+    "doi": "",
+    "url": "http://arxiv.org/abs/2409.18981v1",
+    "abstract": "India set two Nationally Determined Contribution targets to achieve the net zero carbon emission goal by 2070, which requires deep decarbonization of India's power generation sector. Yet, coal power generation contributes to more than 60\\% of its total power generation, and policies still permit further coal fleet expansion and lifetime extensions. In this paper, we investigate the role of retrofitting India's coal plants for carbon capture and storage and biomass co-firing in developing the net-zero power system. We model the power generation and transmission network expansions across 30 Indian states in four representative grid evolution scenarios under progressively tighter carbon emission caps, taking into account sub-national coal price variation and thermal efficiency of individual coal plants. We find that coal plant retrofitting could happen by 2035 when an annual carbon cap for the power generation sector is less than 1,000 million tons CO$_2$. This reduces the unabated coal plant capacity, electricity generation, and carbon abatement costs. Exploiting renewable energy potentials solely, such as wind resources, could reduce carbon abatement costs significantly but will result in low coal plant utilization and uneven renewable generation deployment between Southern and Central regions concerning energy justice.",
+    "cited_by": 0,
+    "type": "misc",
+    "via": "arXiv",
+    "key": "ding2024role"
+  },
+  {
+    "title": "Multilateral matching with scale economies",
+    "authors": [
+      "Chao Huang"
+    ],
+    "year": 2023,
+    "venue": "arXiv preprint",
+    "doi": "",
+    "url": "http://arxiv.org/abs/2310.19479v2",
+    "abstract": "This paper studies multilateral matching in which agents may negotiate contracts within any coalition. We assume scale economies such that an agent substitutes some existing contracts with new ones only if the latter involve a set of partners that is weakly larger than the original. A weakly setwise stable (or setwise stable) outcome exists and can be found by a Constrained Serial Dictatorship algorithm in markets with scale economies (resp. ordinal scale economies). The scale economies condition applies to an environment in which agents cooperate to achieve targets, such as markets in which countries sign bilateral agreements.",
+    "cited_by": 0,
+    "type": "misc",
+    "via": "arXiv",
+    "key": "huang2023multilateral"
+  },
+  {
+    "title": "Greening our Laws: Revising Land Acquisition Law for Coal Mining in India",
+    "authors": [
+      "Sugandha Srivastav",
+      "Tanmay Singh"
+    ],
+    "year": 2023,
+    "venue": "arXiv preprint",
+    "doi": "",
+    "url": "http://arxiv.org/abs/2304.14941v1",
+    "abstract": "Laws that govern land acquisition can lock in old paradigms. We study one such case, the Coal Bearing Areas Act of 1957 (CBAA) which provides minimal social and environmental safegaurds, and deviates in important ways from the Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act 2013 (LARR). The lack of due diligence protocol in the CBAA confers an undue comparative advantage to coal development, which is inconsistent with India's stance to phase down coal use, reduce air pollution, and advance modern sources of energy. We argue that the premise under which the CBAA was historically justified is no longer valid due to a significant change in the local context. Namely, the environmental and social costs of coal energy are far more salient and the market has cleaner energy alternatives that are cost competitive. We recommend updating land acquisition laws to bring coal under the general purview of LARR or, at minimum, amending the CBAA to ensure adequate environmental and social safeguards are in place, both in letter and practice.",
+    "cited_by": 0,
+    "type": "misc",
+    "via": "arXiv",
+    "key": "srivastav2023greening"
+  },
+  {
+    "title": "Multi-level emission impacts of electrification and coal pathways in China's netzero transition",
+    "authors": [
+      "Chen Chris Gong",
+      "Falko Ueckerdt",
+      "Christoph Bertram",
+      "Yuxin Yin",
+      "David Bantje",
+      "Robert Pietzcker"
+    ],
+    "year": 2023,
+    "venue": "arXiv preprint",
+    "doi": "",
+    "url": "http://arxiv.org/abs/2312.04332v3",
+    "abstract": "Decarbonizing China's energy system requires both greening the power supply and electrifying end-use sectors. However, concerns exist that electrification may increase emissions while coal power dominates. Using a global climate model, we explore electrification scenarios with varying coal phase-out timelines and assess their climate impact on China's sectors. A ten-year delay in coal phase-out could increase global peak temperature by about 0.02°C. However, on a sectoral level, there is no evidence of significant additional emissions from electrification, even with a slower coal phase-out. This challenges the sequential ``order of abatement'' view, showing electrification can start before the power sector is fully decarbonized. As long as power emission intensity drops below 150 gCO2/kWh by 2040, electrification can substantially reduce the carbon footprint of buildings, steel, and transport services, and along with energy efficiency measures, it can avoid approximately 0.035°C of additional global warming by 2060.",
+    "cited_by": 0,
+    "type": "misc",
+    "via": "arXiv",
+    "key": "gong2023multi"
+  }
+]

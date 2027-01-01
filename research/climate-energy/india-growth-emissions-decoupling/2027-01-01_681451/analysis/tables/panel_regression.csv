@@ -1,0 +1,6 @@
+term,id,coef,se,p_value,ci95
+"log GDP (PPP, constant int-$)",gdp,0.3474,0.0732,0.0,"[0.2039, 0.4909]"
+log Population,population,-0.103,0.1889,0.5854,"[-0.4732, 0.2671]"
+log Primary energy consumption,energy,0.7558,0.0516,0.0,"[0.6546, 0.8569]"
+Renewables share of primary energy (pp),renew_share,-0.0152,0.0028,0.0,"[-0.0207, -0.0097]"
+Coal share of primary energy (pp),coal_share,0.0056,0.0009,0.0,"[0.0038, 0.0075]"
