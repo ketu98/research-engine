@@ -1,0 +1,219 @@
+{
+  "similarity_index_pct": 49.29,
+  "largest_single_source_pct": 25.2,
+  "words_checked": 2968,
+  "sources_checked": 104,
+  "per_source": [
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-20_d03fe1",
+      "matched_words": 748,
+      "pct": 25.2
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-11_1eed74",
+      "matched_words": 727,
+      "pct": 24.49
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-07_2bbdb7",
+      "matched_words": 726,
+      "pct": 24.46
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-16_7597c6",
+      "matched_words": 725,
+      "pct": 24.43
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-29_3ada5f",
+      "matched_words": 713,
+      "pct": 24.02
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-14_68849e",
+      "matched_words": 711,
+      "pct": 23.96
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-03_8a95dd",
+      "matched_words": 659,
+      "pct": 22.2
+    },
+    {
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-25_7be830",
+      "matched_words": 653,
+      "pct": 22.0
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-12_556969",
+      "matched_words": 434,
+      "pct": 14.62
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-31_14f316",
+      "matched_words": 423,
+      "pct": 14.25
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-23_95bfd0",
+      "matched_words": 420,
+      "pct": 14.15
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-09_737427",
+      "matched_words": 415,
+      "pct": 13.98
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-02_d2b935",
+      "matched_words": 414,
+      "pct": 13.95
+    },
+    {
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-16_86bb96",
+      "matched_words": 411,
+      "pct": 13.85
+    },
+    {
+      "source": "own-paper:water/water-stress-agriculture/2026-12-20_89df92",
+      "matched_words": 404,
+      "pct": 13.61
+    }
+  ],
+  "paraphrase_flags": [
+    {
+      "sentence": "Sanitation, Income and Child Stunting in South Asia\n\nThis study investigates the factors explaining differences in child stunting across South Asian countries, focusing on India, Bangladesh, Pakistan, Nepal, Indonesia, Nigeria, and Ethiopia.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-20_d03fe1",
+      "match": "Sanitation, Income and Child Stunting in South Asia\n\nThis study investigates the factors explaining differences in child stunting across South Asian countries, focusing on India, Bangladesh, Pakistan, Nepal, Indonesia, Nigeria, and Ethiopia.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The study assembles an annual country panel for India and 6 comparator economies (Bangladesh, Pakistan, Nepal, Indonesia, Nigeria, Ethiopia) covering 2000--2023.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-14_68849e",
+      "match": "The study assembles an annual country panel for India and 6 comparator economies (Bangladesh, Pakistan, Nepal, Indonesia, Nigeria, Ethiopia) covering 2000--2023.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The outcome variable is stunting prevalence (under-5, modeled estimate) (%).",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-14_68849e",
+      "match": "The outcome variable is stunting prevalence (under-5, modeled estimate) (%).",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "All series were retrieved programmatically from World Bank WDI; Table lists each series, its unit, coverage and source.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-14_68849e",
+      "match": "All series were retrieved programmatically from World Bank WDI; Table lists each series, its unit, coverage and source.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Raw downloads, the processed panel and the provenance log are archived with the paper for reproducibility.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-14_68849e",
+      "match": "Raw downloads, the processed panel and the provenance log are archived with the paper for reproducibility.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Long-run trends are estimated by ordinary least squares of each country's outcome on calendar year, with heteroskedasticity- and autocorrelation-consistent (HAC) standard errors.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-14_68849e",
+      "match": "Long-run trends are estimated by ordinary least squares of each country's outcome on calendar year, with heteroskedasticity- and autocorrelation-consistent (HAC) standard errors.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Because levels of trending series are spuriously correlated, associations between variables are measured on annual growth rates, , or on first differences for percentage shares.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-14_68849e",
+      "match": "Because levels of trending series are spuriously correlated, associations between variables are measured on annual growth rates, , or on first differences for percentage shares.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Associations between the outcome and its proximate drivers are estimated with a two-way fixed-effects model on 161 country-year observations (2001--2023):\n\nwhere  and  are country and year effects, continuous drivers enter in logarithms (coefficients are elasticities) and percentage shares enter in levels.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-14_68849e",
+      "match": "Associations between the outcome and its proximate drivers are estimated with a two-way fixed-effects model on 161 country-year observations (2001--2023):\n\nwhere  and  are country and year effects, continuous drivers enter in logarithms (coefficients are elasticities) and percentage shares enter in levels.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Standard errors are clustered by country; with few clusters, inference is treated as indicative.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-14_68849e",
+      "match": "Standard errors are clustered by country; with few clusters, inference is treated as indicative.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Because no single specification is correct a priori, 7 explanatory models were compared: pooled OLS, country fixed effects, country fixed effects with country-specific trends, first-difference OLS, ridge regression, random forest and gradient boosting.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-14_68849e",
+      "match": "Because no single specification is correct a priori, 7 explanatory models were compared: pooled OLS, country fixed effects, country fixed effects with country-specific trends, first-difference OLS, ridge regression, random forest and gradient boosting.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Each was evaluated with blocked time-series cross-validation (3 folds of 4 years: training on earlier years, testing on the following block) by the root-mean-square error of the log outcome, and driver importance was measured by permutation importance.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-14_68849e",
+      "match": "Each was evaluated with blocked time-series cross-validation (3 folds of 4 years: training on earlier years, testing on the following block) by the root-mean-square error of the log outcome, and driver importance was measured by permutation importance.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The two-way fixed-effects model is retained for inference on elasticities.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-14_68849e",
+      "match": "The two-way fixed-effects model is retained for inference on elasticities.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Eight methods were fitted to log values: a naive drift benchmark, a log-linear trend, Holt's linear exponential smoothing ETS(A,A,N), damped ETS(A,Ad,N), an automatically ordered ARIMA with drift (selected by AIC), the Theta method, and two machine-learning autoregressions on annual growth rates (ridge and gradient boosting), plus an equal-weight ensemble of the three best.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-14_68849e",
+      "match": "Eight methods were fitted to log values: a naive drift benchmark, a log-linear trend, Holt's linear exponential smoothing ETS(A,A,N), damped ETS(A,Ad,N), an automatically ordered ARIMA with drift (selected by AIC), the Theta method, and two machine-learning autoregressions on annual growth rates (ridge and gradient boosting), plus an equal-weight ensemble of the three best.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Each was scored by rolling-origin cross-validation (expanding window, 6 origins, horizons 1--5 years) using mean absolute percentage error (MAPE), RMSE and the mean absolute scaled error (MASE).",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-14_68849e",
+      "match": "Each was scored by rolling-origin cross-validation (expanding window, 6 origins, horizons 1--5 years) using mean absolute percentage error (MAPE), RMSE and the mean absolute scaled error (MASE).",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The model with the lowest MAPE produces the forecast; its 95\\% prediction intervals are split-conformal (95th percentile of absolute rolling-origin CV errors).",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-14_68849e",
+      "match": "The model with the lowest MAPE produces the forecast; its 95\\% prediction intervals are split-conformal (95th percentile of absolute rolling-origin CV errors).",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The same competition selects the projection model for emissions intensity.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-14_68849e",
+      "match": "The same competition selects the projection model for emissions intensity.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "illustrates the trends in stunting, undernourishment, sanitation services, and GDP per capita across South Asian countries from 2000 to 2023.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-07_2bbdb7",
+      "match": "illustrates the trends in stunting, undernourishment, sanitation services, and GDP per capita across South Asian countries from 2000 to 2023.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Table provides a detailed overview of the latest values for each indicator by country.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-11_1eed74",
+      "match": "Table provides a detailed overview of the latest values for each indicator by country.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The panel regression analysis, employing a two-way fixed effects ordinary least squares (OLS) model, further elucidated the relationships.",
+      "source": "own-paper:public-health/out-of-pocket-health-spending/2026-12-16_86bb96",
+      "match": "The panel regression analysis, employing a two-way fixed effects ordinary least squares (OLS) model with country and year effects, further elucidated the relationships.",
+      "cosine": 0.819
+    },
+    {
+      "sentence": "The model competition for forecasting child stunting in South Asia revealed that the gradient-boosting autoregression model, selected based on mean MAPE over rolling-origin folds, outperformed other models.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-16_7597c6",
+      "match": "The model competition conducted for forecasting child stunting in South Asia revealed that the gradient-boosting autoregression model, selected based on the mean MAPE over rolling-origin folds, outperformed other models.",
+      "cosine": 0.931
+    },
+    {
+      "sentence": "This model outperformed other candidates, including an ARIMA model (MAPE 1.104%), an ensemble model (MAPE 1.134%), and a naive drift model (MAPE 2.423%).",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-07_2bbdb7",
+      "match": "This model outperformed other candidates, including an ARIMA model with a MAPE of 1.104%, and an ensemble model with a MAPE of 1.134%.",
+      "cosine": 0.896
+    },
+    {
+      "sentence": "In India, for instance, the stunting prevalence has declined from 50.0% in 2000 to 32.8% in 2023, a reduction of 17.2 percentage points.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-14_68849e",
+      "match": "In India, for instance, stunting prevalence has decreased from 50.0% in 2000 to 32.8% in 2023, a reduction of 17.2 percentage points.",
+      "cosine": 0.805
+    }
+  ],
+  "verdict": "FAIL",
+  "thresholds": "PASS if overall < 15%, no single source >= 5%, and at most 2 near-identical sentences (common editorial screening levels; each journal sets its own)."
+}
