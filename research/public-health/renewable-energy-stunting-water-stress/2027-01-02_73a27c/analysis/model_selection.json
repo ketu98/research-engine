@@ -1,0 +1,98 @@
+{
+  "forecasting": {
+    "model": null,
+    "selection": null,
+    "cv": null,
+    "pi_method": null,
+    "leaderboard": null,
+    "arima_order": null
+  },
+  "regression": {
+    "leaderboard": [
+      {
+        "model": "country_fe_with_trends",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.1135,
+        "mape": 6.402,
+        "rank": 1
+      },
+      {
+        "model": "first_difference_ols",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.1232,
+        "mape": 7.615,
+        "rank": 2
+      },
+      {
+        "model": "country_fixed_effects",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.2033,
+        "mape": 17.309,
+        "rank": 3
+      },
+      {
+        "model": "ridge_fe",
+        "family": "regularised linear",
+        "folds": 3,
+        "rmse_log": 0.2078,
+        "mape": 16.269,
+        "rank": 4
+      },
+      {
+        "model": "random_forest",
+        "family": "machine learning",
+        "folds": 3,
+        "rmse_log": 0.4202,
+        "mape": 24.437,
+        "rank": 5
+      },
+      {
+        "model": "pooled_ols",
+        "family": "linear",
+        "folds": 3,
+        "rmse_log": 0.4335,
+        "mape": 25.08,
+        "rank": 6
+      },
+      {
+        "model": "gradient_boosting",
+        "family": "machine learning",
+        "folds": 3,
+        "rmse_log": 0.4601,
+        "mape": 25.15,
+        "rank": 7
+      }
+    ],
+    "best": "country_fe_with_trends",
+    "selection_metric": "RMSE of log outcome, blocked time-series CV",
+    "cv": {
+      "folds": 3,
+      "block_years": 4,
+      "scheme": "train on earlier years, test on next block"
+    },
+    "importance_model": "country_fe_with_trends",
+    "permutation_importance": [
+      {
+        "driver": "er_h2o_fwst_zs",
+        "importance": 0.31677
+      },
+      {
+        "driver": "sh_xpd_chex_gd_zs",
+        "importance": 0.03036
+      },
+      {
+        "driver": "eg_fec_rnew_zs",
+        "importance": 0.00932
+      },
+      {
+        "driver": "sh_xpd_oopc_ch_zs",
+        "importance": 0.00574
+      }
+    ]
+  },
+  "inference_model": "two-way fixed effects OLS: log sh_sta_stnt_me_zs on drivers, country and year effects; standard errors clustered by country",
+  "goal_projection": []
+}

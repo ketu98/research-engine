@@ -1,0 +1,1 @@
+Impact of Renewable Energy on Stunting and Water Stress in India and Similar Economies: Evidence from a Two-Way Fixed Effects OLS Model {tab:tab_regression}

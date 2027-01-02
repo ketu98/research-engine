@@ -1,0 +1,179 @@
+1
+00:00:00,650 --> 00:00:02,506
+Renewable Energy and Stunting.
+
+2
+00:00:02,856 --> 00:00:05,971
+Here is the research, explained in plain language.
+
+3
+00:00:07,350 --> 00:00:09,227
+Many Indian kids are stunted.
+
+4
+00:00:09,577 --> 00:00:11,647
+This affects their growth and future.
+
+5
+00:00:11,997 --> 00:00:16,263
+In 2023, stunting in India stood at 80%.
+
+6
+00:00:16,613 --> 00:00:21,029
+And current health expenditure is 3.3% of GDP.
+
+7
+00:00:22,383 --> 00:00:25,029
+Fewer stunted kids mean healthier future.
+
+8
+00:00:25,379 --> 00:00:27,832
+Better health means more productive adults.
+
+9
+00:00:29,183 --> 00:00:32,853
+Stunted children are shorter and weaker. Why does this matter?
+
+10
+00:00:33,203 --> 00:00:35,677
+This study looks at renewable energy's role.
+
+11
+00:00:37,050 --> 00:00:40,229
+Here is what the study actually did, step by step.
+
+12
+00:00:40,579 --> 00:00:44,376
+It collected 24 years of official data from the World Bank.
+
+13
+00:00:44,726 --> 00:00:47,819
+It put India side by side with 6 other countries.
+
+14
+00:00:48,169 --> 00:00:53,161
+It measured how fast things changed, and whether the change is real or just noise.
+
+15
+00:00:53,511 --> 00:00:56,413
+It tested which factors move stunting up or down.
+
+16
+00:00:57,783 --> 00:01:00,130
+First, a quick guide to what was measured.
+
+17
+00:01:00,480 --> 00:01:04,192
+Percentage of kids under 5 who are too short for their age.
+
+18
+00:01:04,542 --> 00:01:08,510
+Current health expenditure is measured in % of GDP.
+
+19
+00:01:08,860 --> 00:01:13,575
+Out-of-pocket expenditure is measured in % of current health expenditure.
+
+20
+00:01:13,925 --> 00:01:19,685
+Renewable energy consumption is measured in % of total final energy consumption.
+
+21
+00:01:21,050 --> 00:01:22,906
+The first finding is the trend.
+
+22
+00:01:23,256 --> 00:01:30,552
+In 2000, stunting was 362%. By 2023 it was 80%.
+
+23
+00:01:30,902 --> 00:01:35,723
+So over 23 years, it fell by 282 percentage points.
+
+24
+00:01:37,083 --> 00:01:40,091
+Next, the study compared India with other countries.
+
+25
+00:01:40,441 --> 00:01:45,391
+In 2023, India was the third-highest of the 7 countries.
+
+26
+00:01:45,741 --> 00:01:51,821
+Indonesia was highest at 140%, and China was lowest at 16%.
+
+27
+00:01:53,183 --> 00:01:57,066
+The study then tested what goes with stunting rising or falling.
+
+28
+00:01:57,416 --> 00:02:04,989
+It compared changes inside each country over time, so fixed differences between countries do not distort the picture.
+
+29
+00:02:05,339 --> 00:02:10,139
+When current health expenditure rose within a country, stunting tended to go up.
+
+30
+00:02:10,489 --> 00:02:17,892
+For out-of-pocket expenditure, the study found no clear link once each country's own differences were taken into account.
+
+31
+00:02:18,242 --> 00:02:25,751
+For renewable energy consumption, the study found no clear link once each country's own differences were taken into account.
+
+32
+00:02:26,101 --> 00:02:32,992
+For level of water stress, the study found no clear link once each country's own differences were taken into account.
+
+33
+00:02:34,350 --> 00:02:37,955
+No clear link found between renewable energy and stunting.
+
+34
+00:02:38,305 --> 00:02:39,927
+Health spending matters more.
+
+35
+00:02:41,283 --> 00:02:44,718
+Based on these findings, the study proposes solutions.
+
+36
+00:02:45,068 --> 00:02:48,439
+no clear link found. Promote more renewable energy.
+
+37
+00:02:48,789 --> 00:02:51,263
+clear link found. Boost health spending.
+
+38
+00:02:51,613 --> 00:02:54,941
+no clear link found. Cut health costs for families.
+
+39
+00:02:56,317 --> 00:02:57,767
+A few honest limits.
+
+40
+00:02:58,117 --> 00:03:02,725
+The study finds patterns in the data; it does not prove what causes what.
+
+41
+00:03:03,075 --> 00:03:07,065
+It compares only 7 countries, so some results are uncertain.
+
+42
+00:03:07,415 --> 00:03:12,940
+And forecasts assume the past pattern continues, so new policies can change the outcome.
+
+43
+00:03:14,317 --> 00:03:17,751
+Boost health spending to help prevent stunted growth in kids.
+
+44
+00:03:18,101 --> 00:03:21,877
+The full paper, with all the data and methods, is in this folder.
+
+45
+00:03:22,227 --> 00:03:25,342
+Research by Aniket Ghosh. Thanks for watching.

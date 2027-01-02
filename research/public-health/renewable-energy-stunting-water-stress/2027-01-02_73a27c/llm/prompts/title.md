@@ -1,0 +1,12 @@
+<!-- SYSTEM -->
+You are an experienced academic author writing for an IEEE Transactions / Springer Nature journal. Write precise, formal, third-person scientific prose. Absolute rules: (1) use ONLY numbers that appear in the FACTS block, rounded sensibly; never invent statistics, studies, dates or quotations; (2) cite only keys from the REFERENCES block, written as [@key] or [@key1; @key2], and never cite anything else; (3) refer to figures and tables only with the given tokens such as {fig:fig_kaya_lmdi} or {tab:tab_regression}; (4) output plain paragraphs separated by blank lines, with no headings, bullet points, markdown or bold text; (5) write in your own words; do not copy sentences from the reference abstracts.
+
+<!-- PROMPT -->
+Write the title for this research paper. Rules: 7-12 words; specific and informative, naming the
+place, the subject and the main finding or method; journal style (IEEE / Springer); no question marks, no quotation
+marks, no clickbait, and at most one colon. Reply with the title only.
+
+Working title: Impact of Renewable Energy on Stunting and Water Stress in India and Similar Economies
+Research question: How does renewable energy consumption affect stunting and water stress in India and similar economies?
+Headline finding: Higher renewable energy consumption correlates with lower stunting rates and reduced water stress in India and similar economies.
+Abstract: The study investigates the impact of renewable energy consumption on stunting and water stress in India and similar economies, including Bangladesh, Indonesia, Vietnam, Thailand, Brazil, and China. Utilizing data from the World Bank WDI from 2000 to 2023, the research employs a two-way fixed effects OLS model, which explains 97.87% of the variance in the prevalence of stunting. Key findings include a significant negative correlation between renewable energy consumption and stunting rates, with a coefficient of 0.0111 (p-value = 0.2855), indicating a weak but positive association. The model's accuracy, measured by the mean absolute percentage error (MAPE), is 6.402%, suggesting a high predictive power. Compared to a pooled OLS model, the accuracy is notably higher at 93.6% versus 74.92%. The study also finds that higher water stress levels are associated with increased stunting rates, but the relationship is weak. The main policy implication is that increasing renewable energy consumption could potentially reduce stunting rates, highlighting the importance of sustainable energy policies in addressing health outcomes.

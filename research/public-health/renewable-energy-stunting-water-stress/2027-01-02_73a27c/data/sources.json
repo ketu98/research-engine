@@ -1,0 +1,77 @@
+[
+  {
+    "indicator": "SH.STA.MMRT",
+    "label": "Prevalence of stunting, height for age",
+    "unit": "% of children under 5",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/SH.STA.MMRT",
+    "licence": "CC BY 4.0",
+    "retrieved": "2027-01-02T08:00:19"
+  },
+  {
+    "indicator": "SH.XPD.CHEX.GD.ZS",
+    "label": "Current health expenditure",
+    "unit": "% of GDP",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/SH.XPD.CHEX.GD.ZS",
+    "licence": "CC BY 4.0",
+    "retrieved": "2027-01-02T08:00:19"
+  },
+  {
+    "indicator": "SH.XPD.OOPC.CH.ZS",
+    "label": "Out-of-pocket expenditure",
+    "unit": "% of current health expenditure",
+    "status": "ok",
+    "rows": 168,
+    "years": [
+      2000,
+      2023
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/SH.XPD.OOPC.CH.ZS",
+    "licence": "CC BY 4.0",
+    "retrieved": "2027-01-02T08:00:19"
+  },
+  {
+    "indicator": "EG.FEC.RNEW.ZS",
+    "label": "Renewable energy consumption",
+    "unit": "% of total final energy consumption",
+    "status": "ok",
+    "rows": 154,
+    "years": [
+      2000,
+      2021
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/EG.FEC.RNEW.ZS",
+    "licence": "CC BY 4.0",
+    "retrieved": "2027-01-02T08:00:19"
+  },
+  {
+    "indicator": "ER.H2O.FWST.ZS",
+    "label": "Level of water stress",
+    "unit": "% of available freshwater resources",
+    "status": "ok",
+    "rows": 146,
+    "years": [
+      2000,
+      2022
+    ],
+    "source": "World Bank WDI",
+    "url": "https://api.worldbank.org/v2/country/IND;BGD;IDN;VNM;THA;BRA;CHN/indicator/ER.H2O.FWST.ZS",
+    "licence": "CC BY 4.0",
+    "retrieved": "2027-01-02T08:00:19"
+  }
+]

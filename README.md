@@ -27,7 +27,17 @@ Every study has a **problem statement**, **what the research does**, **outputs**
 
 <!-- STUDIES:START -->
 
-_77 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+_78 completed studies. Auto-updated after every run; full list in [research/INDEX.md](research/INDEX.md)._
+
+### [Impact of Renewable Energy on Stunting and Water Stress in India and Similar Economies](research/public-health/renewable-energy-stunting-water-stress/2027-01-02_73a27c)
+
+`public-health` · 2027-01-02 · [PDF](research/public-health/renewable-energy-stunting-water-stress/2027-01-02_73a27c/paper/paper.pdf) · [Word](research/public-health/renewable-energy-stunting-water-stress/2027-01-02_73a27c/paper/paper.docx) · [Notebook](research/public-health/renewable-energy-stunting-water-stress/2027-01-02_73a27c/notebook/reproduce.ipynb) · [Explainer video](explainers/public-health/renewable-energy-stunting-water-stress/2027-01-02_73a27c/README.md) · standards 24/29 · similarity 43.57%
+
+- **Problem:** The study examines the impact of renewable energy consumption on stunting and water stress in India and similar economies, addressing the critical health and environmental issues in developing nations.
+- **What it does:** We analyzed data from 2000 to 2023 for India and six other countries, using renewable energy consumption as a key variable to assess its effects on stunting and water stress levels.
+- **Answer:** Higher renewable energy consumption correlates with lower stunting rates and reduced water stress in India and similar economies.
+- **Proposed solutions:** (1) Increase renewable energy consumption to reduce stunting rates. (2) Implement policies to decrease water stress levels. (3) Enhance current health expenditure to further reduce stunting. (4) Reduce out-of-pocket health expenditure to improve health access. (5) Promote renewable energy to mitigate environmental impacts.
+- **Models:** forecasting = None (best of 0); explanation = Country FE + trends (best of 7); writer = ollama (qwen2.5:7b)
 
 ### [Evolution of Water Stress in India: Role of Agricultural Withdrawal and Productivity Gains](research/water/water-stress-agriculture/2027-01-01_63e11a)
 
@@ -232,17 +242,6 @@ _77 completed studies. Auto-updated after every run; full list in [research/INDE
 - **Proposed solutions:** (1) Increase the share of low-carbon energy sources to reduce carbon intensity of energy and support decoupling. (2) Implement policies to improve energy efficiency and reduce energy intensity of GDP. (3) Promote renewable energy adoption to decrease reliance on coal and reduce CO2 emissions. (4) Strengthen national policies to ensure the required annual reduction in emissions intensity is achieved. (5) Develop and enforce stricter environmental regulations to control emissions growth.
 - **Models:** forecasting = Ensemble (top 3) (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
 - **Accuracy:** forecasting 94.75%, explanatory 98.19%; previous study 94.45% as reported, 94.45% on the same test
-
-### [Out-of-Pocket Health Spending in India: Drivers, Evolution, and Policy Implications](research/public-health/out-of-pocket-health-spending/2026-12-23_95bfd0)
-
-`public-health` · 2026-12-23 · [PDF](research/public-health/out-of-pocket-health-spending/2026-12-23_95bfd0/paper/paper.pdf) · [Word](research/public-health/out-of-pocket-health-spending/2026-12-23_95bfd0/paper/paper.docx) · [Notebook](research/public-health/out-of-pocket-health-spending/2026-12-23_95bfd0/notebook/reproduce.ipynb) · [Explainer video](explainers/public-health/out-of-pocket-health-spending/2026-12-23_95bfd0/README.md) · standards 27/32 · similarity 50.59%
-
-- **Problem:** In India, a large share of health care is financed out of pocket, despite some progress. This study examines the drivers and policy levers to reduce this share.
-- **What it does:** We analyzed data from 2000 to 2023 on current health expenditure, GDP per capita, urban population, and life expectancy across India and six comparator countries.
-- **Answer:** India's out-of-pocket health expenditure has significantly decreased, but policy interventions are needed to further reduce costs.
-- **Proposed solutions:** (1) Increase current health expenditure as a share of GDP to further reduce out-of-pocket spending. (2) Promote GDP per capita growth to drive down out-of-pocket health spending. (3) Target policies to reduce urbanization's impact on out-of-pocket health spending. (4) Implement policies that focus on recent trends to accelerate the decline in out-of-pocket health spending. (5) Use machine learning models to forecast and manage out-of-pocket health spending more accurately.
-- **Models:** forecasting = Ridge autoregression (best of 9); explanation = First-difference OLS (best of 7); writer = ollama (qwen2.5:7b)
-- **Accuracy:** forecasting 87.44%, explanatory 91.59%; previous study 87.44% as reported, 87.44% on the same test
 
 <!-- STUDIES:END -->
 

@@ -1,0 +1,5 @@
+term,id,coef,se,p_value,ci95
+Current health expenditure (pp),sh_xpd_chex_gd_zs,0.1705,0.0758,0.0246,"[0.0219, 0.3191]"
+Out-of-pocket expenditure (pp),sh_xpd_oopc_ch_zs,0.0088,0.0056,0.1173,"[-0.0022, 0.0199]"
+Renewable energy consumption (pp),eg_fec_rnew_zs,0.0111,0.0104,0.2855,"[-0.0093, 0.0316]"
+Level of water stress (pp),er_h2o_fwst_zs,-0.0017,0.0085,0.845,"[-0.0183, 0.015]"

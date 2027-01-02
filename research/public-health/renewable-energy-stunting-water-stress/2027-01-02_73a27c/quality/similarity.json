@@ -1,0 +1,177 @@
+{
+  "similarity_index_pct": 43.57,
+  "largest_single_source_pct": 21.95,
+  "words_checked": 2396,
+  "sources_checked": 103,
+  "per_source": [
+    {
+      "source": "own-paper:public-health/renewable-energy-on-stunting-and-education/2026-12-10_7a4ac2",
+      "matched_words": 526,
+      "pct": 21.95
+    },
+    {
+      "source": "own-paper:public-health/renewable-energy-stunting-urbanization-india/2026-12-31_2c75d4",
+      "matched_words": 491,
+      "pct": 20.49
+    },
+    {
+      "source": "own-paper:public-health/renewable-energy-on-stunting-and-urbanization/2026-12-30_0d3eb1",
+      "matched_words": 483,
+      "pct": 20.16
+    },
+    {
+      "source": "own-paper:public-health/renewable-energy-economic-growth-stunting/2026-12-08_8c95be",
+      "matched_words": 462,
+      "pct": 19.28
+    },
+    {
+      "source": "own-paper:public-health/renewable-energy-on-stunting-education/2026-12-10_2bfab0",
+      "matched_words": 460,
+      "pct": 19.2
+    },
+    {
+      "source": "own-paper:public-health/renewable-energy-stunting-forest-cover/2026-12-24_1c8876",
+      "matched_words": 447,
+      "pct": 18.66
+    },
+    {
+      "source": "own-paper:public-health/renewable-energy-on-stunting-urbanization/2026-12-18_013556",
+      "matched_words": 436,
+      "pct": 18.2
+    },
+    {
+      "source": "own-paper:economic-development/renewable-energy-youth-unemployment/2026-12-14_f35b37",
+      "matched_words": 389,
+      "pct": 16.24
+    },
+    {
+      "source": "own-paper:environment/digital-access-forest-cover-deforestation/2026-12-15_865666",
+      "matched_words": 384,
+      "pct": 16.03
+    },
+    {
+      "source": "own-paper:public-health/renewable-energy-on-stunting-water-stress/2026-12-28_5681bd",
+      "matched_words": 381,
+      "pct": 15.9
+    },
+    {
+      "source": "own-paper:public-health/renewable-energy-on-stunting-child-health/2026-12-07_7ccda5",
+      "matched_words": 381,
+      "pct": 15.9
+    },
+    {
+      "source": "own-paper:economic-development/digital-access-manufacturing-growth-poverty/2026-12-05_d00230",
+      "matched_words": 380,
+      "pct": 15.86
+    },
+    {
+      "source": "own-paper:public-health/renewable-energy-urbanization-stunting/2026-12-26_042f0e",
+      "matched_words": 365,
+      "pct": 15.23
+    },
+    {
+      "source": "own-paper:economic-development/digital-access-manufacturing-poverty/2026-12-05_a25b5d",
+      "matched_words": 365,
+      "pct": 15.23
+    },
+    {
+      "source": "own-paper:public-health/digital-access-on-stunting-and-cereal-yield/2026-12-14_2e75a1",
+      "matched_words": 356,
+      "pct": 14.86
+    }
+  ],
+  "paraphrase_flags": [
+    {
+      "sentence": "Impact of Renewable Energy on Stunting and Water Stress in India and Similar Economies\n\nThe study investigates the impact of renewable energy consumption on stunting and water stress in India and similar economies, including Bangladesh, Indonesia, Vietnam, Thailand, Brazil, and China.",
+      "source": "own-paper:public-health/renewable-energy-on-stunting-water-stress/2026-12-28_5681bd",
+      "match": "Impact of Renewable Energy on Stunting and Water Stress in India and Similar Economies\n\nThis study investigates the impact of renewable energy consumption on stunting and water stress in India and similar economies, including China, Brazil, Indonesia, Bangladesh, Vietnam, and Thailand.",
+      "cosine": 0.882
+    },
+    {
+      "sentence": "The study assembles an annual country panel for India and 6 comparator economies (Bangladesh, Indonesia, Viet Nam, Thailand, Brazil, China) covering 2000--2023.",
+      "source": "own-paper:environment/digital-access-forest-cover/2026-12-22_b08d0f",
+      "match": "The study assembles an annual country panel for India and 6 comparator economies (Bangladesh, Indonesia, Viet Nam, Thailand, Brazil, China) covering 2000--2023.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The outcome variable is prevalence of stunting, height for age (% of children under 5).",
+      "source": "own-paper:public-health/renewable-energy-on-stunting-water-stress/2026-12-28_5681bd",
+      "match": "The outcome variable is prevalence of stunting, height for age (% of children under 5).",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "All series were retrieved programmatically from World Bank WDI; Table lists each series, its unit, coverage and source.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-14_68849e",
+      "match": "All series were retrieved programmatically from World Bank WDI; Table lists each series, its unit, coverage and source.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Raw downloads, the processed panel and the provenance log are archived with the paper for reproducibility.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-14_68849e",
+      "match": "Raw downloads, the processed panel and the provenance log are archived with the paper for reproducibility.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Long-run trends are estimated by ordinary least squares of each country's outcome on calendar year, with heteroskedasticity- and autocorrelation-consistent (HAC) standard errors.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-14_68849e",
+      "match": "Long-run trends are estimated by ordinary least squares of each country's outcome on calendar year, with heteroskedasticity- and autocorrelation-consistent (HAC) standard errors.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Because levels of trending series are spuriously correlated, associations between variables are measured on annual growth rates, , or on first differences for percentage shares.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-14_68849e",
+      "match": "Because levels of trending series are spuriously correlated, associations between variables are measured on annual growth rates, , or on first differences for percentage shares.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Associations between the outcome and its proximate drivers are estimated with a two-way fixed-effects model on 139 country-year observations (2000--2021):\n\nwhere  and  are country and year effects, continuous drivers enter in logarithms (coefficients are elasticities) and percentage shares enter in levels.",
+      "source": "own-paper:environment/digital-access-forest-cover-change/2026-12-22_52abc6",
+      "match": "Associations between the outcome and its proximate drivers are estimated with a two-way fixed-effects model on 154 country-year observations (2000--2021):\n\nwhere  and  are country and year effects, continuous drivers enter in logarithms (coefficients are elasticities) and percentage shares enter in levels.",
+      "cosine": 0.893
+    },
+    {
+      "sentence": "Standard errors are clustered by country; with few clusters, inference is treated as indicative.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-14_68849e",
+      "match": "Standard errors are clustered by country; with few clusters, inference is treated as indicative.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Because no single specification is correct a priori, 7 explanatory models were compared: pooled OLS, country fixed effects, country fixed effects with country-specific trends, first-difference OLS, ridge regression, random forest and gradient boosting.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-14_68849e",
+      "match": "Because no single specification is correct a priori, 7 explanatory models were compared: pooled OLS, country fixed effects, country fixed effects with country-specific trends, first-difference OLS, ridge regression, random forest and gradient boosting.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Each was evaluated with blocked time-series cross-validation (3 folds of 4 years: training on earlier years, testing on the following block) by the root-mean-square error of the log outcome, and driver importance was measured by permutation importance.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-14_68849e",
+      "match": "Each was evaluated with blocked time-series cross-validation (3 folds of 4 years: training on earlier years, testing on the following block) by the root-mean-square error of the log outcome, and driver importance was measured by permutation importance.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The two-way fixed-effects model is retained for inference on elasticities.",
+      "source": "own-paper:food-security/child-stunting-food-security/2026-12-14_68849e",
+      "match": "The two-way fixed-effects model is retained for inference on elasticities.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "To address the findings, the following concrete solutions are proposed:\n\n1.",
+      "source": "own-paper:public-health/renewable-energy-on-stunting-and-urbanization/2026-12-30_0d3eb1",
+      "match": "To address these findings, the following concrete solutions are proposed:\n\n1.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "The study's data coverage spans from 2000 to 2023, encompassing seven countries: India, Bangladesh, Indonesia, Vietnam, Thailand, Brazil, and China.",
+      "source": "own-paper:public-health/digital-access-impact-stunting-education/2026-12-13_b869fc",
+      "match": "The study's data coverage spans from 2000 to 2023, encompassing seven countries: India, Bangladesh, Indonesia, Vietnam, Thailand, Brazil, and China.",
+      "cosine": 1.0
+    },
+    {
+      "sentence": "Moreover, incorporating causal inference methods, such as instrumental variables or difference-in-differences, could help address the limitations of observational data.",
+      "source": "own-paper:public-health/renewable-energy-on-stunting-and-education/2026-12-10_7a4ac2",
+      "match": "Additionally, incorporating causal inference methods, such as instrumental variables or difference-in-differences, could help address the limitations of observational data.",
+      "cosine": 0.963
+    }
+  ],
+  "verdict": "FAIL",
+  "thresholds": "PASS if overall < 15%, no single source >= 5%, and at most 2 near-identical sentences (common editorial screening levels; each journal sets its own)."
+}
